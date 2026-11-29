@@ -1,8 +1,107 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-29T11:34:06-05:00",
-  "as_of_et": "November 29, 2026, 11:34 AM EST",
+  "generated_at": "2026-11-29T12:34:17-05:00",
+  "as_of_et": "November 29, 2026, 12:34 PM EST",
   "items": [
+    {
+      "id": "scout-20261129-1234-opec-quota-deferral",
+      "observed_at": "2026-11-29T12:34:17-05:00",
+      "title": "OPEC+ defers production-level decision amid unresolved capacity discussions",
+      "summary": "The full OPEC+ ministerial meeting endorsed sustainable production capacity assessments as a reference for future quotas. Outstanding discussions are due by March, with the next production-level decision scheduled for June unless conditions permit earlier action. Actual oil flows remain the more immediate supply constraint.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Capacity discussions deadline",
+          "value": "End of March 2027"
+        },
+        {
+          "label": "Next scheduled ministerial meeting",
+          "value": "June 6, 2027; earlier decision possible"
+        },
+        {
+          "label": "Market reaction",
+          "value": "Sunday futures reopening pending; no new price response established"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Iraqi response, actual Gulf export volumes, tanker insurance and Brent-WTI spread"
+        }
+      ],
+      "key_finding": "The full ministerial decision prolongs uncertainty over future production levels while physical export constraints persist.",
+      "sources": [
+        {
+          "title": "OPEC official ministerial statement",
+          "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
+        },
+        {
+          "title": "Wall Street Journal reporting",
+          "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261129-1026-opec-shipping-costs"
+    },
+    {
+      "id": "scout-20261129-1234-saudi-defense-deployment",
+      "observed_at": "2026-11-29T12:34:17-05:00",
+      "title": "Pakistan announces defensive military deployment to Saudi Arabia",
+      "summary": "Pakistan announced a deployment to strengthen Saudi defenses following Houthi attacks. Independent AP and AFP reporting corroborates the announcement, though details remain undisclosed. The development signals broader regional involvement without establishing additional oil supply losses.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP",
+        "FRO",
+        "DHT"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Maritime transportation",
+        "Refining"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Announcement date",
+          "value": "November 29, 2026"
+        },
+        {
+          "label": "Physical supply impact",
+          "value": "No incremental oil loss attributable to deployment verified"
+        },
+        {
+          "label": "Market reaction",
+          "value": "Sunday futures reopening pending"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Refinery operating status, export loadings, maritime advisories and diplomacy"
+        }
+      ],
+      "key_finding": "Broader defensive involvement signals elevated regional security risk but does not establish a new supply disruption.",
+      "sources": [
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a"
+        },
+        {
+          "title": "Al Jazeera and AFP",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261129-1134-neocloud-index-risk",
       "observed_at": "2026-11-29T11:34:06-05:00",
@@ -192,98 +291,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261129-0930-iraq-opec-exit-risk",
-      "observed_at": "2026-11-29T09:30:01-05:00",
-      "title": "Iraq quota dispute introduces renewed OPEC+ exit risk",
-      "summary": "The Washington Post reports that an Iraqi official warned of a possible departure from OPEC+ if Baghdad's quota demand is rejected. Reuters separately documented earlier discussions about leaving the alliance, but no withdrawal or new production target has been announced. The risk concerns future supply coordination rather than immediate additional barrels.",
-      "tickers": [
-        "BRN",
-        "CL",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and gas",
-        "International energy"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "New report",
-          "value": "November 29: conditional warning from an Iraqi official reported by The Washington Post; exact warning not independently corroborated."
-        },
-        {
-          "label": "Existing dispute",
-          "value": "Reuters November 27 reported earlier exit discussions and the ministry's preference for higher quotas."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "Sunday morning; no new futures reaction or physical supply change established."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Official OPEC+ communique, Iraqi ministry statement, January quotas, actual exports and Sunday futures reopening."
-        }
-      ],
-      "key_finding": "A reported conditional exit warning raises the risk of weaker producer coordination, but is not an announced withdrawal.",
-      "sources": [
-        {
-          "title": "Washington Post November 29 OPEC+ reporting",
-          "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/"
-        },
-        {
-          "title": "Reuters November 27 reporting on earlier exit discussions",
-          "url": "https://uk.marketscreener.com/news/us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say-ce7851d9db81f226"
-        },
-        {
-          "title": "OPEC November 1 official meeting schedule",
-          "url": "https://www.opec.org/pr-detail/620-1-november-2026.html"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261127-1735-iraq-opec-quota"
-    },
-    {
-      "id": "scout-20261129-0838-red-sea-risk",
-      "observed_at": "2026-11-29T08:38:00-05:00",
-      "title": "Red Sea port threats raise oil shipping risk",
-      "summary": "AP reports Houthi accusations of a Saudi strike on Ras Isa port and threats against Saudi Red Sea ports. This raises risk to alternative export routes, but incremental oil losses and market reaction are not established.",
-      "tickers": [
-        "XLE",
-        "XOP",
-        "FRO",
-        "DHT",
-        "BRN",
-        "CL"
-      ],
-      "sectors": [
-        "Oil and gas",
-        "Maritime transportation"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Market reaction",
-          "value": "Weekend; futures reaction pending"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Verified terminal damage, tanker loadings, maritime advisories and OPEC+ decision"
-        }
-      ],
-      "key_finding": "Renewed threats raise shipping risk without verified incremental oil losses.",
-      "sources": [
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-29T11:34:06-05:00",
+  "last_checked_at": "2026-11-29T12:34:17-05:00",
   "last_check_status": "new_findings"
 }
