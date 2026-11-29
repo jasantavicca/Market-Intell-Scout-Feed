@@ -1,8 +1,70 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-29T12:34:17-05:00",
-  "as_of_et": "November 29, 2026, 12:34 PM EST",
+  "generated_at": "2026-11-29T13:31:41-05:00",
+  "as_of_et": "November 29, 2026, 1:31 PM EST",
   "items": [
+    {
+      "id": "scout-20261129-1331-texas-grid-permits",
+      "observed_at": "2026-11-29T13:31:41-05:00",
+      "title": "Texas resumes environmental permits, not blanket data-center grid approvals",
+      "summary": "Recent reports highlight renewed Texas data-center environmental permitting, but grid interconnection remains a separate constraint. The distinction matters for power equipment and on-site generation demand. Requested grid capacity is not committed consumption, and no new company-specific orders are established.",
+      "tickers": [
+        "GEV",
+        "BE",
+        "ETN",
+        "PWR",
+        "VRT"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Power generation",
+        "Electrical infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Environmental permitting",
+          "value": "TCEQ confirmed normal permit review resumed following November 13 notification; Texas Tribune reported November 17."
+        },
+        {
+          "label": "Grid request queue",
+          "value": "Financial Times reported more than 474 GW of requests; not approved or committed load."
+        },
+        {
+          "label": "Grid approval",
+          "value": "No blanket lifting of the separate grid connection pause established."
+        },
+        {
+          "label": "Market confirmation",
+          "value": "Weekend; no fresh equity price response attributable to this clarification."
+        },
+        {
+          "label": "Next indicators",
+          "value": "ERCOT full report targeted December 10; PUC meeting December 17; project-specific approvals, equipment orders and January policy transition."
+        }
+      ],
+      "key_finding": "Environmental permitting progress does not remove grid bottlenecks or convert speculative capacity requests into equipment orders.",
+      "sources": [
+        {
+          "title": "Texas Tribune: environmental permit reviews resume",
+          "url": "https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/"
+        },
+        {
+          "title": "Financial Times: Texas resumes data centre permitting",
+          "url": "https://www.ft.com/content/e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3"
+        },
+        {
+          "title": "Houston Chronicle: permitting pause and construction",
+          "url": "https://www.houstonchronicle.com/business/energy/article/texas-data-center-permit-abbott-pause-construction-22538385.php"
+        },
+        {
+          "title": "November 28 clarification on grid approvals",
+          "url": "https://www.thelevelreport.com/stories/tceq-says-it-resumed-data-center-environmental-permit-reviews-a-reported-restart-of-1800-grid-approvals-is-unconfirmed"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261129-1234-opec-quota-deferral",
       "observed_at": "2026-11-29T12:34:17-05:00",
@@ -234,65 +296,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261129-1026-solgel-phase3",
-      "observed_at": "2026-11-27T16:54:00-05:00",
-      "title": "Sol-Gel extended-session surge precedes pivotal clinical readout",
-      "summary": "Sol-Gel shares surged in Friday extended trading after falling during the regular session. The company schedules pivotal Phase 3 results for Monday morning. Trial efficacy remains undisclosed, and thin trading plus binary clinical risk make the surge an unreliable measure of fundamental value.",
-      "tickers": [
-        "SLGL"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Healthcare"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November 27 regular close, 1 PM ET",
-          "value": "$54.78, -4.40%, matched by Stock Analysis and Investing.com."
-        },
-        {
-          "label": "Extended trading",
-          "value": "Stock Analysis $86.84 (+58.52%) at 4:54 PM ET; Investing.com $84.50 (+54.25%), time not specified. Direction corroborated; not a verified closing print."
-        },
-        {
-          "label": "Clinical catalyst",
-          "value": "November 30 results at 7 AM ET, conference call 8 AM ET."
-        },
-        {
-          "label": "Study completion",
-          "value": "102 of 113 enrolled patients completed the trial, per November 12 company results; efficacy not disclosed."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Primary endpoint, safety, effect size, statistical significance, regulatory pathway and liquidity."
-        }
-      ],
-      "key_finding": "An exceptionally large extended-session repricing ahead of a binary clinical readout merits monitoring; it does not establish positive results.",
-      "sources": [
-        {
-          "title": "Sol-Gel official clinical readout announcement",
-          "url": "https://ir.sol-gel.com/news-releases/news-release-details/sol-gel-technologies-host-conference-call-discuss-top-line"
-        },
-        {
-          "title": "Sol-Gel Q3 results",
-          "url": "https://solgel.gcs-web.com/news-releases/news-release-details/sol-gel-reports-third-quarter-2026-financial-results-and"
-        },
-        {
-          "title": "Stock Analysis prices",
-          "url": "https://stockanalysis.com/stocks/slgl/history/"
-        },
-        {
-          "title": "Investing.com price history",
-          "url": "https://www.investing.com/equities/sol-gel-technologies-ltd-historical-data"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-29T12:34:17-05:00",
+  "last_checked_at": "2026-11-29T13:31:41-05:00",
   "last_check_status": "new_findings"
 }
