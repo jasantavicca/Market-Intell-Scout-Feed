@@ -1,8 +1,119 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-29T09:30:01-05:00",
-  "as_of_et": "November 29, 2026, 9:30 AM EST",
+  "generated_at": "2026-11-29T10:26:19-05:00",
+  "as_of_et": "November 29, 2026, 10:26 AM EST",
   "items": [
+    {
+      "id": "scout-20261129-1026-opec-shipping-costs",
+      "observed_at": "2026-11-29T10:26:19-05:00",
+      "title": "Seven OPEC+ producers reaffirm coordination amid persistent shipping cost stress",
+      "summary": "Seven OPEC+ members including Iraq reaffirmed their commitment to market stability on November 29. They highlighted persistent energy flow interruptions and high freight and insurance costs. The statement does not announce new production quotas or establish additional physical supply losses.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP",
+        "FRO",
+        "DHT"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Maritime transportation"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "November 29 OPEC statement",
+          "value": "Seven members including Iraq reaffirmed cooperation; no new quota schedule in this statement."
+        },
+        {
+          "label": "Freight and insurance",
+          "value": "OPEC says costs remain above one-third of commodity value; the group reported this level previously on November 4."
+        },
+        {
+          "label": "Market reaction",
+          "value": "Weekend; new futures reaction pending."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Wider ministerial decision, Iraqi quota response, actual cargo flows and freight rates."
+        }
+      ],
+      "key_finding": "Core producer coordination persists while shipping cost stress remains elevated; wider quota policy is unresolved.",
+      "sources": [
+        {
+          "title": "OPEC November 29 statement",
+          "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+        },
+        {
+          "title": "OPEC November 4 maritime workshop",
+          "url": "https://www.opec.org/pr-detail/621-4-november-2026.html"
+        },
+        {
+          "title": "Reuters on premeeting quota negotiations",
+          "url": "https://www.streetinsider.com/Reuters/Iraq%2Bin%2Btalks%2Bwith%2BOPEC%2Bfor%2Bhigher%2Boil%2Bquota%2C%2Bminister%2Bsays%2Bbefore%2BOPEC%2Bmeeting%C2%A0/27407027.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261129-1026-solgel-phase3",
+      "observed_at": "2026-11-27T16:54:00-05:00",
+      "title": "Sol-Gel extended-session surge precedes pivotal clinical readout",
+      "summary": "Sol-Gel shares surged in Friday extended trading after falling during the regular session. The company schedules pivotal Phase 3 results for Monday morning. Trial efficacy remains undisclosed, and thin trading plus binary clinical risk make the surge an unreliable measure of fundamental value.",
+      "tickers": [
+        "SLGL"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "November 27 regular close, 1 PM ET",
+          "value": "$54.78, -4.40%, matched by Stock Analysis and Investing.com."
+        },
+        {
+          "label": "Extended trading",
+          "value": "Stock Analysis $86.84 (+58.52%) at 4:54 PM ET; Investing.com $84.50 (+54.25%), time not specified. Direction corroborated; not a verified closing print."
+        },
+        {
+          "label": "Clinical catalyst",
+          "value": "November 30 results at 7 AM ET, conference call 8 AM ET."
+        },
+        {
+          "label": "Study completion",
+          "value": "102 of 113 enrolled patients completed the trial, per November 12 company results; efficacy not disclosed."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Primary endpoint, safety, effect size, statistical significance, regulatory pathway and liquidity."
+        }
+      ],
+      "key_finding": "An exceptionally large extended-session repricing ahead of a binary clinical readout merits monitoring; it does not establish positive results.",
+      "sources": [
+        {
+          "title": "Sol-Gel official clinical readout announcement",
+          "url": "https://ir.sol-gel.com/news-releases/news-release-details/sol-gel-technologies-host-conference-call-discuss-top-line"
+        },
+        {
+          "title": "Sol-Gel Q3 results",
+          "url": "https://solgel.gcs-web.com/news-releases/news-release-details/sol-gel-reports-third-quarter-2026-financial-results-and"
+        },
+        {
+          "title": "Stock Analysis prices",
+          "url": "https://stockanalysis.com/stocks/slgl/history/"
+        },
+        {
+          "title": "Investing.com price history",
+          "url": "https://www.investing.com/equities/sol-gel-technologies-ltd-historical-data"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261129-0930-iraq-opec-exit-risk",
       "observed_at": "2026-11-29T09:30:01-05:00",
@@ -135,116 +246,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261128-1156-gulf-aden-hijack-update",
-      "observed_at": "2026-11-28T11:56:05-05:00",
-      "title": "UKMTO: Armed group vacates hijacked cargo vessel off Yemen, crew safe",
-      "summary": "UK Maritime Trade Operations issued Update 001 to Warning 225-26 stating the unauthorized armed persons who boarded a cargo vessel off southern Yemen earlier on November 28 have vacated the vessel, the crew are safe, and the vessel is proceeding to its next port of call. Reuters-syndicated reporting carried the same UKMTO update. UKMTO did not disclose who was behind the boarding or why the group left, and those points remain unresolved. The update reduces the immediate incident risk from the earlier hijack report, but no oil cargo loss or supply disruption had been established in either report.",
-      "tickers": [
-        "FRO",
-        "DHT",
-        "XLE",
-        "XOP",
-        "BRN",
-        "CL"
-      ],
-      "sectors": [
-        "Maritime transportation",
-        "Oil and gas"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "UKMTO update",
-          "value": "Warning 225-26, Update 001, November 28: unauthorized persons have vacated the vessel, crew are safe, vessel proceeding to its next port of call."
-        },
-        {
-          "label": "Earlier incident",
-          "value": "Boarding reported at 0630 GMT, 64 nautical miles southwest of Balhaf, Yemen; vessel master reported armed persons in control."
-        },
-        {
-          "label": "Unresolved",
-          "value": "Identity of the armed group and circumstances of their departure not disclosed by UKMTO; reports naming the vessel and attackers rest on regional officials and are not independently confirmed."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "US equity markets closed for the weekend; no new price reaction established."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Further UKMTO/MARAD updates, vessel arrival at next port, shipping restrictions or insurance changes, and the November 29 OPEC+ decision."
-        }
-      ],
-      "key_finding": "The Gulf of Aden hijack reported this morning has ended per UKMTO: attackers off the vessel, crew safe, ship under way — immediate shipping-incident risk eased, cause still unresolved.",
-      "sources": [
-        {
-          "title": "UKMTO recent incidents",
-          "url": "https://www.ukmto.org/recent-incidents"
-        },
-        {
-          "title": "Reuters via Devdiscourse: armed individuals exit ship, crew safe",
-          "url": "https://www.devdiscourse.com/article/international/4013467-armed-individuals-exit-ship-off-yemen-with-crew-safe-says-uk-agency"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261128-0808-gulf-aden-hijack"
-    },
-    {
-      "id": "scout-20261128-0808-gulf-aden-hijack",
-      "observed_at": "2026-11-28T08:08:42-05:00",
-      "title": "UKMTO reports cargo vessel hijacking off southern Yemen",
-      "summary": "UK Maritime Trade Operations issued a new warning after the master of a commercial cargo ship reported its seizure off Yemen. Reuters reported the official warning. The incident adds to Gulf of Aden shipping risk, but neither oil cargo losses nor an incremental crude supply disruption have been established.",
-      "tickers": [
-        "FRO",
-        "DHT",
-        "XLE",
-        "XOP",
-        "BRN",
-        "CL"
-      ],
-      "sectors": [
-        "Maritime transportation",
-        "Oil and gas"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Official warning",
-          "value": "UKMTO 225-26, November 28; vessel master reports unauthorized persons in control. Reuters coverage relies on UKMTO."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "US equity markets closed for weekend; no new price reaction established."
-        },
-        {
-          "label": "MARAD",
-          "value": "Existing regional advisories remain active; no new advisory identified."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Vessel recovery, shipping restrictions, insurance premiums, cargo movements and November 29 OPEC+ decision."
-        }
-      ],
-      "key_finding": "New official maritime incident report adds to shipping security risk without establishing incremental oil supply losses.",
-      "sources": [
-        {
-          "title": "UKMTO recent incidents",
-          "url": "https://www.ukmto.org/recent-incidents"
-        },
-        {
-          "title": "Reuters via Arab News",
-          "url": "https://www.arabnews.com/middle-east/armed-group-boards-cargo-ship-off-yemen-and-takes-control-ukmto-says-3014353"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-29T09:30:01-05:00",
+  "last_checked_at": "2026-11-29T10:26:19-05:00",
   "last_check_status": "new_findings"
 }
