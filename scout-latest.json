@@ -1,8 +1,87 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-29T10:26:19-05:00",
-  "as_of_et": "November 29, 2026, 10:26 AM EST",
+  "generated_at": "2026-11-29T11:34:06-05:00",
+  "as_of_et": "November 29, 2026, 11:34 AM EST",
   "items": [
+    {
+      "id": "scout-20261129-1134-neocloud-index-risk",
+      "observed_at": "2026-11-29T11:34:06-05:00",
+      "title": "CoreWeave and Nebius face potential Nasdaq-100 removal amid financing pressure",
+      "summary": "New reporting projects that both AI cloud providers could lose Nasdaq-100 membership in December. Their rapid revenue growth is accompanied by substantial infrastructure spending and financing needs. Index removal could add passive-flow pressure, but the projected changes are not an official Nasdaq decision.",
+      "tickers": [
+        "CRWV",
+        "NBIS",
+        "QQQ"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Cloud computing"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "November 27 1 PM EST regular-session closes",
+          "value": "CRWV $44.15 (+3.71%); NBIS $89.46 (+5.26%); closing prices matched by separate price providers."
+        },
+        {
+          "label": "CoreWeave Q3 2026",
+          "value": "Revenue $3.661 billion, operating income $207 million, net interest expense $846 million; 2026 capex guidance $37–39 billion."
+        },
+        {
+          "label": "Nebius Q3 2026",
+          "value": "Revenue $980.8 million (+571% YoY), continuing-operations net loss $37.5 million; reported 2027 capex outlook $40–45 billion."
+        },
+        {
+          "label": "Index decision",
+          "value": "IBD projects potential deletions from Friday market capitalizations; official announcement expected December 11, effective December 21."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Official Nasdaq membership announcement, debt funding terms, customer prepayments, power availability and delivery milestones."
+        }
+      ],
+      "key_finding": "Potential index deletion introduces a separate technical risk for capital-intensive AI infrastructure providers; it is not evidence that AI demand has collapsed.",
+      "sources": [
+        {
+          "title": "Investor's Business Daily November 29 index projections",
+          "url": "https://www.investors.com/news/coreweave-nebius-nasdaq-100-reconstitution-nvidia-anthropic-gm-strategy/"
+        },
+        {
+          "title": "Nasdaq index methodology update",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-concludes-public-consultation-nasdaq-100-indexr-methodology-2026-03-30"
+        },
+        {
+          "title": "CoreWeave financial results",
+          "url": "https://investors.coreweave.com/financials/quarterly-results/"
+        },
+        {
+          "title": "Nebius SEC earnings exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm"
+        },
+        {
+          "title": "Barron's Nebius capital expenditure reporting",
+          "url": "https://www.barrons.com/articles/nebius-earnings-stock-price-9f5028d2"
+        },
+        {
+          "title": "Stock Analysis CRWV prices",
+          "url": "https://stockanalysis.com/stocks/crwv/history/"
+        },
+        {
+          "title": "Investing.com CRWV prices",
+          "url": "https://www.investing.com/equities/coreweave-historical-data"
+        },
+        {
+          "title": "Stock Analysis NBIS prices",
+          "url": "https://stockanalysis.com/stocks/nbis/history/"
+        },
+        {
+          "title": "Twelve Data NBIS prices",
+          "url": "https://twelvedata.com/markets/498308/stock/nasdaq/nbis/historical-data"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261129-1026-opec-shipping-costs",
       "observed_at": "2026-11-29T10:26:19-05:00",
@@ -203,51 +282,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261129-0838-taiwan-nuclear",
-      "observed_at": "2026-11-29T08:38:00-05:00",
-      "title": "Taiwan nuclear referendum passes, opening longer-term power supply option",
-      "summary": "Taiwan voters backed abandoning the nuclear-free policy, potentially improving long-term electricity reliability for chipmakers. The vote does not itself authorize reactor restarts; licensing, safety and refurbishment remain necessary.",
-      "tickers": [
-        "TSM",
-        "UMC"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Nuclear energy",
-        "Electrical infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Valid votes in favor",
-          "value": "61.99% per Taipei Times"
-        },
-        {
-          "label": "Market reaction",
-          "value": "Pending Monday trading"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Restart approvals, procurement, capital expenditure and utility supply plans"
-        }
-      ],
-      "key_finding": "Policy shift opens a longer-term power supply option for energy-intensive chip manufacturing.",
-      "sources": [
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767"
-        },
-        {
-          "title": "Taipei Times",
-          "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-29T10:26:19-05:00",
+  "last_checked_at": "2026-11-29T11:34:06-05:00",
   "last_check_status": "new_findings"
 }
