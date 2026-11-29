@@ -1,8 +1,88 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-29T15:27:20-05:00",
-  "as_of_et": "November 29, 2026, 3:27 PM EST",
+  "generated_at": "2026-11-29T16:32:53-05:00",
+  "as_of_et": "November 29, 2026, 4:32 PM EST",
   "items": [
+    {
+      "id": "scout-20261129-1632-gulf-tanker-freight",
+      "observed_at": "2026-11-29T16:32:53-05:00",
+      "title": "Gulf tanker freight benchmarks quantify persistent shipping stress",
+      "summary": "The Baltic Exchange's November 27 report shows exceptional tanker earnings benchmarks on Gulf routes, highlighting transportation costs and security risk. Russia's deputy prime minister separately estimated continued Gulf supply losses after Sunday's OPEC+ meeting. His estimate is not independently verified as a new physical disruption.",
+      "tickers": [
+        "FRO",
+        "DHT",
+        "INSW",
+        "XLE",
+        "XOP",
+        "BRN",
+        "CL"
+      ],
+      "sectors": [
+        "Maritime transportation",
+        "Oil and gas",
+        "Refining"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Nov 27 Baltic TD3C Gulf-China",
+          "value": "$1,100,100/day benchmark round-trip TCE; Worldscale 1033.75, up 10 points on week."
+        },
+        {
+          "label": "Gulf of Oman-China TD34",
+          "value": "$336,098/day benchmark TCE."
+        },
+        {
+          "label": "Black Sea CPC-Augusta TD6",
+          "value": "Approximately $334,900/day benchmark TCE."
+        },
+        {
+          "label": "US Gulf-China TD22",
+          "value": "$270,834/day benchmark TCE."
+        },
+        {
+          "label": "Nov 29 Novak estimate",
+          "value": "About 4 million barrels/day of Gulf supply not reaching market; official estimate, not independently measured or incremental."
+        },
+        {
+          "label": "Nov 27 crude settlements",
+          "value": "Brent $95.44 (-1.2%); WTI $83.08 (-0.7%); Reuters and WSJ match."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Sunday futures reopening, actual loadings, war-risk premiums and freight benchmarks. IEA Q4 surplus forecast remains a counterweight."
+        }
+      ],
+      "key_finding": "Exceptional freight benchmarks corroborate shipping stress, but do not establish a fresh physical oil supply loss.",
+      "sources": [
+        {
+          "title": "Baltic Exchange tanker report, November 27",
+          "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
+        },
+        {
+          "title": "Interfax, November 29 Novak remarks",
+          "url": "https://www.interfax.ru/amp/1132135"
+        },
+        {
+          "title": "Financial Times on continued Hormuz shipping stress",
+          "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790"
+        },
+        {
+          "title": "Reuters crude settlements",
+          "url": "https://live.euronext.com/en/financial-news/oil-notches-first-weekly-gain-november-supply-fears"
+        },
+        {
+          "title": "WSJ crude settlements",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1"
+        },
+        {
+          "title": "IEA November oil market report",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261129-1527-ai-chip-export-risk",
       "observed_at": "2026-11-29T15:27:20-05:00",
@@ -244,56 +324,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261129-1234-opec-quota-deferral",
-      "observed_at": "2026-11-29T12:34:17-05:00",
-      "title": "OPEC+ defers production-level decision amid unresolved capacity discussions",
-      "summary": "The full OPEC+ ministerial meeting endorsed sustainable production capacity assessments as a reference for future quotas. Outstanding discussions are due by March, with the next production-level decision scheduled for June unless conditions permit earlier action. Actual oil flows remain the more immediate supply constraint.",
-      "tickers": [
-        "BRN",
-        "CL",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and gas",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Capacity discussions deadline",
-          "value": "End of March 2027"
-        },
-        {
-          "label": "Next scheduled ministerial meeting",
-          "value": "June 6, 2027; earlier decision possible"
-        },
-        {
-          "label": "Market reaction",
-          "value": "Sunday futures reopening pending; no new price response established"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Iraqi response, actual Gulf export volumes, tanker insurance and Brent-WTI spread"
-        }
-      ],
-      "key_finding": "The full ministerial decision prolongs uncertainty over future production levels while physical export constraints persist.",
-      "sources": [
-        {
-          "title": "OPEC official ministerial statement",
-          "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
-        },
-        {
-          "title": "Wall Street Journal reporting",
-          "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261129-1026-opec-shipping-costs"
     }
   ],
-  "last_checked_at": "2026-11-29T15:27:20-05:00",
+  "last_checked_at": "2026-11-29T16:32:53-05:00",
   "last_check_status": "new_findings"
 }
