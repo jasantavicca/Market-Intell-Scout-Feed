@@ -1,8 +1,89 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-28T15:04:45-05:00",
-  "as_of_et": "November 28, 2026, 03:04 PM EST",
+  "generated_at": "2026-11-29T08:38:00-05:00",
+  "as_of_et": "November 29, 2026, 8:38 AM EST",
   "items": [
+    {
+      "id": "scout-20261129-0838-red-sea-risk",
+      "observed_at": "2026-11-29T08:38:00-05:00",
+      "title": "Red Sea port threats raise oil shipping risk",
+      "summary": "AP reports Houthi accusations of a Saudi strike on Ras Isa port and threats against Saudi Red Sea ports. This raises risk to alternative export routes, but incremental oil losses and market reaction are not established.",
+      "tickers": [
+        "XLE",
+        "XOP",
+        "FRO",
+        "DHT",
+        "BRN",
+        "CL"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Maritime transportation"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Market reaction",
+          "value": "Weekend; futures reaction pending"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Verified terminal damage, tanker loadings, maritime advisories and OPEC+ decision"
+        }
+      ],
+      "key_finding": "Renewed threats raise shipping risk without verified incremental oil losses.",
+      "sources": [
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261129-0838-taiwan-nuclear",
+      "observed_at": "2026-11-29T08:38:00-05:00",
+      "title": "Taiwan nuclear referendum passes, opening longer-term power supply option",
+      "summary": "Taiwan voters backed abandoning the nuclear-free policy, potentially improving long-term electricity reliability for chipmakers. The vote does not itself authorize reactor restarts; licensing, safety and refurbishment remain necessary.",
+      "tickers": [
+        "TSM",
+        "UMC"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Nuclear energy",
+        "Electrical infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Valid votes in favor",
+          "value": "61.99% per Taipei Times"
+        },
+        {
+          "label": "Market reaction",
+          "value": "Pending Monday trading"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Restart approvals, procurement, capital expenditure and utility supply plans"
+        }
+      ],
+      "key_finding": "Policy shift opens a longer-term power supply option for energy-intensive chip manufacturing.",
+      "sources": [
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767"
+        },
+        {
+          "title": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261128-1156-gulf-aden-hijack-update",
       "observed_at": "2026-11-28T11:56:05-05:00",
@@ -43,7 +124,7 @@
           "value": "Further UKMTO/MARAD updates, vessel arrival at next port, shipping restrictions or insurance changes, and the November 29 OPEC+ decision."
         }
       ],
-      "key_finding": "The Gulf of Aden hijack reported this morning has ended per UKMTO: attackers off the vessel, crew safe, ship under way \u2014 immediate shipping-incident risk eased, cause still unresolved.",
+      "key_finding": "The Gulf of Aden hijack reported this morning has ended per UKMTO: attackers off the vessel, crew safe, ship under way — immediate shipping-incident risk eased, cause still unresolved.",
       "sources": [
         {
           "title": "UKMTO recent incidents",
@@ -146,7 +227,7 @@
         },
         {
           "label": "Next indicators",
-          "value": "OPEC+ communiqu\u00e9, independently measured Iraqi loadings and pipeline flows, actual quota compliance and replacement cargo premiums."
+          "value": "OPEC+ communiqué, independently measured Iraqi loadings and pipeline flows, actual quota compliance and replacement cargo premiums."
         }
       ],
       "key_finding": "Iraq's stated export recovery and quota request introduce a medium-term supply counterweight to near-term shipping risk.",
@@ -170,118 +251,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261127-1735-bangchak-refinery",
-      "observed_at": "2026-11-27T17:35:11-05:00",
-      "title": "Thailand orders full Bangchak refinery shutdown following fire",
-      "summary": "Thailand's government confirmed all production units at Bangchak's Bangkok refinery were shut following a November 26 fire. Local reporting indicates a temporary closure order through early January, subject to safety review. The disruption concerns fuel processing, not crude production, and authorities expect domestic supply to remain adequate.",
-      "tickers": [
-        "BCP.BK",
-        "VLO",
-        "MPC",
-        "XLE"
-      ],
-      "sectors": [
-        "Refining",
-        "Oil and gas",
-        "Asian energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Refinery nameplate capacity",
-          "value": "120,000 barrels/day per Reuters and AP; actual lost throughput not disclosed."
-        },
-        {
-          "label": "Government update November 27",
-          "value": "All units shut; restart requires safety clearance."
-        },
-        {
-          "label": "Closure duration",
-          "value": "Thairath reports an order from November 27 through January 8, 2027; exact date not independently corroborated."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Repair schedule, official restart authorization, regional diesel margins and replacement fuel imports; other domestic refineries may offset the interruption."
-        }
-      ],
-      "key_finding": "A documented regional refining outage adds product-supply risk without establishing a global crude shortage.",
-      "sources": [
-        {
-          "title": "Thailand government incident update",
-          "url": "https://www.thailand.go.th/public/event-detail/update-bangchak-refinery-fire-phra-khanong-bangkok-as-of-27-nov-1000-am"
-        },
-        {
-          "title": "Reuters on refinery capacity and shutdown",
-          "url": "https://www.tbsnews.net/worldbiz/asia/thailands-bangchak-shuts-all-units-bangkok-refinery-after-fire-1614821"
-        },
-        {
-          "title": "AP refinery reporting",
-          "url": "https://apnews.com/article/e8098146bfb994dffc14448b1027c5d1"
-        },
-        {
-          "title": "Thairath closure order reporting",
-          "url": "https://en.thairath.co.th/news/local/2975034"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261127-1632-panw-accounting-claims",
-      "observed_at": "2026-11-27T15:07:00-05:00",
-      "title": "Palo Alto Networks faces disputed accounting allegations despite share-price rebound",
-      "summary": "A former executive has sued Palo Alto Networks, alleging improper sales-booking practices. The company denies the allegations, which remain unproven. Recent reported revenue and cash flow growth contrast with declining GAAP operating income, making accounting quality and internal controls important research priorities.",
-      "tickers": [
-        "PANW"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Enterprise software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November 25 extended trading",
-          "value": "Approximately -5%, reported by Stocktwits via Yahoo Finance."
-        },
-        {
-          "label": "November 27 3:07 PM EST extended-session snapshot",
-          "value": "$366.76, +2.98% versus Wednesday close, per MarketMinute; not a verified regular-session close."
-        },
-        {
-          "label": "Fiscal Q1 2027 reported November 18",
-          "value": "Revenue $3.44 billion (+39% YoY); operating cash flow $1.9 billion; GAAP operating income $96 million versus $309 million a year earlier."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Court filings, auditor disclosures, regulatory responses, revenue recognition and cash conversion; allegations remain contested and unproven."
-        }
-      ],
-      "key_finding": "The reported share-price rebound does not resolve disputed accounting allegations; investigate revenue quality and internal controls.",
-      "sources": [
-        {
-          "title": "Bloomberg Law reporting on lawsuit",
-          "url": "https://news.bloomberglaw.com/litigation/palo-alto-networks-accused-by-ex-executive-of-accounting-fraud"
-        },
-        {
-          "title": "Stocktwits via Yahoo Finance: company denial and share reaction",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/panw-stock-slips-hours-former-232552463.html"
-        },
-        {
-          "title": "Palo Alto Networks official earnings release",
-          "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
-        },
-        {
-          "title": "MarketMinute extended-session price observation",
-          "url": "https://www.marketminute.com/quote/NQ%3APANW/historical"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-28T15:04:45-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-11-29T08:38:00-05:00",
+  "last_check_status": "new_findings"
 }
