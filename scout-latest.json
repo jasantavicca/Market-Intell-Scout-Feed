@@ -1,8 +1,68 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-29T16:32:53-05:00",
-  "as_of_et": "November 29, 2026, 4:32 PM EST",
+  "generated_at": "2026-11-29T17:27:16-05:00",
+  "as_of_et": "November 29, 2026, 5:27 PM EST",
   "items": [
+    {
+      "id": "scout-20261129-1727-brent-contract-roll",
+      "observed_at": "2026-11-29T17:27:16-05:00",
+      "title": "Brent contract rollover may obscure underlying oil price moves",
+      "summary": "Brent futures show a substantial premium for near-term delivery, with January expiring Monday. Headline prices may fall when quotations switch to February even without an underlying market decline. Expiry positioning may exaggerate the apparent supply premium.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Maritime transportation"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "November 27 January Brent settlement",
+          "value": "$95.44/bbl"
+        },
+        {
+          "label": "November 27 February Brent settlement",
+          "value": "$90.84/bbl"
+        },
+        {
+          "label": "January-February spread",
+          "value": "$4.60/bbl; illustrative headline roll decline 4.8% if prices unchanged"
+        },
+        {
+          "label": "January expiration",
+          "value": "November 30, 2026"
+        },
+        {
+          "label": "Next indicators",
+          "value": "February Brent versus its own Friday settlement, February-March spread, WTI and physical tanker loadings"
+        }
+      ],
+      "key_finding": "Distinguish the contract rollover from genuine price changes when evaluating the OPEC+ and shipping-risk response.",
+      "sources": [
+        {
+          "title": "Investing.com Brent contract quotes",
+          "url": "https://uk.investing.com/commodities/brent-oil-contracts"
+        },
+        {
+          "title": "Goodman Macro November 28 settlement analysis",
+          "url": "https://www.goodman-macro.com/en/articles/20261128-oil/"
+        },
+        {
+          "title": "Oil Price Live contract expiry analysis",
+          "url": "https://www.oilpricelive.com/news/january-brent-futures-expire-monday-february-cheaper"
+        },
+        {
+          "title": "IEA November oil market report",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261129-1632-gulf-tanker-freight",
       "observed_at": "2026-11-29T16:32:53-05:00",
@@ -262,70 +322,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261129-1331-texas-grid-permits",
-      "observed_at": "2026-11-29T13:31:41-05:00",
-      "title": "Texas resumes environmental permits, not blanket data-center grid approvals",
-      "summary": "Recent reports highlight renewed Texas data-center environmental permitting, but grid interconnection remains a separate constraint. The distinction matters for power equipment and on-site generation demand. Requested grid capacity is not committed consumption, and no new company-specific orders are established.",
-      "tickers": [
-        "GEV",
-        "BE",
-        "ETN",
-        "PWR",
-        "VRT"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Power generation",
-        "Electrical infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Environmental permitting",
-          "value": "TCEQ confirmed normal permit review resumed following November 13 notification; Texas Tribune reported November 17."
-        },
-        {
-          "label": "Grid request queue",
-          "value": "Financial Times reported more than 474 GW of requests; not approved or committed load."
-        },
-        {
-          "label": "Grid approval",
-          "value": "No blanket lifting of the separate grid connection pause established."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "Weekend; no fresh equity price response attributable to this clarification."
-        },
-        {
-          "label": "Next indicators",
-          "value": "ERCOT full report targeted December 10; PUC meeting December 17; project-specific approvals, equipment orders and January policy transition."
-        }
-      ],
-      "key_finding": "Environmental permitting progress does not remove grid bottlenecks or convert speculative capacity requests into equipment orders.",
-      "sources": [
-        {
-          "title": "Texas Tribune: environmental permit reviews resume",
-          "url": "https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/"
-        },
-        {
-          "title": "Financial Times: Texas resumes data centre permitting",
-          "url": "https://www.ft.com/content/e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3"
-        },
-        {
-          "title": "Houston Chronicle: permitting pause and construction",
-          "url": "https://www.houstonchronicle.com/business/energy/article/texas-data-center-permit-abbott-pause-construction-22538385.php"
-        },
-        {
-          "title": "November 28 clarification on grid approvals",
-          "url": "https://www.thelevelreport.com/stories/tceq-says-it-resumed-data-center-environmental-permit-reviews-a-reported-restart-of-1800-grid-approvals-is-unconfirmed"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-29T16:32:53-05:00",
+  "last_checked_at": "2026-11-29T17:27:16-05:00",
   "last_check_status": "new_findings"
 }
