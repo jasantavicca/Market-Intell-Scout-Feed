@@ -1,8 +1,72 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-29T14:26:30-05:00",
-  "as_of_et": "November 29, 2026, 2:26 PM EST",
+  "generated_at": "2026-11-29T15:27:20-05:00",
+  "as_of_et": "November 29, 2026, 3:27 PM EST",
   "items": [
+    {
+      "id": "scout-20261129-1527-ai-chip-export-risk",
+      "observed_at": "2026-11-29T15:27:20-05:00",
+      "title": "White House adviser signals potential further AI chip access restrictions",
+      "summary": "White House economic adviser Kevin Hassett raised the possibility of tighter AI chip access controls, including remote use through overseas data centers. No new rule was announced. Nvidia's existing guidance excludes Chinese data-center compute revenue, but broader third-country restrictions could introduce additional exposure.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Cloud computing"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "November 29 policy signal",
+          "value": "Washington Post reports Hassett's conditional comments; not a new enacted restriction."
+        },
+        {
+          "label": "November 27 regular-session close",
+          "value": "NVDA $150.49, +0.80% at 1 PM ET; Yahoo Finance and Stock Analysis agree."
+        },
+        {
+          "label": "Fiscal Q3 2027",
+          "value": "Data-center revenue $107.6 billion, +110% year over year; next-quarter guidance excludes China data-center compute revenue."
+        },
+        {
+          "label": "Next indicators",
+          "value": "December 1 House interview; December 3 Senate public hearing at 10 AM ET; actual export rule text and customer exposure."
+        }
+      ],
+      "key_finding": "Potential expansion of chip access controls creates incremental policy uncertainty despite strong reported demand.",
+      "sources": [
+        {
+          "title": "Washington Post: Hassett comments November 29",
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
+        },
+        {
+          "title": "Nvidia fiscal third-quarter results",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+        },
+        {
+          "title": "House committee announcement",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress"
+        },
+        {
+          "title": "Senate Banking hearing",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "title": "Yahoo Finance historical prices",
+          "url": "https://finance.yahoo.com/quote/NVDA/history/"
+        },
+        {
+          "title": "Stock Analysis historical prices",
+          "url": "https://stockanalysis.com/stocks/nvda/history/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261129-1426-vertex-fda-delay",
       "observed_at": "2026-11-27T13:00:00-05:00",
@@ -228,59 +292,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261129-1026-opec-shipping-costs"
-    },
-    {
-      "id": "scout-20261129-1234-saudi-defense-deployment",
-      "observed_at": "2026-11-29T12:34:17-05:00",
-      "title": "Pakistan announces defensive military deployment to Saudi Arabia",
-      "summary": "Pakistan announced a deployment to strengthen Saudi defenses following Houthi attacks. Independent AP and AFP reporting corroborates the announcement, though details remain undisclosed. The development signals broader regional involvement without establishing additional oil supply losses.",
-      "tickers": [
-        "BRN",
-        "CL",
-        "XLE",
-        "XOP",
-        "FRO",
-        "DHT"
-      ],
-      "sectors": [
-        "Oil and gas",
-        "Maritime transportation",
-        "Refining"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Announcement date",
-          "value": "November 29, 2026"
-        },
-        {
-          "label": "Physical supply impact",
-          "value": "No incremental oil loss attributable to deployment verified"
-        },
-        {
-          "label": "Market reaction",
-          "value": "Sunday futures reopening pending"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Refinery operating status, export loadings, maritime advisories and diplomacy"
-        }
-      ],
-      "key_finding": "Broader defensive involvement signals elevated regional security risk but does not establish a new supply disruption.",
-      "sources": [
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a"
-        },
-        {
-          "title": "Al Jazeera and AFP",
-          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-29T14:26:30-05:00",
+  "last_checked_at": "2026-11-29T15:27:20-05:00",
   "last_check_status": "new_findings"
 }
