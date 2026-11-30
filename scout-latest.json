@@ -1,8 +1,123 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T12:27:41-05:00",
-  "as_of_et": "November 30, 2026, 12:27 PM EST",
+  "generated_at": "2026-11-30T13:38:21-05:00",
+  "as_of_et": "November 30, 2026, 1:38 PM EST",
   "items": [
+    {
+      "id": "scout-20261130-1338-iraq-opec-denial",
+      "observed_at": "2026-11-30T11:32:00-05:00",
+      "title": "Iraq denies OPEC exit plans after quota dispute reports",
+      "summary": "Iraq's oil ministry reaffirmed its commitment to OPEC after Reuters reported that officials were considering a membership suspension. Baghdad still seeks a higher production quota. This is a policy signal rather than evidence of additional physical supply.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and gas"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Requested Iraqi quota",
+          "value": "5.9 million barrels/day versus current 4.431 million barrels/day; no increase approved"
+        },
+        {
+          "label": "Ministry denial",
+          "value": "Reported by FinancialJuice at 11:32 AM ET; Iraqi News Agency carries ministry statement"
+        },
+        {
+          "label": "Energy ETF observations",
+          "value": "XLE +1.20% at 12:35 PM ET; XOP +1.44% at 12:08 PM ET; asynchronous intraday quotes"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Formal OPEC quota decisions, export loadings, tanker costs, December 2 EIA inventories"
+        }
+      ],
+      "key_finding": "The official denial tempers immediate OPEC fragmentation risk without resolving the production-capacity dispute.",
+      "sources": [
+        {
+          "title": "Iraqi News Agency ministry statement",
+          "url": "https://video-agencyia.iq/EN/Detail/10347"
+        },
+        {
+          "title": "Reuters reporting via Gulf Times",
+          "url": "https://www.gulf-times.com/article/739259/business/iraq-seen-to-consider-suspending-opec-membership-amid-capacity-clash"
+        },
+        {
+          "title": "FinancialJuice timestamped ministry denial",
+          "url": "https://beta.financialjuice.com/news/2RTMMj/iraqs-oil-ministry-position-on-production-capacity-assessment-is-purely"
+        },
+        {
+          "title": "Yahoo Finance XLE",
+          "url": "https://finance.yahoo.com/quote/XLE/history/"
+        },
+        {
+          "title": "Yahoo Finance XOP",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-1338-cybersecurity-breadth",
+      "observed_at": "2026-11-30T12:11:00-05:00",
+      "title": "Cybersecurity leads rebound while broad market participation remains weak",
+      "summary": "Cybersecurity shares surged alongside chip and optical-networking names, but most sectors did not participate. Palo Alto's latest results support the demand case, although no single new catalyst for the group rally has been established. Higher Treasury yields and narrow breadth make the rebound vulnerable.",
+      "tickers": [
+        "PANW",
+        "CRWD",
+        "NET",
+        "ZS",
+        "HACK",
+        "CIBR",
+        "SPY"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:11 PM ET intraday",
+          "value": "PANW +11.02%; NET +10.01%; ZS +8.20%; CRWD +7.58%"
+        },
+        {
+          "label": "Breadth and rates at approximately 12:11 PM ET",
+          "value": "S&P 500 +0.64%; equal-weight S&P 500 -0.2%; 4 of 11 sectors higher; 10-year Treasury yield 4.97%"
+        },
+        {
+          "label": "PANW fiscal Q1 2027 reported November 18",
+          "value": "Revenue $3.44B (+39% YoY); next-generation security ARR $9.73B (+66%); GAAP operating income $96M versus $309M a year earlier"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Rubrik earnings after close, Okta earnings, breadth improvement and Treasury yields"
+        }
+      ],
+      "key_finding": "Cybersecurity is an emerging leadership pocket, not yet evidence of a broad market recovery.",
+      "sources": [
+        {
+          "title": "CloseLook 12:30 ET market report",
+          "url": "https://closelook.net/midday-10/2026-11-30/"
+        },
+        {
+          "title": "Barron's market movers",
+          "url": "https://www.barrons.com/articles/stock-movers-25c333ef"
+        },
+        {
+          "title": "Palo Alto Networks official quarterly results",
+          "url": "https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-1227-korea-stabilization",
       "observed_at": "2026-11-30T09:57:00-05:00",
@@ -171,107 +286,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1130-shopify-holiday-growth",
-      "observed_at": "2026-11-30T11:30:49-05:00",
-      "title": "Shopify falls despite strong Black Friday sales growth",
-      "summary": "Shopify shares fell as reported Black Friday merchandise volume growth slowed relative to last year. Its latest quarter still showed robust revenue growth and free cash flow margins. Full holiday-weekend results will help distinguish a temporary expectations reset from a broader slowdown.",
-      "tickers": [
-        "SHOP"
-      ],
-      "sectors": [
-        "Software",
-        "E-commerce"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November 30 morning report",
-          "value": "$136.75, down more than 3% per IBD; precise quote time not supplied."
-        },
-        {
-          "label": "Reported Black Friday merchandise volume",
-          "value": "$7.6 billion, up more than 22% YoY versus 25% growth in 2025, per IBD."
-        },
-        {
-          "label": "Q3 reported fundamentals",
-          "value": "Revenue +32% YoY; free cash flow $816 million, margin 22%."
-        },
-        {
-          "label": "Next indicators",
-          "value": "December 1 full weekend sales report, Q4 GMV and gross margin, AI hosting costs."
-        }
-      ],
-      "key_finding": "The share-price reaction contrasts with still-strong reported growth, but slower holiday growth and margin pressure warrant scrutiny.",
-      "sources": [
-        {
-          "title": "IBD November 30 report",
-          "url": "https://www.investors.com/news/technology/shopify-stocks-falls-on-black-friday-shopping-data/"
-        },
-        {
-          "title": "Shopify Q3 results",
-          "url": "https://www.shopify.com/investors/press-releases/shopify-sustains-rapid-growth-revenue-32-and-free-cash-flow-margin-22"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1034-dbv-review-financing",
-      "observed_at": "2026-11-30T08:34:25-05:00",
-      "title": "DBV Technologies drops after standard FDA review creates funding risk",
-      "summary": "FDA accepted the peanut patch application but assigned standard rather than priority review. The decision date falls near the end of the previously disclosed cash runway, increasing potential financing pressure. This is not a rejection of the drug.",
-      "tickers": [
-        "DBVT",
-        "DBV"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Healthcare"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Nasdaq premarket at 8:34 AM ET",
-          "value": "$8.01, down 23.11%; Yahoo Finance"
-        },
-        {
-          "label": "FDA target action date",
-          "value": "September 29, 2027"
-        },
-        {
-          "label": "September 30 cash",
-          "value": "$165.7 million; previously projected runway into Q3 2027"
-        },
-        {
-          "label": "Next indicators",
-          "value": "FDA Day 74 letter, revised liquidity outlook, financing disclosures and regular-session prices"
-        }
-      ],
-      "key_finding": "A positive filing milestone is offset by a real cash-runway risk from the longer review.",
-      "sources": [
-        {
-          "title": "DBV FDA acceptance announcement",
-          "url": "https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/"
-        },
-        {
-          "title": "DBV third-quarter financial results",
-          "url": "https://dbv-technologies.com/press_releases/dbv-technologies-reports-third-quarter-2026-financial-results-and-business-update/"
-        },
-        {
-          "title": "Yahoo Finance Nasdaq quote",
-          "url": "https://finance.yahoo.com/quote/DBVT/"
-        },
-        {
-          "title": "Investing.com review coverage",
-          "url": "https://uk.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5008005"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T12:27:41-05:00",
+  "last_checked_at": "2026-11-30T13:38:21-05:00",
   "last_check_status": "new_findings"
 }
