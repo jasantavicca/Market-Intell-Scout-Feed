@@ -1,8 +1,74 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T11:30:49-05:00",
-  "as_of_et": "November 30, 2026 at 11:30 AM EST",
+  "generated_at": "2026-11-30T12:27:41-05:00",
+  "as_of_et": "November 30, 2026, 12:27 PM EST",
   "items": [
+    {
+      "id": "scout-20261130-1227-korea-stabilization",
+      "observed_at": "2026-11-30T09:57:00-05:00",
+      "title": "Korean chip-led rally accelerates as stabilization fund is activated",
+      "summary": "South Korean financial institutions agreed to begin funding a stock-market stabilization vehicle and increase its size. Korean semiconductor shares rallied sharply, with the US-listed Korea ETF also advancing. Policy support may reduce volatility but does not establish stronger underlying chip demand.",
+      "tickers": [
+        "EWY",
+        "000660.KS",
+        "005930.KS",
+        "MU",
+        "SMH"
+      ],
+      "sectors": [
+        "International equities",
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "November 30 KOSPI close",
+          "value": "5,221.17, +6.21%; corroborated by Yonhap and ATS View, with WSJ reporting +6.2% rounded."
+        },
+        {
+          "label": "Korean chipmakers at local close",
+          "value": "SK hynix +11.44%; Samsung Electronics +7.04%, Yonhap and ATS View."
+        },
+        {
+          "label": "EWY intraday at 9:57 AM ET",
+          "value": "$143.64, +5.73%, Stock Analysis."
+        },
+        {
+          "label": "Stabilization fund",
+          "value": "Approximately KRW 10.76–11 trillion; incremental funding amount not disclosed."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Actual fund deployment, foreign flows, memory pricing and earnings guidance; US rates and export-control developments."
+        }
+      ],
+      "key_finding": "A policy-backed rebound in Korean semiconductor shares is a significant international risk-appetite signal, not proof of improved semiconductor fundamentals.",
+      "sources": [
+        {
+          "title": "Yonhap Korean market close",
+          "url": "https://en.yna.co.kr/view/AEN20261130008251320"
+        },
+        {
+          "title": "Wall Street Journal on stabilization capital call",
+          "url": "https://www.wsj.com/finance/stocks/south-korea-initiates-multibillion-dollar-capital-call-to-stabilize-markets-afda5f4b"
+        },
+        {
+          "title": "Reuters on regulator's funding announcement",
+          "url": "https://theedgemalaysia.com/node/827838"
+        },
+        {
+          "title": "ATS View Korean closing market data",
+          "url": "https://atsview.com/en/closing/2026-11-30"
+        },
+        {
+          "title": "Stock Analysis EWY intraday quote",
+          "url": "https://stockanalysis.com/etf/ewy/history/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-1130-bloom-power-rebound",
       "observed_at": "2026-11-30T11:30:49-05:00",
@@ -204,57 +270,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1034-anthropic-training-delay",
-      "observed_at": "2026-11-30T10:34:51-05:00",
-      "title": "Anthropic delays next frontier model training for safety work",
-      "summary": "Anthropic is postponing pretraining of its next model while strengthening safeguards, according to its CEO. The stock rose in morning trading despite the announcement. The delay introduces schedule and competitive risks but does not establish a reduction in infrastructure spending.",
-      "tickers": [
-        "ANT",
-        "NVDA",
-        "AMZN",
-        "GOOGL"
-      ],
-      "sectors": [
-        "AI software",
-        "AI infrastructure",
-        "Cloud computing"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Training schedule",
-          "value": "At least six weeks; November to January 2027"
-        },
-        {
-          "label": "Morning share reaction, November 30",
-          "value": "ANT up more than 7% to $98.54 per IBD; exact quote time not supplied"
-        },
-        {
-          "label": "Next indicators",
-          "value": "January training restart, spending guidance, capacity commitments, competitor releases"
-        }
-      ],
-      "key_finding": "Model safety constraints can shift training schedules without necessarily reducing aggregate compute demand.",
-      "sources": [
-        {
-          "title": "Reuters via Business Times",
-          "url": "https://www.businesstimes.com.sg/international/anthropic-ceo-amodei-outlines-plan-put-speed-limit-ai-improving-itself"
-        },
-        {
-          "title": "Investing.com reporting",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-delays-nextgeneration-ai-model-training-by-six-weeks-citing-safety-5056105"
-        },
-        {
-          "title": "IBD morning stock reaction",
-          "url": "https://www.investors.com/news/technology/anthropic-stock-dario-amodei-ai-delay/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T11:30:49-05:00",
+  "last_checked_at": "2026-11-30T12:27:41-05:00",
   "last_check_status": "new_findings"
 }
