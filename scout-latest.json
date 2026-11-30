@@ -1,8 +1,184 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T08:52:23-05:00",
-  "as_of_et": "2026-11-30T08:52:23-05:00",
+  "generated_at": "2026-11-30T09:26:27-05:00",
+  "as_of_et": "November 30, 2026 at 9:26 AM EST",
   "items": [
+    {
+      "id": "scout-20261130-0926-basra-loading-hormuz",
+      "observed_at": "2026-11-30T09:26:27-05:00",
+      "title": "Iraq delays Basra crude loadings as Hormuz security risk persists",
+      "summary": "Reuters reports Iraqi crude cargoes have shifted from November into December after excess bookings, with some buyers facing delays. CENTCOM separately reports preventing a mine-laying attempt in Hormuz. Delayed loadings are not permanent supply losses, and provisional Iraqi export volumes have risen.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP",
+        "FRO",
+        "DHT"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Maritime transportation"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported cargo rescheduling",
+          "value": "About 30 million barrels; up to two weeks for some buyers; SOMO has not confirmed."
+        },
+        {
+          "label": "Provisional Kpler exports via Reuters",
+          "value": "November 3.292 million bpd versus October 2.959 million bpd."
+        },
+        {
+          "label": "November 30, 5:46 AM ET futures",
+          "value": "February Brent $91.33 (+$0.49); January WTI $83.73 (+0.78%); intraday."
+        },
+        {
+          "label": "November 29 CENTCOM statement",
+          "value": "Reports attempted mining prevented; no additional mine deployment reported."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Revised loadings, actual tanker movements, February Brent spreads, freight, XLE/XOP relative strength after open; EIA December 2."
+        }
+      ],
+      "key_finding": "Prompt cargo availability is at risk, but neither the reported delays nor the prevented mining attempt establishes permanent incremental supply loss.",
+      "sources": [
+        {
+          "title": "Reuters via Offshore Engineer",
+          "url": "https://energynews.oedigital.com/energy-markets/2026/11/30/somo-pushes-about-30-million-barrels-of-basra-crude-into-early-december"
+        },
+        {
+          "title": "CENTCOM public affairs",
+          "url": "https://www.dvidshub.net/news/printable/580363"
+        },
+        {
+          "title": "Reuters crude futures",
+          "url": "https://www.lse.co.uk/news/oil-gains-but-heads-for-first-monthly-loss-since-june-on-middle-east-exports-vi5zaa4ci8ujfzm.html"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-0926-summit-lung-cancer",
+      "observed_at": "2026-11-30T09:26:27-05:00",
+      "title": "Summit surges on new lung-cancer trial results; Merck faces competitive scrutiny",
+      "summary": "Media reports describe a positive progression-free survival result for ivonescimab plus chemotherapy against Keytruda plus chemotherapy. Overall survival benefit has not yet been established, and adverse events were more frequent. A recent FDA refusal in a different indication highlights the regulatory hurdle.",
+      "tickers": [
+        "SMMT",
+        "MRK"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "November 30 premarket reports, reviewed before open",
+          "value": "SMMT +68% to +71%; MRK -2.2% per MarketWatch; exact quote time not supplied."
+        },
+        {
+          "label": "Trial",
+          "value": "Approximately 600 patients; positive progression-free survival; overall survival not established."
+        },
+        {
+          "label": "Funding context",
+          "value": "$629.8 million cash and investments at September 30; $2 billion AstraZeneca investment received after quarter-end."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Full efficacy and safety data, overall survival follow-up, FDA feedback and regular-session repricing."
+        }
+      ],
+      "key_finding": "New efficacy evidence advances competitive potential but does not resolve FDA approval or survival uncertainty.",
+      "sources": [
+        {
+          "title": "MarketWatch clinical and market report",
+          "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6"
+        },
+        {
+          "title": "Barron's premarket report",
+          "url": "https://www.barrons.com/articles/stock-movers-25c333ef"
+        },
+        {
+          "title": "Summit November 15 FDA update",
+          "url": "https://smmttx.com/news/press-releases/news-details/2026/Summit-Therapeutics-Provides-Update-Regarding-Ivonescimab-Biologics-License-Application/default.aspx"
+        },
+        {
+          "title": "Summit Q3 results",
+          "url": "https://www.smmttx.com/news/press-releases/news-details/2026/Summit-Therapeutics-Reports-Financial-Results-and-Operational-Progress-for-the-Third-Quarter-and-Nine-Months-Ended-September-30-2026/default.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-0926-storage-rebound",
+      "observed_at": "2026-11-30T08:00:00-05:00",
+      "title": "Storage shares extend rebound after deep November selloff",
+      "summary": "Seagate led premarket gains as storage and optical shares rebounded, while Nvidia lagged earlier in the session. Seagate's latest reported profitability and cash generation support further fundamental research. Valuation, cyclical demand and a relief rally remain important risks.",
+      "tickers": [
+        "STX",
+        "SNDK",
+        "MU",
+        "WDC",
+        "COHR",
+        "NVDA"
+      ],
+      "sectors": [
+        "Data storage",
+        "Semiconductors",
+        "AI infrastructure",
+        "Networking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "STX premarket",
+          "value": "At 6:57 AM ET +7.4% per Market Chameleon; at 8 AM ET +8.7% per SEPT, citing analyst catalyst."
+        },
+        {
+          "label": "Recent drawdown",
+          "value": "About 44% over one month per ChartMill."
+        },
+        {
+          "label": "Seagate fiscal Q1 2027",
+          "value": "Revenue $4.2 billion; GAAP gross margin 57.3%; free cash flow $1.5 billion."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Regular-session breadth, storage demand, pricing, customer capital spending and earnings estimates."
+        }
+      ],
+      "key_finding": "The rebound has a cash-generative fundamental anchor but does not establish that the selloff has ended.",
+      "sources": [
+        {
+          "title": "Market Chameleon premarket snapshot",
+          "url": "https://marketchameleon.com/Home"
+        },
+        {
+          "title": "SEPT 8 AM market report",
+          "url": "https://septinvesting.com/news/2026-11-30"
+        },
+        {
+          "title": "ChartMill premarket movers",
+          "url": "https://www.chartmill.com/news/COHR/Chartmill-59311-SP-500-Premarket-Movers-on-Nov-30-2026-Chip-Stocks-Rise-as-Healthcare-and-Casino-Names-Fall"
+        },
+        {
+          "title": "Seagate fiscal Q1 results",
+          "url": "https://investors.seagate.com/news/news-details/2026/Seagate-Technology-Reports-Fiscal-First-Quarter-2027-Financial-Results/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-0852-solgel-phase3",
       "observed_at": "2026-11-30T07:00:00-05:00",
@@ -79,212 +255,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261129-1727-brent-contract-roll",
-      "observed_at": "2026-11-29T17:27:16-05:00",
-      "title": "Brent contract rollover may obscure underlying oil price moves",
-      "summary": "Brent futures show a substantial premium for near-term delivery, with January expiring Monday. Headline prices may fall when quotations switch to February even without an underlying market decline. Expiry positioning may exaggerate the apparent supply premium.",
-      "tickers": [
-        "BRN",
-        "CL",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and gas",
-        "Maritime transportation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November 27 January Brent settlement",
-          "value": "$95.44/bbl"
-        },
-        {
-          "label": "November 27 February Brent settlement",
-          "value": "$90.84/bbl"
-        },
-        {
-          "label": "January-February spread",
-          "value": "$4.60/bbl; illustrative headline roll decline 4.8% if prices unchanged"
-        },
-        {
-          "label": "January expiration",
-          "value": "November 30, 2026"
-        },
-        {
-          "label": "Next indicators",
-          "value": "February Brent versus its own Friday settlement, February-March spread, WTI and physical tanker loadings"
-        }
-      ],
-      "key_finding": "Distinguish the contract rollover from genuine price changes when evaluating the OPEC+ and shipping-risk response.",
-      "sources": [
-        {
-          "title": "Investing.com Brent contract quotes",
-          "url": "https://uk.investing.com/commodities/brent-oil-contracts"
-        },
-        {
-          "title": "Goodman Macro November 28 settlement analysis",
-          "url": "https://www.goodman-macro.com/en/articles/20261128-oil/"
-        },
-        {
-          "title": "Oil Price Live contract expiry analysis",
-          "url": "https://www.oilpricelive.com/news/january-brent-futures-expire-monday-february-cheaper"
-        },
-        {
-          "title": "IEA November oil market report",
-          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261129-1632-gulf-tanker-freight",
-      "observed_at": "2026-11-29T16:32:53-05:00",
-      "title": "Gulf tanker freight benchmarks quantify persistent shipping stress",
-      "summary": "The Baltic Exchange's November 27 report shows exceptional tanker earnings benchmarks on Gulf routes, highlighting transportation costs and security risk. Russia's deputy prime minister separately estimated continued Gulf supply losses after Sunday's OPEC+ meeting. His estimate is not independently verified as a new physical disruption.",
-      "tickers": [
-        "FRO",
-        "DHT",
-        "INSW",
-        "XLE",
-        "XOP",
-        "BRN",
-        "CL"
-      ],
-      "sectors": [
-        "Maritime transportation",
-        "Oil and gas",
-        "Refining"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Nov 27 Baltic TD3C Gulf-China",
-          "value": "$1,100,100/day benchmark round-trip TCE; Worldscale 1033.75, up 10 points on week."
-        },
-        {
-          "label": "Gulf of Oman-China TD34",
-          "value": "$336,098/day benchmark TCE."
-        },
-        {
-          "label": "Black Sea CPC-Augusta TD6",
-          "value": "Approximately $334,900/day benchmark TCE."
-        },
-        {
-          "label": "US Gulf-China TD22",
-          "value": "$270,834/day benchmark TCE."
-        },
-        {
-          "label": "Nov 29 Novak estimate",
-          "value": "About 4 million barrels/day of Gulf supply not reaching market; official estimate, not independently measured or incremental."
-        },
-        {
-          "label": "Nov 27 crude settlements",
-          "value": "Brent $95.44 (-1.2%); WTI $83.08 (-0.7%); Reuters and WSJ match."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Sunday futures reopening, actual loadings, war-risk premiums and freight benchmarks. IEA Q4 surplus forecast remains a counterweight."
-        }
-      ],
-      "key_finding": "Exceptional freight benchmarks corroborate shipping stress, but do not establish a fresh physical oil supply loss.",
-      "sources": [
-        {
-          "title": "Baltic Exchange tanker report, November 27",
-          "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-48.html"
-        },
-        {
-          "title": "Interfax, November 29 Novak remarks",
-          "url": "https://www.interfax.ru/amp/1132135"
-        },
-        {
-          "title": "Financial Times on continued Hormuz shipping stress",
-          "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790"
-        },
-        {
-          "title": "Reuters crude settlements",
-          "url": "https://live.euronext.com/en/financial-news/oil-notches-first-weekly-gain-november-supply-fears"
-        },
-        {
-          "title": "WSJ crude settlements",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1"
-        },
-        {
-          "title": "IEA November oil market report",
-          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261129-1527-ai-chip-export-risk",
-      "observed_at": "2026-11-29T15:27:20-05:00",
-      "title": "White House adviser signals potential further AI chip access restrictions",
-      "summary": "White House economic adviser Kevin Hassett raised the possibility of tighter AI chip access controls, including remote use through overseas data centers. No new rule was announced. Nvidia's existing guidance excludes Chinese data-center compute revenue, but broader third-country restrictions could introduce additional exposure.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Cloud computing"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "November 29 policy signal",
-          "value": "Washington Post reports Hassett's conditional comments; not a new enacted restriction."
-        },
-        {
-          "label": "November 27 regular-session close",
-          "value": "NVDA $150.49, +0.80% at 1 PM ET; Yahoo Finance and Stock Analysis agree."
-        },
-        {
-          "label": "Fiscal Q3 2027",
-          "value": "Data-center revenue $107.6 billion, +110% year over year; next-quarter guidance excludes China data-center compute revenue."
-        },
-        {
-          "label": "Next indicators",
-          "value": "December 1 House interview; December 3 Senate public hearing at 10 AM ET; actual export rule text and customer exposure."
-        }
-      ],
-      "key_finding": "Potential expansion of chip access controls creates incremental policy uncertainty despite strong reported demand.",
-      "sources": [
-        {
-          "title": "Washington Post: Hassett comments November 29",
-          "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
-        },
-        {
-          "title": "Nvidia fiscal third-quarter results",
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
-        },
-        {
-          "title": "House committee announcement",
-          "url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress"
-        },
-        {
-          "title": "Senate Banking hearing",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-        },
-        {
-          "title": "Yahoo Finance historical prices",
-          "url": "https://finance.yahoo.com/quote/NVDA/history/"
-        },
-        {
-          "title": "Stock Analysis historical prices",
-          "url": "https://stockanalysis.com/stocks/nvda/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T08:52:23-05:00",
+  "last_checked_at": "2026-11-30T09:26:27-05:00",
   "last_check_status": "new_findings"
 }
