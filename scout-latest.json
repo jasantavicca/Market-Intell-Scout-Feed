@@ -1,8 +1,111 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T09:26:27-05:00",
-  "as_of_et": "November 30, 2026 at 9:26 AM EST",
+  "generated_at": "2026-11-30T10:34:51-05:00",
+  "as_of_et": "November 30, 2026, 10:34 AM EST",
   "items": [
+    {
+      "id": "scout-20261130-1034-dbv-review-financing",
+      "observed_at": "2026-11-30T08:34:25-05:00",
+      "title": "DBV Technologies drops after standard FDA review creates funding risk",
+      "summary": "FDA accepted the peanut patch application but assigned standard rather than priority review. The decision date falls near the end of the previously disclosed cash runway, increasing potential financing pressure. This is not a rejection of the drug.",
+      "tickers": [
+        "DBVT",
+        "DBV"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Nasdaq premarket at 8:34 AM ET",
+          "value": "$8.01, down 23.11%; Yahoo Finance"
+        },
+        {
+          "label": "FDA target action date",
+          "value": "September 29, 2027"
+        },
+        {
+          "label": "September 30 cash",
+          "value": "$165.7 million; previously projected runway into Q3 2027"
+        },
+        {
+          "label": "Next indicators",
+          "value": "FDA Day 74 letter, revised liquidity outlook, financing disclosures and regular-session prices"
+        }
+      ],
+      "key_finding": "A positive filing milestone is offset by a real cash-runway risk from the longer review.",
+      "sources": [
+        {
+          "title": "DBV FDA acceptance announcement",
+          "url": "https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/"
+        },
+        {
+          "title": "DBV third-quarter financial results",
+          "url": "https://dbv-technologies.com/press_releases/dbv-technologies-reports-third-quarter-2026-financial-results-and-business-update/"
+        },
+        {
+          "title": "Yahoo Finance Nasdaq quote",
+          "url": "https://finance.yahoo.com/quote/DBVT/"
+        },
+        {
+          "title": "Investing.com review coverage",
+          "url": "https://uk.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5008005"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-1034-anthropic-training-delay",
+      "observed_at": "2026-11-30T10:34:51-05:00",
+      "title": "Anthropic delays next frontier model training for safety work",
+      "summary": "Anthropic is postponing pretraining of its next model while strengthening safeguards, according to its CEO. The stock rose in morning trading despite the announcement. The delay introduces schedule and competitive risks but does not establish a reduction in infrastructure spending.",
+      "tickers": [
+        "ANT",
+        "NVDA",
+        "AMZN",
+        "GOOGL"
+      ],
+      "sectors": [
+        "AI software",
+        "AI infrastructure",
+        "Cloud computing"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Training schedule",
+          "value": "At least six weeks; November to January 2027"
+        },
+        {
+          "label": "Morning share reaction, November 30",
+          "value": "ANT up more than 7% to $98.54 per IBD; exact quote time not supplied"
+        },
+        {
+          "label": "Next indicators",
+          "value": "January training restart, spending guidance, capacity commitments, competitor releases"
+        }
+      ],
+      "key_finding": "Model safety constraints can shift training schedules without necessarily reducing aggregate compute demand.",
+      "sources": [
+        {
+          "title": "Reuters via Business Times",
+          "url": "https://www.businesstimes.com.sg/international/anthropic-ceo-amodei-outlines-plan-put-speed-limit-ai-improving-itself"
+        },
+        {
+          "title": "Investing.com reporting",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-delays-nextgeneration-ai-model-training-by-six-weeks-citing-safety-5056105"
+        },
+        {
+          "title": "IBD morning stock reaction",
+          "url": "https://www.investors.com/news/technology/anthropic-stock-dario-amodei-ai-delay/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-0926-basra-loading-hormuz",
       "observed_at": "2026-11-30T09:26:27-05:00",
@@ -178,85 +281,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261130-0852-solgel-phase3",
-      "observed_at": "2026-11-30T07:00:00-05:00",
-      "title": "Sol-Gel reports positive pivotal trial",
-      "summary": "Patidegib met its primary endpoint in Gorlin syndrome. A secondary surgical-lesion endpoint was not statistically significant, and regulatory approval remains uncertain.",
-      "tickers": [
-        "SLGL"
-      ],
-      "sectors": [
-        "Biotechnology"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Premarket at 7 AM ET",
-          "value": "+95.74% per StockTitan"
-        },
-        {
-          "label": "Primary endpoint",
-          "value": "53% fewer new facial basal cell carcinomas"
-        },
-        {
-          "label": "Next indicator",
-          "value": "Planned Q2 2027 FDA filing"
-        }
-      ],
-      "key_finding": "Positive primary endpoint advances development but does not establish approval.",
-      "sources": [
-        {
-          "title": "StockTitan morning report",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-0852-microchip-pmc",
-      "observed_at": "2026-11-30T07:00:00-05:00",
-      "title": "Microchip plans data center separation and raises guidance",
-      "summary": "Microchip plans a standalone PMC Solutions business and a minority IPO. Improved sales guidance supports the near-term outlook, while execution and IPO timing remain uncertain.",
-      "tickers": [
-        "MCHP"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket at 7 AM ET",
-          "value": "+3.38% per StockTitan"
-        },
-        {
-          "label": "December sales guidance",
-          "value": "Down 1% to up 1% sequentially"
-        },
-        {
-          "label": "Next indicator",
-          "value": "April 2027 standalone operations; proposed IPO in 12–18 months"
-        }
-      ],
-      "key_finding": "Guidance improvement accompanies a potential valuation catalyst.",
-      "sources": [
-        {
-          "title": "Company release via Yahoo",
-          "url": "https://sg.finance.yahoo.com/news/microchip-announces-intention-separate-data-211500700.html"
-        },
-        {
-          "title": "StockTitan morning report",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T09:26:27-05:00",
+  "last_checked_at": "2026-11-30T10:34:51-05:00",
   "last_check_status": "new_findings"
 }
