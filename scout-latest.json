@@ -1,8 +1,190 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T14:33:01-05:00",
-  "as_of_et": "November 30, 2026, 2:33 PM EST",
+  "generated_at": "2026-11-30T15:28:59-05:00",
+  "as_of_et": "November 30, 2026, 3:28 PM EST",
   "items": [
+    {
+      "id": "scout-20261130-1528-hormuz-late-reports",
+      "observed_at": "2026-11-30T15:28:59-05:00",
+      "title": "Delayed Hormuz vessel-strike reports reveal persistent shipping risk",
+      "summary": "Maritime monitoring services reported additional weekend vessel strikes based on delayed UKMTO warnings. Reuters separately reported rising weekly transit activity despite more incidents. The new evidence reinforces shipping risk without establishing additional lost crude cargoes or a new closure.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP",
+        "FRO",
+        "DHT"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Maritime transportation"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "UKMTO warnings 226-26 and 227-26, published November 30",
+          "value": "Tanker and tug struck November 28; no reported casualties or environmental impact."
+        },
+        {
+          "label": "Additional time-late reports",
+          "value": "TankerBrief reports three vessel incidents dated November 27–28, including two tankers and a tug."
+        },
+        {
+          "label": "Weekly incidents and flows, Reuters",
+          "value": "7 incidents versus 4 previous week; inbound and outbound transits increased. ANZ estimates Gulf crude exports at 12.5 million bpd in week to Nov 27."
+        },
+        {
+          "label": "Market context",
+          "value": "February Brent $91.94 (+$1.10) at 8:50 AM ET; XOP +1.28% at 12:37 PM ET. Intraday."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Cargo loadings, vessel operability, freight and insurance premiums, API Dec 1 and EIA Dec 2."
+        }
+      ],
+      "key_finding": "Physical shipping incidents remain elevated even as regional crude flows recover; incremental supply losses are not established.",
+      "sources": [
+        {
+          "title": "UKMTO warning 226-26, reproduced statement",
+          "url": "https://www.defconlevel.com/alert/2026-11-30-united-kingdom-maritime-trade-operations-ukmto-ukmto-warning-226-26"
+        },
+        {
+          "title": "UKMTO warning 227-26, reproduced statement",
+          "url": "https://www.defconlevel.com/alert/2026-11-30-united-kingdom-maritime-trade-operations-ukmto-ukmto-warning-227-26"
+        },
+        {
+          "title": "TankerBrief November 30 situation update",
+          "url": "https://tankerbrief.com/"
+        },
+        {
+          "title": "Reuters weekly shipping and crude flow report",
+          "url": "https://www.lse.co.uk/news/oil-gains-but-heads-for-first-monthly-loss-since-june-on-middle-east-exports-vi5zaa4ci8ujfzm.html"
+        },
+        {
+          "title": "Reuters morning futures update",
+          "url": "https://live.euronext.com/en/financial-news/oil-gains-heads-first-monthly-loss-june-middle-east-exports"
+        },
+        {
+          "title": "ChartExchange XOP intraday quotes",
+          "url": "https://chartexchange.com/symbol/nyse-xop/historical"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-1528-diesel-gasoline-divergence",
+      "observed_at": "2026-11-30T15:28:59-05:00",
+      "title": "Russian fuel shortages and European gasoline surplus highlight product-market divergence",
+      "summary": "Reuters reports Russia intends to increase fuel imports and defer refinery maintenance amid shortages. The Financial Times separately reports European wholesale gasoline has fallen near wartime lows even as diesel and jet fuel support refinery margins. Crude availability does not necessarily resolve middle-distillate scarcity.",
+      "tickers": [
+        "VLO",
+        "MPC",
+        "PSX",
+        "XLE"
+      ],
+      "sectors": [
+        "Refining",
+        "Oil and gas"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Russian exchange sales, week of November 23–27, Reuters via Ukrainska Pravda",
+          "value": "Gasoline -33% and diesel -67% week over week; exchange sales, not nationwide output."
+        },
+        {
+          "label": "European wholesale gasoline, FT November 30",
+          "value": "$775.75 per tonne, lowest since early March."
+        },
+        {
+          "label": "IEA November 13 outlook",
+          "value": "Projected Q4 crude market surplus alongside severe diesel tightness; emergency diesel stock releases expected."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Diesel and gasoline crack spreads, Russian refined-product exports, refinery run rates and December 2 EIA distillate inventories."
+        }
+      ],
+      "key_finding": "Refiner economics may diverge from crude prices as gasoline oversupply coexists with middle-distillate shortages.",
+      "sources": [
+        {
+          "title": "Reuters reporting reproduced by Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065337/index.amp"
+        },
+        {
+          "title": "Financial Times European gasoline report",
+          "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
+        },
+        {
+          "title": "IEA November Oil Market Report",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-1528-alphabet-cloud-rebound",
+      "observed_at": "2026-11-30T15:28:59-05:00",
+      "title": "Alphabet accelerates afternoon rally as cloud growth competes with cash-flow concerns",
+      "summary": "Alphabet shares extended their morning advance and helped lift communication services. Strong cloud growth and profitability provide fundamental context, but negative quarterly free cash flow illustrates the cost of AI expansion. No new company-specific catalyst for today's move was established.",
+      "tickers": [
+        "GOOG",
+        "GOOGL",
+        "XLC"
+      ],
+      "sectors": [
+        "Cloud computing",
+        "AI infrastructure",
+        "Communication services"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:45 AM ET GOOG quote",
+          "value": "$284.48 (+4.2%), GuruFocus."
+        },
+        {
+          "label": "Afternoon MarketWatch report, checked 3:28 PM ET",
+          "value": "Alphabet +6.2%; communication services >3%; Nasdaq +1.4%; S&P 500 +0.7%. Exact quote timestamp unavailable."
+        },
+        {
+          "label": "Q3 Google Cloud",
+          "value": "Revenue $30.7B (+103% YoY); operating margin 36.2% versus 23.7% prior year."
+        },
+        {
+          "label": "Q3 Alphabet free cash flow",
+          "value": "-$9.1B; trailing twelve months +$19.7B."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Cloud backlog conversion, TPU demand, incremental AI investment returns and free cash flow recovery."
+        }
+      ],
+      "key_finding": "Cloud operating momentum is substantial, but the sustainability of the rally depends on AI capital efficiency.",
+      "sources": [
+        {
+          "title": "MarketWatch afternoon market update",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/dow-holds-near-51-000-as-communication-services-sector-lifts-s-p-500-VvloL4bwqMcqoNjHW5GF"
+        },
+        {
+          "title": "GuruFocus morning Alphabet snapshot",
+          "url": "https://www.gurufocus.com/news/9230199/alphabet-goog-stock-is-up-42-today-without-company-news"
+        },
+        {
+          "title": "Alphabet official Q3 earnings call",
+          "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-1433-dycom-fiber-risk",
       "observed_at": "2026-11-30T12:47:00-05:00",
@@ -111,189 +293,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1338-iraq-opec-denial",
-      "observed_at": "2026-11-30T11:32:00-05:00",
-      "title": "Iraq denies OPEC exit plans after quota dispute reports",
-      "summary": "Iraq's oil ministry reaffirmed its commitment to OPEC after Reuters reported that officials were considering a membership suspension. Baghdad still seeks a higher production quota. This is a policy signal rather than evidence of additional physical supply.",
-      "tickers": [
-        "BRN",
-        "CL",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and gas"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Requested Iraqi quota",
-          "value": "5.9 million barrels/day versus current 4.431 million barrels/day; no increase approved"
-        },
-        {
-          "label": "Ministry denial",
-          "value": "Reported by FinancialJuice at 11:32 AM ET; Iraqi News Agency carries ministry statement"
-        },
-        {
-          "label": "Energy ETF observations",
-          "value": "XLE +1.20% at 12:35 PM ET; XOP +1.44% at 12:08 PM ET; asynchronous intraday quotes"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Formal OPEC quota decisions, export loadings, tanker costs, December 2 EIA inventories"
-        }
-      ],
-      "key_finding": "The official denial tempers immediate OPEC fragmentation risk without resolving the production-capacity dispute.",
-      "sources": [
-        {
-          "title": "Iraqi News Agency ministry statement",
-          "url": "https://video-agencyia.iq/EN/Detail/10347"
-        },
-        {
-          "title": "Reuters reporting via Gulf Times",
-          "url": "https://www.gulf-times.com/article/739259/business/iraq-seen-to-consider-suspending-opec-membership-amid-capacity-clash"
-        },
-        {
-          "title": "FinancialJuice timestamped ministry denial",
-          "url": "https://beta.financialjuice.com/news/2RTMMj/iraqs-oil-ministry-position-on-production-capacity-assessment-is-purely"
-        },
-        {
-          "title": "Yahoo Finance XLE",
-          "url": "https://finance.yahoo.com/quote/XLE/history/"
-        },
-        {
-          "title": "Yahoo Finance XOP",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1338-cybersecurity-breadth",
-      "observed_at": "2026-11-30T12:11:00-05:00",
-      "title": "Cybersecurity leads rebound while broad market participation remains weak",
-      "summary": "Cybersecurity shares surged alongside chip and optical-networking names, but most sectors did not participate. Palo Alto's latest results support the demand case, although no single new catalyst for the group rally has been established. Higher Treasury yields and narrow breadth make the rebound vulnerable.",
-      "tickers": [
-        "PANW",
-        "CRWD",
-        "NET",
-        "ZS",
-        "HACK",
-        "CIBR",
-        "SPY"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "12:11 PM ET intraday",
-          "value": "PANW +11.02%; NET +10.01%; ZS +8.20%; CRWD +7.58%"
-        },
-        {
-          "label": "Breadth and rates at approximately 12:11 PM ET",
-          "value": "S&P 500 +0.64%; equal-weight S&P 500 -0.2%; 4 of 11 sectors higher; 10-year Treasury yield 4.97%"
-        },
-        {
-          "label": "PANW fiscal Q1 2027 reported November 18",
-          "value": "Revenue $3.44B (+39% YoY); next-generation security ARR $9.73B (+66%); GAAP operating income $96M versus $309M a year earlier"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Rubrik earnings after close, Okta earnings, breadth improvement and Treasury yields"
-        }
-      ],
-      "key_finding": "Cybersecurity is an emerging leadership pocket, not yet evidence of a broad market recovery.",
-      "sources": [
-        {
-          "title": "CloseLook 12:30 ET market report",
-          "url": "https://closelook.net/midday-10/2026-11-30/"
-        },
-        {
-          "title": "Barron's market movers",
-          "url": "https://www.barrons.com/articles/stock-movers-25c333ef"
-        },
-        {
-          "title": "Palo Alto Networks official quarterly results",
-          "url": "https://www2.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1227-korea-stabilization",
-      "observed_at": "2026-11-30T09:57:00-05:00",
-      "title": "Korean chip-led rally accelerates as stabilization fund is activated",
-      "summary": "South Korean financial institutions agreed to begin funding a stock-market stabilization vehicle and increase its size. Korean semiconductor shares rallied sharply, with the US-listed Korea ETF also advancing. Policy support may reduce volatility but does not establish stronger underlying chip demand.",
-      "tickers": [
-        "EWY",
-        "000660.KS",
-        "005930.KS",
-        "MU",
-        "SMH"
-      ],
-      "sectors": [
-        "International equities",
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November 30 KOSPI close",
-          "value": "5,221.17, +6.21%; corroborated by Yonhap and ATS View, with WSJ reporting +6.2% rounded."
-        },
-        {
-          "label": "Korean chipmakers at local close",
-          "value": "SK hynix +11.44%; Samsung Electronics +7.04%, Yonhap and ATS View."
-        },
-        {
-          "label": "EWY intraday at 9:57 AM ET",
-          "value": "$143.64, +5.73%, Stock Analysis."
-        },
-        {
-          "label": "Stabilization fund",
-          "value": "Approximately KRW 10.76–11 trillion; incremental funding amount not disclosed."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Actual fund deployment, foreign flows, memory pricing and earnings guidance; US rates and export-control developments."
-        }
-      ],
-      "key_finding": "A policy-backed rebound in Korean semiconductor shares is a significant international risk-appetite signal, not proof of improved semiconductor fundamentals.",
-      "sources": [
-        {
-          "title": "Yonhap Korean market close",
-          "url": "https://en.yna.co.kr/view/AEN20261130008251320"
-        },
-        {
-          "title": "Wall Street Journal on stabilization capital call",
-          "url": "https://www.wsj.com/finance/stocks/south-korea-initiates-multibillion-dollar-capital-call-to-stabilize-markets-afda5f4b"
-        },
-        {
-          "title": "Reuters on regulator's funding announcement",
-          "url": "https://theedgemalaysia.com/node/827838"
-        },
-        {
-          "title": "ATS View Korean closing market data",
-          "url": "https://atsview.com/en/closing/2026-11-30"
-        },
-        {
-          "title": "Stock Analysis EWY intraday quote",
-          "url": "https://stockanalysis.com/etf/ewy/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T14:33:01-05:00",
+  "last_checked_at": "2026-11-30T15:28:59-05:00",
   "last_check_status": "new_findings"
 }
