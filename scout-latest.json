@@ -1,8 +1,117 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T13:38:21-05:00",
-  "as_of_et": "November 30, 2026, 1:38 PM EST",
+  "generated_at": "2026-11-30T14:33:01-05:00",
+  "as_of_et": "November 30, 2026, 2:33 PM EST",
   "items": [
+    {
+      "id": "scout-20261130-1433-dycom-fiber-risk",
+      "observed_at": "2026-11-30T12:47:00-05:00",
+      "title": "Dycom rebounds from early pressure despite sharp fiber-demand downgrade",
+      "summary": "A major analyst downgraded Dycom on concerns about fiber deployment slowing and satellite broadband competition. The company recently reported record backlog and raised annual guidance. The conflict between current results and future demand forecasts makes this a material infrastructure watch point.",
+      "tickers": [
+        "DY"
+      ],
+      "sectors": [
+        "Networking",
+        "Digital infrastructure",
+        "Engineering and construction"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:47 PM ET intraday",
+          "value": "$181.24, +0.45%; earlier $171.44 reported at 9:31 AM."
+        },
+        {
+          "label": "BofA price target",
+          "value": "$550 to $180; Buy to Underperform."
+        },
+        {
+          "label": "Fiscal Q3 2027",
+          "value": "Revenue $2.056 billion, +41.6% YoY (organic +11.2%); backlog $12.911 billion, +57% YoY; GAAP EPS $3.19, down 12.1%."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Customer fiber build budgets, backlog conversion, satellite substitution and data-center project mix."
+        }
+      ],
+      "key_finding": "Strong backlog is not proof against a future fiber construction slowdown.",
+      "sources": [
+        {
+          "title": "Dycom fiscal Q3 results",
+          "url": "https://www.globenewswire.com/news-release/2026/11/24/3409110/0/en/dycom-industries-inc-reports-fiscal-2027-third-quarter-results.html"
+        },
+        {
+          "title": "BofA downgrade coverage",
+          "url": "https://www.barrons.com/articles/dycom-stock-fiber-optics-spacex-starlink-60b03d6d"
+        },
+        {
+          "title": "GuruFocus morning downgrade report",
+          "url": "https://www.gurufocus.com/news/9230172/dy-downgraded-to-underperform-by-b-of-a-securities-pt-180"
+        },
+        {
+          "title": "Stock Analysis intraday quote",
+          "url": "https://stockanalysis.com/stocks/dy/market-cap/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-1433-hpe-server-refresh",
+      "observed_at": "2026-11-30T09:47:00-05:00",
+      "title": "HPE rebounds on mission-critical server refresh after earnings selloff",
+      "summary": "HPE announced three Intel Xeon 6 systems for always-on enterprise workloads. Shares rebounded following last week's post-earnings decline, alongside a broad AI infrastructure rally. Strong reported revenue and cash flow provide context, but the refresh does not establish incremental orders.",
+      "tickers": [
+        "HPE",
+        "INTC"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Networking",
+        "Enterprise hardware"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "9:47 AM ET intraday",
+          "value": "$44.94, +5.10%."
+        },
+        {
+          "label": "Fiscal Q4 revenue",
+          "value": "$14.5 billion, +50% YoY; Cloud & AI revenue +68.6%."
+        },
+        {
+          "label": "Fiscal 2027 guidance",
+          "value": "Revenue $59.4–63.1 billion; free cash flow at least $5.5 billion."
+        },
+        {
+          "label": "Next indicators",
+          "value": "New system order conversion, margins, integration execution and memory input costs."
+        }
+      ],
+      "key_finding": "A product catalyst and robust reported results warrant monitoring, but broad sector momentum may explain part of the rebound.",
+      "sources": [
+        {
+          "title": "HPE product announcement",
+          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-introduces-mission-critical-systems-with-analytics-and-enhanced-data-protection.html"
+        },
+        {
+          "title": "HPE fiscal Q4 results",
+          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html"
+        },
+        {
+          "title": "Barron's market reaction",
+          "url": "https://www.barrons.com/articles/hewlett-packard-enterprise-server-refresh-stock-ai-7b617f7f"
+        },
+        {
+          "title": "Stock Analysis intraday quote",
+          "url": "https://stockanalysis.com/stocks/hpe/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-1338-iraq-opec-denial",
       "observed_at": "2026-11-30T11:32:00-05:00",
@@ -183,111 +292,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1130-bloom-power-rebound",
-      "observed_at": "2026-11-30T11:30:49-05:00",
-      "title": "Bloom Energy rebounds as power-demand fundamentals face scrutiny",
-      "summary": "Bloom Energy rebounded after a deep drawdown as analysts questioned whether data-center delays had materially weakened demand. Its latest reported operating results remain strong, and an announced NTT DATA agreement supports the demand case. Execution, project delays and valuation remain risks.",
-      "tickers": [
-        "BE"
-      ],
-      "sectors": [
-        "Data-center power",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November 30 morning report",
-          "value": "$172.77, +6% intraday per Barron's; precise quote time not supplied."
-        },
-        {
-          "label": "Drawdown before rebound",
-          "value": "Approximately 53% below June record close."
-        },
-        {
-          "label": "Q3 reported results",
-          "value": "Revenue $1.236 billion (+138.1% YoY); GAAP operating income $225.4 million."
-        },
-        {
-          "label": "2026 revenue guidance",
-          "value": "$4.4–4.6 billion."
-        },
-        {
-          "label": "NTT DATA agreement, November 5",
-          "value": "900 MW planned across projects; initial shipments expected 2027."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Firm order conversion, shipment schedules, cash conversion and project cancellations."
-        }
-      ],
-      "key_finding": "Reported demand and operating growth support further diligence, but do not establish that the shares are undervalued.",
-      "sources": [
-        {
-          "title": "Barron's November 30 market report",
-          "url": "https://www.barrons.com/articles/bloom-energy-stock-buy-cf81a60f"
-        },
-        {
-          "title": "Bloom Q3 earnings release",
-          "url": "https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/"
-        },
-        {
-          "title": "NTT DATA agreement release",
-          "url": "https://finance.yahoo.com/energy/articles/ntt-data-announces-agreement-bloom-140000854.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1130-novartis-rhapsido",
-      "observed_at": "2026-11-30T11:30:49-05:00",
-      "title": "Novartis skin-disease trials produce mixed results; UCB gains",
-      "summary": "One of two replicate Rhapsido Phase III studies met its primary endpoint, while the other missed despite a positive pooled analysis. Novartis plans regulatory discussions. The setback affects expansion prospects in hidradenitis suppurativa rather than existing approvals.",
-      "tickers": [
-        "NVS",
-        "UCB"
-      ],
-      "sectors": [
-        "Pharmaceuticals",
-        "International equities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November 30 European session",
-          "value": "Novartis down as much as 2.8%; UCB up about 5%, per WSJ; not closing prices."
-        },
-        {
-          "label": "Trial results",
-          "value": "RECHARGE-2 met primary endpoint; RECHARGE-1 missed."
-        },
-        {
-          "label": "Rhapsido peak sales forecast",
-          "value": "$8 billion across indications, per WSJ reporting; not HS-only."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Regulatory feedback, full trial results, other indications and pipeline replacement for patent expirations."
-        }
-      ],
-      "key_finding": "Mixed efficacy raises uncertainty around one potential indication without invalidating the broader drug franchise.",
-      "sources": [
-        {
-          "title": "Novartis November 30 clinical release",
-          "url": "https://www.novartis.com/news/media-releases/novartis-reports-topline-results-from-phase-iii-clinical-trials-rhapsido-remibrutinib-hidradenitis-suppurativa-hs"
-        },
-        {
-          "title": "WSJ market reaction",
-          "url": "https://www.wsj.com/health/pharma/novartiss-rhapsido-delivers-mixed-results-in-skin-disease-trial-307ca0df"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T13:38:21-05:00",
+  "last_checked_at": "2026-11-30T14:33:01-05:00",
   "last_check_status": "new_findings"
 }
