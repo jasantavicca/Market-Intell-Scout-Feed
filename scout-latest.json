@@ -1,8 +1,122 @@
 {
-  "as_of_et": "12/1/2026, 1:56:57 PM ET",
+  "as_of_et": "12/1/2026, 2:56:28 PM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-01T13:56:57-05:00",
+  "generated_at": "2026-12-01T14:56:28-05:00",
   "items": [
+    {
+      "evidence_grade": "corroborated",
+      "id": "scout-20261201-1430-ism-jolts-yield",
+      "key_finding": "Stronger-than-forecast factory and job-openings data pushed the 10-year Treasury yield back above 5% in afternoon trade, even as equities held gains.",
+      "observations": [
+        {
+          "label": "ISM Manufacturing PMI, November",
+          "value": "55.4 vs 55.0 forecast; 55.5 in October; 11th straight month of expansion"
+        },
+        {
+          "label": "ISM details",
+          "value": "New orders 56.9 (from 55.5); employment 54.2 (from 52.4); prices paid 70.2 (from 75.2)"
+        },
+        {
+          "label": "JOLTS job openings, October",
+          "value": "7.739 million vs about 7.44 million forecast; September revised to 7.525 million"
+        },
+        {
+          "label": "10-year Treasury yield, afternoon Dec 1",
+          "value": "About 5.05-5.06%, up about 14 bp on the day"
+        },
+        {
+          "label": "Equities, 2:07 PM ET Dec 1",
+          "value": "S&P 500 +0.86% at 7,407.66; Nasdaq +1.27%; Dow +0.39%"
+        },
+        {
+          "label": "Next indicator",
+          "value": "Friday November jobs report and next week's Fed meeting pricing"
+        }
+      ],
+      "observed_at": "2026-12-01T10:00:00-05:00",
+      "sectors": [
+        "Macroeconomy",
+        "Rates",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "title": "FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
+        },
+        {
+          "title": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/1fd635c4-18a6-4785-aa41-0e870e8e2423"
+        },
+        {
+          "title": "FXStreet",
+          "url": "https://www.fxstreet.com/news/british-pound-retreats-as-us-job-openings-reach-two-year-high-202612011559"
+        }
+      ],
+      "status": "new",
+      "summary": "The November ISM Manufacturing PMI printed 55.4, above the 55.0 forecast and barely below October's 55.5, with new orders and employment rising and prices paid cooling to 70.2. October JOLTS job openings rose to 7.739 million, above forecasts and September's revised 7.525 million. Reports through the afternoon said the stronger data pushed the 10-year Treasury yield back above 5% (about 5.05-5.06%) and reinforced expectations of a Fed rate hike next week, while equities still held gains led by chips. The data are reported fact from the ISM and BLS releases as carried by multiple outlets; the rate-path implication is inference and depends on Friday's jobs report.",
+      "supersedes": null,
+      "tickers": [
+        "SPX",
+        "IXIC",
+        "TNX"
+      ],
+      "title": "ISM and JOLTS beat forecasts; 10-year yield back above 5%"
+    },
+    {
+      "evidence_grade": "corroborated",
+      "id": "scout-20261201-1430-nvidia-huang-house",
+      "key_finding": "Huang's prepared statement denied passing sensitive information and said Nvidia did not believe restricted chips would be diverted to China; no public finding was reported, and further Capitol Hill sessions follow this week.",
+      "observations": [
+        {
+          "label": "Setting Dec 1",
+          "value": "Closed-door transcribed interview with House Foreign Affairs and House Select Committee on China leaders"
+        },
+        {
+          "label": "Prepared statement",
+          "value": "Huang said he did not believe he provided sensitive or confidential information to Alice Huang, and that Nvidia complies with U.S. export-control laws"
+        },
+        {
+          "label": "On diversion",
+          "value": "Huang said Nvidia has not sold restricted chips to any customer it believed would divert them to China"
+        },
+        {
+          "label": "Next steps",
+          "value": "Nvidia general counsel Tim Teter briefs the same House leaders Wednesday; Huang testifies publicly before Senate Banking Thursday"
+        },
+        {
+          "label": "Unresolved",
+          "value": "Justice Department investigation into Megaspeed and related companies; no public finding that restricted chips reached China's government or military in the reports checked"
+        }
+      ],
+      "observed_at": "2026-12-01T09:49:00-05:00",
+      "sectors": [
+        "Semiconductors",
+        "Export controls",
+        "AI infrastructure"
+      ],
+      "sources": [
+        {
+          "title": "WSJ",
+          "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168"
+        },
+        {
+          "title": "Morningstar / Dow Jones",
+          "url": "https://www.morningstar.com/news/marketwatch/2026120151/jensen-huang-tells-lawmakers-nvidia-didnt-believe-its-restricted-chips-would-go-to-china"
+        },
+        {
+          "title": "New York Post",
+          "url": "https://nypost.com/2026/12/01/us-news/nvidia-ceo-jensen-huang-arrives-for-house-interview-on-affair-with-suspected-chinese-spy/"
+        }
+      ],
+      "status": "new",
+      "summary": "Nvidia CEO Jensen Huang faced a closed-door House interview on Tuesday over allegations that Nvidia chips were smuggled to China and his relationship with Megaspeed executive Alice Huang. In prepared remarks reported by multiple outlets in the afternoon, Huang said he did not believe he gave Alice Huang sensitive information, said he never received a defensive intelligence briefing about her, and said Nvidia has not sold restricted chips to customers it believed would divert them to China. The interview transcript is expected to be released; investigations remain unresolved and no public finding was reported in the sources checked.",
+      "supersedes": null,
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "Huang tells House he did not pass sensitive Nvidia information"
+    },
     {
       "evidence_grade": "corroborated",
       "id": "scout-20261201-1330-amd-waymo",
@@ -308,5 +422,5 @@
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-01T13:56:57-05:00"
+  "last_checked_at": "2026-12-01T14:56:28-05:00"
 }
