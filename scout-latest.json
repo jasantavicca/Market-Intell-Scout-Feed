@@ -1,8 +1,177 @@
 {
-  "as_of_et": "12/1/2026, 2:56:28 PM ET",
+  "as_of_et": "12/1/2026, 4:51:49 PM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-01T14:56:28-05:00",
+  "generated_at": "2026-12-01T16:51:49-05:00",
   "items": [
+    {
+      "evidence_grade": "corroborated",
+      "id": "scout-20261201-1630-marvell-earnings",
+      "key_finding": "Marvell narrowly beat Q3 estimates and guided Q4 well above consensus on data-center demand, but shares slipped in after-hours trade.",
+      "observations": [
+        {
+          "label": "Q3 fiscal 2027 revenue",
+          "value": "$3.155 billion, a record, up 52% year over year; above the $3.15 billion consensus"
+        },
+        {
+          "label": "Q3 EPS",
+          "value": "Non-GAAP $1.11 vs $1.10 consensus; GAAP $0.75"
+        },
+        {
+          "label": "Q4 guidance",
+          "value": "Revenue $3.9 billion +/- 5% vs about $3.73 billion consensus; non-GAAP EPS $1.47 +/- $0.09"
+        },
+        {
+          "label": "After-hours reaction Dec 1",
+          "value": "Shares slipped about 1-2% after the release despite the beat and raise"
+        },
+        {
+          "label": "Next indicator",
+          "value": "Conference-call commentary and the Lumentum transaction update filed on Form S-4"
+        }
+      ],
+      "observed_at": "2026-12-01T16:05:00-05:00",
+      "sectors": [
+        "Semiconductors",
+        "Data centers",
+        "AI infrastructure"
+      ],
+      "sources": [
+        {
+          "title": "Marvell release via Finviz / Business Wire",
+          "url": "https://finviz.com/news/428818/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+        },
+        {
+          "title": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4"
+        },
+        {
+          "title": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/technology/marvell-stock-mrvl-fiscal-q3-2027-earnings/"
+        }
+      ],
+      "status": "new",
+      "summary": "Marvell Technology reported fiscal third-quarter results after the close on Tuesday: record revenue of $3.155 billion, up 52% year over year, with non-GAAP EPS of $1.11 against a $1.10 consensus, per the company release. For the fourth quarter Marvell guided revenue to $3.9 billion plus or minus 5% and non-GAAP EPS to $1.47 plus or minus $0.09, both above consensus in the reports checked. Shares slipped in after-hours trade despite the beat and higher guidance. The figures are reported fact from the company release as carried by multiple outlets; the after-hours move is an early reaction, not a settled verdict.",
+      "supersedes": null,
+      "tickers": [
+        "MRVL"
+      ],
+      "title": "Marvell beats Q3 estimates, guides Q4 above consensus; stock slips after hours"
+    },
+    {
+      "evidence_grade": "corroborated",
+      "id": "scout-20261201-1630-oil-settlement",
+      "key_finding": "Crude settled up nearly 5% on the day as Hormuz shipping risk was repriced; the Iranian mine claims behind the move remain unverified.",
+      "observations": [
+        {
+          "label": "Brent settlement Dec 1",
+          "value": "$94.79 a barrel, up $4.35 (+4.81%) from $90.44 on Nov 30"
+        },
+        {
+          "label": "WTI settlement Dec 1",
+          "value": "$86.41 a barrel, up $4.01 (+4.87%) from $82.40 on Nov 30"
+        },
+        {
+          "label": "Verification status",
+          "value": "Iranian claims of three mine-struck tankers not independently confirmed in the reports checked"
+        },
+        {
+          "label": "Next indicators",
+          "value": "UKMTO reports, tanker transits, freight rates and weekly inventories"
+        }
+      ],
+      "observed_at": "2026-12-01T14:30:00-05:00",
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "sources": [
+        {
+          "title": "ShipUniverse",
+          "url": "https://www.shipuniverse.com/news/oil-surges-nearly-5-as-gulf-shipping-disruptions-threaten-global-fuel-markets/"
+        },
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-rises-nearly-3-mideast-disruptions-counter-supply-glut-concern"
+        },
+        {
+          "title": "First Feed News closing bell",
+          "url": "https://firstfeednews.com/2026/12/01/market-closing-bell-dec-1-2026/"
+        }
+      ],
+      "status": "new",
+      "summary": "Crude futures settled sharply higher on Tuesday: Brent at $94.79 a barrel, up 4.81%, and WTI at $86.41, up 4.87%, as traders repriced Strait of Hormuz shipping risk through the session. Settlement figures are corroborated across market reports citing Reuters settlement data. The underlying trigger remains partly unresolved: Iran's Revolutionary Guards claimed three tankers struck mines while leaving the strait, and those claims and vessel identities were not independently confirmed in the reports checked; incremental physical supply loss remains unquantified.",
+      "supersedes": "scout-20261201-1230-oil-hormuz-tugboats",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "title": "Oil settles up nearly 5% on Hormuz shipping risk"
+    },
+    {
+      "evidence_grade": "corroborated",
+      "id": "scout-20261201-1630-close-chips",
+      "key_finding": "December opened with a chip-led advance and a third straight S&P 500 gain, even as the 10-year yield closed above 5%.",
+      "observations": [
+        {
+          "label": "S&P 500 close Dec 1",
+          "value": "7,404.20, up 59.47 points (+0.81%); third straight gain"
+        },
+        {
+          "label": "Nasdaq Composite close",
+          "value": "24,800.05, up 320.84 points (+1.31%)"
+        },
+        {
+          "label": "Dow close",
+          "value": "50,935.33, up 111.60 points (+0.22%)"
+        },
+        {
+          "label": "Semiconductors",
+          "value": "PHLX Semiconductor Index +4.71%; AMD about +8%, Broadcom about +6%, Micron about +5%, Nvidia about +3% in market reports"
+        },
+        {
+          "label": "10-year Treasury yield, close",
+          "value": "5.062%, up about 13 bp on the day"
+        },
+        {
+          "label": "Next indicators",
+          "value": "After-close earnings digestion, Wednesday ADP payrolls, Friday November jobs report"
+        }
+      ],
+      "observed_at": "2026-12-01T16:00:00-05:00",
+      "sectors": [
+        "Semiconductors",
+        "Technology",
+        "Rates"
+      ],
+      "sources": [
+        {
+          "title": "Associated Press via The Herald Review",
+          "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-1-2026-22559093.php"
+        },
+        {
+          "title": "TipRanks",
+          "url": "https://www.tipranks.com/news/markets-gets-off-to-strong-start-in-december-as-tech-stocks-rebound"
+        },
+        {
+          "title": "First Feed News closing bell",
+          "url": "https://firstfeednews.com/2026/12/01/market-closing-bell-dec-1-2026/"
+        }
+      ],
+      "status": "new",
+      "summary": "U.S. stocks closed higher on the first trading day of December, led by semiconductors. The S&P 500 rose 0.81% to 7,404.20 for a third straight gain, the Nasdaq Composite rose 1.31% to 24,800.05, and the Dow rose 0.22% to 50,935.33, per Associated Press index summaries corroborated by other market reports. The PHLX Semiconductor Index rose 4.71%. The advance came despite the 10-year Treasury yield closing at 5.062% after the morning's stronger ISM and JOLTS data. Closing levels are reported fact; whether the rebound holds depends on this week's labor data, which remains inference.",
+      "supersedes": null,
+      "tickers": [
+        "SPX",
+        "IXIC",
+        "SOX",
+        "AMD",
+        "AVGO",
+        "NVDA"
+      ],
+      "title": "Stocks close higher as chips lead December's first session"
+    },
     {
       "evidence_grade": "corroborated",
       "id": "scout-20261201-1430-ism-jolts-yield",
@@ -422,5 +591,5 @@
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-01T14:56:28-05:00"
+  "last_checked_at": "2026-12-01T16:51:49-05:00"
 }
