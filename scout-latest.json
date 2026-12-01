@@ -1,8 +1,112 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T15:28:59-05:00",
-  "as_of_et": "November 30, 2026, 3:28 PM EST",
+  "generated_at": "2026-11-30T20:43:22-05:00",
+  "as_of_et": "November 30, 2026, 8:43 PM EST",
   "items": [
+    {
+      "id": "scout-20261130-1656-close-ai-rebound",
+      "observed_at": "2026-11-30T16:56:03-05:00",
+      "title": "Stocks close higher as AI and memory shares lead a month-end rebound",
+      "summary": "U.S. stocks closed higher on Monday, led by technology and chip shares, trimming but not erasing a steep November decline. Reported final closes put the S&P 500 up 0.65%, the Nasdaq Composite up 1.45% and the Dow up 0.10%. Memory and data-storage names were among the largest gainers, while the rebound's breadth outside technology was more modest, as shown by the Dow's small gain. Whether this is a durable reversal or a month-end bounce remains unresolved ahead of Tuesday's ISM manufacturing report.",
+      "tickers": [
+        "SPX",
+        "IXIC",
+        "DJI",
+        "STX",
+        "WDC",
+        "MU",
+        "AVGO"
+      ],
+      "sectors": [
+        "Technology",
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Final closes, November 30",
+          "value": "S&P 500 7,344.73 (+0.65%); Nasdaq Composite 24,479.21 (+1.45%); Dow 50,823.73 (+0.10%)."
+        },
+        {
+          "label": "Memory and storage leaders, AP afternoon report",
+          "value": "Seagate +9.9% and Western Digital +10.7% led the S&P 500; Micron +8.1%; Broadcom +4.7%; Nvidia swung from down over 2% intraday to about +0.3%."
+        },
+        {
+          "label": "Month context",
+          "value": "Despite the rebound, the S&P 500 and Nasdaq posted their worst November since 2008, per Motley Fool's close report."
+        },
+        {
+          "label": "Next indicators",
+          "value": "ISM manufacturing PMI Tuesday December 1 at 10:00 AM ET; November jobs report Friday December 4."
+        }
+      ],
+      "key_finding": "A chip- and memory-led close trimmed November's losses, but the narrow leadership and the Dow's 0.10% gain leave the rebound's durability unproven.",
+      "sources": [
+        {
+          "title": "Motley Fool stock market today, November 30 close report",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+        },
+        {
+          "title": "IsTheDow closing levels, November 30",
+          "url": "https://www.isthedow.com/"
+        },
+        {
+          "title": "AP via KTBB: rising tech stocks help Wall Street trim its big November loss",
+          "url": "https://ktbb.com/post/?p=1565244"
+        },
+        {
+          "title": "Reuters preliminary close via RedHot: Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+          "url": "https://www.redhot.sg/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-745285.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261130-1656-oil-settlement-opec",
+      "observed_at": "2026-11-30T16:56:03-05:00",
+      "title": "Oil settles mixed as OPEC+ defers 2027 quota decision to June",
+      "summary": "Oil futures settled mixed on Monday: front-month WTI fell while expiring January Brent edged up. The Wall Street Journal reported the market was weighing OPEC+ delaying its 2027 production-quota policy decision to June, with output-capacity discussions continuing through March. The mixed settlement, following the earlier Hormuz shipping-risk reports in this feed, does not by itself establish a change in physical supply.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and gas",
+        "Energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Settlements, November 30",
+          "value": "WTI January delivery $82.40/bbl (-0.8%); January Brent $95.66/bbl (+0.2%) on its expiry day; Brent-WTI spread about $13.26."
+        },
+        {
+          "label": "OPEC+ policy",
+          "value": "2027 quota decision delayed to early June; capacity discussions continue through March, per WSJ settlement report at 3:48 PM ET."
+        },
+        {
+          "label": "Next indicators",
+          "value": "API inventories December 1 and EIA inventories December 2; February Brent contract becomes the active benchmark."
+        }
+      ],
+      "key_finding": "Benchmarks diverged at settlement while OPEC+ pushed its 2027 quota decision to June, leaving the policy path unresolved.",
+      "sources": [
+        {
+          "title": "WSJ: Oil futures settle mixed as market considers OPEC+ decision",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300"
+        },
+        {
+          "title": "MarketFlux: WTI settles lower at $82.40 while Brent edges up at $95.66 on November 30",
+          "url": "https://news.marketflux.io/news/wti-crude-settles-lower-at-82-40-while-brent-edges-up-at-95-66-on-1b7a50d5502ad23faeee406abb03a7eb.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-1528-hormuz-late-reports",
       "observed_at": "2026-11-30T15:28:59-05:00",
@@ -28,7 +132,7 @@
         },
         {
           "label": "Additional time-late reports",
-          "value": "TankerBrief reports three vessel incidents dated November 27–28, including two tankers and a tug."
+          "value": "TankerBrief reports three vessel incidents dated November 27\u201328, including two tankers and a tug."
         },
         {
           "label": "Weekly incidents and flows, Reuters",
@@ -95,7 +199,7 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Russian exchange sales, week of November 23–27, Reuters via Ukrainska Pravda",
+          "label": "Russian exchange sales, week of November 23\u201327, Reuters via Ukrainska Pravda",
           "value": "Gasoline -33% and diesel -67% week over week; exchange sales, not nationwide output."
         },
         {
@@ -265,7 +369,7 @@
         },
         {
           "label": "Fiscal 2027 guidance",
-          "value": "Revenue $59.4–63.1 billion; free cash flow at least $5.5 billion."
+          "value": "Revenue $59.4\u201363.1 billion; free cash flow at least $5.5 billion."
         },
         {
           "label": "Next indicators",
@@ -295,6 +399,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T15:28:59-05:00",
+  "last_checked_at": "2026-11-30T20:43:22-05:00",
   "last_check_status": "new_findings"
 }
