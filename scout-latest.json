@@ -1,8 +1,141 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-11-30T20:43:22-05:00",
-  "as_of_et": "November 30, 2026, 8:43 PM EST",
+  "generated_at": "2026-12-01T08:02:11-05:00",
+  "as_of_et": "December 1, 2026, 8:02 AM EST",
   "items": [
+    {
+      "id": "scout-20261201-0802-oil-hormuz",
+      "observed_at": "2026-12-01T02:30:00-05:00",
+      "title": "Crude rises on renewed shipping risk",
+      "summary": "Oil futures advanced as reports of shipping attacks renewed supply concerns. Iran's latest tanker claims are not independently verified; incremental physical export losses remain unquantified. Recovering Gulf supplies and projected surpluses could limit the rally.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reuters 2:30 AM ET",
+          "value": "Brent $92.21 (+2%); WTI $84.13 (+2.1%)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "UKMTO, tanker flows, freight, inventories and XLE/XOP relative strength"
+        }
+      ],
+      "key_finding": "Price reaction corroborated; additional physical supply loss not established.",
+      "sources": [
+        {
+          "title": "Reuters",
+          "url": "https://ae.marketscreener.com/news/oil-gains-more-than-1-as-mideast-disruptions-counter-supply-glut-concern-ce7851dfd88ff625"
+        },
+        {
+          "title": "WSJ",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e"
+        },
+        {
+          "title": "MARAD advisory",
+          "url": "https://www.maritime.dot.gov/msci/2026-011-persian-gulf-strait-hormuz-and-gulf-oman-iranian-attacks-commercial-vessels"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261201-0802-rubrik",
+      "observed_at": "2026-12-01T04:52:00-05:00",
+      "title": "Rubrik sells off despite raised guidance",
+      "summary": "Rubrik shares fell sharply despite reported revenue and adjusted earnings exceeding expectations and raised guidance. The mismatch merits investigation, but the precise cause of the selloff and durability of growth remain uncertain.",
+      "tickers": [
+        "RBRK"
+      ],
+      "sectors": [
+        "Software",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket 4:52 AM ET",
+          "value": "-19.1%"
+        },
+        {
+          "label": "Quarterly revenue",
+          "value": "$461.5 million"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Recurring revenue growth, cash flow and management commentary"
+        }
+      ],
+      "key_finding": "A large price dislocation contrasts with reported operating results.",
+      "sources": [
+        {
+          "title": "Investing.com",
+          "url": "https://ph.investing.com/news/stock-market-news/afterhours-movers-be-rbrk-pcvx-432SI-2726744"
+        },
+        {
+          "title": "Breakaway",
+          "url": "https://getbreakaway.com/movers/premarket"
+        },
+        {
+          "title": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026/card/stocks-to-watch-anthropic-nvidia-rubrik-76GCuIQl6nY0PsRyzIa3"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261201-0802-vaxcyte",
+      "observed_at": "2026-12-01T04:52:00-05:00",
+      "title": "Vaxcyte rallies ahead of infant vaccine data",
+      "summary": "Shares rose ahead of a scheduled infant vaccine trial update. Earlier adult trial results and cash reserves support development, but premarket enthusiasm does not establish infant clinical success.",
+      "tickers": [
+        "PCVX"
+      ],
+      "sectors": [
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket 4:52 AM ET",
+          "value": " +19.6%"
+        },
+        {
+          "label": "Pro forma cash and investments",
+          "value": "Approximately $3.4 billion"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Infant immunogenicity and safety versus PCV20"
+        }
+      ],
+      "key_finding": "Clinical expectations drive a large premarket move.",
+      "sources": [
+        {
+          "title": "Vaxcyte financial results",
+          "url": "https://investors.vaxcyte.com/news-releases/news-release-details/vaxcyte-reports-third-quarter-2026-financial-results-and"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://ph.investing.com/news/stock-market-news/afterhours-movers-be-rbrk-pcvx-432SI-2726744"
+        },
+        {
+          "title": "Breakaway",
+          "url": "https://getbreakaway.com/movers/premarket"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261130-1656-close-ai-rebound",
       "observed_at": "2026-11-30T16:56:03-05:00",
@@ -106,299 +239,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1528-hormuz-late-reports",
-      "observed_at": "2026-11-30T15:28:59-05:00",
-      "title": "Delayed Hormuz vessel-strike reports reveal persistent shipping risk",
-      "summary": "Maritime monitoring services reported additional weekend vessel strikes based on delayed UKMTO warnings. Reuters separately reported rising weekly transit activity despite more incidents. The new evidence reinforces shipping risk without establishing additional lost crude cargoes or a new closure.",
-      "tickers": [
-        "BRN",
-        "CL",
-        "XLE",
-        "XOP",
-        "FRO",
-        "DHT"
-      ],
-      "sectors": [
-        "Oil and gas",
-        "Maritime transportation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "UKMTO warnings 226-26 and 227-26, published November 30",
-          "value": "Tanker and tug struck November 28; no reported casualties or environmental impact."
-        },
-        {
-          "label": "Additional time-late reports",
-          "value": "TankerBrief reports three vessel incidents dated November 27\u201328, including two tankers and a tug."
-        },
-        {
-          "label": "Weekly incidents and flows, Reuters",
-          "value": "7 incidents versus 4 previous week; inbound and outbound transits increased. ANZ estimates Gulf crude exports at 12.5 million bpd in week to Nov 27."
-        },
-        {
-          "label": "Market context",
-          "value": "February Brent $91.94 (+$1.10) at 8:50 AM ET; XOP +1.28% at 12:37 PM ET. Intraday."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Cargo loadings, vessel operability, freight and insurance premiums, API Dec 1 and EIA Dec 2."
-        }
-      ],
-      "key_finding": "Physical shipping incidents remain elevated even as regional crude flows recover; incremental supply losses are not established.",
-      "sources": [
-        {
-          "title": "UKMTO warning 226-26, reproduced statement",
-          "url": "https://www.defconlevel.com/alert/2026-11-30-united-kingdom-maritime-trade-operations-ukmto-ukmto-warning-226-26"
-        },
-        {
-          "title": "UKMTO warning 227-26, reproduced statement",
-          "url": "https://www.defconlevel.com/alert/2026-11-30-united-kingdom-maritime-trade-operations-ukmto-ukmto-warning-227-26"
-        },
-        {
-          "title": "TankerBrief November 30 situation update",
-          "url": "https://tankerbrief.com/"
-        },
-        {
-          "title": "Reuters weekly shipping and crude flow report",
-          "url": "https://www.lse.co.uk/news/oil-gains-but-heads-for-first-monthly-loss-since-june-on-middle-east-exports-vi5zaa4ci8ujfzm.html"
-        },
-        {
-          "title": "Reuters morning futures update",
-          "url": "https://live.euronext.com/en/financial-news/oil-gains-heads-first-monthly-loss-june-middle-east-exports"
-        },
-        {
-          "title": "ChartExchange XOP intraday quotes",
-          "url": "https://chartexchange.com/symbol/nyse-xop/historical"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1528-diesel-gasoline-divergence",
-      "observed_at": "2026-11-30T15:28:59-05:00",
-      "title": "Russian fuel shortages and European gasoline surplus highlight product-market divergence",
-      "summary": "Reuters reports Russia intends to increase fuel imports and defer refinery maintenance amid shortages. The Financial Times separately reports European wholesale gasoline has fallen near wartime lows even as diesel and jet fuel support refinery margins. Crude availability does not necessarily resolve middle-distillate scarcity.",
-      "tickers": [
-        "VLO",
-        "MPC",
-        "PSX",
-        "XLE"
-      ],
-      "sectors": [
-        "Refining",
-        "Oil and gas"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Russian exchange sales, week of November 23\u201327, Reuters via Ukrainska Pravda",
-          "value": "Gasoline -33% and diesel -67% week over week; exchange sales, not nationwide output."
-        },
-        {
-          "label": "European wholesale gasoline, FT November 30",
-          "value": "$775.75 per tonne, lowest since early March."
-        },
-        {
-          "label": "IEA November 13 outlook",
-          "value": "Projected Q4 crude market surplus alongside severe diesel tightness; emergency diesel stock releases expected."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Diesel and gasoline crack spreads, Russian refined-product exports, refinery run rates and December 2 EIA distillate inventories."
-        }
-      ],
-      "key_finding": "Refiner economics may diverge from crude prices as gasoline oversupply coexists with middle-distillate shortages.",
-      "sources": [
-        {
-          "title": "Reuters reporting reproduced by Ukrainska Pravda",
-          "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065337/index.amp"
-        },
-        {
-          "title": "Financial Times European gasoline report",
-          "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
-        },
-        {
-          "title": "IEA November Oil Market Report",
-          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1528-alphabet-cloud-rebound",
-      "observed_at": "2026-11-30T15:28:59-05:00",
-      "title": "Alphabet accelerates afternoon rally as cloud growth competes with cash-flow concerns",
-      "summary": "Alphabet shares extended their morning advance and helped lift communication services. Strong cloud growth and profitability provide fundamental context, but negative quarterly free cash flow illustrates the cost of AI expansion. No new company-specific catalyst for today's move was established.",
-      "tickers": [
-        "GOOG",
-        "GOOGL",
-        "XLC"
-      ],
-      "sectors": [
-        "Cloud computing",
-        "AI infrastructure",
-        "Communication services"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:45 AM ET GOOG quote",
-          "value": "$284.48 (+4.2%), GuruFocus."
-        },
-        {
-          "label": "Afternoon MarketWatch report, checked 3:28 PM ET",
-          "value": "Alphabet +6.2%; communication services >3%; Nasdaq +1.4%; S&P 500 +0.7%. Exact quote timestamp unavailable."
-        },
-        {
-          "label": "Q3 Google Cloud",
-          "value": "Revenue $30.7B (+103% YoY); operating margin 36.2% versus 23.7% prior year."
-        },
-        {
-          "label": "Q3 Alphabet free cash flow",
-          "value": "-$9.1B; trailing twelve months +$19.7B."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Cloud backlog conversion, TPU demand, incremental AI investment returns and free cash flow recovery."
-        }
-      ],
-      "key_finding": "Cloud operating momentum is substantial, but the sustainability of the rally depends on AI capital efficiency.",
-      "sources": [
-        {
-          "title": "MarketWatch afternoon market update",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/dow-holds-near-51-000-as-communication-services-sector-lifts-s-p-500-VvloL4bwqMcqoNjHW5GF"
-        },
-        {
-          "title": "GuruFocus morning Alphabet snapshot",
-          "url": "https://www.gurufocus.com/news/9230199/alphabet-goog-stock-is-up-42-today-without-company-news"
-        },
-        {
-          "title": "Alphabet official Q3 earnings call",
-          "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1433-dycom-fiber-risk",
-      "observed_at": "2026-11-30T12:47:00-05:00",
-      "title": "Dycom rebounds from early pressure despite sharp fiber-demand downgrade",
-      "summary": "A major analyst downgraded Dycom on concerns about fiber deployment slowing and satellite broadband competition. The company recently reported record backlog and raised annual guidance. The conflict between current results and future demand forecasts makes this a material infrastructure watch point.",
-      "tickers": [
-        "DY"
-      ],
-      "sectors": [
-        "Networking",
-        "Digital infrastructure",
-        "Engineering and construction"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "12:47 PM ET intraday",
-          "value": "$181.24, +0.45%; earlier $171.44 reported at 9:31 AM."
-        },
-        {
-          "label": "BofA price target",
-          "value": "$550 to $180; Buy to Underperform."
-        },
-        {
-          "label": "Fiscal Q3 2027",
-          "value": "Revenue $2.056 billion, +41.6% YoY (organic +11.2%); backlog $12.911 billion, +57% YoY; GAAP EPS $3.19, down 12.1%."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Customer fiber build budgets, backlog conversion, satellite substitution and data-center project mix."
-        }
-      ],
-      "key_finding": "Strong backlog is not proof against a future fiber construction slowdown.",
-      "sources": [
-        {
-          "title": "Dycom fiscal Q3 results",
-          "url": "https://www.globenewswire.com/news-release/2026/11/24/3409110/0/en/dycom-industries-inc-reports-fiscal-2027-third-quarter-results.html"
-        },
-        {
-          "title": "BofA downgrade coverage",
-          "url": "https://www.barrons.com/articles/dycom-stock-fiber-optics-spacex-starlink-60b03d6d"
-        },
-        {
-          "title": "GuruFocus morning downgrade report",
-          "url": "https://www.gurufocus.com/news/9230172/dy-downgraded-to-underperform-by-b-of-a-securities-pt-180"
-        },
-        {
-          "title": "Stock Analysis intraday quote",
-          "url": "https://stockanalysis.com/stocks/dy/market-cap/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261130-1433-hpe-server-refresh",
-      "observed_at": "2026-11-30T09:47:00-05:00",
-      "title": "HPE rebounds on mission-critical server refresh after earnings selloff",
-      "summary": "HPE announced three Intel Xeon 6 systems for always-on enterprise workloads. Shares rebounded following last week's post-earnings decline, alongside a broad AI infrastructure rally. Strong reported revenue and cash flow provide context, but the refresh does not establish incremental orders.",
-      "tickers": [
-        "HPE",
-        "INTC"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Networking",
-        "Enterprise hardware"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "9:47 AM ET intraday",
-          "value": "$44.94, +5.10%."
-        },
-        {
-          "label": "Fiscal Q4 revenue",
-          "value": "$14.5 billion, +50% YoY; Cloud & AI revenue +68.6%."
-        },
-        {
-          "label": "Fiscal 2027 guidance",
-          "value": "Revenue $59.4\u201363.1 billion; free cash flow at least $5.5 billion."
-        },
-        {
-          "label": "Next indicators",
-          "value": "New system order conversion, margins, integration execution and memory input costs."
-        }
-      ],
-      "key_finding": "A product catalyst and robust reported results warrant monitoring, but broad sector momentum may explain part of the rebound.",
-      "sources": [
-        {
-          "title": "HPE product announcement",
-          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-introduces-mission-critical-systems-with-analytics-and-enhanced-data-protection.html"
-        },
-        {
-          "title": "HPE fiscal Q4 results",
-          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html"
-        },
-        {
-          "title": "Barron's market reaction",
-          "url": "https://www.barrons.com/articles/hewlett-packard-enterprise-server-refresh-stock-ai-7b617f7f"
-        },
-        {
-          "title": "Stock Analysis intraday quote",
-          "url": "https://stockanalysis.com/stocks/hpe/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-11-30T20:43:22-05:00",
+  "last_checked_at": "2026-12-01T08:02:11-05:00",
   "last_check_status": "new_findings"
 }
