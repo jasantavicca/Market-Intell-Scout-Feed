@@ -1,8 +1,54 @@
 {
-  "as_of_et": "12/1/2026, 12:56:30 PM ET",
+  "as_of_et": "12/1/2026, 1:56:57 PM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-01T12:56:30-05:00",
+  "generated_at": "2026-12-01T13:56:57-05:00",
   "items": [
+    {
+      "evidence_grade": "corroborated",
+      "id": "scout-20261201-1330-amd-waymo",
+      "key_finding": "A named multiyear autonomous-driving chip partnership drove an outsized AMD move; financial terms were not disclosed in the reports checked.",
+      "observations": [
+        {
+          "label": "Afternoon trade Dec 1",
+          "value": "AMD up about 8%, touching $462 intraday"
+        },
+        {
+          "label": "Partnership scope",
+          "value": "AMD embedded x86 processors for Waymo perception, planning and real-time vehicle control"
+        },
+        {
+          "label": "Next indicator",
+          "value": "Company release terms, deployment scale and revenue disclosures"
+        }
+      ],
+      "observed_at": "2026-12-01T13:18:00-05:00",
+      "sectors": [
+        "Semiconductors",
+        "Autonomous vehicles"
+      ],
+      "sources": [
+        {
+          "title": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/"
+        },
+        {
+          "title": "TradingView / Stocktwits",
+          "url": "https://www.tradingview.com/news/stocktwits:308305696094b:0-amd-stock-soars-after-waymo-chooses-advanced-micro-s-processors-to-power-robotaxi-fleet/"
+        },
+        {
+          "title": "OppHub America Markets",
+          "url": "https://www.opphubamerica.com/explore/amd-climbs-7-on-multiyear-waymo-autonomous-vehicle-deal"
+        }
+      ],
+      "status": "new",
+      "summary": "AMD and Alphabet's Waymo announced a multiyear partnership putting AMD embedded x86 processors inside Waymo's self-driving compute stack for perception, planning and real-time vehicle control. AMD shares rose about 8% in afternoon trade, touching $462 intraday and leading Nasdaq-100 contributors in market reports. The partnership is corroborated across sources; financial terms, unit volumes and revenue timing were not disclosed in the reports checked, so the earnings impact remains unquantified.",
+      "supersedes": null,
+      "tickers": [
+        "AMD",
+        "GOOGL"
+      ],
+      "title": "AMD jumps about 8% on multiyear Waymo chip partnership"
+    },
     {
       "evidence_grade": "corroborated",
       "id": "scout-20261201-1230-oil-hormuz-tugboats",
@@ -262,5 +308,5 @@
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-01T12:56:30-05:00"
+  "last_checked_at": "2026-12-01T13:56:57-05:00"
 }
