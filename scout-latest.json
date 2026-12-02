@@ -1,13 +1,155 @@
 {
-  "as_of_et": "12/2/2026, 7:51:32 AM ET",
+  "as_of_et": "12/2/2026, 9:32:21 AM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-02T07:51:32-05:00",
+  "generated_at": "2026-12-02T09:32:21-05:00",
   "items": [
     {
-      "id": "scout-20261202-0751-oil",
-      "observed_at": "2026-12-02T07:51:32-05:00",
-      "title": "Oil extends rally; Hormuz supply risks persist",
-      "summary": "AP reports Brent and WTI rising around 1.5% early Wednesday after Tuesday's nearly 5% rally. Reuters independently reports earlier gains. MARAD retains its existing advisory. Additional physical losses from the latest tanker claims remain unverified; recovering supply could reverse the premium.",
+      "id": "scout-20261202-0930-argx",
+      "observed_at": "2026-12-02T03:46:00-05:00",
+      "title": "argenx rallies on Phase 3 success",
+      "summary": "EMPASSION met its primary endpoint versus IVIg and key secondary endpoints favored empasiprubart. A second commercial medicine could diversify growth; approval and commercialization remain uncertain.",
+      "tickers": [
+        "ARGX"
+      ],
+      "sectors": [
+        "Biotech",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "European session",
+          "value": "+12.1% to EUR 1,029"
+        },
+        {
+          "label": "Q3 product sales",
+          "value": "$1.7 billion, +54% year over year"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Regulatory filing, full safety data and reimbursement"
+        }
+      ],
+      "key_finding": "Clinical catalyst supported by an existing growing commercial business.",
+      "sources": [
+        {
+          "title": "Company release",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://ca.investing.com/news/stock-market-news/why-is-argenx-stock-surging-today-93CH-4989771"
+        },
+        {
+          "title": "Q3 results",
+          "url": "https://argenx.com/news/2026/press-release-3386023.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261202-0930-crdo",
+      "observed_at": "2026-12-02T04:50:00-05:00",
+      "title": "Credo falls despite doubling revenue",
+      "summary": "Record revenue and positive GAAP profits contrast with a sharp premarket decline. Expectations and valuation remain risks; next-quarter guidance was close to consensus.",
+      "tickers": [
+        "CRDO"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Networking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket 4:50 ET",
+          "value": "-10.34% to $104.92"
+        },
+        {
+          "label": "Quarterly revenue",
+          "value": "$540.2 million, +101.5% YoY"
+        },
+        {
+          "label": "GAAP net income",
+          "value": "$157 million"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Customer concentration, margin and guidance execution"
+        }
+      ],
+      "key_finding": "Price dislocation rather than demonstrated demand collapse.",
+      "sources": [
+        {
+          "title": "SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
+        },
+        {
+          "title": "Premarket snapshot",
+          "url": "https://stocksetups.com/movers/premarket"
+        },
+        {
+          "title": "Independent earnings coverage",
+          "url": "https://techandmoneypress.com/stocks-to-watch-wednesday-dec-2-gitlab-marvell-okta-mongodb-credo/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261202-0930-mdb",
+      "observed_at": "2026-12-02T09:32:21-05:00",
+      "title": "MongoDB falls despite growth and raised guidance",
+      "summary": "Revenue grew 24% and Atlas grew 29%. The drop may reflect elevated expectations, leadership uncertainty and acquisition integration; a durable re-rating is not assured.",
+      "tickers": [
+        "MDB"
+      ],
+      "sectors": [
+        "Software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 2 premarket snapshot",
+          "value": "-11.71%; exact quote time unavailable"
+        },
+        {
+          "label": "Dec 1 8:40 PM ET",
+          "value": "-9.5% to $303.92"
+        },
+        {
+          "label": "Revenue",
+          "value": "$781.7 million"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Atlas growth, GAAP margins, leadership and integration"
+        }
+      ],
+      "key_finding": "Strong results did not prevent a valuation reset.",
+      "sources": [
+        {
+          "title": "Company release",
+          "url": "https://www.prnewswire.com/news-releases/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results-302953956.html"
+        },
+        {
+          "title": "IBD",
+          "url": "https://www.investors.com/news/technology/mongodb-stock-earnings-december-2026-mdb/"
+        },
+        {
+          "title": "Premarket data",
+          "url": "https://premarketprice.com/premarket-movers"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261202-0930-oil",
+      "observed_at": "2026-12-02T09:32:21-05:00",
+      "title": "Hormuz risk persists as export routes remain fragile",
+      "summary": "AP reports November Gulf exports around 13 million barrels daily, about 80% of prewar levels. Reuters reports renewed shipping concerns. Latest tanker claims do not independently establish additional physical losses; restoration of flows could reverse the premium.",
       "tickers": [
         "CL",
         "BRN",
@@ -21,27 +163,27 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Early Wednesday AP quote",
-          "value": "Brent $96.24; WTI $87.67"
+          "label": "November export estimate",
+          "value": "13 million barrels/day"
         },
         {
-          "label": "Reuters Dec 1 9:12 PM ET",
-          "value": "Brent $95.00; WTI $86.54"
+          "label": "Reuters 04:14 GMT",
+          "value": "Brent $95.08; WTI $86.74"
         },
         {
           "label": "Next indicators",
-          "value": "UKMTO, convoy flows, freight, EIA inventories and energy relative strength"
+          "value": "UKMTO/MARAD notices, freight, actual convoy flows, EIA 10:30 ET, energy relative strength"
         }
       ],
-      "key_finding": "Price confirmation, not proof of new physical supply losses.",
+      "key_finding": "Export vulnerability is documented; incremental losses remain unverified.",
       "sources": [
         {
           "title": "AP",
-          "url": "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c"
+          "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"
         },
         {
-          "title": "Reuters via Business Recorder",
-          "url": "https://www.brecorder.com/news/40405810"
+          "title": "Reuters",
+          "url": "https://www.brecorder.com/news/40451675/oil-rises-over-4pc-as-demand-rebounds-me-supply-disrupted"
         },
         {
           "title": "MARAD",
@@ -49,217 +191,51 @@
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261201-1630-oil-settlement"
+      "supersedes": "scout-20261202-0751-oil"
     },
     {
-      "id": "scout-20261202-0751-gitlab",
-      "observed_at": "2026-12-01T20:00:00-05:00",
-      "title": "GitLab jumps after earnings and stronger cash flow",
-      "summary": "GitLab reported revenue growth of 20.2% and raised its annual revenue outlook. Extended-hours shares rose 28.34% at 8 PM Tuesday. GAAP operating losses widened despite stronger cash generation; durability of growth and margins remain key risks.",
+      "id": "scout-20261202-0930-adp",
+      "observed_at": "2026-12-02T08:15:00-05:00",
+      "title": "ADP payrolls modestly miss expectations",
+      "summary": "Private payroll growth was 76,000 versus 80,000 expected and revised October growth of 67,000. This mixed signal does not establish a labor downturn or a Fed policy change.",
       "tickers": [
-        "GTLB"
+        "TNX",
+        "SPX"
       ],
       "sectors": [
-        "Software",
-        "AI infrastructure"
+        "Macroeconomy",
+        "Rates"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Extended trading Dec 1 8 PM ET",
-          "value": "+28.34% to $61.05"
+          "label": "November ADP",
+          "value": "+76,000"
         },
         {
-          "label": "Quarterly revenue",
-          "value": "$293.6 million"
-        },
-        {
-          "label": "Adjusted free cash flow",
-          "value": "$51 million"
+          "label": "Base pay",
+          "value": "+3.3% YoY"
         },
         {
           "label": "Next indicators",
-          "value": "Retention, consumption conversion and GAAP margins"
+          "value": "Friday official payrolls, yields and Fed pricing"
         }
       ],
-      "key_finding": "Demand improvement is tangible but profitability remains mixed.",
+      "key_finding": "Modest miss tempers but does not reverse recent stronger macro data.",
       "sources": [
         {
-          "title": "GitLab investor relations",
-          "url": "https://ir.gitlab.com/news/news-details/2026/GitLab-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+          "title": "ADP release via PRNewswire",
+          "url": "https://www.tmcnet.com/usubmit/2026/12/02/10489834.htm"
         },
         {
-          "title": "MarketBeat",
-          "url": "https://www.marketbeat.com/earnings/reports/2026-12-1-gitlab-inc-stock/"
+          "title": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/private-sector-added-76000-jobs-november-below-expectations-adp-says"
         }
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261202-0751-chip-reversal",
-      "observed_at": "2026-12-02T07:51:32-05:00",
-      "title": "Marvell and Nvidia reverse as chip rally faces scrutiny",
-      "summary": "MarketWatch reports Marvell down more than 8% ahead of the open despite its earnings beat, citing acquisition uncertainty. AP reports Nvidia down 2% ahead of congressional interviews. Higher yields add valuation pressure. Neither move establishes deterioration in AI demand.",
-      "tickers": [
-        "MRVL",
-        "NVDA",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Networking",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket Dec 2",
-          "value": "MRVL down more than 8%; NVDA approximately -2%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Marvell acquisition disclosures, congressional testimony, regular-session breadth and yields"
-        }
-      ],
-      "key_finding": "A reversal after a sharp sector rally warrants monitoring; business impact remains uncertain.",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results/card/tech-stocks-poised-to-drag-s-p-500-and-nasdaq-lower-B8Yj4kpEonCFt4MyfXQL"
-        },
-        {
-          "title": "AP",
-          "url": "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261201-1630-marvell-earnings"
-    },
-    {
-      "evidence_grade": "corroborated",
-      "id": "scout-20261201-1630-close-chips",
-      "key_finding": "December opened with a chip-led advance and a third straight S&P 500 gain, even as the 10-year yield closed above 5%.",
-      "observations": [
-        {
-          "label": "S&P 500 close Dec 1",
-          "value": "7,404.20, up 59.47 points (+0.81%); third straight gain"
-        },
-        {
-          "label": "Nasdaq Composite close",
-          "value": "24,800.05, up 320.84 points (+1.31%)"
-        },
-        {
-          "label": "Dow close",
-          "value": "50,935.33, up 111.60 points (+0.22%)"
-        },
-        {
-          "label": "Semiconductors",
-          "value": "PHLX Semiconductor Index +4.71%; AMD about +8%, Broadcom about +6%, Micron about +5%, Nvidia about +3% in market reports"
-        },
-        {
-          "label": "10-year Treasury yield, close",
-          "value": "5.062%, up about 13 bp on the day"
-        },
-        {
-          "label": "Next indicators",
-          "value": "After-close earnings digestion, Wednesday ADP payrolls, Friday November jobs report"
-        }
-      ],
-      "observed_at": "2026-12-01T16:00:00-05:00",
-      "sectors": [
-        "Semiconductors",
-        "Technology",
-        "Rates"
-      ],
-      "sources": [
-        {
-          "title": "Associated Press via The Herald Review",
-          "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-1-2026-22559093.php"
-        },
-        {
-          "title": "TipRanks",
-          "url": "https://www.tipranks.com/news/markets-gets-off-to-strong-start-in-december-as-tech-stocks-rebound"
-        },
-        {
-          "title": "First Feed News closing bell",
-          "url": "https://firstfeednews.com/2026/12/01/market-closing-bell-dec-1-2026/"
-        }
-      ],
-      "status": "new",
-      "summary": "U.S. stocks closed higher on the first trading day of December, led by semiconductors. The S&P 500 rose 0.81% to 7,404.20 for a third straight gain, the Nasdaq Composite rose 1.31% to 24,800.05, and the Dow rose 0.22% to 50,935.33, per Associated Press index summaries corroborated by other market reports. The PHLX Semiconductor Index rose 4.71%. The advance came despite the 10-year Treasury yield closing at 5.062% after the morning's stronger ISM and JOLTS data. Closing levels are reported fact; whether the rebound holds depends on this week's labor data, which remains inference.",
-      "supersedes": null,
-      "tickers": [
-        "SPX",
-        "IXIC",
-        "SOX",
-        "AMD",
-        "AVGO",
-        "NVDA"
-      ],
-      "title": "Stocks close higher as chips lead December's first session"
-    },
-    {
-      "evidence_grade": "corroborated",
-      "id": "scout-20261201-1430-ism-jolts-yield",
-      "key_finding": "Stronger-than-forecast factory and job-openings data pushed the 10-year Treasury yield back above 5% in afternoon trade, even as equities held gains.",
-      "observations": [
-        {
-          "label": "ISM Manufacturing PMI, November",
-          "value": "55.4 vs 55.0 forecast; 55.5 in October; 11th straight month of expansion"
-        },
-        {
-          "label": "ISM details",
-          "value": "New orders 56.9 (from 55.5); employment 54.2 (from 52.4); prices paid 70.2 (from 75.2)"
-        },
-        {
-          "label": "JOLTS job openings, October",
-          "value": "7.739 million vs about 7.44 million forecast; September revised to 7.525 million"
-        },
-        {
-          "label": "10-year Treasury yield, afternoon Dec 1",
-          "value": "About 5.05-5.06%, up about 14 bp on the day"
-        },
-        {
-          "label": "Equities, 2:07 PM ET Dec 1",
-          "value": "S&P 500 +0.86% at 7,407.66; Nasdaq +1.27%; Dow +0.39%"
-        },
-        {
-          "label": "Next indicator",
-          "value": "Friday November jobs report and next week's Fed meeting pricing"
-        }
-      ],
-      "observed_at": "2026-12-01T10:00:00-05:00",
-      "sectors": [
-        "Macroeconomy",
-        "Rates",
-        "Manufacturing"
-      ],
-      "sources": [
-        {
-          "title": "FXEmpire",
-          "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
-        },
-        {
-          "title": "BigGo Finance",
-          "url": "https://finance.biggo.com/news/1fd635c4-18a6-4785-aa41-0e870e8e2423"
-        },
-        {
-          "title": "FXStreet",
-          "url": "https://www.fxstreet.com/news/british-pound-retreats-as-us-job-openings-reach-two-year-high-202612011559"
-        }
-      ],
-      "status": "new",
-      "summary": "The November ISM Manufacturing PMI printed 55.4, above the 55.0 forecast and barely below October's 55.5, with new orders and employment rising and prices paid cooling to 70.2. October JOLTS job openings rose to 7.739 million, above forecasts and September's revised 7.525 million. Reports through the afternoon said the stronger data pushed the 10-year Treasury yield back above 5% (about 5.05-5.06%) and reinforced expectations of a Fed rate hike next week, while equities still held gains led by chips. The data are reported fact from the ISM and BLS releases as carried by multiple outlets; the rate-path implication is inference and depends on Friday's jobs report.",
-      "supersedes": null,
-      "tickers": [
-        "SPX",
-        "IXIC",
-        "TNX"
-      ],
-      "title": "ISM and JOLTS beat forecasts; 10-year yield back above 5%"
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-02T07:51:32-05:00"
+  "last_checked_at": "2026-12-02T09:32:21-05:00"
 }
