@@ -1,8 +1,70 @@
 {
-  "as_of_et": "12/2/2026, 11:30:16 AM ET",
+  "as_of_et": "12/2/2026, 12:31:07 PM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-02T11:30:16-05:00",
+  "generated_at": "2026-12-02T12:31:07-05:00",
   "items": [
+    {
+      "id": "scout-20261202-1230-chip-rotation",
+      "observed_at": "2026-12-02T12:31:07-05:00",
+      "title": "Broad market holds up as AI chip shares retreat",
+      "summary": "AP and MarketWatch report a positive Dow and weaker Nvidia in Wednesday morning trading, while the Nasdaq lagged. Congressional scrutiny of chip diversion to China and elevated borrowing costs are risks to AI equity valuations; this is price confirmation of intraday rotation, not evidence of a broad collapse in chip demand. Marvell's record quarter and weaker premarket price illustrate the distinction between operating results and valuation or transaction risk.",
+      "tickers": [
+        "NVDA",
+        "MRVL",
+        "LITE",
+        "QQQ",
+        "DIA"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Networking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Wednesday morning AP snapshot (exact quote time unavailable)",
+          "value": "Dow +0.8%; Nasdaq -0.8%; S&P 500 nearly flat; NVDA -3.4%"
+        },
+        {
+          "label": "MarketWatch morning snapshot",
+          "value": "NVDA about -4%; Dow +0.6%"
+        },
+        {
+          "label": "Marvell premarket and Q3",
+          "value": "MRVL -6.61% premarket (ChartMill); record revenue $3.155 billion, +52% YoY; data-center revenue +75%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "December 3 Senate testimony, export-control changes, breadth and closing sector returns, Marvell deal approvals and bookings"
+        }
+      ],
+      "key_finding": "Intraday divergence is consistent with rotation away from AI chip exposure; persistence requires closing breadth and follow-through. Export restrictions, customer concentration and acquisition execution remain material risks.",
+      "sources": [
+        {
+          "title": "AP market coverage",
+          "url": "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c"
+        },
+        {
+          "title": "MarketWatch morning snapshot",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results/card/dow-s-worst-performer-is-nvidia-FRKcz7u604BhmjJbEWYl"
+        },
+        {
+          "title": "Marvell company release via Business Wire",
+          "url": "https://www.01net.it/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction/"
+        },
+        {
+          "title": "Barron's Marvell analysis",
+          "url": "https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806"
+        },
+        {
+          "title": "ChartMill premarket snapshot",
+          "url": "https://www.chartmill.com/news/SNDK/Chartmill-59406-SP-500-Premarket-Losers-on-Dec-2-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261202-1130-oil",
       "observed_at": "2026-12-02T11:30:16-05:00",
@@ -193,56 +255,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261202-0930-mdb",
-      "observed_at": "2026-12-02T09:32:21-05:00",
-      "title": "MongoDB falls despite growth and raised guidance",
-      "summary": "Revenue grew 24% and Atlas grew 29%. The drop may reflect elevated expectations, leadership uncertainty and acquisition integration; a durable re-rating is not assured.",
-      "tickers": [
-        "MDB"
-      ],
-      "sectors": [
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 2 premarket snapshot",
-          "value": "-11.71%; exact quote time unavailable"
-        },
-        {
-          "label": "Dec 1 8:40 PM ET",
-          "value": "-9.5% to $303.92"
-        },
-        {
-          "label": "Revenue",
-          "value": "$781.7 million"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Atlas growth, GAAP margins, leadership and integration"
-        }
-      ],
-      "key_finding": "Strong results did not prevent a valuation reset.",
-      "sources": [
-        {
-          "title": "Company release",
-          "url": "https://www.prnewswire.com/news-releases/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results-302953956.html"
-        },
-        {
-          "title": "IBD",
-          "url": "https://www.investors.com/news/technology/mongodb-stock-earnings-december-2026-mdb/"
-        },
-        {
-          "title": "Premarket data",
-          "url": "https://premarketprice.com/premarket-movers"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-02T11:30:16-05:00"
+  "last_checked_at": "2026-12-02T12:31:07-05:00"
 }
