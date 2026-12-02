@@ -1,8 +1,70 @@
 {
-  "as_of_et": "12/2/2026, 1:28:22 PM ET",
+  "as_of_et": "12/2/2026, 2:52:44 PM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-02T13:28:22-05:00",
+  "generated_at": "2026-12-02T14:52:44-05:00",
   "items": [
+    {
+      "id": "scout-20261202-1430-hormuz-lng",
+      "observed_at": "2026-12-02T14:52:44-05:00",
+      "title": "Official confirmation of LNG tanker attack adds Hormuz risk",
+      "summary": "UKMTO warning 229-26 confirms an outbound LNG tanker incident; India's shipping minister separately identified MT Glasgow, as reported by Dawn. Crew safe; damage and environmental impact unknown. Reuters independently confirms the earlier reported US crude inventory build and positive post-release prices. This is verified maritime disruption risk, not quantified cargo loss or closure.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP",
+        "LNG"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping",
+        "LNG"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:37 ET Reuters price snapshot",
+          "value": "Brent $95.93 (+$1.14); WTI $87.67 (+$1.26)"
+        },
+        {
+          "label": "US weekly inventories",
+          "value": "Crude +3.3 million barrels; SPR -3 million (WSJ); refinery runs +59,000 bpd"
+        },
+        {
+          "label": "MARAD",
+          "value": "Standing Hormuz and Red Sea advisories remain active"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Verified transit volumes, cargo damage, freight and insurance, European gas prices, XLE/XOP relative strength"
+        }
+      ],
+      "key_finding": "LNG shipping exposure reinforces the energy risk premium despite inventory builds; restored transit and limited vessel damage could weaken the premium. No quantified incremental physical supply loss verified.",
+      "sources": [
+        {
+          "title": "UKMTO warning 229-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf?rev=4159e6c35bbe467b90e52e4bd0b3401d"
+        },
+        {
+          "title": "Dawn report including Indian shipping minister confirmation",
+          "url": "https://www.dawn.com/news/2048556/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says"
+        },
+        {
+          "title": "Reuters EIA and post-release prices",
+          "url": "https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4/amp/"
+        },
+        {
+          "title": "WSJ inventory report",
+          "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261202-1130-oil"
+    },
     {
       "id": "scout-20261202-1230-chip-rotation",
       "observed_at": "2026-12-02T12:31:07-05:00",
@@ -64,54 +126,6 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261202-1130-oil",
-      "observed_at": "2026-12-02T11:30:16-05:00",
-      "title": "Oil risk premium persists despite reported U.S. inventory build",
-      "summary": "Morning reports put crude higher amid shipping concerns, while WSJ reports a fourth weekly U.S. commercial crude stock build. Iranian tanker claims do not establish additional verified physical losses. A growing supply buffer or restored Gulf flows could reverse the premium; current official advisory and EIA pages were not fresh enough to independently verify the latest claims.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Morning WSJ price snapshot (pre-inventory release)",
-          "value": "Brent $96.33 (+1.6%); WTI $87.73 (+1.5%)"
-        },
-        {
-          "label": "10:30 ET EIA release, reported by WSJ",
-          "value": "Commercial crude +3.3 million barrels to 422.2 million; SPR -3 million; independent primary confirmation pending"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Post-release prices, XLE/XOP relative strength, verified transit and freight, current UKMTO/MARAD notices"
-        }
-      ],
-      "key_finding": "Price strength reflects shipping risk even as reported U.S. stocks build; incremental physical supply losses remain unverified.",
-      "sources": [
-        {
-          "title": "Reuters shipping and oil prices",
-          "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
-        },
-        {
-          "title": "WSJ oil and supply buffer",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f"
-        },
-        {
-          "title": "WSJ inventory report",
-          "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261202-0930-oil"
     },
     {
       "id": "scout-20261202-1130-gtlb",
@@ -257,6 +271,6 @@
       "supersedes": null
     }
   ],
-  "last_check_status": "no_new_findings",
-  "last_checked_at": "2026-12-02T13:28:22-05:00"
+  "last_check_status": "new_findings",
+  "last_checked_at": "2026-12-02T14:52:44-05:00"
 }
