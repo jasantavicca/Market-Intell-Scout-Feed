@@ -1,13 +1,111 @@
 {
-  "as_of_et": "12/2/2026, 2:52:44 PM ET",
+  "as_of_et": "12/2/2026, 4:27:37 PM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-02T14:52:44-05:00",
+  "generated_at": "2026-12-02T16:27:37-05:00",
   "items": [
     {
-      "id": "scout-20261202-1430-hormuz-lng",
-      "observed_at": "2026-12-02T14:52:44-05:00",
-      "title": "Official confirmation of LNG tanker attack adds Hormuz risk",
-      "summary": "UKMTO warning 229-26 confirms an outbound LNG tanker incident; India's shipping minister separately identified MT Glasgow, as reported by Dawn. Crew safe; damage and environmental impact unknown. Reuters independently confirms the earlier reported US crude inventory build and positive post-release prices. This is verified maritime disruption risk, not quantified cargo loss or closure.",
+      "id": "scout-20261202-1630-vst-fang",
+      "observed_at": "2026-12-02T16:27:37-05:00",
+      "title": "Vistra and Diamondback sign long-term AI campus power agreement",
+      "summary": "Vistra, Diamondback and Helix announced a 15-year power agreement with an undisclosed AI customer for a West Texas campus. The partners expect to invest about $2.3 billion in 486 MW of modular gas generation plus storage. Operations are targeted for Q4 2027; a grid connection of up to 800 MW is possible in 2029, subject to approvals. This morning's announcement was absent from the public feed, not a new late-day announcement.",
+      "tickers": [
+        "VST",
+        "FANG",
+        "KKR"
+      ],
+      "sectors": [
+        "Data-center power",
+        "Utilities",
+        "Energy",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 2, 1:05:54 PM ET quote",
+          "value": "VST $134.61, +2.75% (Yahoo Finance; intraday, not close)"
+        },
+        {
+          "label": "Phase one",
+          "value": "486 MW; estimated $2.3 billion combined investment; 15-year PPA"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Customer credit, pricing and project economics, financing, permits, equipment procurement and ERCOT approvals"
+        }
+      ],
+      "key_finding": "Executed customer agreements support the time-to-power thesis. Capital intensity, construction and permitting risks remain; the announcement is not operating revenue or disclosed profit.",
+      "sources": [
+        {
+          "title": "Vistra company announcement",
+          "url": "https://investor.vistracorp.com/2026-12-02-Vistra%2C-Diamondback-Energy%2C-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas"
+        },
+        {
+          "title": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/"
+        },
+        {
+          "title": "Yahoo Finance price snapshot",
+          "url": "https://finance.yahoo.com/quote/VST/history/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261202-1630-mdb",
+      "observed_at": "2026-12-02T16:27:37-05:00",
+      "title": "MongoDB drops nearly 18% despite stronger earnings",
+      "summary": "The December 1 SEC-filed results show 24% revenue growth, 29% Atlas growth and raised full-year guidance. Shares fell sharply Wednesday as customer additions slowed to approximately 1,300. Cash generation and positive GAAP earnings contrast with a softer acquisition pipeline and slowing overall growth. This midday dislocation was absent from the public feed.",
+      "tickers": [
+        "MDB"
+      ],
+      "sectors": [
+        "Software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 2, 1:40 PM ET",
+          "value": "$277.02, -17.73% (Quantisnow); earlier 12:25 PM snapshot -16.82%"
+        },
+        {
+          "label": "Fiscal Q3",
+          "value": "Revenue $781.7 million, +24% YoY; free cash flow $169.2 million; GAAP EPS $0.74"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Atlas customer additions and consumption, backlog conversion, Q4 guidance execution and leadership search"
+        }
+      ],
+      "key_finding": "The price decline is disproportionate to current earnings performance but may reflect genuine forward-growth risk; stabilization of customer additions is necessary to establish whether the dislocation is temporary.",
+      "sources": [
+        {
+          "title": "SEC earnings release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm"
+        },
+        {
+          "title": "Quantisnow timed market snapshot",
+          "url": "https://www.quantisnow.com/articles/mongodb-falls-18-on-slower-customer-additions-and-a-slower-fourth-quarter-guide"
+        },
+        {
+          "title": "Benzinga earnings coverage",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63784020/why-is-mongodb-stock-falling-wednesday"
+        },
+        {
+          "title": "Midday price snapshot",
+          "url": "https://businessupturn.com/usa/money/us-markets/midday-movers-argenx-surges-mongodb-tumbles-on-wednesday-2-december/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261202-1630-oil-flow",
+      "observed_at": "2026-12-02T16:27:37-05:00",
+      "title": "Oil risk premium eases from intraday highs; EIA confirms stock build",
+      "summary": "EIA's December 2 weekly table independently confirms commercial crude stocks increased 3.288 million barrels to 422.194 million in the week ending November 27; SPR fell about 3.0 million barrels by subtraction from total crude. WSJ reports Brent and WTI remained higher but off earlier levels. AP reports Gulf producers exported around 13 million barrels per day during November, roughly 80% of prewar levels, including bypass pipelines. Prior confirmed LNG vessel incident remains a shipping risk; no new quantified cargo loss or incremental December flow reduction established. Current MARAD listing retrieved was stale, so its active status was not independently refreshed.",
       "tickers": [
         "CL",
         "BRN",
@@ -23,47 +121,55 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "10:37 ET Reuters price snapshot",
-          "value": "Brent $95.93 (+$1.14); WTI $87.67 (+$1.26)"
+          "label": "Dec 2 WSJ price snapshot, exact quote time unavailable",
+          "value": "Brent $95.33 (+0.6%); WTI $86.99 (+0.7%)"
         },
         {
-          "label": "US weekly inventories",
-          "value": "Crude +3.3 million barrels; SPR -3 million (WSJ); refinery runs +59,000 bpd"
+          "label": "EIA week ending Nov 27",
+          "value": "Commercial crude +3.288 million barrels to 422.194 million; SPR approximately -3.007 million barrels"
         },
         {
-          "label": "MARAD",
-          "value": "Standing Hormuz and Red Sea advisories remain active"
+          "label": "Physical-flow context",
+          "value": "AP: November Gulf exports approximately 13 million bpd, 80% of prewar levels; not a current daily transit count"
+        },
+        {
+          "label": "Energy equities, different quote times",
+          "value": "XLE +1.65% at 10:53 ET; XOP +0.63% at 13:26 ET; not a synchronized relative-strength comparison"
         },
         {
           "label": "Next indicators",
-          "value": "Verified transit volumes, cargo damage, freight and insurance, European gas prices, XLE/XOP relative strength"
+          "value": "Current verified transit and cargo damage, freight and insurance costs, fresh UKMTO/MARAD notices, synchronized energy ETF returns and next EIA release"
         }
       ],
-      "key_finding": "LNG shipping exposure reinforces the energy risk premium despite inventory builds; restored transit and limited vessel damage could weaken the premium. No quantified incremental physical supply loss verified.",
+      "key_finding": "Supply buffers and rerouted exports temper shipping-risk price pressure, but the system remains vulnerable. A new physical loss cannot be inferred solely from vessel attacks or higher prices.",
       "sources": [
         {
-          "title": "UKMTO warning 229-26",
+          "title": "EIA weekly stocks",
+          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+        },
+        {
+          "title": "WSJ oil prices and supply",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f"
+        },
+        {
+          "title": "AP Gulf export flow reporting",
+          "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"
+        },
+        {
+          "title": "XLE quote",
+          "url": "https://stockanalysis.com/etf/xle/history/"
+        },
+        {
+          "title": "XOP quote",
+          "url": "https://finabase.io/symbol/xop/history"
+        },
+        {
+          "title": "UKMTO earlier warning",
           "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf?rev=4159e6c35bbe467b90e52e4bd0b3401d"
-        },
-        {
-          "title": "Dawn report including Indian shipping minister confirmation",
-          "url": "https://www.dawn.com/news/2048556/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says"
-        },
-        {
-          "title": "Reuters EIA and post-release prices",
-          "url": "https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4/amp/"
-        },
-        {
-          "title": "WSJ inventory report",
-          "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261202-1130-oil"
+      "supersedes": "scout-20261202-1430-hormuz-lng"
     },
     {
       "id": "scout-20261202-1230-chip-rotation",
@@ -175,102 +281,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261202-0930-argx",
-      "observed_at": "2026-12-02T03:46:00-05:00",
-      "title": "argenx rallies on Phase 3 success",
-      "summary": "EMPASSION met its primary endpoint versus IVIg and key secondary endpoints favored empasiprubart. A second commercial medicine could diversify growth; approval and commercialization remain uncertain.",
-      "tickers": [
-        "ARGX"
-      ],
-      "sectors": [
-        "Biotech",
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "European session",
-          "value": "+12.1% to EUR 1,029"
-        },
-        {
-          "label": "Q3 product sales",
-          "value": "$1.7 billion, +54% year over year"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Regulatory filing, full safety data and reimbursement"
-        }
-      ],
-      "key_finding": "Clinical catalyst supported by an existing growing commercial business.",
-      "sources": [
-        {
-          "title": "Company release",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html"
-        },
-        {
-          "title": "Investing.com",
-          "url": "https://ca.investing.com/news/stock-market-news/why-is-argenx-stock-surging-today-93CH-4989771"
-        },
-        {
-          "title": "Q3 results",
-          "url": "https://argenx.com/news/2026/press-release-3386023.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261202-0930-crdo",
-      "observed_at": "2026-12-02T04:50:00-05:00",
-      "title": "Credo falls despite doubling revenue",
-      "summary": "Record revenue and positive GAAP profits contrast with a sharp premarket decline. Expectations and valuation remain risks; next-quarter guidance was close to consensus.",
-      "tickers": [
-        "CRDO"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Networking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket 4:50 ET",
-          "value": "-10.34% to $104.92"
-        },
-        {
-          "label": "Quarterly revenue",
-          "value": "$540.2 million, +101.5% YoY"
-        },
-        {
-          "label": "GAAP net income",
-          "value": "$157 million"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Customer concentration, margin and guidance execution"
-        }
-      ],
-      "key_finding": "Price dislocation rather than demonstrated demand collapse.",
-      "sources": [
-        {
-          "title": "SEC filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
-        },
-        {
-          "title": "Premarket snapshot",
-          "url": "https://stocksetups.com/movers/premarket"
-        },
-        {
-          "title": "Independent earnings coverage",
-          "url": "https://techandmoneypress.com/stocks-to-watch-wednesday-dec-2-gitlab-marvell-okta-mongodb-credo/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-02T14:52:44-05:00"
+  "last_checked_at": "2026-12-02T16:27:37-05:00"
 }
