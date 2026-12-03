@@ -1,8 +1,233 @@
 {
-  "as_of_et": "12/2/2026, 4:27:37 PM ET",
+  "as_of_et": "12/3/2026, 9:26:29 AM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-02T16:27:37-05:00",
+  "generated_at": "2026-12-03T09:26:29-05:00",
   "items": [
+    {
+      "id": "scout-20261203-0930-pqc",
+      "observed_at": "2026-12-03T09:26:29-05:00",
+      "title": "Encryption warning drives sharp cybersecurity rotation",
+      "summary": "NSA on Dec 2 urged national security system operators to accelerate post-quantum cryptography adoption after disclosures of newly identified cryptographic risks. Reuters independently reported an overnight joint statement from major technology companies. Cybersecurity shares rose sharply before the open as crypto assets fell. The precise vulnerability and commercial revenue impact remain undisclosed.",
+      "tickers": [
+        "NET",
+        "PANW",
+        "CRWD",
+        "FTNT",
+        "QNT",
+        "MSTR",
+        "COIN"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Software",
+        "Networking",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 3 8:29 AM ET published premarket snapshot",
+          "value": "NET approximately +12%; PANW +10%; QNT +13%; MSTR -17%; COIN -12% (Investopedia)"
+        },
+        {
+          "label": "Independent premarket report",
+          "value": "WSJ: NET over +11%; PANW, CRWD and S each over +7%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Detailed technical guidance, customer procurement and modernization budgets, vendor order growth, opening and closing breadth"
+        }
+      ],
+      "key_finding": "A genuine modernization demand catalyst and sharp cross-sector price divergence; immediate incremental vendor revenue and the extent of exploitable weaknesses are not established. Valuation and rapid reversal are risks.",
+      "sources": [
+        {
+          "title": "NSA official announcement",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "title": "Reuters joint statement report",
+          "url": "https://ca.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-4992261"
+        },
+        {
+          "title": "WSJ premarket prices",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/cybersecurity-stocks-rally-on-calls-to-action-over-encryption-crack-kzBpEbVIcn1isAXnivNt"
+        },
+        {
+          "title": "Investopedia timed snapshot",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261203-0930-oil",
+      "observed_at": "2026-12-03T09:26:29-05:00",
+      "title": "Oil reverses lower despite constrained Hormuz transit",
+      "summary": "WSJ at 9:02 ET reported crude falling more than 2% and cited Kpler estimates of reduced Hormuz flows, partially offset by alternative export routes. Independent premarket reporting also showed falling oil. UKMTO's latest listed verified incident remains Dec 2; MARAD confirms standing Hormuz and Red Sea advisories are active. December 2 EIA inventory build and November IEA demand weakness provide counterweights. No fresh quantified incremental cargo loss verified.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP",
+        "LNG"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping",
+        "LNG"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 3 9:02 AM ET WSJ",
+          "value": "Brent $93.19 (-2.2%); WTI $84.86 (-2.5%)"
+        },
+        {
+          "label": "Kpler via WSJ, week through Dec 1",
+          "value": "Hormuz flows 53% of prewar; broader regional exports including alternative routes 18.9 million bpd, 81% of prewar"
+        },
+        {
+          "label": "Official indicators",
+          "value": "MARAD 2026-011 and 2026-013 active; EIA Dec 2 commercial crude +3.3m barrels; OPEC Nov 29 flagged elevated shipping/insurance costs"
+        },
+        {
+          "label": "Policy",
+          "value": "OFAC Dec 2 Iran-related designation, no quantified physical oil-flow impact established"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Fresh verified transits, actual cargo losses, freight/insurance, synchronized XLE/XOP returns, next EIA report and escalation/de-escalation"
+        }
+      ],
+      "key_finding": "Physical transit constraints persist, but price confirmation points to inventory and surplus concerns dominating this morning. Kpler estimates are not an official comprehensive current-day flow count; renewed export interruption could reverse the decline.",
+      "sources": [
+        {
+          "title": "WSJ timed oil and Kpler flow report",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae"
+        },
+        {
+          "title": "Independent morning price coverage",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
+        },
+        {
+          "title": "UKMTO incident list",
+          "url": "https://www.ukmto.org/recent-incidents"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "EIA weekly stocks",
+          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+        },
+        {
+          "title": "OPEC November 29 statement",
+          "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+        },
+        {
+          "title": "IEA November oil report",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
+        },
+        {
+          "title": "OFAC December 2 action",
+          "url": "https://ofac.treasury.gov/recent-actions/20261202"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261202-1630-oil-flow"
+    },
+    {
+      "id": "scout-20261203-0930-crm",
+      "observed_at": "2026-12-03T09:26:29-05:00",
+      "title": "Salesforce falls despite revenue and earnings growth",
+      "summary": "Salesforce reported record quarterly revenue and increased annual revenue guidance after Wednesday's close, but a weaker currency benefit and cautious fourth-quarter expectations weighed on shares. Cash flow fell year over year and reported growth includes Informatica. The selloff is not evidence by itself of a temporary mispricing.",
+      "tickers": [
+        "CRM"
+      ],
+      "sectors": [
+        "Software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 3 8:29 AM ET published premarket snapshot",
+          "value": "CRM approximately -9% (Investopedia); WSJ confirms premarket decline"
+        },
+        {
+          "label": "Fiscal Q3",
+          "value": "Revenue $11.6bn (+13% YoY); GAAP operating margin 22.8%; free cash flow $1.5bn (-33% YoY)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Organic bookings, AI monetization, currency-adjusted growth, Q4 revenue and cash conversion"
+        }
+      ],
+      "key_finding": "Profitable software franchise facing forward growth and cash-flow concerns; stabilization in organic demand and cash generation is needed to establish whether the dislocation is temporary.",
+      "sources": [
+        {
+          "title": "Salesforce earnings release",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/?bc=OTH"
+        },
+        {
+          "title": "Investopedia premarket report",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
+        },
+        {
+          "title": "WSJ stock movers",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/stocks-to-watch-nvidia-strategy-palo-alto-v5wKPENh4o85mt3a71mB"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261203-0930-snow",
+      "observed_at": "2026-12-03T09:26:29-05:00",
+      "title": "Snowflake accelerates product revenue growth as software diverges",
+      "summary": "Snowflake's SEC-filed results show stronger consumption growth and improved retention. Shares rose after hours and WSJ reported continued premarket strength. Adjusted earnings missed expectations despite the revenue beat, underscoring profitability and valuation risk.",
+      "tickers": [
+        "SNOW"
+      ],
+      "sectors": [
+        "Software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 2 5:01 PM ET after-hours quote",
+          "value": "$324.50 (+8.6%) per Stock Analysis; not a Dec 3 live quote"
+        },
+        {
+          "label": "Fiscal Q3",
+          "value": "Product revenue $1.68bn (+45% YoY); total revenue $1.74bn (+43%); net retention 129%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Consumption, retention, AI workload conversion, gross margin and cash flow"
+        }
+      ],
+      "key_finding": "Acceleration in data infrastructure consumption alongside weakness in other enterprise software suggests company-specific AI monetization differences rather than uniform software demand. Execution and earnings conversion remain risks.",
+      "sources": [
+        {
+          "title": "SEC-filed Snowflake earnings",
+          "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+        },
+        {
+          "title": "Timed after-hours report",
+          "url": "https://stockanalysis.com/news/snow-q3-fy2027-earnings-forecast-raise/"
+        },
+        {
+          "title": "Independent earnings coverage",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-snowflake-tops-revenue-forecasts-in-q3-2026-shares-jump-93CH-5062867"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261202-1630-vst-fang",
       "observed_at": "2026-12-02T16:27:37-05:00",
@@ -51,238 +276,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261202-1630-mdb",
-      "observed_at": "2026-12-02T16:27:37-05:00",
-      "title": "MongoDB drops nearly 18% despite stronger earnings",
-      "summary": "The December 1 SEC-filed results show 24% revenue growth, 29% Atlas growth and raised full-year guidance. Shares fell sharply Wednesday as customer additions slowed to approximately 1,300. Cash generation and positive GAAP earnings contrast with a softer acquisition pipeline and slowing overall growth. This midday dislocation was absent from the public feed.",
-      "tickers": [
-        "MDB"
-      ],
-      "sectors": [
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 2, 1:40 PM ET",
-          "value": "$277.02, -17.73% (Quantisnow); earlier 12:25 PM snapshot -16.82%"
-        },
-        {
-          "label": "Fiscal Q3",
-          "value": "Revenue $781.7 million, +24% YoY; free cash flow $169.2 million; GAAP EPS $0.74"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Atlas customer additions and consumption, backlog conversion, Q4 guidance execution and leadership search"
-        }
-      ],
-      "key_finding": "The price decline is disproportionate to current earnings performance but may reflect genuine forward-growth risk; stabilization of customer additions is necessary to establish whether the dislocation is temporary.",
-      "sources": [
-        {
-          "title": "SEC earnings release",
-          "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm"
-        },
-        {
-          "title": "Quantisnow timed market snapshot",
-          "url": "https://www.quantisnow.com/articles/mongodb-falls-18-on-slower-customer-additions-and-a-slower-fourth-quarter-guide"
-        },
-        {
-          "title": "Benzinga earnings coverage",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63784020/why-is-mongodb-stock-falling-wednesday"
-        },
-        {
-          "title": "Midday price snapshot",
-          "url": "https://businessupturn.com/usa/money/us-markets/midday-movers-argenx-surges-mongodb-tumbles-on-wednesday-2-december/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261202-1630-oil-flow",
-      "observed_at": "2026-12-02T16:27:37-05:00",
-      "title": "Oil risk premium eases from intraday highs; EIA confirms stock build",
-      "summary": "EIA's December 2 weekly table independently confirms commercial crude stocks increased 3.288 million barrels to 422.194 million in the week ending November 27; SPR fell about 3.0 million barrels by subtraction from total crude. WSJ reports Brent and WTI remained higher but off earlier levels. AP reports Gulf producers exported around 13 million barrels per day during November, roughly 80% of prewar levels, including bypass pipelines. Prior confirmed LNG vessel incident remains a shipping risk; no new quantified cargo loss or incremental December flow reduction established. Current MARAD listing retrieved was stale, so its active status was not independently refreshed.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP",
-        "LNG"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping",
-        "LNG"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 2 WSJ price snapshot, exact quote time unavailable",
-          "value": "Brent $95.33 (+0.6%); WTI $86.99 (+0.7%)"
-        },
-        {
-          "label": "EIA week ending Nov 27",
-          "value": "Commercial crude +3.288 million barrels to 422.194 million; SPR approximately -3.007 million barrels"
-        },
-        {
-          "label": "Physical-flow context",
-          "value": "AP: November Gulf exports approximately 13 million bpd, 80% of prewar levels; not a current daily transit count"
-        },
-        {
-          "label": "Energy equities, different quote times",
-          "value": "XLE +1.65% at 10:53 ET; XOP +0.63% at 13:26 ET; not a synchronized relative-strength comparison"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Current verified transit and cargo damage, freight and insurance costs, fresh UKMTO/MARAD notices, synchronized energy ETF returns and next EIA release"
-        }
-      ],
-      "key_finding": "Supply buffers and rerouted exports temper shipping-risk price pressure, but the system remains vulnerable. A new physical loss cannot be inferred solely from vessel attacks or higher prices.",
-      "sources": [
-        {
-          "title": "EIA weekly stocks",
-          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
-        },
-        {
-          "title": "WSJ oil prices and supply",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f"
-        },
-        {
-          "title": "AP Gulf export flow reporting",
-          "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"
-        },
-        {
-          "title": "XLE quote",
-          "url": "https://stockanalysis.com/etf/xle/history/"
-        },
-        {
-          "title": "XOP quote",
-          "url": "https://finabase.io/symbol/xop/history"
-        },
-        {
-          "title": "UKMTO earlier warning",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf?rev=4159e6c35bbe467b90e52e4bd0b3401d"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261202-1430-hormuz-lng"
-    },
-    {
-      "id": "scout-20261202-1230-chip-rotation",
-      "observed_at": "2026-12-02T12:31:07-05:00",
-      "title": "Broad market holds up as AI chip shares retreat",
-      "summary": "AP and MarketWatch report a positive Dow and weaker Nvidia in Wednesday morning trading, while the Nasdaq lagged. Congressional scrutiny of chip diversion to China and elevated borrowing costs are risks to AI equity valuations; this is price confirmation of intraday rotation, not evidence of a broad collapse in chip demand. Marvell's record quarter and weaker premarket price illustrate the distinction between operating results and valuation or transaction risk.",
-      "tickers": [
-        "NVDA",
-        "MRVL",
-        "LITE",
-        "QQQ",
-        "DIA"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Networking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Wednesday morning AP snapshot (exact quote time unavailable)",
-          "value": "Dow +0.8%; Nasdaq -0.8%; S&P 500 nearly flat; NVDA -3.4%"
-        },
-        {
-          "label": "MarketWatch morning snapshot",
-          "value": "NVDA about -4%; Dow +0.6%"
-        },
-        {
-          "label": "Marvell premarket and Q3",
-          "value": "MRVL -6.61% premarket (ChartMill); record revenue $3.155 billion, +52% YoY; data-center revenue +75%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "December 3 Senate testimony, export-control changes, breadth and closing sector returns, Marvell deal approvals and bookings"
-        }
-      ],
-      "key_finding": "Intraday divergence is consistent with rotation away from AI chip exposure; persistence requires closing breadth and follow-through. Export restrictions, customer concentration and acquisition execution remain material risks.",
-      "sources": [
-        {
-          "title": "AP market coverage",
-          "url": "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c"
-        },
-        {
-          "title": "MarketWatch morning snapshot",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results/card/dow-s-worst-performer-is-nvidia-FRKcz7u604BhmjJbEWYl"
-        },
-        {
-          "title": "Marvell company release via Business Wire",
-          "url": "https://www.01net.it/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction/"
-        },
-        {
-          "title": "Barron's Marvell analysis",
-          "url": "https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806"
-        },
-        {
-          "title": "ChartMill premarket snapshot",
-          "url": "https://www.chartmill.com/news/SNDK/Chartmill-59406-SP-500-Premarket-Losers-on-Dec-2-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261202-1130-gtlb",
-      "observed_at": "2026-12-02T11:30:16-05:00",
-      "title": "GitLab surges as agentic software demand accelerates",
-      "summary": "Shares rose about 27% premarket following results; morning coverage confirms the rally. Company reported revenue growth of 20.2% and net new ARR growth of 56%, with stronger cash flow. GAAP operating loss widened and margins contracted, leaving execution and valuation risk.",
-      "tickers": [
-        "GTLB"
-      ],
-      "sectors": [
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 2 premarket, exact quote time unavailable",
-          "value": "+27.2% (Barron's)"
-        },
-        {
-          "label": "Quarterly revenue",
-          "value": "$293.6 million, +20.2% YoY"
-        },
-        {
-          "label": "GAAP operating margin",
-          "value": "-14% versus -5% prior year"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Net retention, consumption monetization, gross margin and cash conversion"
-        }
-      ],
-      "key_finding": "Strong bookings and cash generation point to software demand differentiation; GAAP profitability remains unresolved.",
-      "sources": [
-        {
-          "title": "GitLab investor relations",
-          "url": "https://ir.gitlab.com/news/news-details/2026/GitLab-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
-        },
-        {
-          "title": "Barron's premarket coverage",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-flat-in-premarket-trading-reliance-west-fraser-timber-lag-632f6453"
-        },
-        {
-          "title": "IBD morning market coverage",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-ceo-huang-okta-credo-marvell-earnings/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-02T16:27:37-05:00"
+  "last_checked_at": "2026-12-03T09:26:29-05:00"
 }
