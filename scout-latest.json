@@ -1,13 +1,13 @@
 {
-  "as_of_et": "12/3/2026, 10:33:13 AM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-03T10:33:13-05:00",
+  "generated_at": "2026-12-03T16:48:29-05:00",
+  "as_of_et": "12/3/2026, 4:48:29 PM ET",
   "items": [
     {
-      "id": "scout-20261203-1030-nvda",
-      "observed_at": "2026-12-03T10:33:13-05:00",
-      "title": "Nvidia public Senate testimony renews export-control scrutiny",
-      "summary": "The Senate Banking Committee convened its public hearing at 10 AM ET. In live reporting at 10:23–10:29 ET, Nvidia's CEO denied knowingly supplying customers that would divert restricted chips and acknowledged leakage through complex downstream supply chains. These are testimony claims, not findings of liability. Shares fell about 3% at the open before recovering part of the loss. Recent operating results remain strong, but compliance and governance risk is unresolved.",
+      "id": "scout-20261203-1430-nvda-hearing",
+      "observed_at": "2026-12-03T16:48:29-05:00",
+      "title": "Nvidia Senate hearing escalates: subpoena authorized, chip-smuggling concession",
+      "summary": "In public Senate Banking testimony lasting more than three hours, Nvidia's CEO acknowledged he believes computers containing Nvidia chips are being smuggled, attributing leakage to complex downstream supply chains, while denying Nvidia knowingly sold restricted chips to customers it believed would divert them and denying he provided sensitive information to Alice Huang. Senators of both parties attacked his credibility. The committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick to answer questions on Dec. 17 about how Nvidia chips reached China, and senators floated a possible investigation of Nvidia's board. These are testimony and committee actions, not findings of liability. Shares were down about 1.3% on Thursday afternoon per Reuters.",
       "tickers": [
         "NVDA",
         "SMH"
@@ -19,39 +19,242 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Dec 3 opening and 9:40 ET quote",
-          "value": "Approximately -3% at open; $149.34 (-1.6%) after ten minutes, Business Insider 9:44 ET update"
+          "label": "Dec 3 afternoon testimony",
+          "value": "CEO conceded likely smuggling of computers with Nvidia chips via downstream supply chains; denied knowing diversion by Nvidia customers (Reuters takeaways)"
         },
         {
-          "label": "Nov 17 fiscal Q3",
-          "value": "Revenue $115.8bn (+103% YoY); data center $107.6bn (+110%); GAAP gross margin 74.8%"
+          "label": "Committee action 1:16 PM ET",
+          "value": "Senate Banking Committee voted to authorize subpoena for Commerce Secretary Lutnick for Dec. 17 (USA Today live updates)"
+        },
+        {
+          "label": "Share reaction",
+          "value": "NVDA down about 1.3% Thursday afternoon during/after hearing (Reuters); down more than 3% earlier per Barchart"
         },
         {
           "label": "Next indicators",
-          "value": "Full hearing, official findings, legislation, licensing, customer demand and Q4 guidance execution"
+          "value": "Dec. 17 Lutnick testimony/subpoena outcome, any board investigation, official findings, legislation or licensing changes"
         }
       ],
-      "key_finding": "A strong operating franchise faces potentially material regulatory and governance risk. Q4 outlook already excludes China data-center compute revenue; broader restrictions or enforcement could still alter the outlook. No new enacted restriction verified.",
+      "key_finding": "Governance and export-control risk intensified beyond the morning session: a subpoena authorization and a conceded smuggling likelihood are verified developments, but no new enacted restriction or finding of liability was verified.",
       "sources": [
         {
-          "title": "Senate Banking Committee hearing",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+          "title": "Reuters takeaways from Jensen Huang's Senate grilling",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
         },
         {
-          "title": "Business Insider timestamped live updates",
-          "url": "https://www.businessinsider.com/jensen-huang-senate-hearing-testimony-live-updates-2026-12"
+          "title": "USA Today live updates - Jensen Huang Senate hearing",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/"
         },
         {
-          "title": "MarketWatch premarket context",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/s-p-500-futures-hit-session-lows-as-sentiment-sours-0u7FES3DxsqtA3vIr4jx"
+          "title": "Barchart - Stocks Pressured as Bitcoin Rout Spurs Risk-Off",
+          "url": "https://www.barchart.com/story/news/9121995/stocks-pressured-as-bitcoin-rout-spurs-risk-off-in-asset-markets"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261203-1030-nvda"
+    },
+    {
+      "id": "scout-20261203-1430-ism-services",
+      "observed_at": "2026-12-03T16:48:29-05:00",
+      "title": "ISM services beats at 55.8 as new orders surge, employment contracts",
+      "summary": "The November ISM Services PMI, released at 10:00 AM ET on Dec. 3, rose to 55.8 from 54.5 in October, above expectations near 54.5-54.6 and the fastest expansion in nine months per Barchart. New orders jumped to 61.9 from 55.9, while employment fell back into contraction at 48.9 from 51.4 and prices paid eased to 68.5 from 73.0, its first reading below 70 in five months. Separately, S&P Global's final November U.S. Services PMI was 53.8, below its flash reading - the two surveys differ on pace but agree services are still expanding. Fact: demand strengthened in the ISM survey. Inference: the mix supports resilient growth with cooling price pressure ahead of the Dec. 8-9 Fed meeting and Dec. 4 payrolls; it does not by itself change the priced-in expectation of a 25 bp hike.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro",
+        "Rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 3 10:00 AM ET ISM release",
+          "value": "Services PMI 55.8 (Oct 54.5); new orders 61.9 (Oct 55.9); business activity 59.4"
         },
         {
-          "title": "Nvidia quarterly results",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/"
+          "label": "Mixed details",
+          "value": "Employment 48.9 (Oct 51.4, contraction); prices paid 68.5 (Oct 73.0)"
+        },
+        {
+          "label": "S&P Global final November",
+          "value": "Services PMI 53.8; Composite 53.7 (calendar data via Sigmanomics)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Dec. 4 payrolls, Dec. 8-9 FOMC decision and 2027 projections"
+        }
+      ],
+      "key_finding": "Services demand accelerated in November while hiring contracted and price pressure eased - a resilient-growth, mixed-inflation signal, not a clean case for a larger Fed hike.",
+      "sources": [
+        {
+          "title": "Morningstar / Dow Jones - U.S. Services-Sector Activity Expands Again in November - ISM",
+          "url": "https://www.morningstar.com/news/dow-jones/202612036056/us-services-sector-activity-expands-again-in-november-ism"
+        },
+        {
+          "title": "Barchart - Dollar and Gold Climb on Safe Haven Demand",
+          "url": "https://www.barchart.com/story/news/9122848/dollar-and-gold-climb-on-safe-haven-demand-over-ai-risk-warning"
+        },
+        {
+          "title": "ISM Services report discussion - prices paid and employment",
+          "url": "https://mishtalk.com/economics/ism-services-prices-paid-up-114-straight-months-employment-now-falling/"
         }
       ],
       "status": "new",
       "supersedes": null
+    },
+    {
+      "id": "scout-20261203-1430-salesforce",
+      "observed_at": "2026-12-03T16:48:29-05:00",
+      "title": "Salesforce falls more than 10% as soft Q4 outlook outweighs earnings beat",
+      "summary": "Salesforce beat fiscal Q3 estimates - revenue $11.63bn (+13%) and adjusted EPS $4.14 versus $3.45 expected - but guided Q4 revenue to $12.14-12.29bn, below FactSet consensus near $12.34bn, with adjusted EPS guidance of $3.39-3.41 versus $3.56 expected. Shares fell about 10.7% in after-hours trading and more than 10% in Thursday trading per multiple reports, weighing on the Dow. Management cited $100m in foreign-exchange headwinds. Snowflake also gave back early gains in the same software repricing. Whether AI competition is structurally slowing the core business remains an investor inference, not an established finding.",
+      "tickers": [
+        "CRM",
+        "SNOW",
+        "DIA"
+      ],
+      "sectors": [
+        "Software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fiscal Q3 results",
+          "value": "Revenue $11.63bn (+13% YoY); adjusted EPS $4.14 vs $3.45 expected (Morningstar/MarketWatch, WSJ)"
+        },
+        {
+          "label": "Q4 guidance",
+          "value": "Revenue $12.14-12.29bn vs ~$12.34bn consensus; adjusted EPS $3.39-3.41 vs $3.56 expected"
+        },
+        {
+          "label": "Share reaction",
+          "value": "Down 10.7% after hours Wednesday; down more than 10% Thursday per Barchart, a Dow drag"
+        }
+      ],
+      "key_finding": "A headline beat was overwhelmed by below-consensus forward guidance and slowing contracted-revenue growth, making Salesforce a company-specific software-growth warning rather than a broad demand collapse.",
+      "sources": [
+        {
+          "title": "Morningstar / MarketWatch - Salesforce's stock sinks as earnings stoke AI growth fears",
+          "url": "https://www.morningstar.com/news/marketwatch/20261202423/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth"
+        },
+        {
+          "title": "WSJ - Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results",
+          "url": "https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379"
+        },
+        {
+          "title": "Barchart - Stocks Pressured as Bitcoin Rout Spurs Risk-Off",
+          "url": "https://www.barchart.com/story/news/9121995/stocks-pressured-as-bitcoin-rout-spurs-risk-off-in-asset-markets"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261203-1430-bitcoin-rout",
+      "observed_at": "2026-12-03T16:48:29-05:00",
+      "title": "Bitcoin rout deepens below $53,000; crypto stocks fall double digits",
+      "summary": "Bitcoin fell more than 10% on Thursday to below $53,000 - reports ranged from about $51,000 to $52,600 intraday, its lowest in about two years - following the NSA and major technology companies' post-quantum cryptography warnings. CoinDesk reported more than $1.4bn in leveraged positions liquidated over 24 hours, about 90% long positions. Crypto-linked stocks fell sharply: Strategy (MSTR) down about 17%, Coinbase (COIN) about 12%, and Circle (CRCL) about 12% in reports from The Block and Investopedia. The precise intraday low and final close remain unsettled until the session ends.",
+      "tickers": [
+        "BTC",
+        "MSTR",
+        "COIN",
+        "CRCL",
+        "HOOD"
+      ],
+      "sectors": [
+        "Crypto",
+        "Financials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Bitcoin intraday Dec 3",
+          "value": "Down >10% to below $53,000; reports of ~$51,000-$52,600 range, lowest in about two years (CoinDesk, The Block)"
+        },
+        {
+          "label": "Liquidations",
+          "value": "More than $1.4bn leveraged positions liquidated in 24 hours, ~90% longs (CoinDesk / CoinGlass)"
+        },
+        {
+          "label": "Crypto stocks",
+          "value": "MSTR ~-17%, COIN ~-12%, CRCL ~-12% (The Block; Investopedia)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Session close, further liquidations, any technical clarification of the cryptography risk"
+        }
+      ],
+      "key_finding": "The morning encryption warning developed into a broad crypto liquidation event, pressuring risk sentiment beyond crypto, while cybersecurity and quantum-related shares gained on the same catalyst.",
+      "sources": [
+        {
+          "title": "CoinDesk live updates - Bitcoin plunges below $53,000 on quantum fears",
+          "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+        },
+        {
+          "title": "The Block - Strategy, Coinbase shares plunge as bitcoin hits realized price",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
+        },
+        {
+          "title": "Barchart - Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
+          "url": "https://www.barchart.com/story/news/9121995/stocks-pressured-as-bitcoin-rout-spurs-risk-off-in-asset-markets"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261203-1430-oil-afternoon",
+      "observed_at": "2026-12-03T16:48:29-05:00",
+      "title": "Oil reverses about 2% lower as inventories and record U.S. output offset Hormuz risk",
+      "summary": "After two days of gains on Hormuz tanker attacks, Brent fell about 2% on Thursday afternoon - Reuters reported Brent down $1.94 to $93.39 at 1822 GMT and WTI down $2.20 to $84.79 - as a build-up in U.S. inventories and record U.S. output offset supply concerns. Ship & Bunker, citing 1518 GMT prices, reported similar declines (Brent $93.18, WTI $84.88). November Gulf flows remained above 80% of pre-war levels per AP reporting cited by Ship & Bunker. Hormuz attacks keep a floor under prices; no fresh quantified incremental cargo loss was verified this afternoon.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 3 afternoon prices (Reuters)",
+          "value": "Brent $93.39 (-$1.94, -2%) at 1822 GMT; WTI $84.79 (-$2.20, -2.5%)"
+        },
+        {
+          "label": "Independent afternoon snapshot",
+          "value": "Brent $93.18 (-2.2%) and WTI $84.88 (-2.4%) at 1518 GMT (Ship & Bunker)"
+        },
+        {
+          "label": "Offsetting factors",
+          "value": "U.S. inventory build and record output vs. Hormuz tanker attacks; November Gulf flows >80% of pre-war levels (Reuters, AP via Ship & Bunker)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Verified Hormuz incidents, shipping flows, inventory data and weekend positioning"
+        }
+      ],
+      "key_finding": "Oil's Hormuz premium eased in afternoon trading as supply-side facts (inventories, record output, resilient flows) outweighed headline risk for this session; the risk floor remains while attacks continue.",
+      "sources": [
+        {
+          "title": "Reuters - Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
+          "url": "https://live.euronext.com/en/financial-news/oil-falls-nearly-2-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+        },
+        {
+          "title": "Ship & Bunker - Investors Break Oil Gains Pattern As Glut Signs Persist",
+          "url": "https://shipandbunker.com/news/world/343034-investors-break-oil-gains-pattern-as-glut-signs-persist-and-middle-east-concerns-dim"
+        },
+        {
+          "title": "TT News - Oil prices ease as traders assess fighting over Hormuz",
+          "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261203-0930-oil"
     },
     {
       "id": "scout-20261203-1030-labor",
@@ -205,86 +408,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261203-0930-oil",
-      "observed_at": "2026-12-03T09:26:29-05:00",
-      "title": "Oil reverses lower despite constrained Hormuz transit",
-      "summary": "WSJ at 9:02 ET reported crude falling more than 2% and cited Kpler estimates of reduced Hormuz flows, partially offset by alternative export routes. Independent premarket reporting also showed falling oil. UKMTO's latest listed verified incident remains Dec 2; MARAD confirms standing Hormuz and Red Sea advisories are active. December 2 EIA inventory build and November IEA demand weakness provide counterweights. No fresh quantified incremental cargo loss verified.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP",
-        "LNG"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping",
-        "LNG"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 3 9:02 AM ET WSJ",
-          "value": "Brent $93.19 (-2.2%); WTI $84.86 (-2.5%)"
-        },
-        {
-          "label": "Kpler via WSJ, week through Dec 1",
-          "value": "Hormuz flows 53% of prewar; broader regional exports including alternative routes 18.9 million bpd, 81% of prewar"
-        },
-        {
-          "label": "Official indicators",
-          "value": "MARAD 2026-011 and 2026-013 active; EIA Dec 2 commercial crude +3.3m barrels; OPEC Nov 29 flagged elevated shipping/insurance costs"
-        },
-        {
-          "label": "Policy",
-          "value": "OFAC Dec 2 Iran-related designation, no quantified physical oil-flow impact established"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Fresh verified transits, actual cargo losses, freight/insurance, synchronized XLE/XOP returns, next EIA report and escalation/de-escalation"
-        }
-      ],
-      "key_finding": "Physical transit constraints persist, but price confirmation points to inventory and surplus concerns dominating this morning. Kpler estimates are not an official comprehensive current-day flow count; renewed export interruption could reverse the decline.",
-      "sources": [
-        {
-          "title": "WSJ timed oil and Kpler flow report",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae"
-        },
-        {
-          "title": "Independent morning price coverage",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
-        },
-        {
-          "title": "UKMTO incident list",
-          "url": "https://www.ukmto.org/recent-incidents"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "EIA weekly stocks",
-          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
-        },
-        {
-          "title": "OPEC November 29 statement",
-          "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
-        },
-        {
-          "title": "IEA November oil report",
-          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
-        },
-        {
-          "title": "OFAC December 2 action",
-          "url": "https://ofac.treasury.gov/recent-actions/20261202"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261202-1630-oil-flow"
     }
   ],
-  "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-03T10:33:13-05:00"
+  "last_checked_at": "2026-12-03T16:48:29-05:00",
+  "last_check_status": "new_findings"
 }
