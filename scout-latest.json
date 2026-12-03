@@ -1,8 +1,154 @@
 {
-  "as_of_et": "12/3/2026, 9:26:29 AM ET",
+  "as_of_et": "12/3/2026, 10:33:13 AM ET",
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-03T09:26:29-05:00",
+  "generated_at": "2026-12-03T10:33:13-05:00",
   "items": [
+    {
+      "id": "scout-20261203-1030-nvda",
+      "observed_at": "2026-12-03T10:33:13-05:00",
+      "title": "Nvidia public Senate testimony renews export-control scrutiny",
+      "summary": "The Senate Banking Committee convened its public hearing at 10 AM ET. In live reporting at 10:23–10:29 ET, Nvidia's CEO denied knowingly supplying customers that would divert restricted chips and acknowledged leakage through complex downstream supply chains. These are testimony claims, not findings of liability. Shares fell about 3% at the open before recovering part of the loss. Recent operating results remain strong, but compliance and governance risk is unresolved.",
+      "tickers": [
+        "NVDA",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 3 opening and 9:40 ET quote",
+          "value": "Approximately -3% at open; $149.34 (-1.6%) after ten minutes, Business Insider 9:44 ET update"
+        },
+        {
+          "label": "Nov 17 fiscal Q3",
+          "value": "Revenue $115.8bn (+103% YoY); data center $107.6bn (+110%); GAAP gross margin 74.8%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Full hearing, official findings, legislation, licensing, customer demand and Q4 guidance execution"
+        }
+      ],
+      "key_finding": "A strong operating franchise faces potentially material regulatory and governance risk. Q4 outlook already excludes China data-center compute revenue; broader restrictions or enforcement could still alter the outlook. No new enacted restriction verified.",
+      "sources": [
+        {
+          "title": "Senate Banking Committee hearing",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "title": "Business Insider timestamped live updates",
+          "url": "https://www.businessinsider.com/jensen-huang-senate-hearing-testimony-live-updates-2026-12"
+        },
+        {
+          "title": "MarketWatch premarket context",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/s-p-500-futures-hit-session-lows-as-sentiment-sours-0u7FES3DxsqtA3vIr4jx"
+        },
+        {
+          "title": "Nvidia quarterly results",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261203-1030-labor",
+      "observed_at": "2026-12-03T10:33:13-05:00",
+      "title": "Initial claims reach historic low while continuing claims rise",
+      "summary": "The Dec 3 Labor Department release showed initial claims at 181,000, the lowest since 1969 according to AP, but continuing claims rose by 44,000. Thanksgiving seasonal distortions warrant caution. This is a macro signal relevant to rate-sensitive equities rather than proof of accelerating hiring. Early Treasury yields eased amid risk aversion; no isolated market reaction to claims established.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro",
+        "Rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 3 8:30 ET official release",
+          "value": "Initial claims 181,000 (-10,000); 4-week average 194,000; continuing claims 1.730m (+44,000)"
+        },
+        {
+          "label": "Early Thursday MarketWatch snapshot",
+          "value": "10-year yield 5.029%, down nearly 4 bp; exact quote time not established"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Dec 4 payrolls, wage growth, revised claims and Dec 9 Fed decision"
+        }
+      ],
+      "key_finding": "Scarce layoffs support economic resilience, but rising continuing claims complicate the picture. Persistent inflation and elevated yields could pressure long-duration valuations; holiday noise or weaker payrolls could invalidate the resilience signal.",
+      "sources": [
+        {
+          "title": "Department of Labor official release",
+          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
+        },
+        {
+          "title": "Associated Press independent report",
+          "url": "https://apnews.com/article/e4f86442b550736793527887f84f4cbb"
+        },
+        {
+          "title": "MarketWatch Treasury market report",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/treasury-yields-dip-as-stocks-slide-gtARx5eB8Wa0wGFJr93q"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261203-1030-c3ai",
+      "observed_at": "2026-12-03T10:33:13-05:00",
+      "title": "C3.ai guidance withdrawal highlights enterprise AI execution risk",
+      "summary": "C3.ai withdrew full-year guidance as it moved to a consumption-based application builder model. Revenue declined 29% year over year and the business remains loss-making. Reuters reported a 16% extended-hours fall yesterday and Barron's identified the company among Thursday's movers. This previously unlisted catalyst is not a new intraday announcement; a reliable current regular-session quote was unavailable.",
+      "tickers": [
+        "AI"
+      ],
+      "sectors": [
+        "Software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 2 5:07 PM ET Reuters report",
+          "value": "-16% extended trading; separate 4:35 PM report indicated -17%"
+        },
+        {
+          "label": "Fiscal Q2",
+          "value": "Revenue $53.2m (-29% YoY); adjusted operating loss $32.7m; cash and securities $636.9m"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Paid conversion, consumption revenue, cash burn and reinstatement of annual guidance"
+        }
+      ],
+      "key_finding": "The selloff has a substantive fundamental catalyst, not merely sentiment. Cash provides a buffer but contracting revenue and uncertain monetization distinguish this from a proven profitable franchise.",
+      "sources": [
+        {
+          "title": "SEC-filed earnings release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm"
+        },
+        {
+          "title": "Reuters earnings report",
+          "url": "https://www.investing.com/news/stock-market-news/c3ai-withdraws-fullyear-forecast-as-it-shifts-to-new-c3-code-business-model-5062745"
+        },
+        {
+          "title": "Investing.com financial and price coverage",
+          "url": "https://www.investing.com/news/earnings/c3ai-stock-sinks-17-as-revenue-guidance-disappoints-5062664"
+        },
+        {
+          "title": "Barron's Thursday movers",
+          "url": "https://www.barrons.com/articles/stock-movers-0e348fdd"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261203-0930-pqc",
       "observed_at": "2026-12-03T09:26:29-05:00",
@@ -137,147 +283,8 @@
       ],
       "status": "new",
       "supersedes": "scout-20261202-1630-oil-flow"
-    },
-    {
-      "id": "scout-20261203-0930-crm",
-      "observed_at": "2026-12-03T09:26:29-05:00",
-      "title": "Salesforce falls despite revenue and earnings growth",
-      "summary": "Salesforce reported record quarterly revenue and increased annual revenue guidance after Wednesday's close, but a weaker currency benefit and cautious fourth-quarter expectations weighed on shares. Cash flow fell year over year and reported growth includes Informatica. The selloff is not evidence by itself of a temporary mispricing.",
-      "tickers": [
-        "CRM"
-      ],
-      "sectors": [
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 3 8:29 AM ET published premarket snapshot",
-          "value": "CRM approximately -9% (Investopedia); WSJ confirms premarket decline"
-        },
-        {
-          "label": "Fiscal Q3",
-          "value": "Revenue $11.6bn (+13% YoY); GAAP operating margin 22.8%; free cash flow $1.5bn (-33% YoY)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Organic bookings, AI monetization, currency-adjusted growth, Q4 revenue and cash conversion"
-        }
-      ],
-      "key_finding": "Profitable software franchise facing forward growth and cash-flow concerns; stabilization in organic demand and cash generation is needed to establish whether the dislocation is temporary.",
-      "sources": [
-        {
-          "title": "Salesforce earnings release",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/?bc=OTH"
-        },
-        {
-          "title": "Investopedia premarket report",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
-        },
-        {
-          "title": "WSJ stock movers",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/stocks-to-watch-nvidia-strategy-palo-alto-v5wKPENh4o85mt3a71mB"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261203-0930-snow",
-      "observed_at": "2026-12-03T09:26:29-05:00",
-      "title": "Snowflake accelerates product revenue growth as software diverges",
-      "summary": "Snowflake's SEC-filed results show stronger consumption growth and improved retention. Shares rose after hours and WSJ reported continued premarket strength. Adjusted earnings missed expectations despite the revenue beat, underscoring profitability and valuation risk.",
-      "tickers": [
-        "SNOW"
-      ],
-      "sectors": [
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 2 5:01 PM ET after-hours quote",
-          "value": "$324.50 (+8.6%) per Stock Analysis; not a Dec 3 live quote"
-        },
-        {
-          "label": "Fiscal Q3",
-          "value": "Product revenue $1.68bn (+45% YoY); total revenue $1.74bn (+43%); net retention 129%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Consumption, retention, AI workload conversion, gross margin and cash flow"
-        }
-      ],
-      "key_finding": "Acceleration in data infrastructure consumption alongside weakness in other enterprise software suggests company-specific AI monetization differences rather than uniform software demand. Execution and earnings conversion remain risks.",
-      "sources": [
-        {
-          "title": "SEC-filed Snowflake earnings",
-          "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
-        },
-        {
-          "title": "Timed after-hours report",
-          "url": "https://stockanalysis.com/news/snow-q3-fy2027-earnings-forecast-raise/"
-        },
-        {
-          "title": "Independent earnings coverage",
-          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-snowflake-tops-revenue-forecasts-in-q3-2026-shares-jump-93CH-5062867"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261202-1630-vst-fang",
-      "observed_at": "2026-12-02T16:27:37-05:00",
-      "title": "Vistra and Diamondback sign long-term AI campus power agreement",
-      "summary": "Vistra, Diamondback and Helix announced a 15-year power agreement with an undisclosed AI customer for a West Texas campus. The partners expect to invest about $2.3 billion in 486 MW of modular gas generation plus storage. Operations are targeted for Q4 2027; a grid connection of up to 800 MW is possible in 2029, subject to approvals. This morning's announcement was absent from the public feed, not a new late-day announcement.",
-      "tickers": [
-        "VST",
-        "FANG",
-        "KKR"
-      ],
-      "sectors": [
-        "Data-center power",
-        "Utilities",
-        "Energy",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 2, 1:05:54 PM ET quote",
-          "value": "VST $134.61, +2.75% (Yahoo Finance; intraday, not close)"
-        },
-        {
-          "label": "Phase one",
-          "value": "486 MW; estimated $2.3 billion combined investment; 15-year PPA"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Customer credit, pricing and project economics, financing, permits, equipment procurement and ERCOT approvals"
-        }
-      ],
-      "key_finding": "Executed customer agreements support the time-to-power thesis. Capital intensity, construction and permitting risks remain; the announcement is not operating revenue or disclosed profit.",
-      "sources": [
-        {
-          "title": "Vistra company announcement",
-          "url": "https://investor.vistracorp.com/2026-12-02-Vistra%2C-Diamondback-Energy%2C-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas"
-        },
-        {
-          "title": "Data Center Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/"
-        },
-        {
-          "title": "Yahoo Finance price snapshot",
-          "url": "https://finance.yahoo.com/quote/VST/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
   "last_check_status": "new_findings",
-  "last_checked_at": "2026-12-03T09:26:29-05:00"
+  "last_checked_at": "2026-12-03T10:33:13-05:00"
 }
