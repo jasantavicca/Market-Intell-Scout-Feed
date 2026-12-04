@@ -1,8 +1,98 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-04T13:57:41-05:00",
-  "as_of_et": "12/4/2026, 1:57:41 PM ET",
+  "generated_at": "2026-12-04T14:42:57-05:00",
+  "as_of_et": "12/4/2026, 2:42:57 PM ET",
   "items": [
+    {
+      "id": "scout-20261204-1430-genmab",
+      "observed_at": "2026-12-04T14:42:57-05:00",
+      "title": "Genmab and AbbVie delay first-line lymphoma regulatory submission",
+      "summary": "At 12:59 PM ET the companies announced that FDA feedback prompted an additional independent assessment of existing Phase 3 data before submission. Existing approved indications are unaffected by the announcement. A delay in potential first-line expansion is a fundamental catalyst; no independently verified timed share quote was available. The additional review is not a rejection.",
+      "tickers": [
+        "GMAB",
+        "ABBV"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotech"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Company announcement",
+          "value": "12:59 PM ET; additional independent assessment of EPCORE DLBCL-2 data planned"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Assessment results, revised submission timeline and FDA feedback"
+        }
+      ],
+      "key_finding": "Potential first-line expansion is delayed; the existing commercial franchise is not withdrawn. Risk is further delay or failure to confirm results.",
+      "sources": [
+        {
+          "title": "SEC-filed company announcement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
+        },
+        {
+          "title": "Investing.com report",
+          "url": "https://www.investing.com/news/company-news/genmab-abbvie-delay-fda-submission-for-epcoritamab-in-dlbcl-93CH-5067821"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261204-1430-oil-security",
+      "observed_at": "2026-12-04T14:42:57-05:00",
+      "title": "Fujairah tanker fire adds shipping risk while crude remains lower",
+      "summary": "UKMTO reported a tanker engine-room fire on Dec 4 at 1100 UTC; cause unconfirmed and no environmental impact reported. The National reported Brent $92.07 and WTI $83.56, both down about 0.9%, in its morning coverage; midday TechCortex reported WTI $82.93, down 1.7%. Rising US inventories offset shipping risk. No incremental physical supply loss verified.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Official warning",
+          "value": "UKMTO 230-26; cause unconfirmed"
+        },
+        {
+          "label": "Market confirmation",
+          "value": "Midday WTI $82.93 (-1.7%); energy sector -0.33% at 11:30 ET"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Investigation, tanker clearances, freight rates, inventories and rig count"
+        }
+      ],
+      "key_finding": "Security risk persists but oil prices do not confirm an incremental supply shock. Verified flow losses or sustained price reversal would change the assessment.",
+      "sources": [
+        {
+          "title": "UKMTO warning",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_warning_230-26.pdf?rev=0856f2bf412a47eb9c2d45a9fed13ee3"
+        },
+        {
+          "title": "The National oil report",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+        },
+        {
+          "title": "Midday market snapshot",
+          "url": "https://techcortex.net/stocks-midday-top-gainers-losers-december-4-2026"
+        },
+        {
+          "title": "Energy sector snapshot",
+          "url": "https://www.quantisnow.com/sector-performance/energy"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261204-1330-afternoon-deepening",
       "observed_at": "2026-12-04T13:57:41-05:00",
@@ -130,66 +220,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261204-1330-bitcoin-50000",
-      "observed_at": "2026-12-04T13:57:41-05:00",
-      "title": "Bitcoin breaks below $50,000 for the first time since August 2024",
-      "summary": "Bitcoin slipped below $50,000 on Friday, a level not visited since August 2024, touching about $50,001 at the intraday low (Motley Fool; CryptoBriefing via TradingView put intraday lows around $50,018 to $50,100). The Fool reported Bitcoin down about 6% on the day after a 10% drop the day before, about 60% below its October 2025 all-time high near $126,000, in its ninth straight weekly decline. CryptoBriefing reported total crypto market capitalization down about 6.57% to $1.82 trillion, Bitcoin trading below its estimated realized price of roughly $52,500 to $52,900 for the first time since early 2023, more than $1.44 billion in Bitcoin liquidations within 24 hours, and multi-day spot Bitcoin ETF outflows including $541 million on a single recent day; Strategy (formerly MicroStrategy) shares fell nearly 20% over two days. Fact: the $50,000 level, flagged as critical support in morning coverage, gave way intraday. Inference: forced liquidations and ETF outflows are amplifying the encryption-driven repricing; whether $50,000 holds on a closing basis is unresolved. These are intraday figures, not closes.",
-      "tickers": [
-        "BTC",
-        "IBIT",
-        "MSTR",
-        "COIN"
-      ],
-      "sectors": [
-        "Crypto",
-        "Equities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Bitcoin intraday low Dec 4",
-          "value": "Touched about $50,001, lowest since August 2024, about 60% below the October 2025 high near $126,000 (Motley Fool); lows around $50,018-$50,100 (CryptoBriefing)"
-        },
-        {
-          "label": "Session move",
-          "value": "Down about 6% on the day after -10% the prior day; ninth straight weekly decline (Motley Fool)"
-        },
-        {
-          "label": "Crypto market and flows (CryptoBriefing)",
-          "value": "Total crypto market cap -6.57% to $1.82T; BTC below its $52,500-$52,900 realized price, first time since early 2023; $1.44B+ in BTC liquidations in 24h; spot BTC ETF outflows incl. $541M in one day"
-        },
-        {
-          "label": "Crypto-linked equities",
-          "value": "Strategy (MSTR) down nearly 20% over two days as its Bitcoin holdings shrank (CryptoBriefing)"
-        },
-        {
-          "label": "Additional weight (Motley Fool)",
-          "value": "Tokyo-listed Metaplanet disclosed it may sell part of its Bitcoin holdings"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Whether BTC closes above or below $50,000, ETF flow data, liquidation totals"
-        }
-      ],
-      "key_finding": "Bitcoin's $50,000 support broke intraday for the first time since August 2024, with liquidations and ETF outflows amplifying the encryption-driven selloff - the close relative to $50,000 is the next signal.",
-      "sources": [
-        {
-          "title": "Motley Fool - Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It?",
-          "url": "https://www.fool.com/investing/2026/12/04/already-halved-why-is-bitcoin-down-again-today-is-this-the-worst-of-it/"
-        },
-        {
-          "title": "CryptoBriefing via TradingView - Bitcoin falls below $50,000 for the first time since August 2024",
-          "url": "https://www.tradingview.com/news/cryptobriefing:8bf0f37c8094b:0-bitcoin-falls-below-50-000-for-the-first-time-since-august-2024/"
-        },
-        {
-          "title": "StockAnalysis / Reuters - Bitcoin hits 28-month low as crypto selloff deepens",
-          "url": "https://stockanalysis.com/news/bitcoin-nears-50000-quantum-safe-tokens-rise/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
       "id": "scout-20261204-1330-earnings-winners",
       "observed_at": "2026-12-04T13:57:41-05:00",
       "title": "Earnings winners buck the selloff: DocuSign up about 16-17%, SentinelOne about 13-17%, Ulta up more than 6%",
@@ -241,727 +271,8 @@
       ],
       "status": "new",
       "supersedes": "scout-20261204-0930-sentinelone"
-    },
-    {
-      "id": "scout-20261204-1130-trump-huang",
-      "observed_at": "2026-12-04T11:56:25-05:00",
-      "title": "Trump defends Huang: 'nothing criminal', wants hearings to end so he can 'get back to work'",
-      "summary": "President Trump told reporters Friday, departing the White House for Arizona, that he saw nothing in Jensen Huang's Senate Banking testimony that would make the Nvidia CEO leave the company and 'nothing criminal, certainly', adding he would like to see the hearings end so Huang can get back to work and calling Huang the 'Babe Ruth' of semiconductors (WSJ, USA Today). Fact: Trump publicly defended Huang while also saying Huang's future is largely up to the senators and that Republican senators should do what they want to feel comfortable. Inference: presidential support is a counterweight to the congressional pressure, but it did not stop Nvidia's intraday fall, and the investigation continues - Commerce Secretary Howard Lutnick is scheduled to testify December 17. Unresolved: whether senators press for leadership change or further subpoenas.",
-      "tickers": [
-        "NVDA",
-        "TSM"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Policy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Trump remarks Dec 4 (WSJ)",
-          "value": "'I saw nothing that would make him leave the company, I saw nothing criminal certainly, but I would say that I'd like to see the hearings end so he can get back to work'"
-        },
-        {
-          "label": "Trump remarks (USA Today)",
-          "value": "Huang had 'the toughest questions that I've seen in a long time'; Trump compared him to Babe Ruth and said he does not want to lose him"
-        },
-        {
-          "label": "Qualification",
-          "value": "Trump said Huang's future is 'going to be up largely to the senators' and told Republicans to do what they want to feel comfortable (TradingView, NY Post)"
-        },
-        {
-          "label": "Context",
-          "value": "Trump was traveling to Arizona for the TSMC Phoenix expansion groundbreaking; Lutnick testimony scheduled Dec. 17"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Senate Banking next steps, any Nvidia statement or filing, Dec. 17 Lutnick testimony"
-        }
-      ],
-      "key_finding": "The president publicly backed Huang remaining at Nvidia after the rocky Senate hearing, while leaving the decision to senators - political support that coexists with, but does not end, the congressional investigation.",
-      "sources": [
-        {
-          "title": "WSJ - Trump Defends Nvidia's Jensen Huang After Rocky Senate Hearing",
-          "url": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31"
-        },
-        {
-          "title": "USA Today - Trump says he 'saw nothing criminal' in Jensen Huang's testimony",
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/04/trump-nothing-criminal-jensen-huang-hearing/93083174007/"
-        },
-        {
-          "title": "TradingView - Trump says he saw 'nothing criminal' in Huang's Senate testimony",
-          "url": "https://www.tradingview.com/news/seekingalpha:b2d5fdfa9094b:0-trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261204-1030-michigan-sentiment",
-      "observed_at": "2026-12-04T10:56:47-05:00",
-      "title": "Michigan sentiment beats at 55.7, a 10-month high; inflation expectations ease",
-      "summary": "The University of Michigan's preliminary December consumer sentiment index rose to 55.7 from November's final 51.5, above expectations near 53.0-53.2 and a 10-month high. Year-ahead inflation expectations eased to 3.5% from 3.7% in November, and long-run expectations eased to 3.2% from 3.3%. Director Joanne Hsu said sentiment rose across income, education, wealth and geographic groups, with expectations improving, while current personal finances edged down on cost-of-living dissatisfaction and sentiment remains below its January-February 2026 readings. The survey was conducted November 17 to December 1, so it predates this week's market moves. Fact: sentiment and inflation expectations both improved. Inference: the mix softens the morning's weak payrolls signal for households, but at least 60% of consumers still expect interest rates to rise in the year ahead. Spot gold traded near $3,720 an ounce, down 0.37% on the session, recovering from its morning lows after the release (Kitco).",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "TLT",
-        "GLD"
-      ],
-      "sectors": [
-        "Macro",
-        "Consumer",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 4 10:00 AM ET Michigan preliminary December",
-          "value": "Sentiment 55.7 (Nov final 51.5), vs expectations near 53.0-53.2; 10-month high (Kitco, Barchart)"
-        },
-        {
-          "label": "Inflation expectations",
-          "value": "Year-ahead 3.5% (Nov 3.7%), a 10-month low; long-run 3.2% (Nov 3.3%) (Barchart, Kitco via Hsu)"
-        },
-        {
-          "label": "Survey detail",
-          "value": "Conducted Nov 17-Dec 1; gains across income, education, wealth and region; current personal finances edged down on cost of living (Kitco)"
-        },
-        {
-          "label": "Market snapshot after release",
-          "value": "Spot gold near $3,720/oz, -0.37% on session, near upper end of daily range (Kitco); dollar index -0.14% (Barchart)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Final December sentiment later this month, Dec. 8-9 FOMC decision, holiday spending data"
-        }
-      ],
-      "key_finding": "Household sentiment improved more than expected and inflation expectations eased to 10-month lows - a counterweight to the weak payrolls headline, though the survey predates this week's selloff and most consumers still expect higher rates.",
-      "sources": [
-        {
-          "title": "Kitco - Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop",
-          "url": "https://www.kitco.com/news/article/2026-12-04/gold-price-trades-near-3720oz-after-preliminary-consumer-sentiment-rises"
-        },
-        {
-          "title": "Barchart - Dollar Falls on Weak US Payroll Report",
-          "url": "https://www.barchart.com/story/news/9142505/dollar-falls-on-weak-us-payroll-report"
-        },
-        {
-          "title": "ZeroHedge - UMich Sentiment Surged In December As Inflation Fears Tumble",
-          "url": "https://www.zerohedge.com/personal-finance/democrats-celebrate-republicans-mourn-umich-sentiment-surged-december-inflation"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261204-1030-nvda-10q",
-      "observed_at": "2026-12-04T10:56:47-05:00",
-      "title": "Nvidia falls about 7% on report it will delay its 10-Q filing past today's deadline",
-      "summary": "Semafor reporter Rohan Goswami posted on X Friday morning, citing sources, that Nvidia is expected to delay its Form 10-Q filing with the SEC. Reuters, MarketWatch/Morningstar and Barron's all reported the post and the share reaction: shares fell more than 6% in premarket trading (Reuters) and were down about 7% shortly after the open, with Barron's putting the early-trading price at $140.47, down 6.7%. Fact: the deadline for the filing, covering the quarter ended October 25, expires today, and Nvidia unusually did not file the 10-Q on its November 17 earnings day; CFO Colette Kress said days ago the filing was nearly complete and needed more diligence on risk disclosures. Unresolved: the delay report itself rests on a single source (Semafor, unnamed sources), Nvidia did not immediately respond to Reuters' request for comment and has not confirmed a delay, and no reason beyond the risk-disclosure review has been verified. Under SEC rules Nvidia could file a notice of late filing for an extension.",
-      "tickers": [
-        "NVDA",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Semafor report via Reuters Dec 4",
-          "value": "Nvidia expected to delay quarterly SEC filing, per Semafor's Goswami on X citing sources; Nvidia did not immediately respond to Reuters"
-        },
-        {
-          "label": "Share reaction",
-          "value": "Down more than 6% premarket (Reuters); down about 7% shortly after open (MarketWatch); $140.47, -6.7% in early trading (Barron's) - intraday, not a close"
-        },
-        {
-          "label": "Filing background",
-          "value": "Quarter ended Oct. 25; results reported Nov. 17 without the usual same-day 10-Q; CFO said filing nearly complete, needing more risk-disclosure diligence (Reuters, Barron's)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Any 10-Q or late-filing notice on EDGAR today, any Nvidia statement, Dec. 17 Lutnick testimony"
-        }
-      ],
-      "key_finding": "A single-source report of a further 10-Q delay - unconfirmed by Nvidia - drove a roughly 7% intraday fall, adding a company-specific accounting-scrutiny concern on top of the Senate hearing and the OpenAI report; the filing outcome today is the verifying event.",
-      "sources": [
-        {
-          "title": "Reuters - Nvidia likely to delay its quarterly financial report, Semafor reports",
-          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
-        },
-        {
-          "title": "Morningstar / MarketWatch - Nvidia's stock slides as report says the company may miss its 10-Q filing deadline",
-          "url": "https://www.morningstar.com/news/marketwatch/20261204164/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline"
-        },
-        {
-          "title": "Barron's - Nvidia Stock Plummets on Report of 10-Q Delay",
-          "url": "https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-10q-8c94c0fb"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261204-1030-market-open",
-      "observed_at": "2026-12-04T10:56:47-05:00",
-      "title": "Cash open: Nasdaq falls about 1.6%, S&P 500 about 0.7% as tech selling carries into the session; Dow near flat",
-      "summary": "The premarket tech selloff carried into the regular session. At the opening bell the Nasdaq Composite dropped 393.4 points, or 1.59%, to 24,379.66, the S&P 500 fell 54.3 points, or 0.73%, to 7,351.69, and the Dow Jones Industrial Average fell 13.4 points, or 0.03%, to 51,143.43 (Reuters). A snapshot minutes later had the S&P 500 down 0.8%, the Dow up 0.1% and the Nasdaq down 1.5%, with Nvidia leading losses after the reported 10-Q delay and the OpenAI revenue report weighing on AI names, while the weak November payrolls report eased some rate-hike concerns (Seeking Alpha). Treasury yields fell: the 10-year down 4 basis points to 5.05% and the 2-year down 5 basis points to about 4.83% (Seeking Alpha). Fact: selling remained concentrated in technology at the open. Inference: whether it broadens beyond tech, or stabilizes as yields fall, is the session's open question; these are early intraday figures, not closes.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "TLT"
-      ],
-      "sectors": [
-        "Equities",
-        "AI infrastructure",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Opening bell Dec 4 (Reuters)",
-          "value": "Nasdaq Composite -1.59% to 24,379.66; S&P 500 -0.73% to 7,351.69; Dow -0.03% to 51,143.43"
-        },
-        {
-          "label": "Minutes after open (Seeking Alpha)",
-          "value": "S&P 500 -0.8%, Dow +0.1%, Nasdaq Composite -1.5%; Nvidia leading losses"
-        },
-        {
-          "label": "Treasury yields",
-          "value": "10-year -4 bp to 5.05%; 30-year -3 bp to 5.39%; 2-year -5 bp to about 4.83% (Seeking Alpha)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Midday breadth and chip-stock levels, session closes, any Nvidia filing or statement"
-        }
-      ],
-      "key_finding": "The OpenAI-driven premarket selloff became a tech-led cash-session decline at the open while the Dow held near flat and yields fell on the weak payrolls print - rotation and concentration, so far, rather than a broad-based fall.",
-      "sources": [
-        {
-          "title": "Reuters via HOT 96 - Nasdaq, S&P 500 open lower as Nvidia falls on report of delayed quarterly filing",
-          "url": "https://hot96.com/2026/12/04/nasdaq-sp-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing/"
-        },
-        {
-          "title": "Seeking Alpha via TradingView - Wall Street mixed as OpenAI concerns hit tech; nonfarm payrolls unexpectedly dip",
-          "url": "https://www.tradingview.com/news/seekingalpha:d0c35e377094b:0-wall-street-mixed-as-openai-concerns-hit-tech-nonfarm-payrolls-unexpectedly-dip/"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261204-0930-openai"
-    },
-    {
-      "id": "scout-20261204-0930-payrolls",
-      "observed_at": "2026-12-04T09:55:58-05:00",
-      "title": "November payrolls fall 6,000, missing +86,000 consensus; unemployment eases to 4.0%",
-      "summary": "The Bureau of Labor Statistics reported November nonfarm payrolls fell 6,000, versus Dow Jones consensus near +86,000, while the unemployment rate fell to 4.0% from 4.1% in October. October was revised down to +144,000 from +165,000 and September to +3,000 from +60,000. Average hourly earnings rose 0.2% in the month and 3.0% from a year earlier, and participation slipped to 61.8% from 61.9%. Fact: headline hiring stalled and prior months were revised lower. Inference: the lower unemployment rate, driven in part by a smaller workforce, argues against rapid deterioration; the report is the last payrolls print before the Dec. 8-9 Fed meeting and could complicate, but does not by itself settle, the expected 25 bp hike.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 4 8:30 AM ET BLS release",
-          "value": "Nonfarm payrolls -6,000 vs ~+86,000 consensus; unemployment 4.0% (Oct 4.1%)"
-        },
-        {
-          "label": "Revisions",
-          "value": "October revised to +144,000 from +165,000; September to +3,000 from +60,000 (Reuters, Econoday)"
-        },
-        {
-          "label": "Wages and participation",
-          "value": "Average hourly earnings +0.2% m/m, +3.0% y/y; participation 61.8% (FXEmpire, MarketSpeaker)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec. 8-9 FOMC decision, Dec. 4 Michigan sentiment (10:00 AM ET), revised payrolls"
-        }
-      ],
-      "key_finding": "A headline hiring stall with downward revisions, offset by a lower unemployment rate on a smaller workforce - a soft, mixed labor signal ahead of the Fed meeting, not evidence of rapid deterioration.",
-      "sources": [
-        {
-          "title": "Reuters - US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
-          "url": "https://srnnews.com/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0/"
-        },
-        {
-          "title": "Econoday - Employment Situation, November 2026",
-          "url": "https://ibd.econoday.com/byevent?fid=667028&year=2026&lid=0"
-        },
-        {
-          "title": "FXEmpire - US Non-Farm Payrolls Fall by 6,000, Dollar and Treasury Yields Retreat",
-          "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261204-0930-commodities-crypto",
-      "observed_at": "2026-12-04T09:55:58-05:00",
-      "title": "Oil, gold and silver extend losses; bitcoin steadies near $51,000-$52,000 after Thursday rout",
-      "summary": "Friday morning reports extended Thursday's cross-asset moves. Dow Jones Newswires (via Morningstar, 4:37 AM ET) reported Bitcoin down 5.5% to $50,731 and Ether down 5.4% to $1,548, spot gold down 2.2% to $3,648.65 and silver down 5.3%, with Brent down 1.6% to $91.45 and WTI down 1.5% to $83.10, as higher U.S. inventories and recovering Middle East exports offset Hormuz shipping fears. Later premarket snapshots differed as prices moved: Schwab reported oil futures down 2.5% near $82.30, gold futures down over 2% near $3,673 and bitcoin futures down 1% near $52,110, and Investopedia reported bitcoin up slightly after Thursday's plunge with WTI down 2.4% to $82.32. All figures are morning/premarket snapshots at different times, not closes; the direction - oil and metals lower, crypto near two-year lows - is consistent across sources.",
-      "tickers": [
-        "BTC",
-        "CL",
-        "BRN",
-        "XLE",
-        "GLD"
-      ],
-      "sectors": [
-        "Energy",
-        "Crypto",
-        "Metals"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Morning snapshot 4:37 AM ET (Dow Jones via Morningstar)",
-          "value": "Bitcoin $50,731 (-5.5%); Ether $1,548 (-5.4%); gold $3,648.65 (-2.2%); silver -5.3%; Brent $91.45 (-1.6%); WTI $83.10 (-1.5%)"
-        },
-        {
-          "label": "Later premarket snapshot (Schwab)",
-          "value": "Oil futures -2.5% near $82.30; gold futures -2%+ near $3,673; bitcoin futures -1% near $52,110"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Regular-session closes, verified Hormuz incidents, inventory data, further crypto liquidations"
-        }
-      ],
-      "key_finding": "Thursday's crypto rout and oil decline extended into Friday morning while precious metals gave back their safe-haven gains; intraday levels vary by snapshot time and remain unsettled until the close.",
-      "sources": [
-        {
-          "title": "Morningstar / Dow Jones - Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-          "url": "https://www.morningstar.com/news/dow-jones/202612041773/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns"
-        },
-        {
-          "title": "Schwab Network - U.S. Futures Lower with Tech Stocks, Bitcoin Down",
-          "url": "https://schwabnetwork.com/articles/us-futures-lower-with-tech-stocks-bitcoin-down"
-        },
-        {
-          "title": "Investopedia - 5 Things You Need to Know About Friday's Markets",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261203-1430-oil-afternoon"
-    },
-    {
-      "id": "scout-20261203-1430-nvda-hearing",
-      "observed_at": "2026-12-03T16:48:29-05:00",
-      "title": "Nvidia Senate hearing escalates: subpoena authorized, chip-smuggling concession",
-      "summary": "In public Senate Banking testimony lasting more than three hours, Nvidia's CEO acknowledged he believes computers containing Nvidia chips are being smuggled, attributing leakage to complex downstream supply chains, while denying Nvidia knowingly sold restricted chips to customers it believed would divert them and denying he provided sensitive information to Alice Huang. Senators of both parties attacked his credibility. The committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick to answer questions on Dec. 17 about how Nvidia chips reached China, and senators floated a possible investigation of Nvidia's board. These are testimony and committee actions, not findings of liability. Shares were down about 1.3% on Thursday afternoon per Reuters.",
-      "tickers": [
-        "NVDA",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 3 afternoon testimony",
-          "value": "CEO conceded likely smuggling of computers with Nvidia chips via downstream supply chains; denied knowing diversion by Nvidia customers (Reuters takeaways)"
-        },
-        {
-          "label": "Committee action 1:16 PM ET",
-          "value": "Senate Banking Committee voted to authorize subpoena for Commerce Secretary Lutnick for Dec. 17 (USA Today live updates)"
-        },
-        {
-          "label": "Share reaction",
-          "value": "NVDA down about 1.3% Thursday afternoon during/after hearing (Reuters); down more than 3% earlier per Barchart"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec. 17 Lutnick testimony/subpoena outcome, any board investigation, official findings, legislation or licensing changes"
-        }
-      ],
-      "key_finding": "Governance and export-control risk intensified beyond the morning session: a subpoena authorization and a conceded smuggling likelihood are verified developments, but no new enacted restriction or finding of liability was verified.",
-      "sources": [
-        {
-          "title": "Reuters takeaways from Jensen Huang's Senate grilling",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
-        },
-        {
-          "title": "USA Today live updates - Jensen Huang Senate hearing",
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/"
-        },
-        {
-          "title": "Barchart - Stocks Pressured as Bitcoin Rout Spurs Risk-Off",
-          "url": "https://www.barchart.com/story/news/9121995/stocks-pressured-as-bitcoin-rout-spurs-risk-off-in-asset-markets"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261203-1030-nvda"
-    },
-    {
-      "id": "scout-20261203-1430-ism-services",
-      "observed_at": "2026-12-03T16:48:29-05:00",
-      "title": "ISM services beats at 55.8 as new orders surge, employment contracts",
-      "summary": "The November ISM Services PMI, released at 10:00 AM ET on Dec. 3, rose to 55.8 from 54.5 in October, above expectations near 54.5-54.6 and the fastest expansion in nine months per Barchart. New orders jumped to 61.9 from 55.9, while employment fell back into contraction at 48.9 from 51.4 and prices paid eased to 68.5 from 73.0, its first reading below 70 in five months. Separately, S&P Global's final November U.S. Services PMI was 53.8, below its flash reading - the two surveys differ on pace but agree services are still expanding. Fact: demand strengthened in the ISM survey. Inference: the mix supports resilient growth with cooling price pressure ahead of the Dec. 8-9 Fed meeting and Dec. 4 payrolls; it does not by itself change the priced-in expectation of a 25 bp hike.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 3 10:00 AM ET ISM release",
-          "value": "Services PMI 55.8 (Oct 54.5); new orders 61.9 (Oct 55.9); business activity 59.4"
-        },
-        {
-          "label": "Mixed details",
-          "value": "Employment 48.9 (Oct 51.4, contraction); prices paid 68.5 (Oct 73.0)"
-        },
-        {
-          "label": "S&P Global final November",
-          "value": "Services PMI 53.8; Composite 53.7 (calendar data via Sigmanomics)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec. 4 payrolls, Dec. 8-9 FOMC decision and 2027 projections"
-        }
-      ],
-      "key_finding": "Services demand accelerated in November while hiring contracted and price pressure eased - a resilient-growth, mixed-inflation signal, not a clean case for a larger Fed hike.",
-      "sources": [
-        {
-          "title": "Morningstar / Dow Jones - U.S. Services-Sector Activity Expands Again in November - ISM",
-          "url": "https://www.morningstar.com/news/dow-jones/202612036056/us-services-sector-activity-expands-again-in-november-ism"
-        },
-        {
-          "title": "Barchart - Dollar and Gold Climb on Safe Haven Demand",
-          "url": "https://www.barchart.com/story/news/9122848/dollar-and-gold-climb-on-safe-haven-demand-over-ai-risk-warning"
-        },
-        {
-          "title": "ISM Services report discussion - prices paid and employment",
-          "url": "https://mishtalk.com/economics/ism-services-prices-paid-up-114-straight-months-employment-now-falling/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261203-1430-salesforce",
-      "observed_at": "2026-12-03T16:48:29-05:00",
-      "title": "Salesforce falls more than 10% as soft Q4 outlook outweighs earnings beat",
-      "summary": "Salesforce beat fiscal Q3 estimates - revenue $11.63bn (+13%) and adjusted EPS $4.14 versus $3.45 expected - but guided Q4 revenue to $12.14-12.29bn, below FactSet consensus near $12.34bn, with adjusted EPS guidance of $3.39-3.41 versus $3.56 expected. Shares fell about 10.7% in after-hours trading and more than 10% in Thursday trading per multiple reports, weighing on the Dow. Management cited $100m in foreign-exchange headwinds. Snowflake also gave back early gains in the same software repricing. Whether AI competition is structurally slowing the core business remains an investor inference, not an established finding.",
-      "tickers": [
-        "CRM",
-        "SNOW",
-        "DIA"
-      ],
-      "sectors": [
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Fiscal Q3 results",
-          "value": "Revenue $11.63bn (+13% YoY); adjusted EPS $4.14 vs $3.45 expected (Morningstar/MarketWatch, WSJ)"
-        },
-        {
-          "label": "Q4 guidance",
-          "value": "Revenue $12.14-12.29bn vs ~$12.34bn consensus; adjusted EPS $3.39-3.41 vs $3.56 expected"
-        },
-        {
-          "label": "Share reaction",
-          "value": "Down 10.7% after hours Wednesday; down more than 10% Thursday per Barchart, a Dow drag"
-        }
-      ],
-      "key_finding": "A headline beat was overwhelmed by below-consensus forward guidance and slowing contracted-revenue growth, making Salesforce a company-specific software-growth warning rather than a broad demand collapse.",
-      "sources": [
-        {
-          "title": "Morningstar / MarketWatch - Salesforce's stock sinks as earnings stoke AI growth fears",
-          "url": "https://www.morningstar.com/news/marketwatch/20261202423/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth"
-        },
-        {
-          "title": "WSJ - Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results",
-          "url": "https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379"
-        },
-        {
-          "title": "Barchart - Stocks Pressured as Bitcoin Rout Spurs Risk-Off",
-          "url": "https://www.barchart.com/story/news/9121995/stocks-pressured-as-bitcoin-rout-spurs-risk-off-in-asset-markets"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261203-1430-bitcoin-rout",
-      "observed_at": "2026-12-03T16:48:29-05:00",
-      "title": "Bitcoin rout deepens below $53,000; crypto stocks fall double digits",
-      "summary": "Bitcoin fell more than 10% on Thursday to below $53,000 - reports ranged from about $51,000 to $52,600 intraday, its lowest in about two years - following the NSA and major technology companies' post-quantum cryptography warnings. CoinDesk reported more than $1.4bn in leveraged positions liquidated over 24 hours, about 90% long positions. Crypto-linked stocks fell sharply: Strategy (MSTR) down about 17%, Coinbase (COIN) about 12%, and Circle (CRCL) about 12% in reports from The Block and Investopedia. The precise intraday low and final close remain unsettled until the session ends.",
-      "tickers": [
-        "BTC",
-        "MSTR",
-        "COIN",
-        "CRCL",
-        "HOOD"
-      ],
-      "sectors": [
-        "Crypto",
-        "Financials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Bitcoin intraday Dec 3",
-          "value": "Down >10% to below $53,000; reports of ~$51,000-$52,600 range, lowest in about two years (CoinDesk, The Block)"
-        },
-        {
-          "label": "Liquidations",
-          "value": "More than $1.4bn leveraged positions liquidated in 24 hours, ~90% longs (CoinDesk / CoinGlass)"
-        },
-        {
-          "label": "Crypto stocks",
-          "value": "MSTR ~-17%, COIN ~-12%, CRCL ~-12% (The Block; Investopedia)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Session close, further liquidations, any technical clarification of the cryptography risk"
-        }
-      ],
-      "key_finding": "The morning encryption warning developed into a broad crypto liquidation event, pressuring risk sentiment beyond crypto, while cybersecurity and quantum-related shares gained on the same catalyst.",
-      "sources": [
-        {
-          "title": "CoinDesk live updates - Bitcoin plunges below $53,000 on quantum fears",
-          "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
-        },
-        {
-          "title": "The Block - Strategy, Coinbase shares plunge as bitcoin hits realized price",
-          "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
-        },
-        {
-          "title": "Barchart - Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
-          "url": "https://www.barchart.com/story/news/9121995/stocks-pressured-as-bitcoin-rout-spurs-risk-off-in-asset-markets"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261203-1430-oil-afternoon",
-      "observed_at": "2026-12-03T16:48:29-05:00",
-      "title": "Oil reverses about 2% lower as inventories and record U.S. output offset Hormuz risk",
-      "summary": "After two days of gains on Hormuz tanker attacks, Brent fell about 2% on Thursday afternoon - Reuters reported Brent down $1.94 to $93.39 at 1822 GMT and WTI down $2.20 to $84.79 - as a build-up in U.S. inventories and record U.S. output offset supply concerns. Ship & Bunker, citing 1518 GMT prices, reported similar declines (Brent $93.18, WTI $84.88). November Gulf flows remained above 80% of pre-war levels per AP reporting cited by Ship & Bunker. Hormuz attacks keep a floor under prices; no fresh quantified incremental cargo loss was verified this afternoon.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 3 afternoon prices (Reuters)",
-          "value": "Brent $93.39 (-$1.94, -2%) at 1822 GMT; WTI $84.79 (-$2.20, -2.5%)"
-        },
-        {
-          "label": "Independent afternoon snapshot",
-          "value": "Brent $93.18 (-2.2%) and WTI $84.88 (-2.4%) at 1518 GMT (Ship & Bunker)"
-        },
-        {
-          "label": "Offsetting factors",
-          "value": "U.S. inventory build and record output vs. Hormuz tanker attacks; November Gulf flows >80% of pre-war levels (Reuters, AP via Ship & Bunker)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Verified Hormuz incidents, shipping flows, inventory data and weekend positioning"
-        }
-      ],
-      "key_finding": "Oil's Hormuz premium eased in afternoon trading as supply-side facts (inventories, record output, resilient flows) outweighed headline risk for this session; the risk floor remains while attacks continue.",
-      "sources": [
-        {
-          "title": "Reuters - Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
-          "url": "https://live.euronext.com/en/financial-news/oil-falls-nearly-2-market-weighs-mounting-supply-and-gulf-tanker-attacks"
-        },
-        {
-          "title": "Ship & Bunker - Investors Break Oil Gains Pattern As Glut Signs Persist",
-          "url": "https://shipandbunker.com/news/world/343034-investors-break-oil-gains-pattern-as-glut-signs-persist-and-middle-east-concerns-dim"
-        },
-        {
-          "title": "TT News - Oil prices ease as traders assess fighting over Hormuz",
-          "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261203-0930-oil"
-    },
-    {
-      "id": "scout-20261203-1030-labor",
-      "observed_at": "2026-12-03T10:33:13-05:00",
-      "title": "Initial claims reach historic low while continuing claims rise",
-      "summary": "The Dec 3 Labor Department release showed initial claims at 181,000, the lowest since 1969 according to AP, but continuing claims rose by 44,000. Thanksgiving seasonal distortions warrant caution. This is a macro signal relevant to rate-sensitive equities rather than proof of accelerating hiring. Early Treasury yields eased amid risk aversion; no isolated market reaction to claims established.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 3 8:30 ET official release",
-          "value": "Initial claims 181,000 (-10,000); 4-week average 194,000; continuing claims 1.730m (+44,000)"
-        },
-        {
-          "label": "Early Thursday MarketWatch snapshot",
-          "value": "10-year yield 5.029%, down nearly 4 bp; exact quote time not established"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec 4 payrolls, wage growth, revised claims and Dec 9 Fed decision"
-        }
-      ],
-      "key_finding": "Scarce layoffs support economic resilience, but rising continuing claims complicate the picture. Persistent inflation and elevated yields could pressure long-duration valuations; holiday noise or weaker payrolls could invalidate the resilience signal.",
-      "sources": [
-        {
-          "title": "Department of Labor official release",
-          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
-        },
-        {
-          "title": "Associated Press independent report",
-          "url": "https://apnews.com/article/e4f86442b550736793527887f84f4cbb"
-        },
-        {
-          "title": "MarketWatch Treasury market report",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/treasury-yields-dip-as-stocks-slide-gtARx5eB8Wa0wGFJr93q"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261203-1030-c3ai",
-      "observed_at": "2026-12-03T10:33:13-05:00",
-      "title": "C3.ai guidance withdrawal highlights enterprise AI execution risk",
-      "summary": "C3.ai withdrew full-year guidance as it moved to a consumption-based application builder model. Revenue declined 29% year over year and the business remains loss-making. Reuters reported a 16% extended-hours fall yesterday and Barron's identified the company among Thursday's movers. This previously unlisted catalyst is not a new intraday announcement; a reliable current regular-session quote was unavailable.",
-      "tickers": [
-        "AI"
-      ],
-      "sectors": [
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 2 5:07 PM ET Reuters report",
-          "value": "-16% extended trading; separate 4:35 PM report indicated -17%"
-        },
-        {
-          "label": "Fiscal Q2",
-          "value": "Revenue $53.2m (-29% YoY); adjusted operating loss $32.7m; cash and securities $636.9m"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Paid conversion, consumption revenue, cash burn and reinstatement of annual guidance"
-        }
-      ],
-      "key_finding": "The selloff has a substantive fundamental catalyst, not merely sentiment. Cash provides a buffer but contracting revenue and uncertain monetization distinguish this from a proven profitable franchise.",
-      "sources": [
-        {
-          "title": "SEC-filed earnings release",
-          "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm"
-        },
-        {
-          "title": "Reuters earnings report",
-          "url": "https://www.investing.com/news/stock-market-news/c3ai-withdraws-fullyear-forecast-as-it-shifts-to-new-c3-code-business-model-5062745"
-        },
-        {
-          "title": "Investing.com financial and price coverage",
-          "url": "https://www.investing.com/news/earnings/c3ai-stock-sinks-17-as-revenue-guidance-disappoints-5062664"
-        },
-        {
-          "title": "Barron's Thursday movers",
-          "url": "https://www.barrons.com/articles/stock-movers-0e348fdd"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261203-0930-pqc",
-      "observed_at": "2026-12-03T09:26:29-05:00",
-      "title": "Encryption warning drives sharp cybersecurity rotation",
-      "summary": "NSA on Dec 2 urged national security system operators to accelerate post-quantum cryptography adoption after disclosures of newly identified cryptographic risks. Reuters independently reported an overnight joint statement from major technology companies. Cybersecurity shares rose sharply before the open as crypto assets fell. The precise vulnerability and commercial revenue impact remain undisclosed.",
-      "tickers": [
-        "NET",
-        "PANW",
-        "CRWD",
-        "FTNT",
-        "QNT",
-        "MSTR",
-        "COIN"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software",
-        "Networking",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 3 8:29 AM ET published premarket snapshot",
-          "value": "NET approximately +12%; PANW +10%; QNT +13%; MSTR -17%; COIN -12% (Investopedia)"
-        },
-        {
-          "label": "Independent premarket report",
-          "value": "WSJ: NET over +11%; PANW, CRWD and S each over +7%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Detailed technical guidance, customer procurement and modernization budgets, vendor order growth, opening and closing breadth"
-        }
-      ],
-      "key_finding": "A genuine modernization demand catalyst and sharp cross-sector price divergence; immediate incremental vendor revenue and the extent of exploitable weaknesses are not established. Valuation and rapid reversal are risks.",
-      "sources": [
-        {
-          "title": "NSA official announcement",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-        },
-        {
-          "title": "Reuters joint statement report",
-          "url": "https://ca.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-4992261"
-        },
-        {
-          "title": "WSJ premarket prices",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/cybersecurity-stocks-rally-on-calls-to-action-over-encryption-crack-kzBpEbVIcn1isAXnivNt"
-        },
-        {
-          "title": "Investopedia timed snapshot",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-04T13:57:41-05:00",
+  "last_checked_at": "2026-12-04T14:42:57-05:00",
   "last_check_status": "new_findings"
 }
