@@ -1,8 +1,212 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-03T16:48:29-05:00",
-  "as_of_et": "12/3/2026, 4:48:29 PM ET",
+  "generated_at": "2026-12-04T09:55:58-05:00",
+  "as_of_et": "12/4/2026, 9:55:58 AM ET",
   "items": [
+    {
+      "id": "scout-20261204-0930-payrolls",
+      "observed_at": "2026-12-04T09:55:58-05:00",
+      "title": "November payrolls fall 6,000, missing +86,000 consensus; unemployment eases to 4.0%",
+      "summary": "The Bureau of Labor Statistics reported November nonfarm payrolls fell 6,000, versus Dow Jones consensus near +86,000, while the unemployment rate fell to 4.0% from 4.1% in October. October was revised down to +144,000 from +165,000 and September to +3,000 from +60,000. Average hourly earnings rose 0.2% in the month and 3.0% from a year earlier, and participation slipped to 61.8% from 61.9%. Fact: headline hiring stalled and prior months were revised lower. Inference: the lower unemployment rate, driven in part by a smaller workforce, argues against rapid deterioration; the report is the last payrolls print before the Dec. 8-9 Fed meeting and could complicate, but does not by itself settle, the expected 25 bp hike.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro",
+        "Rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 4 8:30 AM ET BLS release",
+          "value": "Nonfarm payrolls -6,000 vs ~+86,000 consensus; unemployment 4.0% (Oct 4.1%)"
+        },
+        {
+          "label": "Revisions",
+          "value": "October revised to +144,000 from +165,000; September to +3,000 from +60,000 (Reuters, Econoday)"
+        },
+        {
+          "label": "Wages and participation",
+          "value": "Average hourly earnings +0.2% m/m, +3.0% y/y; participation 61.8% (FXEmpire, MarketSpeaker)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Dec. 8-9 FOMC decision, Dec. 4 Michigan sentiment (10:00 AM ET), revised payrolls"
+        }
+      ],
+      "key_finding": "A headline hiring stall with downward revisions, offset by a lower unemployment rate on a smaller workforce - a soft, mixed labor signal ahead of the Fed meeting, not evidence of rapid deterioration.",
+      "sources": [
+        {
+          "title": "Reuters - US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
+          "url": "https://srnnews.com/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0/"
+        },
+        {
+          "title": "Econoday - Employment Situation, November 2026",
+          "url": "https://ibd.econoday.com/byevent?fid=667028&year=2026&lid=0"
+        },
+        {
+          "title": "FXEmpire - US Non-Farm Payrolls Fall by 6,000, Dollar and Treasury Yields Retreat",
+          "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261204-0930-openai",
+      "observed_at": "2026-12-04T09:55:58-05:00",
+      "title": "OpenAI revenue shortfall report hits AI trade; Nasdaq futures down more than 2% premarket",
+      "summary": "Reuters, citing a Wall Street Journal report, said OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter outlook and roughly unchanged from the $50 billion reached in September. At 4:55 AM ET, Nasdaq 100 E-minis were down 605.5 points, or 2.19%, S&P 500 E-minis down 0.97% and Dow E-minis down 0.3% (Reuters). Premarket chip and cloud names fell: Nvidia about 4%, AMD about 4-6%, Broadcom about 4.5%, CoreWeave about 7% and Nebius about 6% in reports from Reuters, CNBC and Investopedia - all premarket figures, not closes. Fact: the report and the premarket moves are verified. Inference: whether a two-month sales stall signals a broader AI-spending slowdown is unresolved; OpenAI has not publicly confirmed the internal target.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "CRWV",
+        "NBIS",
+        "QQQ"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Semiconductors"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "WSJ report via Reuters Dec 4",
+          "value": "OpenAI November annualized revenue ~$50bn, nearly 20% below internal Q4 outlook; ~$50bn also reached in September"
+        },
+        {
+          "label": "Futures 4:55 AM ET (Reuters)",
+          "value": "Nasdaq 100 E-minis -2.19%; S&P 500 E-minis -0.97%; Dow E-minis -0.3% - premarket"
+        },
+        {
+          "label": "Premarket chip/cloud moves",
+          "value": "NVDA ~-4%, AMD ~-4% to -6%, AVGO ~-4.5%, CRWV ~-7%, NBIS ~-6% (Reuters, CNBC, Investopedia) - premarket"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Regular-session close for AI names, any OpenAI response, Dec. 8-9 Fed decision"
+        }
+      ],
+      "key_finding": "A reported OpenAI revenue stall revived AI-trade doubts and drove a tech-led premarket selloff, concentrated in chips and neoclouds while Dow futures held up far better.",
+      "sources": [
+        {
+          "title": "Reuters - OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+          "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
+        },
+        {
+          "title": "Reuters - Wall St futures retreat as OpenAI report rekindles AI concerns",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        },
+        {
+          "title": "Morningstar / Dow Jones - Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
+          "url": "https://www.morningstar.com/news/dow-jones/202612041773/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns"
+        },
+        {
+          "title": "Investopedia - 5 Things You Need to Know About Friday's Markets",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261204-0930-sentinelone",
+      "observed_at": "2026-12-04T09:55:58-05:00",
+      "title": "SentinelOne jumps about 10-12% premarket on Q3 beat, raised outlook and $300m buyback",
+      "summary": "SentinelOne reported fiscal Q3 (ended Oct. 31) revenue of $314.7m, up 22% year over year and above consensus near $310m, with adjusted EPS of $0.11 versus $0.09 expected. It raised full-year guidance to about $1.209bn in revenue and $0.34 in adjusted EPS, and its board authorized a $300m share repurchase. Shares rose about 9.9-12% in premarket trading Friday per StockAnalysis and Barron's - premarket figures, not a close - extending gains from this week's post-quantum cryptography rotation. The reporting quarter ended Oct. 31, before the Dec. 2 NSA warning, so the beat is not caused by that warning.",
+      "tickers": [
+        "S"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fiscal Q3 results (reported Dec 3 after close)",
+          "value": "Revenue $314.7m (+22% YoY) vs ~$310m expected; adjusted EPS $0.11 vs $0.09 expected"
+        },
+        {
+          "label": "Guidance and buyback",
+          "value": "Full-year revenue raised to ~$1.209bn, adjusted EPS to ~$0.34; $300m buyback authorized"
+        },
+        {
+          "label": "Share reaction - premarket",
+          "value": "Up ~9.9% to $29.20 (StockAnalysis) and ~12% (Barron's) in premarket trading Friday"
+        }
+      ],
+      "key_finding": "A company-specific earnings beat and guidance raise, amplified by the week's cybersecurity rotation - distinct from the sector-wide AI selloff the same morning.",
+      "sources": [
+        {
+          "title": "StockAnalysis - SentinelOne's Q3 revenue grows 22%, raises its outlook sending shares up 10% premarket",
+          "url": "https://stockanalysis.com/news/sentinelone-q3-fy2027-earnings-outlook-raised/"
+        },
+        {
+          "title": "Barron's - SentinelOne's Well-Timed Earnings Beat Is Wowing Cybersecurity Stock Watchers",
+          "url": "https://www.barrons.com/articles/sentinelone-earnings-stock-price-37d26768"
+        },
+        {
+          "title": "Investopedia - 5 Things You Need to Know About Friday's Markets",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261204-0930-commodities-crypto",
+      "observed_at": "2026-12-04T09:55:58-05:00",
+      "title": "Oil, gold and silver extend losses; bitcoin steadies near $51,000-$52,000 after Thursday rout",
+      "summary": "Friday morning reports extended Thursday's cross-asset moves. Dow Jones Newswires (via Morningstar, 4:37 AM ET) reported Bitcoin down 5.5% to $50,731 and Ether down 5.4% to $1,548, spot gold down 2.2% to $3,648.65 and silver down 5.3%, with Brent down 1.6% to $91.45 and WTI down 1.5% to $83.10, as higher U.S. inventories and recovering Middle East exports offset Hormuz shipping fears. Later premarket snapshots differed as prices moved: Schwab reported oil futures down 2.5% near $82.30, gold futures down over 2% near $3,673 and bitcoin futures down 1% near $52,110, and Investopedia reported bitcoin up slightly after Thursday's plunge with WTI down 2.4% to $82.32. All figures are morning/premarket snapshots at different times, not closes; the direction - oil and metals lower, crypto near two-year lows - is consistent across sources.",
+      "tickers": [
+        "BTC",
+        "CL",
+        "BRN",
+        "XLE",
+        "GLD"
+      ],
+      "sectors": [
+        "Energy",
+        "Crypto",
+        "Metals"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Morning snapshot 4:37 AM ET (Dow Jones via Morningstar)",
+          "value": "Bitcoin $50,731 (-5.5%); Ether $1,548 (-5.4%); gold $3,648.65 (-2.2%); silver -5.3%; Brent $91.45 (-1.6%); WTI $83.10 (-1.5%)"
+        },
+        {
+          "label": "Later premarket snapshot (Schwab)",
+          "value": "Oil futures -2.5% near $82.30; gold futures -2%+ near $3,673; bitcoin futures -1% near $52,110"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Regular-session closes, verified Hormuz incidents, inventory data, further crypto liquidations"
+        }
+      ],
+      "key_finding": "Thursday's crypto rout and oil decline extended into Friday morning while precious metals gave back their safe-haven gains; intraday levels vary by snapshot time and remain unsettled until the close.",
+      "sources": [
+        {
+          "title": "Morningstar / Dow Jones - Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
+          "url": "https://www.morningstar.com/news/dow-jones/202612041773/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns"
+        },
+        {
+          "title": "Schwab Network - U.S. Futures Lower with Tech Stocks, Bitcoin Down",
+          "url": "https://schwabnetwork.com/articles/us-futures-lower-with-tech-stocks-bitcoin-down"
+        },
+        {
+          "title": "Investopedia - 5 Things You Need to Know About Friday's Markets",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261203-1430-oil-afternoon"
+    },
     {
       "id": "scout-20261203-1430-nvda-hearing",
       "observed_at": "2026-12-03T16:48:29-05:00",
@@ -410,6 +614,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-03T16:48:29-05:00",
+  "last_checked_at": "2026-12-04T09:55:58-05:00",
   "last_check_status": "new_findings"
 }
