@@ -1,8 +1,165 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-04T09:55:58-05:00",
-  "as_of_et": "12/4/2026, 9:55:58 AM ET",
+  "generated_at": "2026-12-04T10:56:47-05:00",
+  "as_of_et": "12/4/2026, 10:56:47 AM ET",
   "items": [
+    {
+      "id": "scout-20261204-1030-michigan-sentiment",
+      "observed_at": "2026-12-04T10:56:47-05:00",
+      "title": "Michigan sentiment beats at 55.7, a 10-month high; inflation expectations ease",
+      "summary": "The University of Michigan's preliminary December consumer sentiment index rose to 55.7 from November's final 51.5, above expectations near 53.0-53.2 and a 10-month high. Year-ahead inflation expectations eased to 3.5% from 3.7% in November, and long-run expectations eased to 3.2% from 3.3%. Director Joanne Hsu said sentiment rose across income, education, wealth and geographic groups, with expectations improving, while current personal finances edged down on cost-of-living dissatisfaction and sentiment remains below its January-February 2026 readings. The survey was conducted November 17 to December 1, so it predates this week's market moves. Fact: sentiment and inflation expectations both improved. Inference: the mix softens the morning's weak payrolls signal for households, but at least 60% of consumers still expect interest rates to rise in the year ahead. Spot gold traded near $3,720 an ounce, down 0.37% on the session, recovering from its morning lows after the release (Kitco).",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT",
+        "GLD"
+      ],
+      "sectors": [
+        "Macro",
+        "Consumer",
+        "Rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 4 10:00 AM ET Michigan preliminary December",
+          "value": "Sentiment 55.7 (Nov final 51.5), vs expectations near 53.0-53.2; 10-month high (Kitco, Barchart)"
+        },
+        {
+          "label": "Inflation expectations",
+          "value": "Year-ahead 3.5% (Nov 3.7%), a 10-month low; long-run 3.2% (Nov 3.3%) (Barchart, Kitco via Hsu)"
+        },
+        {
+          "label": "Survey detail",
+          "value": "Conducted Nov 17-Dec 1; gains across income, education, wealth and region; current personal finances edged down on cost of living (Kitco)"
+        },
+        {
+          "label": "Market snapshot after release",
+          "value": "Spot gold near $3,720/oz, -0.37% on session, near upper end of daily range (Kitco); dollar index -0.14% (Barchart)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Final December sentiment later this month, Dec. 8-9 FOMC decision, holiday spending data"
+        }
+      ],
+      "key_finding": "Household sentiment improved more than expected and inflation expectations eased to 10-month lows - a counterweight to the weak payrolls headline, though the survey predates this week's selloff and most consumers still expect higher rates.",
+      "sources": [
+        {
+          "title": "Kitco - Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-price-trades-near-3720oz-after-preliminary-consumer-sentiment-rises"
+        },
+        {
+          "title": "Barchart - Dollar Falls on Weak US Payroll Report",
+          "url": "https://www.barchart.com/story/news/9142505/dollar-falls-on-weak-us-payroll-report"
+        },
+        {
+          "title": "ZeroHedge - UMich Sentiment Surged In December As Inflation Fears Tumble",
+          "url": "https://www.zerohedge.com/personal-finance/democrats-celebrate-republicans-mourn-umich-sentiment-surged-december-inflation"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261204-1030-nvda-10q",
+      "observed_at": "2026-12-04T10:56:47-05:00",
+      "title": "Nvidia falls about 7% on report it will delay its 10-Q filing past today's deadline",
+      "summary": "Semafor reporter Rohan Goswami posted on X Friday morning, citing sources, that Nvidia is expected to delay its Form 10-Q filing with the SEC. Reuters, MarketWatch/Morningstar and Barron's all reported the post and the share reaction: shares fell more than 6% in premarket trading (Reuters) and were down about 7% shortly after the open, with Barron's putting the early-trading price at $140.47, down 6.7%. Fact: the deadline for the filing, covering the quarter ended October 25, expires today, and Nvidia unusually did not file the 10-Q on its November 17 earnings day; CFO Colette Kress said days ago the filing was nearly complete and needed more diligence on risk disclosures. Unresolved: the delay report itself rests on a single source (Semafor, unnamed sources), Nvidia did not immediately respond to Reuters' request for comment and has not confirmed a delay, and no reason beyond the risk-disclosure review has been verified. Under SEC rules Nvidia could file a notice of late filing for an extension.",
+      "tickers": [
+        "NVDA",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Semafor report via Reuters Dec 4",
+          "value": "Nvidia expected to delay quarterly SEC filing, per Semafor's Goswami on X citing sources; Nvidia did not immediately respond to Reuters"
+        },
+        {
+          "label": "Share reaction",
+          "value": "Down more than 6% premarket (Reuters); down about 7% shortly after open (MarketWatch); $140.47, -6.7% in early trading (Barron's) - intraday, not a close"
+        },
+        {
+          "label": "Filing background",
+          "value": "Quarter ended Oct. 25; results reported Nov. 17 without the usual same-day 10-Q; CFO said filing nearly complete, needing more risk-disclosure diligence (Reuters, Barron's)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Any 10-Q or late-filing notice on EDGAR today, any Nvidia statement, Dec. 17 Lutnick testimony"
+        }
+      ],
+      "key_finding": "A single-source report of a further 10-Q delay - unconfirmed by Nvidia - drove a roughly 7% intraday fall, adding a company-specific accounting-scrutiny concern on top of the Senate hearing and the OpenAI report; the filing outcome today is the verifying event.",
+      "sources": [
+        {
+          "title": "Reuters - Nvidia likely to delay its quarterly financial report, Semafor reports",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "title": "Morningstar / MarketWatch - Nvidia's stock slides as report says the company may miss its 10-Q filing deadline",
+          "url": "https://www.morningstar.com/news/marketwatch/20261204164/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline"
+        },
+        {
+          "title": "Barron's - Nvidia Stock Plummets on Report of 10-Q Delay",
+          "url": "https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-10q-8c94c0fb"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261204-1030-market-open",
+      "observed_at": "2026-12-04T10:56:47-05:00",
+      "title": "Cash open: Nasdaq falls about 1.6%, S&P 500 about 0.7% as tech selling carries into the session; Dow near flat",
+      "summary": "The premarket tech selloff carried into the regular session. At the opening bell the Nasdaq Composite dropped 393.4 points, or 1.59%, to 24,379.66, the S&P 500 fell 54.3 points, or 0.73%, to 7,351.69, and the Dow Jones Industrial Average fell 13.4 points, or 0.03%, to 51,143.43 (Reuters). A snapshot minutes later had the S&P 500 down 0.8%, the Dow up 0.1% and the Nasdaq down 1.5%, with Nvidia leading losses after the reported 10-Q delay and the OpenAI revenue report weighing on AI names, while the weak November payrolls report eased some rate-hike concerns (Seeking Alpha). Treasury yields fell: the 10-year down 4 basis points to 5.05% and the 2-year down 5 basis points to about 4.83% (Seeking Alpha). Fact: selling remained concentrated in technology at the open. Inference: whether it broadens beyond tech, or stabilizes as yields fall, is the session's open question; these are early intraday figures, not closes.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "TLT"
+      ],
+      "sectors": [
+        "Equities",
+        "AI infrastructure",
+        "Rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Opening bell Dec 4 (Reuters)",
+          "value": "Nasdaq Composite -1.59% to 24,379.66; S&P 500 -0.73% to 7,351.69; Dow -0.03% to 51,143.43"
+        },
+        {
+          "label": "Minutes after open (Seeking Alpha)",
+          "value": "S&P 500 -0.8%, Dow +0.1%, Nasdaq Composite -1.5%; Nvidia leading losses"
+        },
+        {
+          "label": "Treasury yields",
+          "value": "10-year -4 bp to 5.05%; 30-year -3 bp to 5.39%; 2-year -5 bp to about 4.83% (Seeking Alpha)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Midday breadth and chip-stock levels, session closes, any Nvidia filing or statement"
+        }
+      ],
+      "key_finding": "The OpenAI-driven premarket selloff became a tech-led cash-session decline at the open while the Dow held near flat and yields fell on the weak payrolls print - rotation and concentration, so far, rather than a broad-based fall.",
+      "sources": [
+        {
+          "title": "Reuters via HOT 96 - Nasdaq, S&P 500 open lower as Nvidia falls on report of delayed quarterly filing",
+          "url": "https://hot96.com/2026/12/04/nasdaq-sp-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing/"
+        },
+        {
+          "title": "Seeking Alpha via TradingView - Wall Street mixed as OpenAI concerns hit tech; nonfarm payrolls unexpectedly dip",
+          "url": "https://www.tradingview.com/news/seekingalpha:d0c35e377094b:0-wall-street-mixed-as-openai-concerns-hit-tech-nonfarm-payrolls-unexpectedly-dip/"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261204-0930-openai"
+    },
     {
       "id": "scout-20261204-0930-payrolls",
       "observed_at": "2026-12-04T09:55:58-05:00",
@@ -49,64 +206,6 @@
         {
           "title": "FXEmpire - US Non-Farm Payrolls Fall by 6,000, Dollar and Treasury Yields Retreat",
           "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261204-0930-openai",
-      "observed_at": "2026-12-04T09:55:58-05:00",
-      "title": "OpenAI revenue shortfall report hits AI trade; Nasdaq futures down more than 2% premarket",
-      "summary": "Reuters, citing a Wall Street Journal report, said OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter outlook and roughly unchanged from the $50 billion reached in September. At 4:55 AM ET, Nasdaq 100 E-minis were down 605.5 points, or 2.19%, S&P 500 E-minis down 0.97% and Dow E-minis down 0.3% (Reuters). Premarket chip and cloud names fell: Nvidia about 4%, AMD about 4-6%, Broadcom about 4.5%, CoreWeave about 7% and Nebius about 6% in reports from Reuters, CNBC and Investopedia - all premarket figures, not closes. Fact: the report and the premarket moves are verified. Inference: whether a two-month sales stall signals a broader AI-spending slowdown is unresolved; OpenAI has not publicly confirmed the internal target.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "CRWV",
-        "NBIS",
-        "QQQ"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Semiconductors"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "WSJ report via Reuters Dec 4",
-          "value": "OpenAI November annualized revenue ~$50bn, nearly 20% below internal Q4 outlook; ~$50bn also reached in September"
-        },
-        {
-          "label": "Futures 4:55 AM ET (Reuters)",
-          "value": "Nasdaq 100 E-minis -2.19%; S&P 500 E-minis -0.97%; Dow E-minis -0.3% - premarket"
-        },
-        {
-          "label": "Premarket chip/cloud moves",
-          "value": "NVDA ~-4%, AMD ~-4% to -6%, AVGO ~-4.5%, CRWV ~-7%, NBIS ~-6% (Reuters, CNBC, Investopedia) - premarket"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Regular-session close for AI names, any OpenAI response, Dec. 8-9 Fed decision"
-        }
-      ],
-      "key_finding": "A reported OpenAI revenue stall revived AI-trade doubts and drove a tech-led premarket selloff, concentrated in chips and neoclouds while Dow futures held up far better.",
-      "sources": [
-        {
-          "title": "Reuters - OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-          "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
-        },
-        {
-          "title": "Reuters - Wall St futures retreat as OpenAI report rekindles AI concerns",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
-        },
-        {
-          "title": "Morningstar / Dow Jones - Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-          "url": "https://www.morningstar.com/news/dow-jones/202612041773/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns"
-        },
-        {
-          "title": "Investopedia - 5 Things You Need to Know About Friday's Markets",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-04-2026-12316005"
         }
       ],
       "status": "new",
@@ -614,6 +713,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-04T09:55:58-05:00",
+  "last_checked_at": "2026-12-04T10:56:47-05:00",
   "last_check_status": "new_findings"
 }
