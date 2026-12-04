@@ -1,8 +1,73 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-04T14:42:57-05:00",
-  "as_of_et": "12/4/2026, 2:42:57 PM ET",
+  "generated_at": "2026-12-04T15:56:38-05:00",
+  "as_of_et": "12/4/2026, 3:56:38 PM ET",
   "items": [
+    {
+      "id": "scout-20261204-1530-late-session",
+      "observed_at": "2026-12-04T15:56:38-05:00",
+      "title": "Late session: tech-led selloff holds into the close — Nasdaq down about 2%, Bitcoin near $50,000-$51,000",
+      "summary": "The AI-trade selloff held through the late session with no new catalyst after 2:42 PM ET. Reuters put the Dow down 0.13%, the S&P 500 down 1.04% and the Nasdaq Composite down 2.19%, with the 10-year Treasury yield down 6.43 basis points to 5.012%, U.S. crude down 2.75% to $82.05 a barrel and Brent down 2.71% to $90.42. Barchart's snapshot was similar: S&P 500 -1.16%, Nasdaq 100 -2.37%, 10-year yield -9 bp to 5.00%, Bitcoin down more than 4% at a 2.25-year low. Reuters reported Bitcoin hit its lowest in two years, coming close to $50,000 before recovering to around $51,000, on worries AI developments could challenge cryptocurrency encryption. Fact: late-session index, yield and oil readings are broadly in line with the early-afternoon levels, and Nvidia's 10-Q remained unfiled with no company comment (Reuters). Inference: the session is closing as a concentrated AI-trade and crypto unwind cushioned by falling yields after the weak November payrolls print (-6,000 vs +90,000 expected), not a broadening capitulation. Unresolved: official closing levels and breadth, and whether Nvidia files its 10-Q or a late-filing notice after the close.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "SMH",
+        "BTC"
+      ],
+      "sectors": [
+        "Equities",
+        "Semiconductors",
+        "AI infrastructure",
+        "Rates",
+        "Crypto"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Late-session indexes (Reuters)",
+          "value": "Dow -0.13%, S&P 500 -1.04%, Nasdaq Composite -2.19%"
+        },
+        {
+          "label": "Cross-check (Barchart)",
+          "value": "S&P 500 -1.16%, Nasdaq 100 -2.37%, Dow -0.06%; semiconductor ETF SOXX down more than 6%"
+        },
+        {
+          "label": "Rates (Reuters / Barchart)",
+          "value": "10-year Treasury yield about 5.00-5.012%, down 6-9 bp on the day after November payrolls fell 6,000 vs +90,000 expected"
+        },
+        {
+          "label": "Oil (Reuters)",
+          "value": "U.S. crude -2.75% to $82.05/bbl; Brent -2.71% to $90.42/bbl"
+        },
+        {
+          "label": "Bitcoin (Reuters / Barchart)",
+          "value": "Hit lowest in two years, close to $50,000 before recovering to around $51,000; down more than 4% on the day"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Official closes and closing breadth, any Nvidia 10-Q or Form 12b-25 late-filing notice on EDGAR after the close"
+        }
+      ],
+      "key_finding": "Into the close the selloff stayed concentrated in AI-linked names and crypto — Nasdaq down about 2%, Bitcoin near a two-year low around $50,000-$51,000 — while falling Treasury yields after the payrolls miss kept the broader market from a deeper break.",
+      "sources": [
+        {
+          "title": "Reuters via Euronext - Stocks slip on Nvidia filing delay",
+          "url": "https://live.euronext.com/en/financial-news/stocks-slip-nvidia-filing-delay"
+        },
+        {
+          "title": "Barchart - Stocks Slump as the Rout in Tech and Bitcoin Deepens",
+          "url": "https://www.barchart.com/story/news/9143231/stocks-slump-as-the-rout-in-tech-and-bitcoin-deepens"
+        },
+        {
+          "title": "PR Newswire via Morningstar - Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261204ln12776/tech-sell-off-caps-session-but-most-gauges-hold-weekly-gains"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261204-1330-afternoon-deepening"
+    },
     {
       "id": "scout-20261204-1430-genmab",
       "observed_at": "2026-12-04T14:42:57-05:00",
@@ -92,70 +157,6 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261204-1330-afternoon-deepening",
-      "observed_at": "2026-12-04T13:57:41-05:00",
-      "title": "Afternoon: Nasdaq down about 2.5%, S&P 500 about 1.5% as chip selloff broadens; breadth still contained",
-      "summary": "The tech-led selloff deepened further into the afternoon. Investor's Business Daily's live coverage put the Nasdaq Composite down 2.5%, the S&P 500 down 1.5% and the Dow down about 0.5%, with chip-equipment stocks down 4.5% as a group in the Nasdaq-100, Arm Holdings down more than 9%, Nvidia down more than 8%, and Microsoft and Amazon down 2% to 4%. Breadth was less severe than the index moves: losers beat winners by less than 2-to-1 on the Nasdaq while advancers held a slight edge over decliners on the NYSE (IBD). Safety buying pushed the 10-year Treasury yield down 7 basis points to about 5.01%, and crude oil fell nearly 2% to about $82.85 a barrel after Thursday's 3% drop (IBD). Fact: losses widened in chips and large-cap tech while NYSE breadth stayed near even. Inference: the session is still a concentrated AI-trade unwind with a flight into Treasuries, not yet a broad capitulation; these are intraday figures, not closes. Unresolved: whether the late session stabilizes, and any Nvidia filing development before the close.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "ARM",
-        "SMH"
-      ],
-      "sectors": [
-        "Equities",
-        "Semiconductors",
-        "AI infrastructure",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Afternoon indexes (IBD live coverage, crawled about 1:14 PM ET)",
-          "value": "Nasdaq Composite -2.5%, S&P 500 -1.5%, Dow about -0.5%; chip-equipment group -4.5% in the Nasdaq-100"
-        },
-        {
-          "label": "Movers (IBD)",
-          "value": "Arm -9%+, Nvidia -8%+, Microsoft and Amazon -2% to -4%; Merck and Amgen outperformed on the Dow"
-        },
-        {
-          "label": "Breadth (IBD)",
-          "value": "Nasdaq losers beat winners by less than 2-to-1; NYSE advancers held a slight edge over decliners"
-        },
-        {
-          "label": "Rates and oil (IBD)",
-          "value": "10-year Treasury yield -7 bp to about 5.01%; crude oil -nearly 2% to about $82.85/bbl after -3% Thursday"
-        },
-        {
-          "label": "Midday comparison",
-          "value": "At 11:31 AM ET the Nasdaq was -1.97% and the S&P 500 -1.04% (Motley Fool) - afternoon losses are deeper"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Session closes and breadth at the close, any Nvidia 10-Q or late-filing notice on EDGAR"
-        }
-      ],
-      "key_finding": "By early afternoon the AI-trade selloff had widened - Nasdaq down about 2.5% with chip equipment down 4.5% - but near-even NYSE breadth and falling Treasury yields keep it a concentrated unwind rather than a broad market break so far.",
-      "sources": [
-        {
-          "title": "Investor's Business Daily - Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/"
-        },
-        {
-          "title": "Motley Fool - Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/"
-        },
-        {
-          "title": "Reuters via Euronext - Stocks slip on Nvidia filing delay",
-          "url": "https://live.euronext.com/en/financial-news/stocks-slip-nvidia-filing-delay"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261204-1130-midday-deepening"
     },
     {
       "id": "scout-20261204-1330-oracle-credit",
@@ -273,6 +274,6 @@
       "supersedes": "scout-20261204-0930-sentinelone"
     }
   ],
-  "last_checked_at": "2026-12-04T14:42:57-05:00",
+  "last_checked_at": "2026-12-04T15:56:38-05:00",
   "last_check_status": "new_findings"
 }
