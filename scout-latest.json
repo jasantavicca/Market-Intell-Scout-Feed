@@ -1,8 +1,128 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-04T10:56:47-05:00",
-  "as_of_et": "12/4/2026, 10:56:47 AM ET",
+  "generated_at": "2026-12-04T11:56:25-05:00",
+  "as_of_et": "12/4/2026, 11:56:25 AM ET",
   "items": [
+    {
+      "id": "scout-20261204-1130-midday-deepening",
+      "observed_at": "2026-12-04T11:56:25-05:00",
+      "title": "Midday: selloff deepens - Nasdaq down about 2.2%, S&P 500 about 1.1%, Nvidia down more than 8%",
+      "summary": "The morning tech-led decline deepened toward midday. Reuters reported the Dow down 0.13%, the S&P 500 down 1.04% and the Nasdaq Composite down 2.19%, with Treasury yields lower after the payrolls miss - the 2-year down 7.45 basis points to 4.788% and the 10-year down 6.43 basis points to 5.012% - and the dollar index down 0.22% to 104.86. Barchart put the S&P 500 down 1.16%, the Dow down 0.06% and the Nasdaq 100 down 2.37%, with chipmakers and AI infrastructure leading lower: the semiconductor ETF SOXX down more than 6%, Nvidia down more than 8%, cloud names Nebius and CoreWeave down more than 12% each, and crypto-exposed Iren down more than 12% and Galaxy Digital down more than 10% as Bitcoin fell more than 4% to a 2.25-year low. Fact: losses broadened in magnitude within tech, AI infrastructure and crypto-exposed names while the Dow stayed near flat. Inference: the session remains a concentrated AI-trade unwind cushioned by falling yields, not yet a broad Dow-led fall; these are intraday figures, not closes.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "SOXX",
+        "CRWV",
+        "BTC"
+      ],
+      "sectors": [
+        "Equities",
+        "Semiconductors",
+        "AI infrastructure",
+        "Crypto"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Midday indexes (Reuters)",
+          "value": "Dow -0.13%, S&P 500 -1.04%, Nasdaq Composite -2.19%"
+        },
+        {
+          "label": "Midday indexes (Barchart)",
+          "value": "S&P 500 -1.16%, Dow -0.06%, Nasdaq 100 -2.37%; E-mini S&P -1.19%, E-mini Nasdaq -2.40%"
+        },
+        {
+          "label": "About 11:47 AM ET snapshot",
+          "value": "Nasdaq Composite -2.1% at 24,264, S&P 500 -1.1% at 7,324, Dow -0.2% at 51,049 (FirstFeed/Yahoo Finance data)"
+        },
+        {
+          "label": "Movers (Barchart)",
+          "value": "SOXX -6%+, Nvidia -8%+, Nebius and CoreWeave -12%+, Iren -12%+, Galaxy Digital -10%+; Bitcoin -4%+ at a 2.25-year low"
+        },
+        {
+          "label": "Rates, dollar and oil (Reuters)",
+          "value": "2-year yield -7.45 bp to 4.788%, 10-year -6.43 bp to 5.012%; dollar index -0.22% to 104.86; US crude -2.75% to $82.05, Brent -2.71% to $90.42"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Afternoon breadth, any Nvidia 10-Q or late-filing notice on EDGAR, session closes"
+        }
+      ],
+      "key_finding": "By midday the AI-trade selloff had deepened - Nasdaq down about 2.2% and Nvidia down more than 8% - while the Dow held near flat and yields fell on the weak payrolls print, keeping the move concentrated rather than broad-based so far.",
+      "sources": [
+        {
+          "title": "Reuters via Euronext - Stocks slip on Nvidia filing delay",
+          "url": "https://live.euronext.com/en/financial-news/stocks-slip-nvidia-filing-delay"
+        },
+        {
+          "title": "Barchart via AGrowStar - Stocks Slump as the Rout in Tech and Bitcoin Deepens",
+          "url": "https://agrowstar.com/news/story/9143232/stocks-slump-as-the-rout-in-tech-and-bitcoin-deepens"
+        },
+        {
+          "title": "FirstFeed - Midday Brief, Dec. 4: Nvidia Plunges 8%; Economy Unexpectedly Sheds 6,000 Jobs",
+          "url": "https://firstfeednews.com/2026/12/04/midday-brief-dec-4-2026/"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261204-1030-market-open"
+    },
+    {
+      "id": "scout-20261204-1130-trump-huang",
+      "observed_at": "2026-12-04T11:56:25-05:00",
+      "title": "Trump defends Huang: 'nothing criminal', wants hearings to end so he can 'get back to work'",
+      "summary": "President Trump told reporters Friday, departing the White House for Arizona, that he saw nothing in Jensen Huang's Senate Banking testimony that would make the Nvidia CEO leave the company and 'nothing criminal, certainly', adding he would like to see the hearings end so Huang can get back to work and calling Huang the 'Babe Ruth' of semiconductors (WSJ, USA Today). Fact: Trump publicly defended Huang while also saying Huang's future is largely up to the senators and that Republican senators should do what they want to feel comfortable. Inference: presidential support is a counterweight to the congressional pressure, but it did not stop Nvidia's intraday fall, and the investigation continues - Commerce Secretary Howard Lutnick is scheduled to testify December 17. Unresolved: whether senators press for leadership change or further subpoenas.",
+      "tickers": [
+        "NVDA",
+        "TSM"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Policy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Trump remarks Dec 4 (WSJ)",
+          "value": "'I saw nothing that would make him leave the company, I saw nothing criminal certainly, but I would say that I'd like to see the hearings end so he can get back to work'"
+        },
+        {
+          "label": "Trump remarks (USA Today)",
+          "value": "Huang had 'the toughest questions that I've seen in a long time'; Trump compared him to Babe Ruth and said he does not want to lose him"
+        },
+        {
+          "label": "Qualification",
+          "value": "Trump said Huang's future is 'going to be up largely to the senators' and told Republicans to do what they want to feel comfortable (TradingView, NY Post)"
+        },
+        {
+          "label": "Context",
+          "value": "Trump was traveling to Arizona for the TSMC Phoenix expansion groundbreaking; Lutnick testimony scheduled Dec. 17"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Senate Banking next steps, any Nvidia statement or filing, Dec. 17 Lutnick testimony"
+        }
+      ],
+      "key_finding": "The president publicly backed Huang remaining at Nvidia after the rocky Senate hearing, while leaving the decision to senators - political support that coexists with, but does not end, the congressional investigation.",
+      "sources": [
+        {
+          "title": "WSJ - Trump Defends Nvidia's Jensen Huang After Rocky Senate Hearing",
+          "url": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31"
+        },
+        {
+          "title": "USA Today - Trump says he 'saw nothing criminal' in Jensen Huang's testimony",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/04/trump-nothing-criminal-jensen-huang-hearing/93083174007/"
+        },
+        {
+          "title": "TradingView - Trump says he saw 'nothing criminal' in Huang's Senate testimony",
+          "url": "https://www.tradingview.com/news/seekingalpha:b2d5fdfa9094b:0-trump-says-he-saw-nothing-criminal-in-huang-s-senate-testimony/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261204-1030-michigan-sentiment",
       "observed_at": "2026-12-04T10:56:47-05:00",
@@ -713,6 +833,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-04T10:56:47-05:00",
+  "last_checked_at": "2026-12-04T11:56:25-05:00",
   "last_check_status": "new_findings"
 }
