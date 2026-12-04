@@ -1,72 +1,67 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-04T15:56:38-05:00",
-  "as_of_et": "12/4/2026, 3:56:38 PM ET",
+  "generated_at": "2026-12-04T16:57:00-05:00",
+  "as_of_et": "12/4/2026, 4:57 PM ET",
   "items": [
     {
-      "id": "scout-20261204-1530-late-session",
-      "observed_at": "2026-12-04T15:56:38-05:00",
-      "title": "Late session: tech-led selloff holds into the close — Nasdaq down about 2%, Bitcoin near $50,000-$51,000",
-      "summary": "The AI-trade selloff held through the late session with no new catalyst after 2:42 PM ET. Reuters put the Dow down 0.13%, the S&P 500 down 1.04% and the Nasdaq Composite down 2.19%, with the 10-year Treasury yield down 6.43 basis points to 5.012%, U.S. crude down 2.75% to $82.05 a barrel and Brent down 2.71% to $90.42. Barchart's snapshot was similar: S&P 500 -1.16%, Nasdaq 100 -2.37%, 10-year yield -9 bp to 5.00%, Bitcoin down more than 4% at a 2.25-year low. Reuters reported Bitcoin hit its lowest in two years, coming close to $50,000 before recovering to around $51,000, on worries AI developments could challenge cryptocurrency encryption. Fact: late-session index, yield and oil readings are broadly in line with the early-afternoon levels, and Nvidia's 10-Q remained unfiled with no company comment (Reuters). Inference: the session is closing as a concentrated AI-trade and crypto unwind cushioned by falling yields after the weak November payrolls print (-6,000 vs +90,000 expected), not a broadening capitulation. Unresolved: official closing levels and breadth, and whether Nvidia files its 10-Q or a late-filing notice after the close.",
+      "id": "scout-20261204-1630-close",
+      "observed_at": "2026-12-04T16:57:00-05:00",
+      "title": "Closing confirmation: Nasdaq falls 2.4%, S&P 500 1.5%; small caps hold up",
+      "summary": "AP, WSJ and IBD agree on closing index losses. AI demand and filing uncertainty remain the catalysts; small-cap resilience indicates concentrated rather than uniform selling, although the Dow weakened into the close. No confirmed change to Nvidia's underlying earnings or incremental physical oil supply loss established in this sweep. The filing deadline remains ahead at 5:30 PM ET.",
       "tickers": [
         "SPY",
         "QQQ",
         "DIA",
+        "IWM",
         "NVDA",
-        "SMH",
-        "BTC"
+        "TSM"
       ],
       "sectors": [
         "Equities",
         "Semiconductors",
         "AI infrastructure",
-        "Rates",
-        "Crypto"
+        "International"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Late-session indexes (Reuters)",
-          "value": "Dow -0.13%, S&P 500 -1.04%, Nasdaq Composite -2.19%"
+          "label": "4 PM ET close",
+          "value": "S&P 500 7297.07 (-1.5%); Nasdaq 24186.78 (-2.4%); Dow 50760.79 (-0.8%); Russell 2000 2772.90 (-0.2%)"
         },
         {
-          "label": "Cross-check (Barchart)",
-          "value": "S&P 500 -1.16%, Nasdaq 100 -2.37%, Dow -0.06%; semiconductor ETF SOXX down more than 6%"
+          "label": "Cross-market",
+          "value": "WSJ: Nvidia -7.8%; SoftBank -7% in Tokyo; IBD: TSM nearly -5%"
         },
         {
-          "label": "Rates (Reuters / Barchart)",
-          "value": "10-year Treasury yield about 5.00-5.012%, down 6-9 bp on the day after November payrolls fell 6,000 vs +90,000 expected"
-        },
-        {
-          "label": "Oil (Reuters)",
-          "value": "U.S. crude -2.75% to $82.05/bbl; Brent -2.71% to $90.42/bbl"
-        },
-        {
-          "label": "Bitcoin (Reuters / Barchart)",
-          "value": "Hit lowest in two years, close to $50,000 before recovering to around $51,000; down more than 4% on the day"
+          "label": "Oil",
+          "value": "Reuters reports US rig count unchanged at 607; crude lower on the day, no new verified flow loss"
         },
         {
           "label": "Next indicators",
-          "value": "Official closes and closing breadth, any Nvidia 10-Q or Form 12b-25 late-filing notice on EDGAR after the close"
+          "value": "Nvidia EDGAR filing or late notice, Monday breadth, AI customer spending and credit spreads; official maritime updates"
         }
       ],
-      "key_finding": "Into the close the selloff stayed concentrated in AI-linked names and crypto — Nasdaq down about 2%, Bitcoin near a two-year low around $50,000-$51,000 — while falling Treasury yields after the payrolls miss kept the broader market from a deeper break.",
+      "key_finding": "Closing losses confirm AI-linked stress, with the Russell 2000 materially outperforming. A filing resolution or evidence of demand deterioration could change the interpretation.",
       "sources": [
         {
-          "title": "Reuters via Euronext - Stocks slip on Nvidia filing delay",
-          "url": "https://live.euronext.com/en/financial-news/stocks-slip-nvidia-filing-delay"
+          "title": "AP closing indexes",
+          "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
         },
         {
-          "title": "Barchart - Stocks Slump as the Rout in Tech and Bitcoin Deepens",
-          "url": "https://www.barchart.com/story/news/9143231/stocks-slump-as-the-rout-in-tech-and-bitcoin-deepens"
+          "title": "WSJ closing coverage",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026"
         },
         {
-          "title": "PR Newswire via Morningstar - Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains",
-          "url": "https://www.morningstar.com/news/pr-newswire/20261204ln12776/tech-sell-off-caps-session-but-most-gauges-hold-weekly-gains"
+          "title": "IBD closing coverage",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/"
+        },
+        {
+          "title": "Reuters rig count",
+          "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/amp/"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261204-1330-afternoon-deepening"
+      "supersedes": "scout-20261204-1530-late-session"
     },
     {
       "id": "scout-20261204-1430-genmab",
@@ -274,6 +269,6 @@
       "supersedes": "scout-20261204-0930-sentinelone"
     }
   ],
-  "last_checked_at": "2026-12-04T15:56:38-05:00",
+  "last_checked_at": "2026-12-04T16:57:00-05:00",
   "last_check_status": "new_findings"
 }
