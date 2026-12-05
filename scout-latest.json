@@ -1,67 +1,174 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-04T16:57:00-05:00",
-  "as_of_et": "12/4/2026, 4:57 PM ET",
+  "generated_at": "2026-12-05T09:57:33-05:00",
+  "as_of_et": "12/5/2026, 9:57 AM ET",
   "items": [
     {
-      "id": "scout-20261204-1630-close",
-      "observed_at": "2026-12-04T16:57:00-05:00",
-      "title": "Closing confirmation: Nasdaq falls 2.4%, S&P 500 1.5%; small caps hold up",
-      "summary": "AP, WSJ and IBD agree on closing index losses. AI demand and filing uncertainty remain the catalysts; small-cap resilience indicates concentrated rather than uniform selling, although the Dow weakened into the close. No confirmed change to Nvidia's underlying earnings or incremental physical oil supply loss established in this sweep. The filing deadline remains ahead at 5:30 PM ET.",
+      "id": "scout-20261205-0930-nvidia-late-filing",
+      "observed_at": "2026-12-05T09:57:33-05:00",
+      "title": "Nvidia files late 10-Q notice: material weaknesses in internal controls, board investigation ongoing, filing due by Dec 9 extension",
+      "summary": "After Friday's close, Nvidia filed a Form 12b-25 (NT 10-Q) with the SEC stating it is unable to file its Form 10-Q for the quarter ended October 25, 2026 by the prescribed due date without unreasonable effort or expense, and that it intends to file within the Rule 12b-25 extension period running to Wednesday, December 9 (filing as reported by the Wall Street Journal, Motley Fool and Value Add VC, all citing the SEC notice signed by CFO Colette Kress). The notice disclosed material weaknesses in internal control over financial reporting: Nvidia said it did not design and maintain an effective control environment, that senior management failed to set an appropriate tone at the top and failed to report relationships as its conflict-of-interest policy requires, and that hotline reports about a former executive were not escalated appropriately. Nvidia said its prior conclusions that its controls were effective, and auditor PricewaterhouseCoopers' report on those controls, should no longer be relied upon, while also saying the weaknesses did not result in a misstatement of previously issued financial statements. Fact: the board's independent investigation, begun November 8, 2026, is ongoing and covers CEO Jen-Hsun Huang's relationship with a former Megaspeed International executive and whether it violated U.S. law or company policy, plus policy violations related to relationships with Nvidia employees; Nvidia is also re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules. Inference: the delay is a governance and controls disclosure, not a reported restatement of results. Unresolved: the investigation's findings, whether the 10-Q lands by December 9, and any regulatory follow-up. Nvidia shares had closed down 7.81% at $138.81 on Friday and fell further in after-hours trading (WSJ: another about 3%).",
       "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "IWM",
-        "NVDA",
-        "TSM"
+        "NVDA"
       ],
       "sectors": [
-        "Equities",
         "Semiconductors",
         "AI infrastructure",
-        "International"
+        "Corporate governance"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "4 PM ET close",
-          "value": "S&P 500 7297.07 (-1.5%); Nasdaq 24186.78 (-2.4%); Dow 50760.79 (-0.8%); Russell 2000 2772.90 (-0.2%)"
+          "label": "SEC late-filing notice",
+          "value": "Form 12b-25 filed Dec 4, 2026; 10-Q for quarter ended Oct 25, 2026 unable to be filed on time; company intends to file within the extension period to Dec 9 (WSJ, Motley Fool, Value Add VC citing the filing)"
         },
         {
-          "label": "Cross-market",
-          "value": "WSJ: Nvidia -7.8%; SoftBank -7% in Tokyo; IBD: TSM nearly -5%"
+          "label": "Material weaknesses",
+          "value": "Ineffective control environment / tone at the top; senior managers did not self-report relationships under the conflict-of-interest policy; hotline reports not properly escalated"
         },
         {
-          "label": "Oil",
-          "value": "Reuters reports US rig count unchanged at 607; crude lower on the day, no new verified flow loss"
+          "label": "Reliance withdrawn",
+          "value": "Prior management conclusions that internal control was effective, and PwC's report on those controls, should no longer be relied upon; Nvidia says previously issued financial statements were not misstated"
+        },
+        {
+          "label": "Investigation scope",
+          "value": "Board investigation begun Nov 8, 2026 into CEO's relationship with a former Megaspeed executive and possible U.S. law / policy violations; also re-evaluating certain Taiwan shipments of controlled products for U.S. compliance"
+        },
+        {
+          "label": "Market reaction",
+          "value": "NVDA closed Friday -7.81% at $138.81; WSJ reported a further about 3% decline in after-hours trading"
         },
         {
           "label": "Next indicators",
-          "value": "Nvidia EDGAR filing or late notice, Monday breadth, AI customer spending and credit spreads; official maritime updates"
+          "value": "10-Q filing by Dec 9, investigation updates, any SEC or congressional follow-up"
         }
       ],
-      "key_finding": "Closing losses confirm AI-linked stress, with the Russell 2000 materially outperforming. A filing resolution or evidence of demand deterioration could change the interpretation.",
+      "key_finding": "Nvidia's filing delay is now confirmed by its own SEC notice: material weaknesses in internal controls tied to senior-management conduct, reliance withdrawn on prior control conclusions, no stated misstatement of past financials, and a December 9 extension deadline.",
       "sources": [
         {
-          "title": "AP closing indexes",
-          "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+          "title": "WSJ - Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
         },
         {
-          "title": "WSJ closing coverage",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026"
+          "title": "Motley Fool - Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q",
+          "url": "https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/"
         },
         {
-          "title": "IBD closing coverage",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/"
+          "title": "Value Add VC - Nvidia files late 10-Q notice, cites material weaknesses",
+          "url": "https://valueaddvc.com/pulse/nvidia-10-q-delay-deadline-shares-fall-7-percent-2026"
         },
         {
-          "title": "Reuters rig count",
-          "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/amp/"
+          "title": "Gizmodo - Nvidia Misses Quarterly SEC Deadline",
+          "url": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261204-1530-late-session"
+      "supersedes": "scout-20261204-1630-close"
+    },
+    {
+      "id": "scout-20261205-0930-bitcoin-evening-plunge",
+      "observed_at": "2026-12-05T09:57:33-05:00",
+      "title": "Bitcoin plunges after the equity close: intraday low $41,666, about $3.6B in liquidations, partial recovery late Friday",
+      "summary": "Bitcoin's Friday selloff deepened sharply after the 4 PM ET equity close. Altcoin Daily, citing Bitcoin.com News and Coinglass data, reported bitcoin touched an intraday low of $41,666 on Bitstamp at 6:09 PM ET (around $42,000 on Binance), with 24-hour liquidations approaching $3.62 billion across about 497,530 traders, including $2.36 billion liquidated within a single hour on Friday evening; it had recovered to about $44,471 by 6:40 PM ET. The Wall Street Journal had earlier reported bitcoin at $48,688 as of 4 PM ET, down 18.5% on the week in its worst week since November 2022, and Investopedia reported it fell below $50,000 Friday for the first time since August 2024 amid fears that AI advances could threaten the cryptography securing digital assets, following a December 2 joint statement by the Office of the National Cyber Director, the NSA and CISA on frontier AI models and cryptographic systems. Fact: the post-close low was far below the $48,688 level seen at the equity close, and forced liquidations were large. Inference: leveraged positioning amplified the encryption-driven repricing into the evening. Unresolved: weekend trading levels, whether the low holds, and any official clarification on the cryptographic risk. These are Friday-evening figures, not a weekly close print from a single exchange.",
+      "tickers": [
+        "BTC",
+        "MSTR",
+        "COIN"
+      ],
+      "sectors": [
+        "Crypto",
+        "Risk assets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Evening low",
+          "value": "$41,666 on Bitstamp at 6:09 PM ET Friday; about $42,000 on Binance; recovered to about $44,471 by 6:40 PM ET (Altcoin Daily citing Bitcoin.com News)"
+        },
+        {
+          "label": "Liquidations",
+          "value": "About $3.62B over 24 hours, about 497,530 traders; $2.36B within a single Friday-evening hour (Coinglass via Altcoin Daily)"
+        },
+        {
+          "label": "At the equity close",
+          "value": "$48,688 as of 4 PM ET, -18.5% on the week, worst week since Nov 2022 (WSJ live coverage)"
+        },
+        {
+          "label": "Catalyst context",
+          "value": "Below $50,000 for the first time since August 2024; Dec 2 joint ONCD/NSA/CISA statement on AI and cryptographic systems (Investopedia)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Weekend bitcoin levels, ETF flow data, liquidation totals, any exchange or official statements"
+        }
+      ],
+      "key_finding": "Bitcoin did not stabilize at the equity close: it fell from about $48,688 at 4 PM ET to a $41,666 evening low amid about $3.6 billion in liquidations, before a partial recovery - weekend trading is the next test.",
+      "sources": [
+        {
+          "title": "Altcoin Daily - Bitcoin Plunges to $41,666 Low as $3.6 Billion in Liquidations Hit Crypto Markets",
+          "url": "https://altcoindaily.co/bitcoin-plunges-to-41666-low-as-3-6-billion-in-liquidations-hit-crypto-markets/"
+        },
+        {
+          "title": "WSJ live coverage - Bitcoin Drops Below $50,000 After Worst Week in Four Years",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/bitcoin-drops-below-50-000-for-first-time-since-2024-V5FdfVYaJz3pjOaibAGg"
+        },
+        {
+          "title": "Investopedia - Bitcoin Falls Below $50,000 for the First Time Since 2024 as Selloff Deepens",
+          "url": "https://www.investopedia.com/the-latest-cybersecurity-news-may-have-been-the-last-straw-for-crypto-investors-btc-12323411"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261205-0930-tsmc-arizona-clarification",
+      "observed_at": "2026-12-05T09:57:33-05:00",
+      "title": "TSMC clarifies Arizona figure: the $100B cited at the Fab 5 groundbreaking was already in its $265B total, not new money",
+      "summary": "TSMC broke ground on the fifth phase of its Arizona campus in Phoenix on December 4, 2026, in a ceremony attended by President Trump and executives from Apple, AMD, Broadcom and Qualcomm. CEO C.C. Wei referenced an additional $100 billion, and initial coverage reported the total U.S. commitment rising to $365 billion; TSMC subsequently clarified to Reuters that the $100 billion was already included in its previously disclosed $265 billion total U.S. investment - first disclosed on its July 2026 earnings call - and that its official Arizona commitment remains $265 billion (clarification reported by Kurums and Times of Startup India, both citing Reuters / TSMC's statement; a White House official stood by the $365 billion figure). Fact: the groundbreaking itself is new construction activity; the headline dollar total, per the company, is not an increase. Inference: procurement and supply-chain planning should use $265 billion as the company-confirmed commitment until a filing or formal announcement says otherwise. Unresolved: the disputed $365 billion figure and any production timeline for Fab 5, for which TSMC gave no date.",
+      "tickers": [
+        "TSM"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Manufacturing",
+        "Supply chain"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Event",
+          "value": "Groundbreaking for TSMC Arizona Fab 5 / south campus expansion, Phoenix, Dec 4, 2026"
+        },
+        {
+          "label": "Company clarification",
+          "value": "TSMC told Reuters the $100B was already part of the previously disclosed $265B total (disclosed July 2026 earnings call); official commitment unchanged at $265B"
+        },
+        {
+          "label": "Disputed figure",
+          "value": "President Trump and a White House official cited $365B; TSMC does not stand behind that total"
+        },
+        {
+          "label": "Next indicators",
+          "value": "TSMC filings or formal announcements, Fab 5 production timeline, any White House / company reconciliation of the totals"
+        }
+      ],
+      "key_finding": "The TSMC Arizona headline number needs correcting in any downstream use: per the company, total U.S. commitment stays $265 billion - the $100 billion mentioned at the groundbreaking was not new money.",
+      "sources": [
+        {
+          "title": "Kurums - TSMC Breaks Ground on Fifth Arizona Fab on December 4, 2026",
+          "url": "https://kurums.com/tsmc-breaks-ground-fifth-arizona-fab-december-4-2026-notes-for-procurement/"
+        },
+        {
+          "title": "Times of Startup India - TSMC Arizona Investment: $265 Billion and Fab 5",
+          "url": "https://www.timesofstartupindia.com/post/tsmc-arizona-investment-265-billion-fab-5-groundbreaking"
+        },
+        {
+          "title": "Webindia123 / ANI - Trump touts tariffs at TSMC Arizona expansion",
+          "url": "https://news.webindia123.com/news/Articles/World/20261205/4528538.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
     },
     {
       "id": "scout-20261204-1430-genmab",
@@ -269,6 +376,6 @@
       "supersedes": "scout-20261204-0930-sentinelone"
     }
   ],
-  "last_checked_at": "2026-12-04T16:57:00-05:00",
+  "last_checked_at": "2026-12-05T09:57:33-05:00",
   "last_check_status": "new_findings"
 }
