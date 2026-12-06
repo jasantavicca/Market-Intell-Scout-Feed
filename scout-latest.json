@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-06T08:56:51-05:00",
-  "as_of_et": "12/6/2026, 8:56 AM ET",
+  "generated_at": "2026-12-06T09:29:05-05:00",
+  "as_of_et": "12/6/2026, 9:29 AM ET",
   "items": [
     {
-      "id": "scout-20261206-0856-oil",
-      "observed_at": "2026-12-06T08:56:51-05:00",
-      "title": "Confirmed tanker attacks raise weekend risk to Gulf export routes",
-      "summary": "UKMTO reclassified Friday's Fujairah tanker fire as an attack after verifying projectile involvement. Reuters reported further tanker incidents and limited damage at Saudi Arabia's Farasan port. Iran's claim involving five tankers remains unverified. Friday crude settlements fell 1.4% despite shipping risks; incremental physical export losses remain unquantified. US crude inventories rose 3.3 million barrels. Watch Sunday futures reopening, freight, port operations and verified cargo flows.",
+      "id": "scout-20261206-0930-oil",
+      "observed_at": "2026-12-06T09:29:05-05:00",
+      "title": "UKMTO confirms additional tanker attack; Gulf bypass shipping risk expands",
+      "summary": "UKMTO has now classified incident 233 as an attack after a verified military report, with three crew evacuated to hospital. Its Dec 5 notices also report separate incidents 231 and 232; Reuters independently reported the additional incidents. Iran's claims about five tankers and a separate Sunday mine incident remain unverified. UKMTO's Dec 4 weekly overview reported traffic about 80% below pre-conflict levels, with 178 corroborated transits through Dec 2; the revised counting method limits comparisons with earlier weeks. No new quantified cargo loss, port closure or incremental export reduction was established. Friday settlements were Brent $91.63 and WTI $83.15, both down about 1.4%; XLE rose about 0.1% and XOP fell 0.33%. The next price confirmation is Sunday's futures reopening. Saudi Red Sea port damage was reported as limited. Latest US commercial crude stocks rose 3.3 million barrels while SPR fell 3.0 million; Baker Hughes total US rigs unchanged at 607 on Dec 4. OPEC+ Nov 29 warned of unusually elevated shipping and insurance costs. No newer OFAC action than Dec 2 found. Monitor actual tanker clearances, cargo volumes, freight and insurance, port operations and Sunday futures; restored transit or absent physical losses would weaken the incremental shock thesis.",
       "tickers": [
         "CL",
         "BRN",
@@ -21,39 +21,79 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Friday settlements",
-          "value": "Brent $91.63; WTI $83.15; both -1.4%"
+          "label": "Official security confirmation",
+          "value": "UKMTO 233 upgraded to attack; additional notices 231 and 232; no quantified incremental cargo loss"
         },
         {
-          "label": "Physical flows",
-          "value": "No quantified incremental export loss established"
+          "label": "Physical transit baseline",
+          "value": "178 corroborated transits through Dec 2; about 80% below pre-conflict levels, methodology revised"
         },
         {
-          "label": "US inventories",
-          "value": "+3.3 million barrels to 422.2 million"
+          "label": "Friday market confirmation",
+          "value": "Brent $91.63, WTI $83.15, both approximately -1.4%; XLE +0.1%, XOP -0.33%"
+        },
+        {
+          "label": "Supply buffers",
+          "value": "Commercial crude +3.3M barrels; SPR -3.0M; US rig count 607 unchanged Dec 4"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Sunday futures, verified tanker clearances, export volumes, freight and insurance, API Dec 8 and EIA Dec 9"
         }
       ],
-      "key_finding": "Verified security escalation is a leading risk signal, not yet a confirmed incremental supply shock.",
+      "key_finding": "Additional confirmed tanker attacks increase risk to alternative export routes; existing severe transit disruption is documented, but a fresh incremental physical supply loss and a price reversal remain unconfirmed.",
       "sources": [
         {
-          "title": "UKMTO update",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_warning_230-26-update-001.pdf"
+          "title": "UKMTO incident register",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=b0f613be-22a6-4641-bb35-75d832a2ed62"
         },
         {
-          "title": "Reuters reports",
-          "url": "https://www.timesofisrael.com/liveblog-december-05-2026/"
+          "title": "Reuters via gCaptain",
+          "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
         },
         {
-          "title": "WSJ crude settlements",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97"
+          "title": "AP regional update",
+          "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"
         },
         {
-          "title": "EIA",
+          "title": "UKMTO weekly transit overview",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_vra_overview_u.pdf?rev=7f1f4ea01bd44fb3b16a420b62a2ee24"
+        },
+        {
+          "title": "Friday crude settlement recap",
+          "url": "https://vistamark.com/insights/markets-at-a-glance/"
+        },
+        {
+          "title": "XLE history",
+          "url": "https://chartexchange.com/symbol/nyse-xle/historical"
+        },
+        {
+          "title": "XOP history",
+          "url": "https://stockanalysis.com/etf/xop/history/"
+        },
+        {
+          "title": "EIA weekly report",
           "url": "https://www.eia.gov/petroleum/supply/weekly/"
+        },
+        {
+          "title": "Baker Hughes rig count",
+          "url": "https://bakerhughesrigcount.gcs-web.com/rig-count-overview/"
+        },
+        {
+          "title": "OPEC statement",
+          "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "OFAC recent actions",
+          "url": "https://ofac.treasury.gov/recent-actions"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261204-1430-oil-security"
+      "supersedes": "scout-20261206-0856-oil"
     },
     {
       "id": "scout-20261206-0856-rotation",
@@ -272,6 +312,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-06T08:56:51-05:00",
+  "last_checked_at": "2026-12-06T09:29:05-05:00",
   "last_check_status": "new_findings"
 }
