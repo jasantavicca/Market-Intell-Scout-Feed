@@ -1,59 +1,116 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-06T10:26:20-05:00",
-  "as_of_et": "12/6/2026, 10:26 AM ET",
+  "generated_at": "2026-12-06T11:30:47-05:00",
+  "as_of_et": "12/6/2026, 11:30 AM ET",
   "items": [
     {
-      "id": "scout-20261206-1030-overnight-equities",
-      "observed_at": "2026-12-06T10:26:20-05:00",
-      "title": "Nasdaq and NYSE Arca begin 23-hour equity trading tonight; early AI and energy price discovery changes",
-      "summary": "Nasdaq's December 4 trader notice confirms the new 23-hour weekday trading schedule begins Sunday December 6 at 9 PM ET, with a daily 8–9 PM ET pause. NYSE Arca has the same overnight launch. Investor's Business Daily highlighted the launch in its Sunday futures preview. This is a scheduled market-structure change taking effect today, not a new company earnings catalyst. Equity index futures reopen earlier at 6 PM ET; the 9:30 AM–4 PM core equity session remains unchanged. Overnight liquidity and broker participation may be limited, so early prices need confirmation from volume, spreads and the regular session. Friday's AI selloff and Gulf shipping risks provide immediate tests; no Sunday equity-session price movement is available before launch.",
+      "id": "scout-20261206-1130-nvidia-doj",
+      "observed_at": "2026-12-06T11:30:47-05:00",
+      "title": "Nvidia: attorney general says DOJ has no evidence of crimes by company or CEO; controls inquiry remains unresolved",
+      "summary": "In a Sunday ABC interview reported at 9:04 AM ET, Attorney General Todd Blanche said DOJ has no evidence of a crime by Nvidia or its CEO and described Nvidia as assisting export-law investigations involving other companies. Reuters independently reported his remarks. This narrows the criminal-risk narrative but does not close investigations or resolve Nvidia's Friday late-filing notice and disclosed internal-control weaknesses. NVDA closed Friday at $138.81, down 7.81%; no Sunday equity price is available yet. The company's filing extension through Dec 9 and board investigation remain key tests. Watch the actual 10-Q, any formal agency action and overnight/regular-session price and volume.",
       "tickers": [
-        "NDAQ",
-        "ICE",
-        "NVDA",
-        "AVGO",
-        "XLE"
+        "NVDA"
       ],
       "sectors": [
-        "Market infrastructure",
         "Semiconductors",
         "AI infrastructure",
-        "Energy",
-        "International"
+        "Corporate governance"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Effective date",
-          "value": "December 6, 2026, 9 PM ET; futures reopen 6 PM ET"
+          "label": "New disclosure",
+          "value": "ABC interview reported Dec 6, 9:04 AM ET: attorney general says DOJ has no evidence of criminal conduct by Nvidia or CEO; export-law investigations continue."
         },
         {
-          "label": "Market move",
-          "value": "No new equity-session price available before tonight's launch; Friday Nasdaq -2.37% and S&P 500 -1.47%"
+          "label": "Market baseline",
+          "value": "Friday close $138.81, -7.81%; Sunday equity reaction not yet available."
+        },
+        {
+          "label": "Fundamental risk",
+          "value": "Internal-control weaknesses and delayed 10-Q remain unresolved; no conclusion about future regulatory action."
         },
         {
           "label": "Next indicators",
-          "value": "Overnight volume, bid-ask spreads, broker participation, Sunday futures and Monday core-session confirmation"
+          "value": "10-Q by Dec 9, board investigation, formal regulatory updates and next trading session."
         }
       ],
-      "key_finding": "A new exchange-based overnight price-discovery window begins tonight; thin-session quotes should not be treated as regular-session confirmation of AI or oil risk repricing.",
+      "key_finding": "Sunday remarks reduce one specific criminal-risk concern but are not a resolution of the accounting, governance or export-control uncertainties.",
       "sources": [
         {
-          "title": "Nasdaq December 4 trader alert",
-          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+          "title": "ABC News original interview report",
+          "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
         },
         {
-          "title": "Nasdaq 23/5 trading hub",
-          "url": "https://www.nasdaq.com/23-5-trading"
+          "title": "Reuters report via MarketScreener",
+          "url": "https://in.marketscreener.com/news/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-ce7851d2d089f320"
         },
         {
           "title": "Investor's Business Daily Sunday market preview",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/"
         },
         {
-          "title": "TipRanks December 6 macro review",
-          "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-6"
+          "title": "WSJ filing delay report",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261205-0930-nvidia-late-filing"
+    },
+    {
+      "id": "scout-20261206-1130-cryptography",
+      "observed_at": "2026-12-06T11:30:47-05:00",
+      "title": "AI labs accelerate post-quantum migration; clarify no immediate public encryption threat",
+      "summary": "The two leading AI labs said in a Dec 5 joint statement that separate research uncovered existing mathematical weaknesses in some cryptography, but not in NIST post-quantum standards. They brought their own migration target forward to first-half 2027, with critical systems earlier. Reuters and AP corroborated the statement. CoinDesk reported Bitcoin rebounding to $44,600 from about $41,400 at 12:56 PM ET Saturday; Sunday's IBD preview reported a rebound above $46,500 without a precise quote time. This is a potentially material security-upgrade spending catalyst, not evidence of a current widespread breach or confirmed vendor contracts. Friday equity gains in security names preceded the clarification. Watch actual enterprise procurement, vendor bookings and crypto stabilization; slower migration or lack of incremental spending would weaken the demand thesis.",
+      "tickers": [
+        "NET",
+        "PANW",
+        "FTNT",
+        "AKAM",
+        "BTC"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Networking",
+        "Software",
+        "Digital assets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Primary announcement",
+          "value": "Dec 5: NIST post-quantum standards unaffected; no immediate public threat; own migration targeted for H1 2027."
+        },
+        {
+          "label": "Market confirmation",
+          "value": "BTC $44,600 Saturday 12:56 PM ET after low near $41,400; IBD Sunday preview above $46,500, exact timestamp unavailable."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Enterprise migration budgets, vendor bookings, government procurement and Monday equity prices."
+        }
+      ],
+      "key_finding": "Accelerated migration deadlines support a real security spending theme, while the immediate encryption-collapse narrative is not supported by the joint disclosure.",
+      "sources": [
+        {
+          "title": "Joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"
+        },
+        {
+          "title": "CoinDesk Saturday market observation",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+        },
+        {
+          "title": "IBD Sunday preview",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/"
         }
       ],
       "status": "new",
@@ -206,68 +263,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261205-0930-nvidia-late-filing",
-      "observed_at": "2026-12-05T09:57:33-05:00",
-      "title": "Nvidia files late 10-Q notice: material weaknesses in internal controls, board investigation ongoing, filing due by Dec 9 extension",
-      "summary": "After Friday's close, Nvidia filed a Form 12b-25 (NT 10-Q) with the SEC stating it is unable to file its Form 10-Q for the quarter ended October 25, 2026 by the prescribed due date without unreasonable effort or expense, and that it intends to file within the Rule 12b-25 extension period running to Wednesday, December 9 (filing as reported by the Wall Street Journal, Motley Fool and Value Add VC, all citing the SEC notice signed by CFO Colette Kress). The notice disclosed material weaknesses in internal control over financial reporting: Nvidia said it did not design and maintain an effective control environment, that senior management failed to set an appropriate tone at the top and failed to report relationships as its conflict-of-interest policy requires, and that hotline reports about a former executive were not escalated appropriately. Nvidia said its prior conclusions that its controls were effective, and auditor PricewaterhouseCoopers' report on those controls, should no longer be relied upon, while also saying the weaknesses did not result in a misstatement of previously issued financial statements. Fact: the board's independent investigation, begun November 8, 2026, is ongoing and covers CEO Jen-Hsun Huang's relationship with a former Megaspeed International executive and whether it violated U.S. law or company policy, plus policy violations related to relationships with Nvidia employees; Nvidia is also re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules. Inference: the delay is a governance and controls disclosure, not a reported restatement of results. Unresolved: the investigation's findings, whether the 10-Q lands by December 9, and any regulatory follow-up. Nvidia shares had closed down 7.81% at $138.81 on Friday and fell further in after-hours trading (WSJ: another about 3%).",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Corporate governance"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "SEC late-filing notice",
-          "value": "Form 12b-25 filed Dec 4, 2026; 10-Q for quarter ended Oct 25, 2026 unable to be filed on time; company intends to file within the extension period to Dec 9 (WSJ, Motley Fool, Value Add VC citing the filing)"
-        },
-        {
-          "label": "Material weaknesses",
-          "value": "Ineffective control environment / tone at the top; senior managers did not self-report relationships under the conflict-of-interest policy; hotline reports not properly escalated"
-        },
-        {
-          "label": "Reliance withdrawn",
-          "value": "Prior management conclusions that internal control was effective, and PwC's report on those controls, should no longer be relied upon; Nvidia says previously issued financial statements were not misstated"
-        },
-        {
-          "label": "Investigation scope",
-          "value": "Board investigation begun Nov 8, 2026 into CEO's relationship with a former Megaspeed executive and possible U.S. law / policy violations; also re-evaluating certain Taiwan shipments of controlled products for U.S. compliance"
-        },
-        {
-          "label": "Market reaction",
-          "value": "NVDA closed Friday -7.81% at $138.81; WSJ reported a further about 3% decline in after-hours trading"
-        },
-        {
-          "label": "Next indicators",
-          "value": "10-Q filing by Dec 9, investigation updates, any SEC or congressional follow-up"
-        }
-      ],
-      "key_finding": "Nvidia's filing delay is now confirmed by its own SEC notice: material weaknesses in internal controls tied to senior-management conduct, reliance withdrawn on prior control conclusions, no stated misstatement of past financials, and a December 9 extension deadline.",
-      "sources": [
-        {
-          "title": "WSJ - Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
-        },
-        {
-          "title": "Motley Fool - Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q",
-          "url": "https://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/"
-        },
-        {
-          "title": "Value Add VC - Nvidia files late 10-Q notice, cites material weaknesses",
-          "url": "https://valueaddvc.com/pulse/nvidia-10-q-delay-deadline-shares-fall-7-percent-2026"
-        },
-        {
-          "title": "Gizmodo - Nvidia Misses Quarterly SEC Deadline",
-          "url": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261204-1630-close"
-    },
-    {
       "id": "scout-20261204-1330-oracle-credit",
       "observed_at": "2026-12-04T13:57:41-05:00",
       "title": "Oracle credit stress hits records: 5-year CDS at 384.87 bp, 2031 bond yield at record 8.47%, shares below $100",
@@ -330,6 +325,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-06T10:26:20-05:00",
+  "last_checked_at": "2026-12-06T11:30:47-05:00",
   "last_check_status": "new_findings"
 }
