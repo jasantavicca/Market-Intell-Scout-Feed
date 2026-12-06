@@ -1,8 +1,114 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-05T14:26:32-05:00",
-  "as_of_et": "12/5/2026, 2:26 PM ET",
+  "generated_at": "2026-12-06T08:56:51-05:00",
+  "as_of_et": "12/6/2026, 8:56 AM ET",
   "items": [
+    {
+      "id": "scout-20261206-0856-oil",
+      "observed_at": "2026-12-06T08:56:51-05:00",
+      "title": "Confirmed tanker attacks raise weekend risk to Gulf export routes",
+      "summary": "UKMTO reclassified Friday's Fujairah tanker fire as an attack after verifying projectile involvement. Reuters reported further tanker incidents and limited damage at Saudi Arabia's Farasan port. Iran's claim involving five tankers remains unverified. Friday crude settlements fell 1.4% despite shipping risks; incremental physical export losses remain unquantified. US crude inventories rose 3.3 million barrels. Watch Sunday futures reopening, freight, port operations and verified cargo flows.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Friday settlements",
+          "value": "Brent $91.63; WTI $83.15; both -1.4%"
+        },
+        {
+          "label": "Physical flows",
+          "value": "No quantified incremental export loss established"
+        },
+        {
+          "label": "US inventories",
+          "value": "+3.3 million barrels to 422.2 million"
+        }
+      ],
+      "key_finding": "Verified security escalation is a leading risk signal, not yet a confirmed incremental supply shock.",
+      "sources": [
+        {
+          "title": "UKMTO update",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_warning_230-26-update-001.pdf"
+        },
+        {
+          "title": "Reuters reports",
+          "url": "https://www.timesofisrael.com/liveblog-december-05-2026/"
+        },
+        {
+          "title": "WSJ crude settlements",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97"
+        },
+        {
+          "title": "EIA",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261204-1430-oil-security"
+    },
+    {
+      "id": "scout-20261206-0856-rotation",
+      "observed_at": "2026-12-06T08:56:51-05:00",
+      "title": "Friday AI selloff masks selective rotation ahead of Fed and chip earnings",
+      "summary": "Friday Nasdaq fell 2.4%, S&P 500 1.5%, Russell 2000 0.2%. Coherent fell 9.5%, Broadcom 7.8%, while Fortinet gained 8.3% and Akamai 7.3%. AP reported weaker payrolls and falling yields, with Asian technology markets also under pressure. Data-center power names also declined in Friday coverage. This is a selective repricing of AI exposure, not evidence of broad earnings deterioration. Watch Broadcom and Adobe earnings Wednesday, Fed decision and customer capital expenditure disclosures.",
+      "tickers": [
+        "COHR",
+        "AVGO",
+        "FTNT",
+        "AKAM",
+        "NVDA",
+        "VRT",
+        "CEG"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Networking",
+        "Software",
+        "Data center power",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Friday close",
+          "value": "Nasdaq -2.4%; S&P 500 -1.5%; Russell 2000 -0.2%"
+        },
+        {
+          "label": "Rotation",
+          "value": "COHR -9.5%; FTNT +8.3%; AKAM +7.3%"
+        },
+        {
+          "label": "Rates",
+          "value": "10-year Treasury 5.01% per AP"
+        }
+      ],
+      "key_finding": "Relative resilience outside AI infrastructure is a meaningful rotation signal; Monday breadth and earnings will test durability.",
+      "sources": [
+        {
+          "title": "AP market close",
+          "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+        },
+        {
+          "title": "Trefis movers",
+          "url": "https://www.trefis.com/stock/spy/articles/631634/sp-500-movers-winners-ftnt-akam-ulta-losers-cohr-orcl-mpwr/2026-12-05"
+        },
+        {
+          "title": "Yahoo week ahead",
+          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261205-0930-nvidia-late-filing",
       "observed_at": "2026-12-05T09:57:33-05:00",
@@ -64,201 +170,6 @@
       ],
       "status": "new",
       "supersedes": "scout-20261204-1630-close"
-    },
-    {
-      "id": "scout-20261205-0930-bitcoin-evening-plunge",
-      "observed_at": "2026-12-05T09:57:33-05:00",
-      "title": "Bitcoin plunges after the equity close: intraday low $41,666, about $3.6B in liquidations, partial recovery late Friday",
-      "summary": "Bitcoin's Friday selloff deepened sharply after the 4 PM ET equity close. Altcoin Daily, citing Bitcoin.com News and Coinglass data, reported bitcoin touched an intraday low of $41,666 on Bitstamp at 6:09 PM ET (around $42,000 on Binance), with 24-hour liquidations approaching $3.62 billion across about 497,530 traders, including $2.36 billion liquidated within a single hour on Friday evening; it had recovered to about $44,471 by 6:40 PM ET. The Wall Street Journal had earlier reported bitcoin at $48,688 as of 4 PM ET, down 18.5% on the week in its worst week since November 2022, and Investopedia reported it fell below $50,000 Friday for the first time since August 2024 amid fears that AI advances could threaten the cryptography securing digital assets, following a December 2 joint statement by the Office of the National Cyber Director, the NSA and CISA on frontier AI models and cryptographic systems. Fact: the post-close low was far below the $48,688 level seen at the equity close, and forced liquidations were large. Inference: leveraged positioning amplified the encryption-driven repricing into the evening. Unresolved: weekend trading levels, whether the low holds, and any official clarification on the cryptographic risk. These are Friday-evening figures, not a weekly close print from a single exchange.",
-      "tickers": [
-        "BTC",
-        "MSTR",
-        "COIN"
-      ],
-      "sectors": [
-        "Crypto",
-        "Risk assets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Evening low",
-          "value": "$41,666 on Bitstamp at 6:09 PM ET Friday; about $42,000 on Binance; recovered to about $44,471 by 6:40 PM ET (Altcoin Daily citing Bitcoin.com News)"
-        },
-        {
-          "label": "Liquidations",
-          "value": "About $3.62B over 24 hours, about 497,530 traders; $2.36B within a single Friday-evening hour (Coinglass via Altcoin Daily)"
-        },
-        {
-          "label": "At the equity close",
-          "value": "$48,688 as of 4 PM ET, -18.5% on the week, worst week since Nov 2022 (WSJ live coverage)"
-        },
-        {
-          "label": "Catalyst context",
-          "value": "Below $50,000 for the first time since August 2024; Dec 2 joint ONCD/NSA/CISA statement on AI and cryptographic systems (Investopedia)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Weekend bitcoin levels, ETF flow data, liquidation totals, any exchange or official statements"
-        }
-      ],
-      "key_finding": "Bitcoin did not stabilize at the equity close: it fell from about $48,688 at 4 PM ET to a $41,666 evening low amid about $3.6 billion in liquidations, before a partial recovery - weekend trading is the next test.",
-      "sources": [
-        {
-          "title": "Altcoin Daily - Bitcoin Plunges to $41,666 Low as $3.6 Billion in Liquidations Hit Crypto Markets",
-          "url": "https://altcoindaily.co/bitcoin-plunges-to-41666-low-as-3-6-billion-in-liquidations-hit-crypto-markets/"
-        },
-        {
-          "title": "WSJ live coverage - Bitcoin Drops Below $50,000 After Worst Week in Four Years",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/bitcoin-drops-below-50-000-for-first-time-since-2024-V5FdfVYaJz3pjOaibAGg"
-        },
-        {
-          "title": "Investopedia - Bitcoin Falls Below $50,000 for the First Time Since 2024 as Selloff Deepens",
-          "url": "https://www.investopedia.com/the-latest-cybersecurity-news-may-have-been-the-last-straw-for-crypto-investors-btc-12323411"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261205-0930-tsmc-arizona-clarification",
-      "observed_at": "2026-12-05T09:57:33-05:00",
-      "title": "TSMC clarifies Arizona figure: the $100B cited at the Fab 5 groundbreaking was already in its $265B total, not new money",
-      "summary": "TSMC broke ground on the fifth phase of its Arizona campus in Phoenix on December 4, 2026, in a ceremony attended by President Trump and executives from Apple, AMD, Broadcom and Qualcomm. CEO C.C. Wei referenced an additional $100 billion, and initial coverage reported the total U.S. commitment rising to $365 billion; TSMC subsequently clarified to Reuters that the $100 billion was already included in its previously disclosed $265 billion total U.S. investment - first disclosed on its July 2026 earnings call - and that its official Arizona commitment remains $265 billion (clarification reported by Kurums and Times of Startup India, both citing Reuters / TSMC's statement; a White House official stood by the $365 billion figure). Fact: the groundbreaking itself is new construction activity; the headline dollar total, per the company, is not an increase. Inference: procurement and supply-chain planning should use $265 billion as the company-confirmed commitment until a filing or formal announcement says otherwise. Unresolved: the disputed $365 billion figure and any production timeline for Fab 5, for which TSMC gave no date.",
-      "tickers": [
-        "TSM"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Manufacturing",
-        "Supply chain"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Event",
-          "value": "Groundbreaking for TSMC Arizona Fab 5 / south campus expansion, Phoenix, Dec 4, 2026"
-        },
-        {
-          "label": "Company clarification",
-          "value": "TSMC told Reuters the $100B was already part of the previously disclosed $265B total (disclosed July 2026 earnings call); official commitment unchanged at $265B"
-        },
-        {
-          "label": "Disputed figure",
-          "value": "President Trump and a White House official cited $365B; TSMC does not stand behind that total"
-        },
-        {
-          "label": "Next indicators",
-          "value": "TSMC filings or formal announcements, Fab 5 production timeline, any White House / company reconciliation of the totals"
-        }
-      ],
-      "key_finding": "The TSMC Arizona headline number needs correcting in any downstream use: per the company, total U.S. commitment stays $265 billion - the $100 billion mentioned at the groundbreaking was not new money.",
-      "sources": [
-        {
-          "title": "Kurums - TSMC Breaks Ground on Fifth Arizona Fab on December 4, 2026",
-          "url": "https://kurums.com/tsmc-breaks-ground-fifth-arizona-fab-december-4-2026-notes-for-procurement/"
-        },
-        {
-          "title": "Times of Startup India - TSMC Arizona Investment: $265 Billion and Fab 5",
-          "url": "https://www.timesofstartupindia.com/post/tsmc-arizona-investment-265-billion-fab-5-groundbreaking"
-        },
-        {
-          "title": "Webindia123 / ANI - Trump touts tariffs at TSMC Arizona expansion",
-          "url": "https://news.webindia123.com/news/Articles/World/20261205/4528538.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261204-1430-genmab",
-      "observed_at": "2026-12-04T14:42:57-05:00",
-      "title": "Genmab and AbbVie delay first-line lymphoma regulatory submission",
-      "summary": "At 12:59 PM ET the companies announced that FDA feedback prompted an additional independent assessment of existing Phase 3 data before submission. Existing approved indications are unaffected by the announcement. A delay in potential first-line expansion is a fundamental catalyst; no independently verified timed share quote was available. The additional review is not a rejection.",
-      "tickers": [
-        "GMAB",
-        "ABBV"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Company announcement",
-          "value": "12:59 PM ET; additional independent assessment of EPCORE DLBCL-2 data planned"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Assessment results, revised submission timeline and FDA feedback"
-        }
-      ],
-      "key_finding": "Potential first-line expansion is delayed; the existing commercial franchise is not withdrawn. Risk is further delay or failure to confirm results.",
-      "sources": [
-        {
-          "title": "SEC-filed company announcement",
-          "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
-        },
-        {
-          "title": "Investing.com report",
-          "url": "https://www.investing.com/news/company-news/genmab-abbvie-delay-fda-submission-for-epcoritamab-in-dlbcl-93CH-5067821"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261204-1430-oil-security",
-      "observed_at": "2026-12-04T14:42:57-05:00",
-      "title": "Fujairah tanker fire adds shipping risk while crude remains lower",
-      "summary": "UKMTO reported a tanker engine-room fire on Dec 4 at 1100 UTC; cause unconfirmed and no environmental impact reported. The National reported Brent $92.07 and WTI $83.56, both down about 0.9%, in its morning coverage; midday TechCortex reported WTI $82.93, down 1.7%. Rising US inventories offset shipping risk. No incremental physical supply loss verified.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Official warning",
-          "value": "UKMTO 230-26; cause unconfirmed"
-        },
-        {
-          "label": "Market confirmation",
-          "value": "Midday WTI $82.93 (-1.7%); energy sector -0.33% at 11:30 ET"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Investigation, tanker clearances, freight rates, inventories and rig count"
-        }
-      ],
-      "key_finding": "Security risk persists but oil prices do not confirm an incremental supply shock. Verified flow losses or sustained price reversal would change the assessment.",
-      "sources": [
-        {
-          "title": "UKMTO warning",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_warning_230-26.pdf?rev=0856f2bf412a47eb9c2d45a9fed13ee3"
-        },
-        {
-          "title": "The National oil report",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
-        },
-        {
-          "title": "Midday market snapshot",
-          "url": "https://techcortex.net/stocks-midday-top-gainers-losers-december-4-2026"
-        },
-        {
-          "title": "Energy sector snapshot",
-          "url": "https://www.quantisnow.com/sector-performance/energy"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     },
     {
       "id": "scout-20261204-1330-oracle-credit",
@@ -323,59 +234,44 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261204-1330-earnings-winners",
-      "observed_at": "2026-12-04T13:57:41-05:00",
-      "title": "Earnings winners buck the selloff: DocuSign up about 16-17%, SentinelOne about 13-17%, Ulta up more than 6%",
-      "summary": "A cluster of Thursday-evening earnings reports rose sharply against the market selloff. DocuSign soared about 16% through 12:20 PM ET (Motley Fool: +15.95% at $88.96) after adjusted EPS of $1.25 beat the $1.18 consensus on revenue of $896.8 million versus $889 million expected, with full-year revenue guidance raised; Barchart put DocuSign up more than 17% after it raised its 2027 revenue forecast to $3.51-3.52 billion. SentinelOne rose more than 13% (Barchart) to nearly 17% (IBD) after boosting its 2027 adjusted EPS estimate to 34 cents and reporting revenue up 22% to $314.7 million. Ulta Beauty rose more than 6%, leading S&P 500 gainers, on Q3 net sales of $3.08 billion versus $3.01 billion consensus (Barchart; IBD). Fact: company-specific beats with raised guidance drew strong buying on a down day. Inference: the selloff remains selective - investors are still paying for raised outlooks outside the AI-infrastructure complex. These are intraday figures, not closes.",
+      "id": "scout-20261204-1430-genmab",
+      "observed_at": "2026-12-04T14:42:57-05:00",
+      "title": "Genmab and AbbVie delay first-line lymphoma regulatory submission",
+      "summary": "At 12:59 PM ET the companies announced that FDA feedback prompted an additional independent assessment of existing Phase 3 data before submission. Existing approved indications are unaffected by the announcement. A delay in potential first-line expansion is a fundamental catalyst; no independently verified timed share quote was available. The additional review is not a rejection.",
       "tickers": [
-        "DOCU",
-        "S",
-        "ULTA"
+        "GMAB",
+        "ABBV"
       ],
       "sectors": [
-        "Software",
-        "Cybersecurity",
-        "Retail",
-        "Earnings"
+        "Healthcare",
+        "Biotech"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "DocuSign (DOCU)",
-          "value": "+15.95% at $88.96 as of 12:21 PM ET (Motley Fool); +17%+ after raising FY2027 revenue forecast to $3.51-3.52B (Barchart); Q3 adj. EPS $1.25 vs $1.18 est., revenue $896.8M vs $889M est. (Motley Fool)"
-        },
-        {
-          "label": "SentinelOne (S)",
-          "value": "+13%+ after boosting 2027 adj. EPS estimate to 34 cents (Barchart); nearly +17% (IBD); Q3 revenue $314.7M, +22% year over year"
-        },
-        {
-          "label": "Ulta Beauty (ULTA)",
-          "value": "+6%+, leading S&P 500 gainers, on Q3 net sales of $3.08B vs $3.01B consensus (Barchart); +6%+ above a 674.04 cup-with-handle entry (IBD)"
+          "label": "Company announcement",
+          "value": "12:59 PM ET; additional independent assessment of EPCORE DLBCL-2 data planned"
         },
         {
           "label": "Next indicators",
-          "value": "Session closes for the three names, analyst follow-through, Broadcom and Adobe earnings next Wednesday"
+          "value": "Assessment results, revised submission timeline and FDA feedback"
         }
       ],
-      "key_finding": "DocuSign, SentinelOne and Ulta all jumped on beats paired with raised guidance - evidence the day's selling is concentrated in the AI-infrastructure trade rather than a blanket rejection of earnings.",
+      "key_finding": "Potential first-line expansion is delayed; the existing commercial franchise is not withdrawn. Risk is further delay or failure to confirm results.",
       "sources": [
         {
-          "title": "Barchart - Stocks Slump as the Rout in Tech and Bitcoin Deepens",
-          "url": "https://www.barchart.com/story/news/9143231/stocks-slump-as-the-rout-in-tech-and-bitcoin-deepens"
+          "title": "SEC-filed company announcement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
         },
         {
-          "title": "Motley Fool - Why Docusign Stock Popped on Friday",
-          "url": "https://www.fool.com/investing/2026/12/04/why-docusign-stock-popped-on-friday/"
-        },
-        {
-          "title": "Investor's Business Daily - Stock Market Today (Live Coverage)",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/"
+          "title": "Investing.com report",
+          "url": "https://www.investing.com/news/company-news/genmab-abbvie-delay-fda-submission-for-epcoritamab-in-dlbcl-93CH-5067821"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261204-0930-sentinelone"
+      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-05T14:26:32-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-06T08:56:51-05:00",
+  "last_check_status": "new_findings"
 }
