@@ -1,8 +1,64 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-06T09:29:05-05:00",
-  "as_of_et": "12/6/2026, 9:29 AM ET",
+  "generated_at": "2026-12-06T10:26:20-05:00",
+  "as_of_et": "12/6/2026, 10:26 AM ET",
   "items": [
+    {
+      "id": "scout-20261206-1030-overnight-equities",
+      "observed_at": "2026-12-06T10:26:20-05:00",
+      "title": "Nasdaq and NYSE Arca begin 23-hour equity trading tonight; early AI and energy price discovery changes",
+      "summary": "Nasdaq's December 4 trader notice confirms the new 23-hour weekday trading schedule begins Sunday December 6 at 9 PM ET, with a daily 8–9 PM ET pause. NYSE Arca has the same overnight launch. Investor's Business Daily highlighted the launch in its Sunday futures preview. This is a scheduled market-structure change taking effect today, not a new company earnings catalyst. Equity index futures reopen earlier at 6 PM ET; the 9:30 AM–4 PM core equity session remains unchanged. Overnight liquidity and broker participation may be limited, so early prices need confirmation from volume, spreads and the regular session. Friday's AI selloff and Gulf shipping risks provide immediate tests; no Sunday equity-session price movement is available before launch.",
+      "tickers": [
+        "NDAQ",
+        "ICE",
+        "NVDA",
+        "AVGO",
+        "XLE"
+      ],
+      "sectors": [
+        "Market infrastructure",
+        "Semiconductors",
+        "AI infrastructure",
+        "Energy",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Effective date",
+          "value": "December 6, 2026, 9 PM ET; futures reopen 6 PM ET"
+        },
+        {
+          "label": "Market move",
+          "value": "No new equity-session price available before tonight's launch; Friday Nasdaq -2.37% and S&P 500 -1.47%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Overnight volume, bid-ask spreads, broker participation, Sunday futures and Monday core-session confirmation"
+        }
+      ],
+      "key_finding": "A new exchange-based overnight price-discovery window begins tonight; thin-session quotes should not be treated as regular-session confirmation of AI or oil risk repricing.",
+      "sources": [
+        {
+          "title": "Nasdaq December 4 trader alert",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+        },
+        {
+          "title": "Nasdaq 23/5 trading hub",
+          "url": "https://www.nasdaq.com/23-5-trading"
+        },
+        {
+          "title": "Investor's Business Daily Sunday market preview",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/"
+        },
+        {
+          "title": "TipRanks December 6 macro review",
+          "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-6"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261206-0930-oil",
       "observed_at": "2026-12-06T09:29:05-05:00",
@@ -272,46 +328,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261204-1430-genmab",
-      "observed_at": "2026-12-04T14:42:57-05:00",
-      "title": "Genmab and AbbVie delay first-line lymphoma regulatory submission",
-      "summary": "At 12:59 PM ET the companies announced that FDA feedback prompted an additional independent assessment of existing Phase 3 data before submission. Existing approved indications are unaffected by the announcement. A delay in potential first-line expansion is a fundamental catalyst; no independently verified timed share quote was available. The additional review is not a rejection.",
-      "tickers": [
-        "GMAB",
-        "ABBV"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Company announcement",
-          "value": "12:59 PM ET; additional independent assessment of EPCORE DLBCL-2 data planned"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Assessment results, revised submission timeline and FDA feedback"
-        }
-      ],
-      "key_finding": "Potential first-line expansion is delayed; the existing commercial franchise is not withdrawn. Risk is further delay or failure to confirm results.",
-      "sources": [
-        {
-          "title": "SEC-filed company announcement",
-          "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
-        },
-        {
-          "title": "Investing.com report",
-          "url": "https://www.investing.com/news/company-news/genmab-abbvie-delay-fda-submission-for-epcoritamab-in-dlbcl-93CH-5067821"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-06T09:29:05-05:00",
+  "last_checked_at": "2026-12-06T10:26:20-05:00",
   "last_check_status": "new_findings"
 }
