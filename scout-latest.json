@@ -1,8 +1,123 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T13:28:20-05:00",
-  "as_of_et": "12/7/2026, 1:28 PM ET",
+  "generated_at": "2026-12-07T14:25:59-05:00",
+  "as_of_et": "12/7/2026, 2:25 PM ET",
   "items": [
+    {
+      "id": "scout-20261207-1425-bkv-sm",
+      "observed_at": "2026-12-07T14:25:59-05:00",
+      "title": "BKV plunges 30% while SM Energy gains on $2B Eagle Ford transaction",
+      "summary": "Both companies filed a definitive $2 billion cash asset purchase agreement on Dec 7. Reuters reported BKV down as much as 28.1% and SM up 10.2% in early trading; Nexqual's 12:10 PM ET snapshot showed BKV $12.45 (-30.11%) and SM $32.41 (+9.48%). BKV launched a $475 million equity offering and expects additional debt financing; SM intends to use net proceeds for debt reduction, estimating $120 million in annual interest savings. Buyer dilution, leverage and execution risk contrast with seller deleveraging. Closing expected Q1 2027, subject to conditions. Watch offering pricing, debt terms, closing and realized cash flows.",
+      "tickers": [
+        "BKV",
+        "SM"
+      ],
+      "sectors": [
+        "Energy",
+        "Natural gas",
+        "Corporate events"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:10 PM ET",
+          "value": "BKV $12.45 (-30.11%); SM $32.41 (+9.48%)"
+        },
+        {
+          "label": "Transaction",
+          "value": "$2 billion; approximately 95,000 net acres"
+        },
+        {
+          "label": "Funding",
+          "value": "$475 million BKV equity offering; additional debt planned"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Offering price, debt financing, Q1 2027 closing"
+        }
+      ],
+      "key_finding": "A large buyer-seller divergence reflects materially different financing and balance-sheet implications; an acquisition is not an immediate change to physical production.",
+      "sources": [
+        {
+          "title": "BKV SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_8k.htm"
+        },
+        {
+          "title": "SM SEC release",
+          "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000159/exhibit99112072026.htm"
+        },
+        {
+          "title": "Reuters early-session report",
+          "url": "https://boereport.com/2026/12/07/bkv-plunges-after-beginning-475-mln-stock-offering-for-sm-energy-deal/amp/"
+        },
+        {
+          "title": "Nexqual 12:10 PM ET snapshot",
+          "url": "https://nexqual.com/discover/movers"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261207-1425-oil",
+      "observed_at": "2026-12-07T14:25:59-05:00",
+      "title": "Another Hormuz tanker incident reported; no damage reported, crude confirmation remains mixed",
+      "summary": "Anadolu and maritime monitor Clearwater independently reported a Dec 7 UKMTO notice of a tanker struck in Hormuz, with crew safe and no reported damage or environmental impact. Both reports trace to UKMTO; the official recent-incidents page reviewed lists earlier attacks. MARAD Hormuz and Red Sea advisories remain active. Reuters morning price snapshot was Brent $92.18 and WTI $83.31 at 9:13 AM ET; AP later reported Brent $90.61 (-1.1%), with quote time unspecified. Earlier reported regional flows of 81% of prewar and Hormuz 53% remain the last available estimates, not newly verified in this sweep. No additional realized export loss quantified. Comparable fresh XLE/XOP or freight quotes not established. Watch actual cargo departures, freight and Dec 9 EIA inventory report.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 7 incident",
+          "value": "Reported by two outlets citing UKMTO; no damage reported"
+        },
+        {
+          "label": "Crude",
+          "value": "9:13 AM ET Brent $92.18; WTI $83.31; later AP Brent $90.61, time unspecified"
+        },
+        {
+          "label": "Physical flow",
+          "value": "No incremental export loss quantified"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Cargo volumes, freight, EIA inventories"
+        }
+      ],
+      "key_finding": "A further reported security incident sustains transit risk, but neither physical loss nor renewed price acceleration is established.",
+      "sources": [
+        {
+          "title": "Anadolu reporting UKMTO",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-hormuz-maritime-watchdog-says-/4150854"
+        },
+        {
+          "title": "Clearwater maritime notice",
+          "url": "https://www.cwdynamics.com/alerts/alert/33718"
+        },
+        {
+          "title": "MARAD advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "Reuters crude",
+          "url": "https://live.euronext.com/en/financial-news/oil-rises-tanker-attacks-add-supply-concerns"
+        },
+        {
+          "title": "AP market update",
+          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1328-oil"
+    },
     {
       "id": "scout-20261207-1328-gev",
       "observed_at": "2026-12-07T13:28:20-05:00",
@@ -110,78 +225,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261207-1328-oil",
-      "observed_at": "2026-12-07T13:28:20-05:00",
-      "title": "Oil risk premium faces recovering regional flows; energy ETFs show modest resilience",
-      "summary": "WSJ reported regional oil flows at 81% of prewar levels and Hormuz shipments at 53%, with Brent paring gains to $91.88 and WTI $83.26; exact quote time unavailable. AP reported Brent $90.61 (-1.1%) separately. XLE +0.11% at 10:14 AM ET and XOP +0.45% at 10:36 AM ET are non-synchronous snapshots. UKMTO documents recent attacks and MARAD advisories remain active, but incremental lost export volume is not established. The IEA November report noted recovering supply and high freight costs; Dec 4 US rig count was flat at 607. Watch actual departures, freight, sanctions and Dec 9 EIA inventory report.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Reported regional flows",
-          "value": "81% of prewar; Hormuz 53% (WSJ)"
-        },
-        {
-          "label": "Energy ETFs",
-          "value": "XLE +0.11% at 10:14 AM; XOP +0.45% at 10:36 AM ET"
-        },
-        {
-          "label": "Physical supply",
-          "value": "No quantified incremental loss established"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Export volumes, freight, Dec 9 EIA"
-        }
-      ],
-      "key_finding": "Shipping risk remains material, but recovering flows and muted prices challenge a renewed supply-shock thesis.",
-      "sources": [
-        {
-          "title": "WSJ oil market report",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3"
-        },
-        {
-          "title": "AP market update",
-          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
-        },
-        {
-          "title": "MARAD advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "XLE quote",
-          "url": "https://stockanalysis.com/etf/xle/"
-        },
-        {
-          "title": "XOP quote",
-          "url": "https://stockanalysis.com/etf/xop/history/"
-        },
-        {
-          "title": "IEA November report",
-          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
-        },
-        {
-          "title": "Baker Hughes rig count",
-          "url": "https://rigcount.bakerhughes.com/"
-        },
-        {
-          "title": "EIA weekly report",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1254-oil"
-    },
-    {
       "id": "scout-20261207-1254-neocloud",
       "observed_at": "2026-12-07T12:54:13-05:00",
       "title": "Neocloud spending forecast cut about 40%; financing and power constraints weigh",
@@ -232,65 +275,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261207-0930-nvidia-cuts",
-      "observed_at": "2026-12-07T11:05:17-05:00",
-      "title": "Nvidia falls again at the open as Citi and Baird cut targets; chip selloff broadens",
-      "summary": "Fact: Barron's reported Nvidia down 5.6% premarket at $131.06 after Citi cut its target to $190 from $240 (Buy kept) citing governance/compliance overhang, delayed 10-Q and export risks, and cut its 2028 sales forecast about 6-7% and EPS about 10%; Baird cut its target to $154 from $200 (Neutral). Finnhub data showed Nvidia at $128.92 at 9:53 AM ET, -7.12% from Friday's $138.81 close, after opening at $129.68. Bloomingbit/BlockBeats reported the S&P 500 opened -0.48% and Nasdaq Composite -1.14% while Dow rose 0.09%, with SanDisk, Micron and Nvidia down more than 6% and AMD more than 5% shortly after the open. Inference: target cuts are adding analyst pressure to the filing/controls issue, not a new operational miss. Unresolved: whether Nvidia files the delayed 10-Q by Dec 9, and Broadcom earnings and the Fed decision Wednesday.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "MU",
-        "SNDK",
-        "AVGO"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket",
-          "value": "NVDA -5.6% at $131.06 (Barron's); Citi target $190 from $240, Baird $154 from $200"
-        },
-        {
-          "label": "Regular session, 9:53 AM ET",
-          "value": "NVDA $128.92, -7.12% vs $138.81 Friday close (Finnhub)"
-        },
-        {
-          "label": "Open breadth",
-          "value": "S&P 500 -0.48%, Nasdaq -1.14%, Dow +0.09% at open; SNDK/MU/NVDA >-6%, AMD >-5% (Bloomingbit/BlockBeats)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec 9 10-Q deadline, Broadcom earnings, Fed decision, credit spreads"
-        }
-      ],
-      "key_finding": "Analyst target cuts and a second steep session extend the hardware-specific stress; hyperscaler divergence from the prior feed is not re-verified in this slot.",
-      "sources": [
-        {
-          "title": "Barron's - Nvidia Stock Falls Again",
-          "url": "https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-88a20837"
-        },
-        {
-          "title": "Binance TradFi - Nvidia Falls Over 5% Premarket as Baird and Citi Cut Targets",
-          "url": "https://www.binance.com/en/square/post/12-07-2026-tradfi-news-nvidia-falls-over-5-premarket-as-baird-and-citi-cut-targets-morgan-stanley-says-pullback-may-be-over-396325491175155"
-        },
-        {
-          "title": "Bloomingbit - US Stocks Open Lower; Tesla Plunges, Nvidia Drops",
-          "url": "https://en.bloomingbit.io/feed/news/126101"
-        },
-        {
-          "title": "Reuters premarket via MIX-FM",
-          "url": "https://mymixfm.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261207-0730-ai-rotation"
     }
   ],
-  "last_checked_at": "2026-12-07T13:28:20-05:00",
+  "last_checked_at": "2026-12-07T14:25:59-05:00",
   "last_check_status": "new_findings"
 }
