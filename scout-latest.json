@@ -1,8 +1,76 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T16:27:02-05:00",
-  "as_of_et": "12/7/2026, 4:27 PM ET",
+  "generated_at": "2026-12-07T17:34:28-05:00",
+  "as_of_et": "12/7/2026, 5:34 PM ET",
   "items": [
+    {
+      "id": "scout-20261207-1730-oil-transits",
+      "observed_at": "2026-12-07T17:34:28-05:00",
+      "title": "Hormuz commodity transits slowed sharply over weekend despite crude price reversal",
+      "summary": "Additional evidence from earlier Monday reporting: Reuters cited Kpler tracking of five commodity vessels crossing on Saturday and none registered Sunday, versus 31 the previous weekend. Separate AIS tracker hormuz.now counted five commercial ships Saturday and seven Sunday, using a broader vessel definition and excluding ships with AIS off; the datasets are not directly comparable. UKMTO's Dec 7 incident 236 reports a tanker strike without reported vessel damage or environmental impact. Reuters and AP also report unverified Iranian claims of tanker fires; overlap with UKMTO incidents remains unclear. Brent and WTI settled at $89.89 and $81.59, both down 1.9%. The observed slowdown adds physical-transit evidence, not proof of a quantified incremental loss of oil exports or a complete closure. Alternative routes, supply buffers and recovering flows can offset some impact. Fresh synchronized XLE/XOP and freight prices remain unavailable. Watch subsequent cargo loadings, verified vessel movements, freight and the Dec 9 EIA release.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Kpler via Reuters, Dec 7 report",
+          "value": "5 commodity vessels Dec 5; 0 registered Dec 6; 31 previous weekend"
+        },
+        {
+          "label": "Independent AIS tracker, Dec 7 9:54 AM ET snapshot",
+          "value": "5 commercial ships Dec 5; 7 Dec 6; different coverage from Kpler"
+        },
+        {
+          "label": "Dec 7 crude settlement",
+          "value": "Brent $89.89 (-1.9%); WTI $81.59 (-1.9%)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Cargo volumes, transit counts, freight, XLE/XOP and Dec 9 EIA"
+        }
+      ],
+      "key_finding": "Observed commodity-vessel traffic deterioration is a stronger physical-transit signal than attack headlines alone, but neither incremental barrel losses nor renewed price confirmation is established.",
+      "sources": [
+        {
+          "title": "Reuters shipping report via Gulf Times",
+          "url": "https://www.gulf-times.com/article/731298/shipping-slows-through-strait-of-hormuz-after-tanker-attacks"
+        },
+        {
+          "title": "Independent AIS commercial vessel tracker",
+          "url": "https://hormuz.now/traffic/2026-12"
+        },
+        {
+          "title": "UKMTO incident 236",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=3b7b1e0a-963e-4c5f-9bca-6cf8aa7dd1b4"
+        },
+        {
+          "title": "Reuters on unverified claims",
+          "url": "https://malaysia.news.yahoo.com/iran-says-four-oil-tankers-180852521.html"
+        },
+        {
+          "title": "AP independent reporting",
+          "url": "https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91"
+        },
+        {
+          "title": "MarketWatch crude settlement",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/rising-crude-supplies-outweigh-concerns-over-middle-east-tanker-attacks-oil-prices-settle-at-two-week-lows--073rlrgw6aTg4vIGcUlN"
+        },
+        {
+          "title": "MARAD advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1530-oil"
+    },
     {
       "id": "scout-20261207-1630-shop",
       "observed_at": "2026-12-07T16:27:02-05:00",
@@ -106,62 +174,6 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261207-1530-breadth"
-    },
-    {
-      "id": "scout-20261207-1530-oil",
-      "observed_at": "2026-12-07T15:34:24-05:00",
-      "title": "Brent and WTI settle down 1.9% at two-week lows despite tanker risk",
-      "summary": "WSJ and MarketWatch report Dec 7 crude settlements of Brent $89.89 and WTI $81.59, both down 1.9%, reversing the morning gains. Supply-surplus concerns and recovering regional flows outweigh the immediate security premium. UKMTO and active MARAD advisories support persistent shipping risk, but this sweep did not establish additional physical export losses, a fresh refinery/pipeline outage or a new oil-specific sanctions action. Earlier XLE -0.25% at 11:39 AM and XOP -0.134% at 10:59 AM are not synchronous afternoon quotes; updated freight and comparable late-session ETF prices were unavailable. Watch actual loadings, freight, inventory data and renewed crude strength; falling prices do not prove safe transit.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 7 settlement",
-          "value": "Brent $89.89 (-1.9%); WTI $81.59 (-1.9%)"
-        },
-        {
-          "label": "Physical flows",
-          "value": "No incremental loss quantified in this sweep"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec 9 EIA report, cargo departures, freight and ETF relative strength"
-        }
-      ],
-      "key_finding": "The settlement confirms that the morning security-premium rally failed; physical transit risk remains elevated.",
-      "sources": [
-        {
-          "title": "MarketWatch settlement",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/rising-crude-supplies-outweigh-concerns-over-middle-east-tanker-attacks-oil-prices-settle-at-two-week-lows--073rlrgw6aTg4vIGcUlN"
-        },
-        {
-          "title": "WSJ settlement",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe"
-        },
-        {
-          "title": "UKMTO",
-          "url": "https://www.ukmto.org/"
-        },
-        {
-          "title": "MARAD",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "EIA",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1425-oil"
     },
     {
       "id": "scout-20261207-1425-bkv-sm",
@@ -275,6 +287,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T16:27:02-05:00",
+  "last_checked_at": "2026-12-07T17:34:28-05:00",
   "last_check_status": "new_findings"
 }
