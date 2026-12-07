@@ -1,8 +1,119 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T07:34:04-05:00",
-  "as_of_et": "12/7/2026, 7:34 AM ET",
+  "generated_at": "2026-12-07T11:05:17-05:00",
+  "as_of_et": "12/7/2026, 11:05 AM ET",
   "items": [
+    {
+      "id": "scout-20261207-0930-modexus",
+      "observed_at": "2026-12-07T11:05:17-05:00",
+      "title": "Modexus soars about 42-52% on reported Samsung $15 billion acquisition talks",
+      "summary": "Fact: Reuters reported Modexus Solutions soared nearly 42% after Bloomberg News reported Samsung Electronics was in advanced talks to acquire the data-center cooling firm for about $15 billion; WSJ reported shares up more than 40% ahead of the bell, Barron's reported +46% premarket and later +52%, and Investor's Business Daily reported almost +50% on Monday. Bloomberg Tax reported Samsung said no decision has been made regarding a deal. Fact: Modexus, formerly Modine Manufacturing, makes cooling systems for hyperscalers. Inference: the move prices a large takeover premium (reports put the value at roughly double the prior market cap, including debt). Unresolved: no definitive agreement has been announced and neither company confirmed the talks to Barron's.",
+      "tickers": [
+        "MOD"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Data center cooling",
+        "Industrials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket / Monday move",
+          "value": "Nearly +42% (Reuters); >+40% ahead of bell (WSJ); +46% premarket, later +52% (Barron's); almost +50% (IBD)"
+        },
+        {
+          "label": "Reported deal",
+          "value": "Samsung in advanced talks, about $15 billion enterprise value (Bloomberg, via multiple reports)"
+        },
+        {
+          "label": "Company response",
+          "value": "Samsung said no decision has been made (Bloomberg Tax); no confirmation to Barron's"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Definitive agreement announcement or denial, regular-session close"
+        }
+      ],
+      "key_finding": "A reported $15 billion Samsung bid has repriced Modexus sharply, but the deal remains unconfirmed and unsigned.",
+      "sources": [
+        {
+          "title": "Reuters - S&P, Dow futures drift as investors reassess AI trade",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        },
+        {
+          "title": "Barron's - The AI Trade's Star of the Moment Is an HVAC Stock",
+          "url": "https://www.barrons.com/articles/samsung-modexus-ai-data-center-8845b01a"
+        },
+        {
+          "title": "Investor's Business Daily - Samsung Nears $15 Billion Acquisition Of Modexus",
+          "url": "https://www.investors.com/news/samsung-modexus-modine-manufacturing-ai-data-center/"
+        },
+        {
+          "title": "WSJ - Stocks to Watch: Nvidia, TSMC, IonQ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261207-0930-nvidia-cuts",
+      "observed_at": "2026-12-07T11:05:17-05:00",
+      "title": "Nvidia falls again at the open as Citi and Baird cut targets; chip selloff broadens",
+      "summary": "Fact: Barron's reported Nvidia down 5.6% premarket at $131.06 after Citi cut its target to $190 from $240 (Buy kept) citing governance/compliance overhang, delayed 10-Q and export risks, and cut its 2028 sales forecast about 6-7% and EPS about 10%; Baird cut its target to $154 from $200 (Neutral). Finnhub data showed Nvidia at $128.92 at 9:53 AM ET, -7.12% from Friday's $138.81 close, after opening at $129.68. Bloomingbit/BlockBeats reported the S&P 500 opened -0.48% and Nasdaq Composite -1.14% while Dow rose 0.09%, with SanDisk, Micron and Nvidia down more than 6% and AMD more than 5% shortly after the open. Inference: target cuts are adding analyst pressure to the filing/controls issue, not a new operational miss. Unresolved: whether Nvidia files the delayed 10-Q by Dec 9, and Broadcom earnings and the Fed decision Wednesday.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "MU",
+        "SNDK",
+        "AVGO"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket",
+          "value": "NVDA -5.6% at $131.06 (Barron's); Citi target $190 from $240, Baird $154 from $200"
+        },
+        {
+          "label": "Regular session, 9:53 AM ET",
+          "value": "NVDA $128.92, -7.12% vs $138.81 Friday close (Finnhub)"
+        },
+        {
+          "label": "Open breadth",
+          "value": "S&P 500 -0.48%, Nasdaq -1.14%, Dow +0.09% at open; SNDK/MU/NVDA >-6%, AMD >-5% (Bloomingbit/BlockBeats)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Dec 9 10-Q deadline, Broadcom earnings, Fed decision, credit spreads"
+        }
+      ],
+      "key_finding": "Analyst target cuts and a second steep session extend the hardware-specific stress; hyperscaler divergence from the prior feed is not re-verified in this slot.",
+      "sources": [
+        {
+          "title": "Barron's - Nvidia Stock Falls Again",
+          "url": "https://www.barrons.com/articles/nvidia-stock-price-jensen-huang-88a20837"
+        },
+        {
+          "title": "Binance TradFi - Nvidia Falls Over 5% Premarket as Baird and Citi Cut Targets",
+          "url": "https://www.binance.com/en/square/post/12-07-2026-tradfi-news-nvidia-falls-over-5-premarket-as-baird-and-citi-cut-targets-morgan-stanley-says-pullback-may-be-over-396325491175155"
+        },
+        {
+          "title": "Bloomingbit - US Stocks Open Lower; Tesla Plunges, Nvidia Drops",
+          "url": "https://en.bloomingbit.io/feed/news/126101"
+        },
+        {
+          "title": "Reuters premarket via MIX-FM",
+          "url": "https://mymixfm.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"
+        }
+      ],
+      "status": "new",
+      "supersedes": "scout-20261207-0730-ai-rotation"
+    },
     {
       "id": "scout-20261207-0730-oil",
       "observed_at": "2026-12-07T07:34:04-05:00",
@@ -58,58 +169,6 @@
       ],
       "status": "new",
       "supersedes": "scout-20261207-0425-oil"
-    },
-    {
-      "id": "scout-20261207-0730-ai-rotation",
-      "observed_at": "2026-12-07T07:34:04-05:00",
-      "title": "AI hardware weakness persists despite weekend DOJ clarification; cloud shares diverge",
-      "summary": "Reuters' 6:03 AM ET dispatch reported Nvidia down 3.5% premarket after Friday's 7.8% decline; AMD, Broadcom and Micron down 1.2–3.1%, while Alphabet and Amazon rose 1.2% and 0.3%. IBD and MarketWatch separately reported tech weakness. Reuters also reports bank scrutiny and financing delays tied to Asian chip-export licensing, a potential capex headwind. Sunday DOJ remarks do not resolve the delayed filing or controls investigation. No confirmed broad cancellation of AI orders. Watch the Dec 9 filing, Broadcom earnings, credit spreads and Fed decision; sustained breadth improvement or reassuring disclosures would weaken the stress thesis.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MU",
-        "GOOGL",
-        "AMZN"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "International",
-        "Cloud"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket, Reuters 6:03 AM ET report",
-          "value": "NVDA -3.5%; AMD/AVGO/MU -1.2% to -3.1%; GOOGL +1.2%, AMZN +0.3%"
-        },
-        {
-          "label": "Financing",
-          "value": "Reuters reports greater bank scrutiny and delayed syndications in Asian AI infrastructure"
-        },
-        {
-          "label": "Next indicators",
-          "value": "10-Q, Broadcom earnings, Fed decision, credit spreads and market breadth"
-        }
-      ],
-      "key_finding": "Premarket divergence confirms continued hardware-specific stress rather than a uniform AI selloff.",
-      "sources": [
-        {
-          "title": "Reuters premarket",
-          "url": "https://www.aol.com/articles/p-dow-futures-drift-investors-110354000.html"
-        },
-        {
-          "title": "MarketWatch futures",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/nasdaq-set-to-lead-losses-again-on-ai-doubts-mdHEGeefVHjTha9POee5"
-        },
-        {
-          "title": "Reuters Asian financing",
-          "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261206-1130-nvidia-doj"
     },
     {
       "id": "scout-20261207-0730-tesla",
@@ -265,6 +324,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T07:34:04-05:00",
+  "last_checked_at": "2026-12-07T11:05:17-05:00",
   "last_check_status": "new_findings"
 }
