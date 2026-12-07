@@ -1,8 +1,186 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T12:54:13-05:00",
-  "as_of_et": "12/7/2026, 12:54 PM ET",
+  "generated_at": "2026-12-07T13:28:20-05:00",
+  "as_of_et": "12/7/2026, 1:28 PM ET",
   "items": [
+    {
+      "id": "scout-20261207-1328-gev",
+      "observed_at": "2026-12-07T13:28:20-05:00",
+      "title": "GE Vernova slides another 7% as AI power-demand assumptions are challenged",
+      "summary": "GE Vernova traded at $728.94 (-7.16%) at 10:49 AM ET, following a 6.68% Friday decline. JPMorgan lowered its rating and target to $950 from $1,000 after Redburn raised turbine oversupply concerns Friday. The company's Q3 filing reported $197B total backlog, $29B quarterly orders and $5.4B free cash flow; gas power equipment backlog and reservations reached 122 GW. This is a valuation and future demand concern, not a confirmed order cancellation. Non-AI electricity demand could offset slower hyperscaler spending. Watch turbine bookings, cancellation rates, capacity and margins.",
+      "tickers": [
+        "GEV",
+        "ETN",
+        "PWR"
+      ],
+      "sectors": [
+        "Data-center power",
+        "Grid",
+        "Industrials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:49 AM ET",
+          "value": "GEV $728.94 (-7.16%)"
+        },
+        {
+          "label": "Dec 4 close",
+          "value": "-6.68%"
+        },
+        {
+          "label": "Q3 company filing",
+          "value": "$197B backlog; $29B orders; 122 GW gas equipment backlog and reservations"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Orders, utilization, cancellations and guidance"
+        }
+      ],
+      "key_finding": "A second major downgrade extends AI infrastructure stress into power equipment despite a substantial existing backlog.",
+      "sources": [
+        {
+          "title": "Barron's",
+          "url": "https://www.barrons.com/articles/ge-vernova-stock-downgrade-rating-ai-f074032e"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://ca.investing.com/news/stock-market-news/why-is-ge-vernova-stock-sliding-today-93CH-4998830"
+        },
+        {
+          "title": "SEC company earnings release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm"
+        },
+        {
+          "title": "Google Finance timed quote",
+          "url": "https://www.google.com/finance/quote/GEV%3ANYSE"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261207-1328-lly",
+      "observed_at": "2026-12-07T13:28:20-05:00",
+      "title": "Lilly's retatrutide beats Zepbound in Phase 3; shares little changed",
+      "summary": "Lilly reported 28.9% average weight loss versus 23.5% on Zepbound at 80 weeks in participants without type 2 diabetes. MarketWatch reported discontinuation rates of 7.9% versus 3.9%; Finviz showed LLY $1,426.61 (+0.18%) at 10:33 AM ET. The result supports an expanded obesity franchise but could also shift demand between Lilly products. Approval, tolerability, access and manufacturing remain risks. Company expects a US regulatory submission in Q1 2027.",
+      "tickers": [
+        "LLY",
+        "NVO"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotech"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:33 AM ET",
+          "value": "LLY +0.18% at $1,426.61"
+        },
+        {
+          "label": "Phase 3 efficacy",
+          "value": "28.9% versus 23.5% weight loss at 80 weeks"
+        },
+        {
+          "label": "Discontinuations",
+          "value": "7.9% versus 3.9%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Q1 2027 submission, full safety data, access and supply"
+        }
+      ],
+      "key_finding": "Positive head-to-head efficacy is a significant pipeline development, with tolerability and commercialization trade-offs.",
+      "sources": [
+        {
+          "title": "Lilly trial release",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+        },
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365"
+        },
+        {
+          "title": "Finviz timed quote",
+          "url": "https://finviz.com/stock?t=LLY"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261207-1328-oil",
+      "observed_at": "2026-12-07T13:28:20-05:00",
+      "title": "Oil risk premium faces recovering regional flows; energy ETFs show modest resilience",
+      "summary": "WSJ reported regional oil flows at 81% of prewar levels and Hormuz shipments at 53%, with Brent paring gains to $91.88 and WTI $83.26; exact quote time unavailable. AP reported Brent $90.61 (-1.1%) separately. XLE +0.11% at 10:14 AM ET and XOP +0.45% at 10:36 AM ET are non-synchronous snapshots. UKMTO documents recent attacks and MARAD advisories remain active, but incremental lost export volume is not established. The IEA November report noted recovering supply and high freight costs; Dec 4 US rig count was flat at 607. Watch actual departures, freight, sanctions and Dec 9 EIA inventory report.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported regional flows",
+          "value": "81% of prewar; Hormuz 53% (WSJ)"
+        },
+        {
+          "label": "Energy ETFs",
+          "value": "XLE +0.11% at 10:14 AM; XOP +0.45% at 10:36 AM ET"
+        },
+        {
+          "label": "Physical supply",
+          "value": "No quantified incremental loss established"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Export volumes, freight, Dec 9 EIA"
+        }
+      ],
+      "key_finding": "Shipping risk remains material, but recovering flows and muted prices challenge a renewed supply-shock thesis.",
+      "sources": [
+        {
+          "title": "WSJ oil market report",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3"
+        },
+        {
+          "title": "AP market update",
+          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
+        },
+        {
+          "title": "MARAD advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "XLE quote",
+          "url": "https://stockanalysis.com/etf/xle/"
+        },
+        {
+          "title": "XOP quote",
+          "url": "https://stockanalysis.com/etf/xop/history/"
+        },
+        {
+          "title": "IEA November report",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
+        },
+        {
+          "title": "Baker Hughes rig count",
+          "url": "https://rigcount.bakerhughes.com/"
+        },
+        {
+          "title": "EIA weekly report",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1254-oil"
+    },
     {
       "id": "scout-20261207-1254-neocloud",
       "observed_at": "2026-12-07T12:54:13-05:00",
@@ -50,153 +228,6 @@
         {
           "title": "WSJ financing",
           "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261207-1254-oil",
-      "observed_at": "2026-12-07T12:54:13-05:00",
-      "title": "Brent reverses early gains despite persistent tanker risk",
-      "summary": "Reuters reported Brent $92.18 (+0.60%) and WTI $83.31 (+0.19%) at 9:13 AM ET. AP subsequently reported Brent $90.61 (-1.1%); exact quote time unavailable. Reuters cites lower projected Gulf loadings and weekend tanker attacks; UKMTO independently documented a Dec 2 LNG tanker incident. No additional realized export loss quantified in these sources. Comparable timed XLE/XOP and freight quotes unavailable. Watch actual cargo volumes and EIA inventories.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "9:13 AM ET",
-          "value": "Brent $92.18; WTI $83.31"
-        },
-        {
-          "label": "Later AP report",
-          "value": "Brent $90.61 (-1.1%); exact quote time unavailable"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Cargo departures, freight and EIA inventories"
-        }
-      ],
-      "key_finding": "Price reversal weakens immediate confirmation of additional supply disruption.",
-      "sources": [
-        {
-          "title": "Reuters",
-          "url": "https://live.euronext.com/en/financial-news/oil-rises-tanker-attacks-add-supply-concerns"
-        },
-        {
-          "title": "AP",
-          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
-        },
-        {
-          "title": "UKMTO",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-0730-oil"
-    },
-    {
-      "id": "scout-20261207-1254-eprx",
-      "observed_at": "2026-12-07T12:54:13-05:00",
-      "title": "Eupraxia reverses sharply after positive interim trial release",
-      "summary": "StockTitan recorded a 22.52% premarket decline at 6:41 AM ET after the company announced its primary histology endpoint was met. StockSetups reported a 61.86% decline at the 9:30 AM premarket close. These are not current regular-session quotes. The interim results do not establish regulatory approval or commercial viability; the cause of the selling is not independently established. Watch full efficacy and safety data, FDA feedback and financing runway.",
-      "tickers": [
-        "EPRX"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "6:41 AM ET premarket",
-          "value": "-22.52%"
-        },
-        {
-          "label": "9:30 AM ET premarket close",
-          "value": "-61.86%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Full trial data, FDA feedback and regular-session price"
-        }
-      ],
-      "key_finding": "Severe post-release dislocation contrasts with the positive company-reported endpoint.",
-      "sources": [
-        {
-          "title": "StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
-        },
-        {
-          "title": "StockSetups",
-          "url": "https://stocksetups.com/movers/premarket"
-        },
-        {
-          "title": "Company release",
-          "url": "https://www.globenewswire.com/fr/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-0730-eprx"
-    },
-    {
-      "id": "scout-20261207-0930-modexus",
-      "observed_at": "2026-12-07T11:05:17-05:00",
-      "title": "Modexus soars about 42-52% on reported Samsung $15 billion acquisition talks",
-      "summary": "Fact: Reuters reported Modexus Solutions soared nearly 42% after Bloomberg News reported Samsung Electronics was in advanced talks to acquire the data-center cooling firm for about $15 billion; WSJ reported shares up more than 40% ahead of the bell, Barron's reported +46% premarket and later +52%, and Investor's Business Daily reported almost +50% on Monday. Bloomberg Tax reported Samsung said no decision has been made regarding a deal. Fact: Modexus, formerly Modine Manufacturing, makes cooling systems for hyperscalers. Inference: the move prices a large takeover premium (reports put the value at roughly double the prior market cap, including debt). Unresolved: no definitive agreement has been announced and neither company confirmed the talks to Barron's.",
-      "tickers": [
-        "MOD"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Data center cooling",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket / Monday move",
-          "value": "Nearly +42% (Reuters); >+40% ahead of bell (WSJ); +46% premarket, later +52% (Barron's); almost +50% (IBD)"
-        },
-        {
-          "label": "Reported deal",
-          "value": "Samsung in advanced talks, about $15 billion enterprise value (Bloomberg, via multiple reports)"
-        },
-        {
-          "label": "Company response",
-          "value": "Samsung said no decision has been made (Bloomberg Tax); no confirmation to Barron's"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Definitive agreement announcement or denial, regular-session close"
-        }
-      ],
-      "key_finding": "A reported $15 billion Samsung bid has repriced Modexus sharply, but the deal remains unconfirmed and unsigned.",
-      "sources": [
-        {
-          "title": "Reuters - S&P, Dow futures drift as investors reassess AI trade",
-          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
-        },
-        {
-          "title": "Barron's - The AI Trade's Star of the Moment Is an HVAC Stock",
-          "url": "https://www.barrons.com/articles/samsung-modexus-ai-data-center-8845b01a"
-        },
-        {
-          "title": "Investor's Business Daily - Samsung Nears $15 Billion Acquisition Of Modexus",
-          "url": "https://www.investors.com/news/samsung-modexus-modine-manufacturing-ai-data-center/"
-        },
-        {
-          "title": "WSJ - Stocks to Watch: Nvidia, TSMC, IonQ",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv"
         }
       ],
       "status": "new",
@@ -260,6 +291,6 @@
       "supersedes": "scout-20261207-0730-ai-rotation"
     }
   ],
-  "last_checked_at": "2026-12-07T12:54:13-05:00",
+  "last_checked_at": "2026-12-07T13:28:20-05:00",
   "last_check_status": "new_findings"
 }
