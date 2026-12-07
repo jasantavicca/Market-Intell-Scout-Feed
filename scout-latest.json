@@ -1,8 +1,112 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T15:34:24-05:00",
-  "as_of_et": "12/7/2026, 3:34 PM ET",
+  "generated_at": "2026-12-07T16:27:02-05:00",
+  "as_of_et": "12/7/2026, 4:27 PM ET",
   "items": [
+    {
+      "id": "scout-20261207-1630-shop",
+      "observed_at": "2026-12-07T16:27:02-05:00",
+      "title": "Shopify bucks tech selloff with roughly 9% gain",
+      "summary": "Unusual Whales reported Shopify at $155.28 (+9.6%) at 10:35 AM ET; GuruFocus independently reported +9.7% at 10:15 AM ET. Bullstory's daily movers table lists +9.13%, but its timing is unclear. Shopify's Nov 3 results show Q3 revenue +32% to $3.742 billion and free cash flow margin 22%. Adobe's Dec 1 Cyber Monday report shows $15.6 billion in US online spending (+9.5% year over year); it predates today's rally and is not a newly released Shopify-specific catalyst. Relative resilience is noteworthy, but causality and durability are unproven. Watch holiday merchant sales, Q4 revenue and cash margins.",
+      "tickers": [
+        "SHOP"
+      ],
+      "sectors": [
+        "Commerce software",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:15 AM ET",
+          "value": "$155.57 (+9.7%)"
+        },
+        {
+          "label": "10:35 AM ET",
+          "value": "$155.28 (+9.6%)"
+        },
+        {
+          "label": "Q3 company results",
+          "value": "Revenue +32%; free cash flow margin 22%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Holiday merchant sales, Q4 results and sustained relative strength"
+        }
+      ],
+      "key_finding": "Strong positive divergence from falling chip stocks, with company fundamentals supporting further research but no verified new company-specific catalyst.",
+      "sources": [
+        {
+          "title": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/shopify-stock-jumps-biggest-rise-since-august-2026-12-07"
+        },
+        {
+          "title": "GuruFocus",
+          "url": "https://www.gurufocus.com/news/9242490/shopify-shop-stock-is-up-97-today-record-cyber-monday-online-spending"
+        },
+        {
+          "title": "Shopify Q3 results",
+          "url": "https://www.shopify.com/news/shopify-q3-2026-financial-results"
+        },
+        {
+          "title": "Adobe Dec 1 report",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261207-1630-close",
+      "observed_at": "2026-12-07T16:27:02-05:00",
+      "title": "Chip-led selloff persists into close, with modest late recovery",
+      "summary": "AP's closing report puts S&P 500 down 1.0% to 7,222.54, Nasdaq down 1.5% to 23,826.04 and Dow down 0.7% to 50,420.61. Nvidia fell 5.7%, Micron 6.8%, Broadcom 2.2% and Tesla 10.4%. Reuters independently reported opening weakness; AP's closing levels are not independently verified to the same precision. Losses also reached industrials and transportation. Ten-year Treasury yield reported at 5.00%. Index declines moderated versus the prior afternoon snapshot, but material AI hardware stress remains. Watch Dec 9 Fed decision, Nvidia filing, Broadcom earnings and Dec 10 CPI. No new widespread order cancellation established.",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "AVGO",
+        "TSLA",
+        "SPY",
+        "QQQ"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Macro"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "4 PM ET close, AP",
+          "value": "S&P -1.0%; Nasdaq -1.5%; Dow -0.7%"
+        },
+        {
+          "label": "Stocks",
+          "value": "NVDA -5.7%; MU -6.8%; AVGO -2.2%; TSLA -10.4%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Fed, Nvidia filing, Broadcom earnings, CPI"
+        }
+      ],
+      "key_finding": "A late improvement did not reverse the broad risk-off session.",
+      "sources": [
+        {
+          "title": "AP closing report",
+          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
+        },
+        {
+          "title": "Reuters opening report",
+          "url": "https://www.investing.com/news/stock-market-news/nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops-5071266"
+        },
+        {
+          "title": "Reuters premarket context",
+          "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1530-breadth"
+    },
     {
       "id": "scout-20261207-1530-oil",
       "observed_at": "2026-12-07T15:34:24-05:00",
@@ -58,66 +162,6 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261207-1425-oil"
-    },
-    {
-      "id": "scout-20261207-1530-breadth",
-      "observed_at": "2026-12-07T15:34:24-05:00",
-      "title": "Afternoon selling extends from chips into industrials and transports",
-      "summary": "AP reported S&P 500 -1.2%, Dow -0.8%, Nasdaq -1.8%, Nvidia -6.9% and Tesla -10.9% in its Dec 7 session update, with exact quote times unavailable. MarketWatch reported major indexes near session lows, Intel -6.7% and Sandisk -12%. Reuters independently described broad weakness into the afternoon. Earlier Yahoo Finance at 12:28 PM ET had Dow -0.5%, S&P -1.0%, Nasdaq -1.5%. AP reported 10-year yield 5.01%. This is a broadening risk-off move, not evidence of new widespread AI order cancellations. Watch closing breadth, yields, Nvidia filing, Broadcom earnings and Dec 9 Fed decision; improving breadth or reassuring company disclosures would weaken the inference.",
-      "tickers": [
-        "NVDA",
-        "INTC",
-        "SNDK",
-        "CAT",
-        "QQQ",
-        "SPY"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Industrials",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "12:28 PM ET Yahoo update",
-          "value": "Dow -0.5%, S&P -1.0%, Nasdaq -1.5%"
-        },
-        {
-          "label": "Later AP update; exact quote times unavailable",
-          "value": "Dow -0.8%, S&P -1.2%, Nasdaq -1.8%, NVDA -6.9%"
-        },
-        {
-          "label": "MarketWatch session report",
-          "value": "INTC -6.7%; SNDK -12%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Closing breadth, yields, Dec 9 Fed decision and chip disclosures"
-        }
-      ],
-      "key_finding": "Selling has broadened beyond the morning hardware-specific weakness, increasing near-term market stress.",
-      "sources": [
-        {
-          "title": "AP",
-          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
-        },
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/dow-s-p-500-and-nasdaq-trade-near-session-lows-on-track-for-lowest-closes-since-thanksgiving-eve-0JHThPteVgIO0FHnTYDd"
-        },
-        {
-          "title": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/wall-street-extends-the-day-faces-test-of-overnight-liquidity-5071529"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     },
     {
       "id": "scout-20261207-1425-bkv-sm",
@@ -229,58 +273,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261207-1328-lly",
-      "observed_at": "2026-12-07T13:28:20-05:00",
-      "title": "Lilly's retatrutide beats Zepbound in Phase 3; shares little changed",
-      "summary": "Lilly reported 28.9% average weight loss versus 23.5% on Zepbound at 80 weeks in participants without type 2 diabetes. MarketWatch reported discontinuation rates of 7.9% versus 3.9%; Finviz showed LLY $1,426.61 (+0.18%) at 10:33 AM ET. The result supports an expanded obesity franchise but could also shift demand between Lilly products. Approval, tolerability, access and manufacturing remain risks. Company expects a US regulatory submission in Q1 2027.",
-      "tickers": [
-        "LLY",
-        "NVO"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:33 AM ET",
-          "value": "LLY +0.18% at $1,426.61"
-        },
-        {
-          "label": "Phase 3 efficacy",
-          "value": "28.9% versus 23.5% weight loss at 80 weeks"
-        },
-        {
-          "label": "Discontinuations",
-          "value": "7.9% versus 3.9%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Q1 2027 submission, full safety data, access and supply"
-        }
-      ],
-      "key_finding": "Positive head-to-head efficacy is a significant pipeline development, with tolerability and commercialization trade-offs.",
-      "sources": [
-        {
-          "title": "Lilly trial release",
-          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
-        },
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365"
-        },
-        {
-          "title": "Finviz timed quote",
-          "url": "https://finviz.com/stock?t=LLY"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T15:34:24-05:00",
+  "last_checked_at": "2026-12-07T16:27:02-05:00",
   "last_check_status": "new_findings"
 }
