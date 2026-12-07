@@ -52,9 +52,10 @@ who writes it is interchangeable. Written 2026-11-24 at Joseph's direction.
 - Every item checked against at least two independent sources, primary
   source preferred (company announcement, official release, filing).
   Single-source items are graded accordingly, never upgraded silently.
-- Evidence grades: use the grades already in the feed (`corroborated` is
-  the standard for multi-source items); label premarket figures as
-  premarket, never as closes.
+- Evidence grades are exactly `confirmed`, `corroborated`, `single-source`,
+  and `unverified`. Serialization normalizes recognized case, whitespace and
+  underscore variants (including `single_source`); unknown grades fail closed.
+  Normalization must never upgrade evidence. Label premarket figures as premarket.
 - Separate reported fact from inference in the summary; flag what remains
   unresolved (investigations, pending responses, unverified scope).
 
@@ -63,11 +64,21 @@ who writes it is interchangeable. Written 2026-11-24 at Joseph's direction.
 1. Read the current `scout-latest.json` on `main` (note its SHA and
    `last_checked_at`). If it already covers this slot, stop.
 2. Run the sweep; build the new file content in full (schema above).
-3. Commit to `main` with a message naming the slot and outcome, e.g.
-   "Scout 2026-11-24 11:30 ET — new_findings (2 items)".
-4. Read the file back from GitHub and verify: valid JSON, heartbeat
-   fields equal this slot's run, items as intended. A write that cannot
-   be read back is not done.
+3. **Mandatory executable gate for BOTH ChatGPT and Muse, including fallback,
+   manual and quiet runs:** use `scout/publish.py candidate.json --expected-head
+   <SHA>` with the repository-scoped `GITHUB_TOKEN` in the environment. Do not
+   commit feed JSON directly through the contents API or a raw git command.
+   The publisher serializes and normalizes recognized evidence-grade spellings,
+   then strictly validates the COMPLETE serialized feed, including retained
+   items, all approved fields, source rows/HTTP(S) URLs and Detroit timestamps.
+   `--validate-only` checks a candidate without publishing it.
+4. An uncorrectable violation must fail before creating a tree or commit. Keep
+   the previous valid feed and public heartbeat. Do not stamp a failed research
+   pass as quiet/successful, drop a bad item, or change its evidence meaning.
+   Successful publication uses a non-forced atomic commit and runs the SAME
+   strict validator on actual GitHub main readback, without normalization, then
+   compares intended and published objects. A mismatch or invalid readback is
+   failure; do not claim success or send a successful external heartbeat.
 5. Report to Joseph in main chat only when: a manual push was called and
    completed, a write failed, or the read-back disagrees. Routine
    automated slots stay silent (the watchdog reports misses on its own).
@@ -90,3 +101,17 @@ who writes it is interchangeable. Written 2026-11-24 at Joseph's direction.
 - No AI names in the feed content.
 - Governance changes (schema, schedule, grades, this runbook) go through
   Joseph — proposal, his word, then land.
+
+
+## Reliability gate verification (December 7, 2026)
+
+- Regression checks: `python3 -m unittest discover -s tests -v` and
+  `node tests/test-consumer.cjs`. These checks use fixtures and cost no research
+  credits. The consumer regression runs the validator captured from the actual
+  live homepage, including the Eupraxia `single_source` whole-feed failure.
+- The GitHub scheduled runner calls this gate in `GitHub.publish`, not merely
+  in tests. Quiet runs and heartbeat-only probes also validate the feed.
+- External ChatGPT scheduled tasks and Muse fallback must execute the shared
+  publisher; runbook text alone does not prove those task definitions changed.
+  Verify their saved instructions and first real readback before declaring
+  end-to-end coverage. Never enable a second research publisher as a workaround.

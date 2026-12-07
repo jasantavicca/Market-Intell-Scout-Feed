@@ -17,7 +17,8 @@ ITEM = {'id': 'scout-20261108-1030-example', 'observed_at': CLOCK.isoformat(),
         'key_finding': 'An example', 'sources': [{'title': 'Dated source', 'url': 'https://example.com/'}],
         'status': 'new', 'supersedes': None}
 FEED = {'feed_version': 'scout-feed-v1', 'generated_at': '2026-11-08T09:30:00-05:00',
-        'as_of_et': '9:30 AM EST', 'items': []}
+        'as_of_et': '9:30 AM EST', 'items': [],
+        'last_checked_at': CLOCK.isoformat(), 'last_check_status': 'no_new_findings'}
 def result(items):
     return {'coverage': {k: 'Checked dated public sources for this sector.' for k in
             ('semiconductors_ai', 'software_networking', 'power_grid', 'healthcare',
@@ -117,8 +118,9 @@ class RunnerTests(unittest.TestCase):
                 return {'tree': {'sha': 'base-tree'}}
             return {'sha': 'commit' if path == '/git/commits' else 'tree'}
         gh.call = call
-        gh.read = lambda path: FEED if path == r.FEED else {'outcome': 'published'}
-        self.assertEqual(gh.publish('old', {r.FEED: FEED, r.STATE: {'outcome': 'published'}}), 'commit')
+        valid = dict(FEED, items=[ITEM])
+        gh.read = lambda path: valid if path == r.FEED else {'outcome': 'published'}
+        self.assertEqual(gh.publish('old', {r.FEED: valid, r.STATE: {'outcome': 'published'}}), 'commit')
         self.assertEqual(calls[-1][1], {'sha': 'commit', 'force': False})
         self.assertEqual(calls[1][1]['base_tree'], 'base-tree')
         self.assertEqual(len(calls[1][1]['tree']), 2)
@@ -127,8 +129,8 @@ class RunnerTests(unittest.TestCase):
         gh = object.__new__(r.GitHub)
         gh.call = lambda *a, **kw: {'sha': 'new', 'tree': {'sha': 'base'}}
         gh.read = lambda path: {}
-        with self.assertRaises(RuntimeError):
-            gh.publish('old', {r.FEED: FEED})
+        with self.assertRaises(ValueError):
+            gh.publish('old', {r.FEED: dict(FEED, items=[ITEM])})
 
     def test_prevents_other_repositories_and_paths(self):
         with patch.dict(r.os.environ, {'GITHUB_REPOSITORY': 'other/repo'}), self.assertRaises(RuntimeError):
@@ -138,3 +140,4 @@ class RunnerTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+

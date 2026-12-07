@@ -16,6 +16,8 @@ import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
+from schema import validate_feed, validate_item as validate_schema_item, serialize_feed, normalize_item
+
 REPO = 'jasantavicca/Market-Intell-Scout-Feed'
 API = 'https://api.github.com/repos/' + REPO
 ET = ZoneInfo('America/Detroit')
@@ -83,6 +85,12 @@ class GitHub:
     def publish(self, expected, files):
         if set(files) - {FEED, STATE}:
             raise RuntimeError('Write path outside Scout allowlist')
+        files = copy.deepcopy(files)
+        if FEED in files:
+            files[FEED] = json.loads(serialize_feed(files[FEED]))
+        else:
+            # Even heartbeat-only writes must not certify an invalid feed.
+            validate_feed(self.read(FEED, expected))
         base_tree = self.call('/git/commits/' + expected)['tree']['sha']
         tree = self.call('/git/trees', {'base_tree': base_tree, 'tree': [
             {'path': path, 'mode': '100644', 'type': 'blob',
@@ -98,7 +106,10 @@ class GitHub:
             if self.head() != commit['sha']:
                 raise
         for path, value in files.items():
-            if self.read(path) != value:
+            readback = self.read(path)
+            if path == FEED:
+                validate_feed(readback)
+            if readback != value:
                 raise RuntimeError('GitHub main readback mismatch: ' + path)
         return commit['sha']
 
@@ -132,6 +143,7 @@ ITEM_KEYS = {'id', 'observed_at', 'title', 'summary', 'tickers', 'sectors', 'evi
 
 
 def validate_item(item):
+    validate_schema_item(item)
     if not isinstance(item, dict) or set(item) != ITEM_KEYS:
         raise ValueError('Item keys violate scout-feed-v1')
     if not re.fullmatch(r'scout-\d{8}-\d{4}-[a-z0-9-]+', item['id']):
@@ -179,6 +191,7 @@ def compose(current, result, clock, check_sources=True):
     old_fingerprints = {fingerprint(x) for x in current['items']}
     fresh = []
     for item in result['items']:
+        item = normalize_item(item)
         validate_item(item)
         if item['id'] in old_ids or fingerprint(item) in old_fingerprints:
             continue
@@ -312,11 +325,11 @@ def main():
         return
     head = gh.head()
     current = gh.read(FEED, head)
-    if current.get('feed_version') != 'scout-feed-v1':
-        raise ValueError('Unexpected production feed version')
+    validate_feed(current)
     state['attempts'] = {'slot': slot.isoformat(), 'count':
                          attempts.get('count', 0) + 1 if attempts.get('slot') == slot.isoformat() else 1}
     state['last_started_at'] = clock.isoformat()
+    # Attempt diagnostics do not advance completed_slot, last_success_at or public heartbeat.
     gh.publish(head, {STATE: state})
     try:
         result, evidence = research(current, clock)
@@ -349,3 +362,4 @@ if __name__ == '__main__':
     except Exception as exc:
         print('Scout failed:', str(exc), file=sys.stderr)
         sys.exit(1)
+
