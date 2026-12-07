@@ -1,8 +1,124 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T14:25:59-05:00",
-  "as_of_et": "12/7/2026, 2:25 PM ET",
+  "generated_at": "2026-12-07T15:34:24-05:00",
+  "as_of_et": "12/7/2026, 3:34 PM ET",
   "items": [
+    {
+      "id": "scout-20261207-1530-oil",
+      "observed_at": "2026-12-07T15:34:24-05:00",
+      "title": "Brent and WTI settle down 1.9% at two-week lows despite tanker risk",
+      "summary": "WSJ and MarketWatch report Dec 7 crude settlements of Brent $89.89 and WTI $81.59, both down 1.9%, reversing the morning gains. Supply-surplus concerns and recovering regional flows outweigh the immediate security premium. UKMTO and active MARAD advisories support persistent shipping risk, but this sweep did not establish additional physical export losses, a fresh refinery/pipeline outage or a new oil-specific sanctions action. Earlier XLE -0.25% at 11:39 AM and XOP -0.134% at 10:59 AM are not synchronous afternoon quotes; updated freight and comparable late-session ETF prices were unavailable. Watch actual loadings, freight, inventory data and renewed crude strength; falling prices do not prove safe transit.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 7 settlement",
+          "value": "Brent $89.89 (-1.9%); WTI $81.59 (-1.9%)"
+        },
+        {
+          "label": "Physical flows",
+          "value": "No incremental loss quantified in this sweep"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Dec 9 EIA report, cargo departures, freight and ETF relative strength"
+        }
+      ],
+      "key_finding": "The settlement confirms that the morning security-premium rally failed; physical transit risk remains elevated.",
+      "sources": [
+        {
+          "title": "MarketWatch settlement",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/rising-crude-supplies-outweigh-concerns-over-middle-east-tanker-attacks-oil-prices-settle-at-two-week-lows--073rlrgw6aTg4vIGcUlN"
+        },
+        {
+          "title": "WSJ settlement",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe"
+        },
+        {
+          "title": "UKMTO",
+          "url": "https://www.ukmto.org/"
+        },
+        {
+          "title": "MARAD",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "EIA",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1425-oil"
+    },
+    {
+      "id": "scout-20261207-1530-breadth",
+      "observed_at": "2026-12-07T15:34:24-05:00",
+      "title": "Afternoon selling extends from chips into industrials and transports",
+      "summary": "AP reported S&P 500 -1.2%, Dow -0.8%, Nasdaq -1.8%, Nvidia -6.9% and Tesla -10.9% in its Dec 7 session update, with exact quote times unavailable. MarketWatch reported major indexes near session lows, Intel -6.7% and Sandisk -12%. Reuters independently described broad weakness into the afternoon. Earlier Yahoo Finance at 12:28 PM ET had Dow -0.5%, S&P -1.0%, Nasdaq -1.5%. AP reported 10-year yield 5.01%. This is a broadening risk-off move, not evidence of new widespread AI order cancellations. Watch closing breadth, yields, Nvidia filing, Broadcom earnings and Dec 9 Fed decision; improving breadth or reassuring company disclosures would weaken the inference.",
+      "tickers": [
+        "NVDA",
+        "INTC",
+        "SNDK",
+        "CAT",
+        "QQQ",
+        "SPY"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Industrials",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:28 PM ET Yahoo update",
+          "value": "Dow -0.5%, S&P -1.0%, Nasdaq -1.5%"
+        },
+        {
+          "label": "Later AP update; exact quote times unavailable",
+          "value": "Dow -0.8%, S&P -1.2%, Nasdaq -1.8%, NVDA -6.9%"
+        },
+        {
+          "label": "MarketWatch session report",
+          "value": "INTC -6.7%; SNDK -12%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Closing breadth, yields, Dec 9 Fed decision and chip disclosures"
+        }
+      ],
+      "key_finding": "Selling has broadened beyond the morning hardware-specific weakness, increasing near-term market stress.",
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
+        },
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/dow-s-p-500-and-nasdaq-trade-near-session-lows-on-track-for-lowest-closes-since-thanksgiving-eve-0JHThPteVgIO0FHnTYDd"
+        },
+        {
+          "title": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/wall-street-extends-the-day-faces-test-of-overnight-liquidity-5071529"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261207-1425-bkv-sm",
       "observed_at": "2026-12-07T14:25:59-05:00",
@@ -57,66 +173,6 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261207-1425-oil",
-      "observed_at": "2026-12-07T14:25:59-05:00",
-      "title": "Another Hormuz tanker incident reported; no damage reported, crude confirmation remains mixed",
-      "summary": "Anadolu and maritime monitor Clearwater independently reported a Dec 7 UKMTO notice of a tanker struck in Hormuz, with crew safe and no reported damage or environmental impact. Both reports trace to UKMTO; the official recent-incidents page reviewed lists earlier attacks. MARAD Hormuz and Red Sea advisories remain active. Reuters morning price snapshot was Brent $92.18 and WTI $83.31 at 9:13 AM ET; AP later reported Brent $90.61 (-1.1%), with quote time unspecified. Earlier reported regional flows of 81% of prewar and Hormuz 53% remain the last available estimates, not newly verified in this sweep. No additional realized export loss quantified. Comparable fresh XLE/XOP or freight quotes not established. Watch actual cargo departures, freight and Dec 9 EIA inventory report.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 7 incident",
-          "value": "Reported by two outlets citing UKMTO; no damage reported"
-        },
-        {
-          "label": "Crude",
-          "value": "9:13 AM ET Brent $92.18; WTI $83.31; later AP Brent $90.61, time unspecified"
-        },
-        {
-          "label": "Physical flow",
-          "value": "No incremental export loss quantified"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Cargo volumes, freight, EIA inventories"
-        }
-      ],
-      "key_finding": "A further reported security incident sustains transit risk, but neither physical loss nor renewed price acceleration is established.",
-      "sources": [
-        {
-          "title": "Anadolu reporting UKMTO",
-          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-hormuz-maritime-watchdog-says-/4150854"
-        },
-        {
-          "title": "Clearwater maritime notice",
-          "url": "https://www.cwdynamics.com/alerts/alert/33718"
-        },
-        {
-          "title": "MARAD advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "Reuters crude",
-          "url": "https://live.euronext.com/en/financial-news/oil-rises-tanker-attacks-add-supply-concerns"
-        },
-        {
-          "title": "AP market update",
-          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1328-oil"
     },
     {
       "id": "scout-20261207-1328-gev",
@@ -223,60 +279,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261207-1254-neocloud",
-      "observed_at": "2026-12-07T12:54:13-05:00",
-      "title": "Neocloud spending forecast cut about 40%; financing and power constraints weigh",
-      "summary": "Bloomberg Intelligence lowered its 2027–2030 forecast from $1.27 trillion to $754.8 billion. Yahoo Finance reported sector selling at 10:50 AM ET; Nebius was reported down 5% at 10:27 AM ET. CoreWeave financing disclosures reported by WSJ indicate funding for existing backlog through 2027, including equity and secured borrowing. Forecast reductions are not confirmed contract cancellations. Watch financing costs, power commissioning, backlog conversion and company capex guidance.",
-      "tickers": [
-        "CRWV",
-        "NBIS",
-        "IREN"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Data-center power",
-        "Credit"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Forecast",
-          "value": "$754.8B versus $1.27T"
-        },
-        {
-          "label": "NBIS",
-          "value": "Down 5% in 10:27 AM ET report"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Funding costs, commissioning and contracted backlog conversion"
-        }
-      ],
-      "key_finding": "Capital availability and construction constraints threaten growth timing, not necessarily underlying demand.",
-      "sources": [
-        {
-          "title": "Bloomberg",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html"
-        },
-        {
-          "title": "Yahoo Finance",
-          "url": "https://sg.finance.yahoo.com/news/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html"
-        },
-        {
-          "title": "Nebius price report",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-5-neocloud-spending-152723723.html"
-        },
-        {
-          "title": "WSJ financing",
-          "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T14:25:59-05:00",
+  "last_checked_at": "2026-12-07T15:34:24-05:00",
   "last_check_status": "new_findings"
 }
