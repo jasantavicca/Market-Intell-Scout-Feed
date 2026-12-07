@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-06T14:25:36-05:00",
-  "as_of_et": "12/6/2026, 2:25 PM ET",
+  "generated_at": "2026-12-07T04:25:17-05:00",
+  "as_of_et": "12/7/2026, 4:25 AM ET",
   "items": [
     {
-      "id": "scout-20261206-1230-oil",
-      "observed_at": "2026-12-06T12:32:55-05:00",
-      "title": "New UKMTO tanker attack warning adds risk to UAE oil-export bypass routes",
-      "summary": "UKMTO warning 234-26 records a December 6 tanker attack reported by the vessel security officer; Reuters and Anadolu separately reported the official notice. Crew were reported safe and no environmental impact was reported. This is an additional documented incident relative to the prior Scout feed, not confirmation of Iran's separate claims of five tanker explosions. Existing transit disruption is severe; no additional cargo loss, export volume reduction or refinery shutdown has been quantified in the sources reviewed. Friday crude settlements remain the latest price baseline. MARAD's Hormuz and Red Sea advisories remain active; OFAC's latest Iran-related designation is Dec 2. EIA's Dec 2 report and Baker Hughes' Dec 4 rig count remain the latest published readings; CFTC positions dated Dec 1 are available. IEA's Nov 13 report forecasts a fourth-quarter surplus as Gulf exports recovered, but OPEC+ on Nov 29 warned about elevated freight and insurance costs. That supply recovery is exposed to further maritime disruption. Watch Sunday futures reopening, verified vessel clearances and actual export volumes; absence of incremental physical losses or a sustained price response would weaken the shock thesis. No new comprehensive freight quote was verified.",
+      "id": "scout-20261207-0425-oil",
+      "observed_at": "2026-12-07T04:25:17-05:00",
+      "title": "Brent and WTI rebound as maritime advisory documents five tanker attacks near UAE export hubs",
+      "summary": "JMIC documented five attacks on tankers at UAE anchorages on Dec 4–6, including the incident previously carried by this feed. Fujairah is an outlet for UAE crude that bypasses Hormuz. Reuters recorded Brent at $93.00 (+1.50%) and WTI at $84.55 (+1.68%) at 3:23 AM ET Monday. This is an early price response to shipping and supply risk. A new loss of export barrels or a shutdown of the Fujairah bypass pipeline or a refinery remains unverified. JMIC reported about 33 U.S.-assisted transits per day on Dec 3–5 versus 34 previously. Kpler figures cited by WSJ put regional oil flows at 81% of prewar levels and Hormuz shipments at 53% in the week to Dec 1, before the attacks. Steady loadings and a reversal of the crude gains would weaken the case for a lasting supply shock.",
       "tickers": [
         "CL",
         "BRN",
@@ -21,91 +21,59 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Official warning",
-          "value": "UKMTO 234-26, Dec 6; tanker struck while anchored; crew safe; no environmental impact reported."
+          "label": "Shipping risk",
+          "value": "JMIC Update 120 catalogs five UAE anchorage attacks. UKMTO also logged a separate tanker incident involving military forces. JMIC reported steady northern Red Sea/Suez traffic and no confirmed southern Red Sea commercial-shipping disruption in its update."
         },
         {
-          "label": "Market baseline",
-          "value": "Friday Brent $91.63 and WTI $83.15, both approximately -1.4%; XLE +0.1%, XOP -0.33% (prior verified feed). No Sunday crude futures print yet."
+          "label": "Market response",
+          "value": "Reuters, Dec 7 at 3:23 AM ET: Brent $93.00 (+1.50%), WTI $84.55 (+1.68%). Early indicative ETF quotes: XLE +0.70% at 4:21 AM ET and XOP +0.86% at 3:23 AM ET. At Friday's close XLE gained 0.13% and XOP slipped 0.33%."
         },
         {
-          "label": "Supply buffers",
-          "value": "EIA Dec 2: commercial crude +3.3M barrels; SPR -3.0M. Baker Hughes Dec 4: US rigs 607, unchanged."
-        },
-        {
-          "label": "Slower indicators",
-          "value": "CFTC Dec 1 positions available; IEA Nov 13 forecasts Q4 surplus; OPEC+ Nov 29 warns shipping and insurance costs remain elevated."
+          "label": "Freight and physical flow",
+          "value": "Baltic's Friday Gulf-to-China and Gulf-of-Oman-to-China VLCC freight benchmarks fell on the week. Fresh post-attack freight and insurance quotes and incremental cargo losses remain unverified."
         },
         {
           "label": "Next indicators",
-          "value": "Sunday futures reopening, verified cargo flows and port operations, freight/insurance, API Dec 8 and EIA Dec 9."
+          "value": "Fujairah loadings and port operations, Hormuz transit counts, fresh freight and insurance quotes, U.S. cash-session energy breadth, API Dec 8 and EIA Dec 9."
         }
       ],
-      "key_finding": "Another officially reported tanker attack increases the security risk to Gulf export routes, but incremental physical supply loss and market confirmation remain unestablished.",
+      "key_finding": "Crude futures now confirm an early price reaction to shipping risk near the UAE's Hormuz bypass. The size of any new disruption to oil exports remains unverified.",
       "sources": [
         {
-          "title": "UKMTO official incident register",
-          "url": "https://www.ukmto.org/?gsid=56780bde-4f0d-4af6-a7c5-fe33b26f431b"
+          "title": "JMIC official maritime advisory, Update 120",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf"
         },
         {
-          "title": "Reuters via Arab News",
-          "url": "https://www.arabnews.pk/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3009158"
+          "title": "UKMTO advisory 235-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261206-ukmto_advisory-235-26.pdf?rev=aeea0eb770be4247b7bf89b1219d501c"
         },
         {
-          "title": "Anadolu reporting",
-          "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unidentified-projectile-near-uaes-khor-fakkan-uk-maritime-agency/4149530"
+          "title": "Reuters crude market update via StreetInsider",
+          "url": "https://new.streetinsider.com/Reuters/Oil%2Brises%2Bas%2Bmuch%2Bas%2B%241.50%2Ba%2Bbarrel%2Bon%2Bsupply%2Bconcerns%2C%2Btanker%2Battacks/27441148.html"
         },
         {
-          "title": "AP regional update",
-          "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"
+          "title": "WSJ crude update and Kpler flows",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3"
         },
         {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
+          "title": "Baltic Exchange weekly freight update via The Edge",
+          "url": "https://theedgemalaysia.com/node/828559"
         },
         {
-          "title": "OFAC Iran sanctions",
-          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions"
+          "title": "XLE prices",
+          "url": "https://stockanalysis.com/etf/xle/history/"
         },
         {
-          "title": "EIA weekly report",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/"
-        },
-        {
-          "title": "Baker Hughes rig count",
-          "url": "https://rigcount.bakerhughes.com/"
-        },
-        {
-          "title": "CFTC petroleum positions",
-          "url": "https://www.cftc.gov/dea/futures/petroleum_sf.htm"
-        },
-        {
-          "title": "IEA November oil report",
-          "url": "https://www.iea.org/reports/oil-market-report-november-2026"
-        },
-        {
-          "title": "OPEC Nov 29 statement",
-          "url": "https://www.opec.org/pr-detail/2055623-29-november-2026.html"
-        },
-        {
-          "title": "UKMTO weekly transit overview",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_vra_overview_u.pdf?rev=7f1f4ea01bd44fb3b16a420b62a2ee24"
-        },
-        {
-          "title": "Friday crude settlement recap",
-          "url": "https://vistamark.com/insights/markets-at-a-glance/"
-        },
-        {
-          "title": "XLE history",
-          "url": "https://chartexchange.com/symbol/nyse-xle/historical"
-        },
-        {
-          "title": "XOP history",
+          "title": "XOP prices",
           "url": "https://stockanalysis.com/etf/xop/history/"
+        },
+        {
+          "title": "EIA weekly petroleum status",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261206-0930-oil"
+      "supersedes": "scout-20261206-1230-oil"
     },
     {
       "id": "scout-20261206-1130-nvidia-doj",
@@ -337,6 +305,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-06T14:25:36-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-07T04:25:17-05:00",
+  "last_check_status": "new_findings"
 }
