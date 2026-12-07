@@ -1,8 +1,124 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T17:34:28-05:00",
-  "as_of_et": "12/7/2026, 5:34 PM ET",
+  "generated_at": "2026-12-07T18:33:36-05:00",
+  "as_of_et": "12/7/2026, 6:33 PM ET",
   "items": [
+    {
+      "id": "scout-20261207-1830-tol",
+      "observed_at": "2026-12-07T18:33:36-05:00",
+      "title": "Toll Brothers falls after hours as housing demand weakens ahead of Fed",
+      "summary": "The 4:30 PM ET company release reported quarterly EPS $4.11 versus $4.58 a year ago and $4.86 consensus reported by WSJ. Net signed contracts fell to 2,217 from 2,598; backlog value fell to $4.81B from $5.49B. The company attributed slower demand to rising mortgage rates and uncertainty. Wall Street Observer reported $137.12 (-5.3%) at 4:40 PM ET; WSJ later reported approximately -7% in extended trading without a precise quote time. FY2026 operating cash flow was $1.2B; cash $1.66B and net debt-to-capital 10.9%. The results suggest rate sensitivity extends beyond technology, but one luxury builder is not proof of economy-wide contraction. Watch the Dec 8 earnings call, mortgage rates, orders and Dec 9 Fed decision.",
+      "tickers": [
+        "TOL",
+        "ITB",
+        "XHB"
+      ],
+      "sectors": [
+        "Housing",
+        "Macro",
+        "Interest rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "4:40 PM ET extended trading",
+          "value": "$137.12 (-5.3%)"
+        },
+        {
+          "label": "Q4 EPS",
+          "value": "$4.11 versus $4.86 consensus and $4.58 prior year"
+        },
+        {
+          "label": "Demand",
+          "value": "Signed contracts -14.7% year over year; backlog $4.81B"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Dec 8 8:30 AM ET call; mortgage rates; Dec 9 Fed"
+        }
+      ],
+      "key_finding": "A material earnings miss and weaker orders show rate-related demand stress beyond the AI trade.",
+      "sources": [
+        {
+          "title": "Company results via GlobeNewswire",
+          "url": "https://whig.marketminute.com/article/gnwcq-2026-12-7-toll-brothers-reports-fy-2026-fourth-quarter-results"
+        },
+        {
+          "title": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/toll-bros-says-rising-rates-weighed-further-on-housing-demand-0f083d55"
+        },
+        {
+          "title": "Timed extended-hours quote",
+          "url": "https://wallstreetobserver.com/articles/toll-brothers-earnings-fiscal-fourth-quarter"
+        },
+        {
+          "title": "Barron's",
+          "url": "https://www.barrons.com/articles/toll-brothers-earnings-stock-price-7226959a"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261207-1830-rotation",
+      "observed_at": "2026-12-07T18:33:36-05:00",
+      "title": "Closing sector divergence: communications rise while technology and industrials lead losses",
+      "summary": "Two end-of-day summaries report communication services +1.74%, healthcare -0.02%, technology -2.23%, industrials -2.19%, utilities -0.56% and energy -0.67%. AP independently confirms S&P 500 -1.0%, Nasdaq -1.5%, Dow -0.7% and Russell 2000 -1.7%. One sector rose while ten declined, per ByLiem; VIX approximately 23.4 and 10-year Treasury yield about 5%. The sector snapshots may share underlying market data, so they do not establish independent causal explanations. Relative healthcare and communications resilience contrasts with AI hardware weakness; widespread order cancellation remains unverified. Watch sustained breadth, Nvidia filing, Broadcom earnings and the Fed decision. No synchronized final XOP quote established.",
+      "tickers": [
+        "XLC",
+        "XLV",
+        "XLK",
+        "XLI",
+        "XLU",
+        "XLE",
+        "QQQ",
+        "IWM"
+      ],
+      "sectors": [
+        "Sector rotation",
+        "Semiconductors",
+        "Software",
+        "Utilities",
+        "Healthcare",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 7 close",
+          "value": "XLC +1.74%; XLV -0.02%; XLK -2.23%; XLI -2.19%"
+        },
+        {
+          "label": "Broad market",
+          "value": "S&P -1.0%; Nasdaq -1.5%; Russell 2000 -1.7%"
+        },
+        {
+          "label": "Risk indicators",
+          "value": "VIX approximately 23.4; 10-year yield approximately 5%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Breadth, Dec 9 Fed, Nvidia filing, Broadcom earnings"
+        }
+      ],
+      "key_finding": "Closing sector data show broad selling with selective resilience, not a uniform move out of every technology-linked business.",
+      "sources": [
+        {
+          "title": "AP closing indexes",
+          "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+        },
+        {
+          "title": "ByLiem sector close",
+          "url": "https://byliem.com/en/heatmap/us/2026-12-07"
+        },
+        {
+          "title": "Portfolio Terminal closing sectors",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-7-2026"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1630-close"
+    },
     {
       "id": "scout-20261207-1730-oil-transits",
       "observed_at": "2026-12-07T17:34:28-05:00",
@@ -125,57 +241,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261207-1630-close",
-      "observed_at": "2026-12-07T16:27:02-05:00",
-      "title": "Chip-led selloff persists into close, with modest late recovery",
-      "summary": "AP's closing report puts S&P 500 down 1.0% to 7,222.54, Nasdaq down 1.5% to 23,826.04 and Dow down 0.7% to 50,420.61. Nvidia fell 5.7%, Micron 6.8%, Broadcom 2.2% and Tesla 10.4%. Reuters independently reported opening weakness; AP's closing levels are not independently verified to the same precision. Losses also reached industrials and transportation. Ten-year Treasury yield reported at 5.00%. Index declines moderated versus the prior afternoon snapshot, but material AI hardware stress remains. Watch Dec 9 Fed decision, Nvidia filing, Broadcom earnings and Dec 10 CPI. No new widespread order cancellation established.",
-      "tickers": [
-        "NVDA",
-        "MU",
-        "AVGO",
-        "TSLA",
-        "SPY",
-        "QQQ"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Macro"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "4 PM ET close, AP",
-          "value": "S&P -1.0%; Nasdaq -1.5%; Dow -0.7%"
-        },
-        {
-          "label": "Stocks",
-          "value": "NVDA -5.7%; MU -6.8%; AVGO -2.2%; TSLA -10.4%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Fed, Nvidia filing, Broadcom earnings, CPI"
-        }
-      ],
-      "key_finding": "A late improvement did not reverse the broad risk-off session.",
-      "sources": [
-        {
-          "title": "AP closing report",
-          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
-        },
-        {
-          "title": "Reuters opening report",
-          "url": "https://www.investing.com/news/stock-market-news/nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops-5071266"
-        },
-        {
-          "title": "Reuters premarket context",
-          "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1530-breadth"
-    },
-    {
       "id": "scout-20261207-1425-bkv-sm",
       "observed_at": "2026-12-07T14:25:59-05:00",
       "title": "BKV plunges 30% while SM Energy gains on $2B Eagle Ford transaction",
@@ -229,64 +294,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261207-1328-gev",
-      "observed_at": "2026-12-07T13:28:20-05:00",
-      "title": "GE Vernova slides another 7% as AI power-demand assumptions are challenged",
-      "summary": "GE Vernova traded at $728.94 (-7.16%) at 10:49 AM ET, following a 6.68% Friday decline. JPMorgan lowered its rating and target to $950 from $1,000 after Redburn raised turbine oversupply concerns Friday. The company's Q3 filing reported $197B total backlog, $29B quarterly orders and $5.4B free cash flow; gas power equipment backlog and reservations reached 122 GW. This is a valuation and future demand concern, not a confirmed order cancellation. Non-AI electricity demand could offset slower hyperscaler spending. Watch turbine bookings, cancellation rates, capacity and margins.",
-      "tickers": [
-        "GEV",
-        "ETN",
-        "PWR"
-      ],
-      "sectors": [
-        "Data-center power",
-        "Grid",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:49 AM ET",
-          "value": "GEV $728.94 (-7.16%)"
-        },
-        {
-          "label": "Dec 4 close",
-          "value": "-6.68%"
-        },
-        {
-          "label": "Q3 company filing",
-          "value": "$197B backlog; $29B orders; 122 GW gas equipment backlog and reservations"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Orders, utilization, cancellations and guidance"
-        }
-      ],
-      "key_finding": "A second major downgrade extends AI infrastructure stress into power equipment despite a substantial existing backlog.",
-      "sources": [
-        {
-          "title": "Barron's",
-          "url": "https://www.barrons.com/articles/ge-vernova-stock-downgrade-rating-ai-f074032e"
-        },
-        {
-          "title": "Investing.com",
-          "url": "https://ca.investing.com/news/stock-market-news/why-is-ge-vernova-stock-sliding-today-93CH-4998830"
-        },
-        {
-          "title": "SEC company earnings release",
-          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm"
-        },
-        {
-          "title": "Google Finance timed quote",
-          "url": "https://www.google.com/finance/quote/GEV%3ANYSE"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T17:34:28-05:00",
+  "last_checked_at": "2026-12-07T18:33:36-05:00",
   "last_check_status": "new_findings"
 }
