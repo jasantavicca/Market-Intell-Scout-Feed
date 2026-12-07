@@ -64,14 +64,14 @@ who writes it is interchangeable. Written 2026-11-24 at Joseph's direction.
 1. Read the current `scout-latest.json` on `main` (note its SHA and
    `last_checked_at`). If it already covers this slot, stop.
 2. Run the sweep; build the new file content in full (schema above).
-3. **Mandatory executable gate for BOTH ChatGPT and Muse, including fallback,
-   manual and quiet runs:** use `scout/publish.py candidate.json --expected-head
-   <SHA>` with the repository-scoped `GITHUB_TOKEN` in the environment. Do not
-   commit feed JSON directly through the contents API or a raw git command.
-   The publisher serializes and normalizes recognized evidence-grade spellings,
-   then strictly validates the COMPLETE serialized feed, including retained
-   items, all approved fields, source rows/HTTP(S) URLs and Detroit timestamps.
-   `--validate-only` checks a candidate without publishing it.
+3. **Mandatory validation gate for BOTH ChatGPT and Muse:** use the shared
+   publisher when its repository-scoped token is available. When unavailable,
+   the authenticated GitHub connector is an authorized alternative ONLY if
+   the operator executes equivalent normalization and complete strict validation
+   before the SHA-conditional contents update, and strict validation of the
+   actual readback without normalization. Fetch the shared validator and apply
+   all its checks; if equivalence cannot be established, fail closed.
+   Never publish an unvalidated candidate. Preserve quiet-run items exactly.
 4. An uncorrectable violation must fail before creating a tree or commit. Keep
    the previous valid feed and public heartbeat. Do not stamp a failed research
    pass as quiet/successful, drop a bad item, or change its evidence meaning.
