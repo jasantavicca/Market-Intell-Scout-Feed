@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T04:25:17-05:00",
-  "as_of_et": "12/7/2026, 4:25 AM ET",
+  "generated_at": "2026-12-07T07:34:04-05:00",
+  "as_of_et": "12/7/2026, 7:34 AM ET",
   "items": [
     {
-      "id": "scout-20261207-0425-oil",
-      "observed_at": "2026-12-07T04:25:17-05:00",
-      "title": "Brent and WTI rebound as maritime advisory documents five tanker attacks near UAE export hubs",
-      "summary": "JMIC documented five attacks on tankers at UAE anchorages on Dec 4–6, including the incident previously carried by this feed. Fujairah is an outlet for UAE crude that bypasses Hormuz. Reuters recorded Brent at $93.00 (+1.50%) and WTI at $84.55 (+1.68%) at 3:23 AM ET Monday. This is an early price response to shipping and supply risk. A new loss of export barrels or a shutdown of the Fujairah bypass pipeline or a refinery remains unverified. JMIC reported about 33 U.S.-assisted transits per day on Dec 3–5 versus 34 previously. Kpler figures cited by WSJ put regional oil flows at 81% of prewar levels and Hormuz shipments at 53% in the week to Dec 1, before the attacks. Steady loadings and a reversal of the crude gains would weaken the case for a lasting supply shock.",
+      "id": "scout-20261207-0730-oil",
+      "observed_at": "2026-12-07T07:34:04-05:00",
+      "title": "Crude extends early rebound; analysts lower December Gulf loading forecasts",
+      "summary": "Reuters recorded Brent $93.29 and WTI $84.67 at 3:55 AM ET, both +1.8% from Friday, up modestly from the prior feed's 3:23 AM readings. WSJ independently reported the rebound. Maritime attacks are already documented; Reuters cites lower projected December Gulf loadings, not measured incremental losses. XLE was +0.82% at 4:19 AM ET on StockMarketWatch; comparable timed XOP quote not established. No verified new pipeline or refinery shutdown. Watch actual cargo volumes, freight, insurance and regular-session energy relative strength; a reversal with stable loadings would weaken the supply-shock thesis.",
       "tickers": [
         "CL",
         "BRN",
@@ -21,222 +21,182 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Shipping risk",
-          "value": "JMIC Update 120 catalogs five UAE anchorage attacks. UKMTO also logged a separate tanker incident involving military forces. JMIC reported steady northern Red Sea/Suez traffic and no confirmed southern Red Sea commercial-shipping disruption in its update."
+          "label": "3:55 AM ET futures",
+          "value": "Brent $93.29 (+1.8%); WTI $84.67 (+1.8%)"
         },
         {
-          "label": "Market response",
-          "value": "Reuters, Dec 7 at 3:23 AM ET: Brent $93.00 (+1.50%), WTI $84.55 (+1.68%). Early indicative ETF quotes: XLE +0.70% at 4:21 AM ET and XOP +0.86% at 3:23 AM ET. At Friday's close XLE gained 0.13% and XOP slipped 0.33%."
+          "label": "Energy equities",
+          "value": "XLE +0.82% at 4:19 AM ET; XOP comparable quote unavailable"
         },
         {
-          "label": "Freight and physical flow",
-          "value": "Baltic's Friday Gulf-to-China and Gulf-of-Oman-to-China VLCC freight benchmarks fell on the week. Fresh post-attack freight and insurance quotes and incremental cargo losses remain unverified."
+          "label": "Physical flow",
+          "value": "Lower December loading projections, not verified realized losses"
         },
         {
           "label": "Next indicators",
-          "value": "Fujairah loadings and port operations, Hormuz transit counts, fresh freight and insurance quotes, U.S. cash-session energy breadth, API Dec 8 and EIA Dec 9."
+          "value": "Actual export volumes, freight, EIA Dec 9, XLE/XOP regular session"
         }
       ],
-      "key_finding": "Crude futures now confirm an early price reaction to shipping risk near the UAE's Hormuz bypass. The size of any new disruption to oil exports remains unverified.",
+      "key_finding": "The security premium has market confirmation; the size of any additional physical supply shock remains uncertain.",
       "sources": [
         {
-          "title": "JMIC official maritime advisory, Update 120",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf"
+          "title": "Reuters crude update",
+          "url": "https://za.investing.com/news/commodities-news/oil-rises-almost-2-on-supply-concerns-tanker-attacks-4614010"
         },
         {
-          "title": "UKMTO advisory 235-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261206-ukmto_advisory-235-26.pdf?rev=aeea0eb770be4247b7bf89b1219d501c"
-        },
-        {
-          "title": "Reuters crude market update via StreetInsider",
-          "url": "https://new.streetinsider.com/Reuters/Oil%2Brises%2Bas%2Bmuch%2Bas%2B%241.50%2Ba%2Bbarrel%2Bon%2Bsupply%2Bconcerns%2C%2Btanker%2Battacks/27441148.html"
-        },
-        {
-          "title": "WSJ crude update and Kpler flows",
+          "title": "WSJ oil markets",
           "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3"
         },
         {
-          "title": "Baltic Exchange weekly freight update via The Edge",
-          "url": "https://theedgemalaysia.com/node/828559"
+          "title": "XLE premarket",
+          "url": "https://stockmarketwatch.com/stock/XLE/premarket"
         },
         {
-          "title": "XLE prices",
-          "url": "https://stockanalysis.com/etf/xle/history/"
-        },
-        {
-          "title": "XOP prices",
-          "url": "https://stockanalysis.com/etf/xop/history/"
-        },
-        {
-          "title": "EIA weekly petroleum status",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/"
+          "title": "Reuters maritime report",
+          "url": "https://www.arabnews.com/middle-east/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend-3015503"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261206-1230-oil"
+      "supersedes": "scout-20261207-0425-oil"
     },
     {
-      "id": "scout-20261206-1130-nvidia-doj",
-      "observed_at": "2026-12-06T11:30:47-05:00",
-      "title": "Nvidia: attorney general says DOJ has no evidence of crimes by company or CEO; controls inquiry remains unresolved",
-      "summary": "In a Sunday ABC interview reported at 9:04 AM ET, Attorney General Todd Blanche said DOJ has no evidence of a crime by Nvidia or its CEO and described Nvidia as assisting export-law investigations involving other companies. Reuters independently reported his remarks. This narrows the criminal-risk narrative but does not close investigations or resolve Nvidia's Friday late-filing notice and disclosed internal-control weaknesses. NVDA closed Friday at $138.81, down 7.81%; no Sunday equity price is available yet. The company's filing extension through Dec 9 and board investigation remain key tests. Watch the actual 10-Q, any formal agency action and overnight/regular-session price and volume.",
+      "id": "scout-20261207-0730-ai-rotation",
+      "observed_at": "2026-12-07T07:34:04-05:00",
+      "title": "AI hardware weakness persists despite weekend DOJ clarification; cloud shares diverge",
+      "summary": "Reuters' 6:03 AM ET dispatch reported Nvidia down 3.5% premarket after Friday's 7.8% decline; AMD, Broadcom and Micron down 1.2–3.1%, while Alphabet and Amazon rose 1.2% and 0.3%. IBD and MarketWatch separately reported tech weakness. Reuters also reports bank scrutiny and financing delays tied to Asian chip-export licensing, a potential capex headwind. Sunday DOJ remarks do not resolve the delayed filing or controls investigation. No confirmed broad cancellation of AI orders. Watch the Dec 9 filing, Broadcom earnings, credit spreads and Fed decision; sustained breadth improvement or reassuring disclosures would weaken the stress thesis.",
       "tickers": [
-        "NVDA"
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "MU",
+        "GOOGL",
+        "AMZN"
       ],
       "sectors": [
         "Semiconductors",
         "AI infrastructure",
-        "Corporate governance"
+        "International",
+        "Cloud"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "New disclosure",
-          "value": "ABC interview reported Dec 6, 9:04 AM ET: attorney general says DOJ has no evidence of criminal conduct by Nvidia or CEO; export-law investigations continue."
+          "label": "Premarket, Reuters 6:03 AM ET report",
+          "value": "NVDA -3.5%; AMD/AVGO/MU -1.2% to -3.1%; GOOGL +1.2%, AMZN +0.3%"
         },
         {
-          "label": "Market baseline",
-          "value": "Friday close $138.81, -7.81%; Sunday equity reaction not yet available."
-        },
-        {
-          "label": "Fundamental risk",
-          "value": "Internal-control weaknesses and delayed 10-Q remain unresolved; no conclusion about future regulatory action."
+          "label": "Financing",
+          "value": "Reuters reports greater bank scrutiny and delayed syndications in Asian AI infrastructure"
         },
         {
           "label": "Next indicators",
-          "value": "10-Q by Dec 9, board investigation, formal regulatory updates and next trading session."
+          "value": "10-Q, Broadcom earnings, Fed decision, credit spreads and market breadth"
         }
       ],
-      "key_finding": "Sunday remarks reduce one specific criminal-risk concern but are not a resolution of the accounting, governance or export-control uncertainties.",
+      "key_finding": "Premarket divergence confirms continued hardware-specific stress rather than a uniform AI selloff.",
       "sources": [
         {
-          "title": "ABC News original interview report",
-          "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+          "title": "Reuters premarket",
+          "url": "https://www.aol.com/articles/p-dow-futures-drift-investors-110354000.html"
         },
         {
-          "title": "Reuters report via MarketScreener",
-          "url": "https://in.marketscreener.com/news/blanche-says-us-is-investigating-nvidia-because-of-who-they-are-ce7851d2d089f320"
+          "title": "MarketWatch futures",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/nasdaq-set-to-lead-losses-again-on-ai-doubts-mdHEGeefVHjTha9POee5"
         },
         {
-          "title": "Investor's Business Daily Sunday market preview",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/"
-        },
-        {
-          "title": "WSJ filing delay report",
-          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+          "title": "Reuters Asian financing",
+          "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782"
         }
       ],
       "status": "new",
-      "supersedes": "scout-20261205-0930-nvidia-late-filing"
+      "supersedes": "scout-20261206-1130-nvidia-doj"
     },
     {
-      "id": "scout-20261206-1130-cryptography",
-      "observed_at": "2026-12-06T11:30:47-05:00",
-      "title": "AI labs accelerate post-quantum migration; clarify no immediate public encryption threat",
-      "summary": "The two leading AI labs said in a Dec 5 joint statement that separate research uncovered existing mathematical weaknesses in some cryptography, but not in NIST post-quantum standards. They brought their own migration target forward to first-half 2027, with critical systems earlier. Reuters and AP corroborated the statement. CoinDesk reported Bitcoin rebounding to $44,600 from about $41,400 at 12:56 PM ET Saturday; Sunday's IBD preview reported a rebound above $46,500 without a precise quote time. This is a potentially material security-upgrade spending catalyst, not evidence of a current widespread breach or confirmed vendor contracts. Friday equity gains in security names preceded the clarification. Watch actual enterprise procurement, vendor bookings and crypto stabilization; slower migration or lack of incremental spending would weaken the demand thesis.",
+      "id": "scout-20261207-0730-tesla",
+      "observed_at": "2026-12-07T07:34:04-05:00",
+      "title": "Tesla drops about 8% premarket as SpaceX merger discussions end",
+      "summary": "AP reports Tesla disclosed in a Monday SEC filing that the two companies ended merger negotiations after failing to agree on terms, including valuation. MarketWatch and Business Insider report Tesla down about 8% premarket, precise quote time not provided. This removes a potential combination catalyst; it does not establish a deterioration in standalone operating results. Watch the regular-session price, automotive margins and robotaxi execution; renewed formal talks or stronger standalone results would alter the assessment.",
       "tickers": [
-        "NET",
-        "PANW",
-        "FTNT",
-        "AKAM",
-        "BTC"
+        "TSLA"
       ],
       "sectors": [
-        "Cybersecurity",
-        "Networking",
-        "Software",
-        "Digital assets"
+        "Automotive",
+        "AI",
+        "Corporate events"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Primary announcement",
-          "value": "Dec 5: NIST post-quantum standards unaffected; no immediate public threat; own migration targeted for H1 2027."
+          "label": "Premarket",
+          "value": "Approximately -8% in Monday reports; exact quote time unavailable"
         },
         {
-          "label": "Market confirmation",
-          "value": "BTC $44,600 Saturday 12:56 PM ET after low near $41,400; IBD Sunday preview above $46,500, exact timestamp unavailable."
+          "label": "Catalyst",
+          "value": "Merger discussions terminated, per SEC filing reported by AP"
         },
         {
           "label": "Next indicators",
-          "value": "Enterprise migration budgets, vendor bookings, government procurement and Monday equity prices."
+          "value": "Regular-session reaction and standalone operating metrics"
         }
       ],
-      "key_finding": "Accelerated migration deadlines support a real security spending theme, while the immediate encryption-collapse narrative is not supported by the joint disclosure.",
+      "key_finding": "A material merger expectation has been removed; standalone execution now matters more.",
       "sources": [
         {
-          "title": "Joint statement",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          "title": "AP filing report",
+          "url": "https://apnews.com/article/fb1347340c470afd53d7fb31bbbf9428"
         },
         {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a"
         },
         {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"
-        },
-        {
-          "title": "CoinDesk Saturday market observation",
-          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-        },
-        {
-          "title": "IBD Sunday preview",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/"
+          "title": "Business Insider",
+          "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20261206-0856-rotation",
-      "observed_at": "2026-12-06T08:56:51-05:00",
-      "title": "Friday AI selloff masks selective rotation ahead of Fed and chip earnings",
-      "summary": "Friday Nasdaq fell 2.4%, S&P 500 1.5%, Russell 2000 0.2%. Coherent fell 9.5%, Broadcom 7.8%, while Fortinet gained 8.3% and Akamai 7.3%. AP reported weaker payrolls and falling yields, with Asian technology markets also under pressure. Data-center power names also declined in Friday coverage. This is a selective repricing of AI exposure, not evidence of broad earnings deterioration. Watch Broadcom and Adobe earnings Wednesday, Fed decision and customer capital expenditure disclosures.",
+      "id": "scout-20261207-0730-eprx",
+      "observed_at": "2026-12-07T07:34:04-05:00",
+      "title": "Eupraxia reports positive interim Phase 2b results; post-release price unverified",
+      "summary": "At 6:30 AM ET the company reported its 120 mg dose met the primary histology endpoint at week 24 in the interim RESOLVE analysis. Symptom response was 65% versus 39% on placebo; no treatment-related serious adverse events reported. RTTNews reported shares +15.31% to $7.23 overnight before the result, not a post-release move. Clinical results are company-reported only at this point. Interim sample included 73 patients at week 24 and 16 at week 52; larger final data and FDA feedback remain necessary. Management previously projected runway into H2 2028.",
       "tickers": [
-        "COHR",
-        "AVGO",
-        "FTNT",
-        "AKAM",
-        "NVDA",
-        "VRT",
-        "CEG"
+        "EPRX"
       ],
       "sectors": [
-        "Semiconductors",
-        "Networking",
-        "Software",
-        "Data center power",
-        "International"
+        "Healthcare",
+        "Biotech"
       ],
-      "evidence_grade": "corroborated",
+      "evidence_grade": "single_source",
       "observations": [
         {
-          "label": "Friday close",
-          "value": "Nasdaq -2.4%; S&P 500 -1.5%; Russell 2000 -0.2%"
+          "label": "Company release",
+          "value": "6:30 AM ET; primary endpoint met in 120 mg group"
         },
         {
-          "label": "Rotation",
-          "value": "COHR -9.5%; FTNT +8.3%; AKAM +7.3%"
+          "label": "Prior overnight quote",
+          "value": "$7.23 (+15.31%) reported at 1:33 AM ET, before release"
         },
         {
-          "label": "Rates",
-          "value": "10-year Treasury 5.01% per AP"
+          "label": "Next indicators",
+          "value": "8 AM ET webcast, final Phase 2b data, FDA meeting and post-release price"
         }
       ],
-      "key_finding": "Relative resilience outside AI infrastructure is a meaningful rotation signal; Monday breadth and earnings will test durability.",
+      "key_finding": "Positive randomized interim results are a material development, not yet independent clinical validation or approval.",
       "sources": [
         {
-          "title": "AP market close",
-          "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+          "title": "Company interim results",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html"
         },
         {
-          "title": "Trefis movers",
-          "url": "https://www.trefis.com/stock/spy/articles/631634/sp-500-movers-winners-ftnt-akam-ulta-losers-cohr-orcl-mpwr/2026-12-05"
+          "title": "RTTNews pre-release quote",
+          "url": "https://www.rttnews.com/3720791/eupraxia-eprx-to-report-phase-2b-esophageal-disease-trial-results-monday-shares-up-15-overnight.aspx"
         },
         {
-          "title": "Yahoo week ahead",
-          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+          "title": "Company financial results",
+          "url": "https://www.globenewswire.com/news-release/2026/11/10/3400184/0/en/eupraxia-pharmaceuticals-reports-third-quarter-2026-financial-results.html"
         }
       ],
       "status": "new",
@@ -305,6 +265,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T04:25:17-05:00",
+  "last_checked_at": "2026-12-07T07:34:04-05:00",
   "last_check_status": "new_findings"
 }
