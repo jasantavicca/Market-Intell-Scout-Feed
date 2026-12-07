@@ -1,8 +1,153 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T11:05:17-05:00",
-  "as_of_et": "12/7/2026, 11:05 AM ET",
+  "generated_at": "2026-12-07T12:54:13-05:00",
+  "as_of_et": "12/7/2026, 12:54 PM ET",
   "items": [
+    {
+      "id": "scout-20261207-1254-neocloud",
+      "observed_at": "2026-12-07T12:54:13-05:00",
+      "title": "Neocloud spending forecast cut about 40%; financing and power constraints weigh",
+      "summary": "Bloomberg Intelligence lowered its 2027–2030 forecast from $1.27 trillion to $754.8 billion. Yahoo Finance reported sector selling at 10:50 AM ET; Nebius was reported down 5% at 10:27 AM ET. CoreWeave financing disclosures reported by WSJ indicate funding for existing backlog through 2027, including equity and secured borrowing. Forecast reductions are not confirmed contract cancellations. Watch financing costs, power commissioning, backlog conversion and company capex guidance.",
+      "tickers": [
+        "CRWV",
+        "NBIS",
+        "IREN"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Data-center power",
+        "Credit"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Forecast",
+          "value": "$754.8B versus $1.27T"
+        },
+        {
+          "label": "NBIS",
+          "value": "Down 5% in 10:27 AM ET report"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Funding costs, commissioning and contracted backlog conversion"
+        }
+      ],
+      "key_finding": "Capital availability and construction constraints threaten growth timing, not necessarily underlying demand.",
+      "sources": [
+        {
+          "title": "Bloomberg",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html"
+        },
+        {
+          "title": "Yahoo Finance",
+          "url": "https://sg.finance.yahoo.com/news/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html"
+        },
+        {
+          "title": "Nebius price report",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-5-neocloud-spending-152723723.html"
+        },
+        {
+          "title": "WSJ financing",
+          "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261207-1254-oil",
+      "observed_at": "2026-12-07T12:54:13-05:00",
+      "title": "Brent reverses early gains despite persistent tanker risk",
+      "summary": "Reuters reported Brent $92.18 (+0.60%) and WTI $83.31 (+0.19%) at 9:13 AM ET. AP subsequently reported Brent $90.61 (-1.1%); exact quote time unavailable. Reuters cites lower projected Gulf loadings and weekend tanker attacks; UKMTO independently documented a Dec 2 LNG tanker incident. No additional realized export loss quantified in these sources. Comparable timed XLE/XOP and freight quotes unavailable. Watch actual cargo volumes and EIA inventories.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "9:13 AM ET",
+          "value": "Brent $92.18; WTI $83.31"
+        },
+        {
+          "label": "Later AP report",
+          "value": "Brent $90.61 (-1.1%); exact quote time unavailable"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Cargo departures, freight and EIA inventories"
+        }
+      ],
+      "key_finding": "Price reversal weakens immediate confirmation of additional supply disruption.",
+      "sources": [
+        {
+          "title": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/oil-rises-tanker-attacks-add-supply-concerns"
+        },
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4"
+        },
+        {
+          "title": "UKMTO",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-0730-oil"
+    },
+    {
+      "id": "scout-20261207-1254-eprx",
+      "observed_at": "2026-12-07T12:54:13-05:00",
+      "title": "Eupraxia reverses sharply after positive interim trial release",
+      "summary": "StockTitan recorded a 22.52% premarket decline at 6:41 AM ET after the company announced its primary histology endpoint was met. StockSetups reported a 61.86% decline at the 9:30 AM premarket close. These are not current regular-session quotes. The interim results do not establish regulatory approval or commercial viability; the cause of the selling is not independently established. Watch full efficacy and safety data, FDA feedback and financing runway.",
+      "tickers": [
+        "EPRX"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotech"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "6:41 AM ET premarket",
+          "value": "-22.52%"
+        },
+        {
+          "label": "9:30 AM ET premarket close",
+          "value": "-61.86%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Full trial data, FDA feedback and regular-session price"
+        }
+      ],
+      "key_finding": "Severe post-release dislocation contrasts with the positive company-reported endpoint.",
+      "sources": [
+        {
+          "title": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
+        },
+        {
+          "title": "StockSetups",
+          "url": "https://stocksetups.com/movers/premarket"
+        },
+        {
+          "title": "Company release",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-0730-eprx"
+    },
     {
       "id": "scout-20261207-0930-modexus",
       "observed_at": "2026-12-07T11:05:17-05:00",
@@ -113,155 +258,8 @@
       ],
       "status": "new",
       "supersedes": "scout-20261207-0730-ai-rotation"
-    },
-    {
-      "id": "scout-20261207-0730-oil",
-      "observed_at": "2026-12-07T07:34:04-05:00",
-      "title": "Crude extends early rebound; analysts lower December Gulf loading forecasts",
-      "summary": "Reuters recorded Brent $93.29 and WTI $84.67 at 3:55 AM ET, both +1.8% from Friday, up modestly from the prior feed's 3:23 AM readings. WSJ independently reported the rebound. Maritime attacks are already documented; Reuters cites lower projected December Gulf loadings, not measured incremental losses. XLE was +0.82% at 4:19 AM ET on StockMarketWatch; comparable timed XOP quote not established. No verified new pipeline or refinery shutdown. Watch actual cargo volumes, freight, insurance and regular-session energy relative strength; a reversal with stable loadings would weaken the supply-shock thesis.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "3:55 AM ET futures",
-          "value": "Brent $93.29 (+1.8%); WTI $84.67 (+1.8%)"
-        },
-        {
-          "label": "Energy equities",
-          "value": "XLE +0.82% at 4:19 AM ET; XOP comparable quote unavailable"
-        },
-        {
-          "label": "Physical flow",
-          "value": "Lower December loading projections, not verified realized losses"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Actual export volumes, freight, EIA Dec 9, XLE/XOP regular session"
-        }
-      ],
-      "key_finding": "The security premium has market confirmation; the size of any additional physical supply shock remains uncertain.",
-      "sources": [
-        {
-          "title": "Reuters crude update",
-          "url": "https://za.investing.com/news/commodities-news/oil-rises-almost-2-on-supply-concerns-tanker-attacks-4614010"
-        },
-        {
-          "title": "WSJ oil markets",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3"
-        },
-        {
-          "title": "XLE premarket",
-          "url": "https://stockmarketwatch.com/stock/XLE/premarket"
-        },
-        {
-          "title": "Reuters maritime report",
-          "url": "https://www.arabnews.com/middle-east/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend-3015503"
-        }
-      ],
-      "status": "new",
-      "supersedes": "scout-20261207-0425-oil"
-    },
-    {
-      "id": "scout-20261207-0730-tesla",
-      "observed_at": "2026-12-07T07:34:04-05:00",
-      "title": "Tesla drops about 8% premarket as SpaceX merger discussions end",
-      "summary": "AP reports Tesla disclosed in a Monday SEC filing that the two companies ended merger negotiations after failing to agree on terms, including valuation. MarketWatch and Business Insider report Tesla down about 8% premarket, precise quote time not provided. This removes a potential combination catalyst; it does not establish a deterioration in standalone operating results. Watch the regular-session price, automotive margins and robotaxi execution; renewed formal talks or stronger standalone results would alter the assessment.",
-      "tickers": [
-        "TSLA"
-      ],
-      "sectors": [
-        "Automotive",
-        "AI",
-        "Corporate events"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket",
-          "value": "Approximately -8% in Monday reports; exact quote time unavailable"
-        },
-        {
-          "label": "Catalyst",
-          "value": "Merger discussions terminated, per SEC filing reported by AP"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Regular-session reaction and standalone operating metrics"
-        }
-      ],
-      "key_finding": "A material merger expectation has been removed; standalone execution now matters more.",
-      "sources": [
-        {
-          "title": "AP filing report",
-          "url": "https://apnews.com/article/fb1347340c470afd53d7fb31bbbf9428"
-        },
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a"
-        },
-        {
-          "title": "Business Insider",
-          "url": "https://www.businessinsider.com/tesla-spacex-merger-off-elon-musk-talks-over-valuation-fail-2026-12"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261207-0730-eprx",
-      "observed_at": "2026-12-07T07:34:04-05:00",
-      "title": "Eupraxia reports positive interim Phase 2b results; post-release price unverified",
-      "summary": "At 6:30 AM ET the company reported its 120 mg dose met the primary histology endpoint at week 24 in the interim RESOLVE analysis. Symptom response was 65% versus 39% on placebo; no treatment-related serious adverse events reported. RTTNews reported shares +15.31% to $7.23 overnight before the result, not a post-release move. Clinical results are company-reported only at this point. Interim sample included 73 patients at week 24 and 16 at week 52; larger final data and FDA feedback remain necessary. Management previously projected runway into H2 2028.",
-      "tickers": [
-        "EPRX"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Company release",
-          "value": "6:30 AM ET; primary endpoint met in 120 mg group"
-        },
-        {
-          "label": "Prior overnight quote",
-          "value": "$7.23 (+15.31%) reported at 1:33 AM ET, before release"
-        },
-        {
-          "label": "Next indicators",
-          "value": "8 AM ET webcast, final Phase 2b data, FDA meeting and post-release price"
-        }
-      ],
-      "key_finding": "Positive randomized interim results are a material development, not yet independent clinical validation or approval.",
-      "sources": [
-        {
-          "title": "Company interim results",
-          "url": "https://www.globenewswire.com/fr/news-release/2026/12/07/3416141/0/en/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial.html"
-        },
-        {
-          "title": "RTTNews pre-release quote",
-          "url": "https://www.rttnews.com/3720791/eupraxia-eprx-to-report-phase-2b-esophageal-disease-trial-results-monday-shares-up-15-overnight.aspx"
-        },
-        {
-          "title": "Company financial results",
-          "url": "https://www.globenewswire.com/news-release/2026/11/10/3400184/0/en/eupraxia-pharmaceuticals-reports-third-quarter-2026-financial-results.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T11:05:17-05:00",
+  "last_checked_at": "2026-12-07T12:54:13-05:00",
   "last_check_status": "new_findings"
 }
