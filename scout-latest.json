@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T15:30:26-05:00",
-  "as_of_et": "12/8/2026, 3:30 PM ET",
+  "generated_at": "2026-12-08T16:35:17-05:00",
+  "as_of_et": "12/8/2026, 4:35 PM ET",
   "items": [
     {
-      "id": "scout-20261208-1530-oil-confirmation",
-      "observed_at": "2026-12-08T15:30:26-05:00",
-      "title": "Crude near prior settlement despite shipping sanctions and physical transit risk",
-      "summary": "AP and Fox Business report new Treasury sanctions on a network accused of facilitating Iranian petroleum shipments, including two vessels designated as blocked property. Reuters separately reported eight older Iran-linked tankers removed from sanctions Dec 7, apparently for scrapping, not return to service. The new official notice was not yet visible on the retrieved OFAC index. UKMTO latest listed incidents dated Dec 7 and MARAD advisories remain active. AP early-afternoon Brent $90.15, exact quote time unavailable; Reuters 5:02 AM ET WTI $81.93 (+0.42%). No synchronized XLE/XOP or freight quote, incremental barrel loss, new refinery/pipeline disruption or December EIA outlook verified. Sanctions are an enforcement signal, not a measured reduction in exports; watch official designation notice, cargo loadings, transit and freight, API and EIA inventory data. Afternoon WSJ puts Brent $89.87 and WTI $81.57, both close to Dec 7 settlement; AP separately reports Brent $90.47, with precise quote times unavailable. Reuters Dec 7 preliminary Vortexa data indicate regional loadings above 80% of prewar levels in November, not equivalent to Hormuz transit throughput. MARAD confirms active Hormuz and Red Sea advisories; official EIA page still displays Nov 10 outlook and OFAC Iran page lists Dec 7 as latest action. No fresh cargo loss or sustained price breakout verified.",
+      "id": "scout-20261208-1630-oil-steo",
+      "observed_at": "2026-12-08T16:35:17-05:00",
+      "title": "EIA confirms larger November oil shut-ins even as global stocks rebuild",
+      "summary": "December 8 EIA outlook, now retrieved from its archive, estimates Middle East production shut-ins of 3.19 million b/d in November versus 1.80 million in October; December forecast 2.89 million. Global stocks nevertheless estimated to build more than 1.2 million b/d in Q4; December Brent forecast about $95/b, 2027 average $85/b. Forecast inputs finalized Dec 3, excluding subsequent tanker incidents and today's sanctions. Treasury and OFAC now officially confirm Dec 8 petroleum network designations; Treasury claims Iran has not loaded oil under the blockade, not independently verified here. WSJ reports Dec 8 settlements Brent $90.75 (+1.0%), WTI $82.29 (+0.9%). Dec 4 Baltic report via I3investor indicates Middle East Gulf-China VLCC equivalent daily earnings $1.05M, still elevated despite weekly decline; not a fresh intraday freight quote. No additional quantified post-Dec 3 production loss verified. API Dec 8 figures not yet retrieved; watch Dec 9 EIA inventories, Dec 11 IEA/rig count/CFTC and Dec 14 OPEC, plus verified cargo flows and fresh freight/energy ETF quotes.",
       "tickers": [
         "BRN",
         "CL",
@@ -16,92 +16,141 @@
       ],
       "sectors": [
         "Energy",
-        "Shipping"
+        "Shipping",
+        "Macro"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Dec 8 sanctions reporting",
-          "value": "New Iranian oil network designations; two vessels blocked"
+          "label": "EIA November estimated shut-ins",
+          "value": "3.19 million b/d versus 1.80 million October"
         },
         {
-          "label": "Dec 7 Reuters",
-          "value": "Eight aged tankers delisted; likely scrapping"
+          "label": "EIA December forecast",
+          "value": "2.89 million b/d shut-ins; Brent average about $95"
         },
         {
-          "label": "Early afternoon AP",
-          "value": "Brent $90.15; exact quote time unavailable"
+          "label": "Global stocks",
+          "value": "Q4 estimated build >1.2 million b/d"
         },
         {
-          "label": "5:02 AM ET Reuters",
-          "value": "WTI $81.93 (+0.42%)"
+          "label": "Dec 8 settlement, WSJ",
+          "value": "Brent $90.75 (+1.0%); WTI $82.29 (+0.9%)"
         },
         {
-          "label": "Next checks",
-          "value": "Official OFAC notice, physical cargo flows, API/EIA, freight and relative strength"
+          "label": "Freight, Dec 4 Baltic report",
+          "value": "TD3C VLCC round-trip TCE $1,048,523/day; not today's quote"
         },
         {
-          "label": "Afternoon WSJ",
-          "value": "Brent $89.87; WTI $81.57; exact quote time unavailable"
-        },
-        {
-          "label": "November preliminary regional loadings",
-          "value": "Above 80% of prewar levels; different metric from Hormuz transit"
+          "label": "Forecast cutoff",
+          "value": "December 3; excludes newer incidents"
         }
       ],
-      "key_finding": "The afternoon oil price response remains muted despite elevated shipping risk. Regional loadings and Strait transit data measure different things.",
+      "key_finding": "Official estimates show increased physical production disruption, but inventory builds and weak demand offset some price pressure. New sanctions are confirmed; incremental post-cutoff export losses are not.",
       "sources": [
         {
-          "title": "AP sanctions report",
-          "url": "https://apnews.com/article/4320ba3cca0e468421aa5a514b46f512"
+          "title": "EIA December report",
+          "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
         },
         {
-          "title": "Fox Business",
-          "url": "https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network"
+          "title": "US Treasury",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706/"
         },
         {
-          "title": "Reuters delisting",
-          "url": "https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135"
+          "title": "OFAC designations",
+          "url": "https://ofac.treasury.gov/recent-actions/20261208"
         },
         {
-          "title": "OFAC index",
-          "url": "https://ofac.treasury.gov/press-releases"
-        },
-        {
-          "title": "UKMTO incidents",
-          "url": "https://www.ukmto.org/recent-incidents?gsid=688435d9-c865-4fa3-b51e-b0618561bd5c"
-        },
-        {
-          "title": "MARAD",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "AP markets",
-          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-        },
-        {
-          "title": "Reuters crude",
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-steady-surplus-concern-outweighs-hormuz-shipping-risk"
-        },
-        {
-          "title": "EIA outlook",
-          "url": "https://www.eia.gov/outlooks/steo/outlook.php"
-        },
-        {
-          "title": "WSJ crude",
+          "title": "WSJ settlement",
           "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc"
         },
         {
-          "title": "Reuters regional loadings",
-          "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+          "title": "Reuters supply context",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-steady-surplus-concern-outweighs-hormuz-shipping-risk"
         },
         {
-          "title": "OFAC Iran actions",
-          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions"
+          "title": "Baltic report via I3investor",
+          "url": "https://klse.i3investor.com/web/blog/detail/ceomorningbrief/2026-12-08-story-h503234662-Baltic_Exchange_Shipping_Updates_Dec_4_2026"
+        },
+        {
+          "title": "Energy calendar",
+          "url": "https://petroeyes.com/deep-dives/energy-data-release-calendar/"
+        },
+        {
+          "title": "API figures pending",
+          "url": "https://www.investing.com/economic-calendar/united-states-api-weekly-crude-stock-656"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261208-1430-oil-sanctions"
+      "supersedes": "scout-20261208-1530-oil-confirmation"
+    },
+    {
+      "id": "scout-20261208-1630-close-rotation",
+      "observed_at": "2026-12-08T16:35:17-05:00",
+      "title": "Cybersecurity-led rebound holds into close despite weak breadth and chip losses",
+      "summary": "AP reports December 8 close S&P 500 +0.5%, Dow +0.6%, Nasdaq +0.8%; MarketWatch confirms positive closes and cybersecurity leadership. Microsoft and Apple offset weakness in Nvidia, AMD and Broadcom, while most S&P constituents fell. Earlier midday sector snapshot SMH -0.46%, utilities -0.95%, healthcare +0.25%, energy +0.13%; these are not closing quotes. Reuters afternoon Nvidia -0.8% and WSJ Treasury yield near 5%. Synopsys company IR still did not show earnings results at retrieval; call scheduled 5 PM ET. European stocks mostly lower per AP. No new verified sector-specific biotech or grid catalyst in this final sweep. Closing sector ETF and VIX snapshots not established. Watch Synopsys results, Nvidia filing, Dec 9 Fed decision and Broadcom earnings, Dec 10 CPI. Narrow participation limits confidence in a durable recovery.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "BUG",
+        "IGV",
+        "SMH",
+        "XLU",
+        "XLV"
+      ],
+      "sectors": [
+        "Software",
+        "Cybersecurity",
+        "Semiconductors",
+        "Networking",
+        "Utilities",
+        "Healthcare",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 close, AP",
+          "value": "S&P +0.5%; Dow +0.6%; Nasdaq +0.8%"
+        },
+        {
+          "label": "Breadth",
+          "value": "More S&P constituents fell than rose"
+        },
+        {
+          "label": "Midday only",
+          "value": "SMH -0.46%; XLU -0.95%; XLV +0.25%; XLE +0.13%"
+        },
+        {
+          "label": "Next catalysts",
+          "value": "Synopsys call 5 PM; Dec 9 Fed and Broadcom; Dec 10 CPI"
+        }
+      ],
+      "key_finding": "Closing gains confirm a partial rebound, not a broad restoration of AI-infrastructure sentiment.",
+      "sources": [
+        {
+          "title": "AP close",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        },
+        {
+          "title": "MarketWatch close",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates"
+        },
+        {
+          "title": "Reuters afternoon",
+          "url": "https://live.euronext.com/en/financial-news/stocks-inch-higher-choppy-trading-us-dollar-fed-decision"
+        },
+        {
+          "title": "Midday sector snapshot",
+          "url": "https://www.spxset.com/folio/spx-midday-pulse-2026-12-08"
+        },
+        {
+          "title": "Synopsys IR",
+          "url": "https://investor.synopsys.com/overview/default.aspx"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261208-1330-software-rotation"
     },
     {
       "id": "scout-20261208-1530-lg-energy",
@@ -250,60 +299,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261208-1330-software-rotation",
-      "observed_at": "2026-12-08T13:28:46-05:00",
-      "title": "Cybersecurity ETF jumps 6.4% as software leads afternoon rebound",
-      "summary": "MarketWatch's early-afternoon report, retrieved at 1:28 PM ET, puts Global X Cybersecurity ETF (BUG) up 6.4%, iShares Expanded Tech-Software Sector ETF (IGV) up 3.3% and Nasdaq Composite up about 0.6%. Exact quote times unavailable. AP separately reported a midday Nasdaq gain of 0.4%, S&P 500 +0.2% and 10-year yield 4.98%, with AMD and Broadcom lower and most S&P constituents declining. SailPoint's earlier ARR beat supports the identity-security narrative but does not explain every peer move. This is a substantial intraday rotation, not confirmation of a broad or durable recovery. Watch closing breadth, Fed projections, Synopsys and Broadcom results and follow-through in recurring revenue.",
-      "tickers": [
-        "BUG",
-        "IGV",
-        "SAIL",
-        "QQQ",
-        "AMD",
-        "AVGO"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software",
-        "Semiconductors",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Early afternoon, reported by 1:28 PM ET",
-          "value": "BUG +6.4%; IGV +3.3%; Nasdaq about +0.6%"
-        },
-        {
-          "label": "AP midday snapshot",
-          "value": "S&P +0.2%; Nasdaq +0.4%; 10-year 4.98%"
-        },
-        {
-          "label": "Breadth",
-          "value": "Most S&P 500 constituents lower in AP snapshot"
-        }
-      ],
-      "key_finding": "Software and cybersecurity strength has broadened from individual earnings-driven moves to sector ETFs, while chip weakness and narrow breadth limit the rebound.",
-      "sources": [
-        {
-          "title": "MarketWatch / FactSet",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates/card/cybersecurity-software-and-megacap-leaders-are-driving-tuesday-s-midday-tech-rebound-M5XHd9tUVsePBCFT2Slf"
-        },
-        {
-          "title": "AP market report",
-          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-        },
-        {
-          "title": "SailPoint Q3 release via Public",
-          "url": "https://www.pubt.io/view/902CCF5DB2D3EEB026105F202A9C1031802F9AA7"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261208-1230-midday-slip"
     }
   ],
-  "last_checked_at": "2026-12-08T15:30:26-05:00",
+  "last_checked_at": "2026-12-08T16:35:17-05:00",
   "last_check_status": "new_findings"
 }
