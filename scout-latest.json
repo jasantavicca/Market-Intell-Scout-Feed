@@ -1,49 +1,169 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T12:55:31-05:00",
-  "as_of_et": "12/8/2026, 12:55 PM ET",
+  "generated_at": "2026-12-08T13:28:46-05:00",
+  "as_of_et": "12/8/2026, 1:28 PM ET",
   "items": [
     {
-      "id": "scout-20261208-1230-midday-slip",
-      "observed_at": "2026-12-08T12:55:31-05:00",
-      "title": "Indexes slip into negative territory by midday ahead of Fed decision",
-      "summary": "Fact: The Motley Fool midday report at 11:31 AM ET put the Nasdaq Composite down 0.03% to 23,819, the Dow down 0.13% to 50,353 and the S&P 500 down 0.18% to 7,210, extending the morning fade reported earlier. AP via StockVolt at 11:04 AM ET had the S&P 500 down 0.2%, the Dow down 99 points (0.2%) and the Nasdaq up 0.1%. Inference: indexes are wavering with no durable rebound ahead of the Dec 9 Fed decision, where futures price a 25bp hike to 4.00%-4.25%. Unresolved: afternoon direction and breadth into the close. Watch the Dec 9 Fed decision and projections, Synopsys and Broadcom earnings, and Nvidia's Dec 9 filing deadline.",
+      "id": "scout-20261208-1330-software-rotation",
+      "observed_at": "2026-12-08T13:28:46-05:00",
+      "title": "Cybersecurity ETF jumps 6.4% as software leads afternoon rebound",
+      "summary": "MarketWatch's early-afternoon report, retrieved at 1:28 PM ET, puts Global X Cybersecurity ETF (BUG) up 6.4%, iShares Expanded Tech-Software Sector ETF (IGV) up 3.3% and Nasdaq Composite up about 0.6%. Exact quote times unavailable. AP separately reported a midday Nasdaq gain of 0.4%, S&P 500 +0.2% and 10-year yield 4.98%, with AMD and Broadcom lower and most S&P constituents declining. SailPoint's earlier ARR beat supports the identity-security narrative but does not explain every peer move. This is a substantial intraday rotation, not confirmation of a broad or durable recovery. Watch closing breadth, Fed projections, Synopsys and Broadcom results and follow-through in recurring revenue.",
       "tickers": [
-        "SPX",
-        "IXIC",
-        "DJI"
+        "BUG",
+        "IGV",
+        "SAIL",
+        "QQQ",
+        "AMD",
+        "AVGO"
       ],
       "sectors": [
+        "Cybersecurity",
+        "Software",
+        "Semiconductors",
         "Macro"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "11:04 AM ET",
-          "value": "S&P 500 -0.2%; Dow -99 points (-0.2%); Nasdaq +0.1% (AP via StockVolt)"
+          "label": "Early afternoon, reported by 1:28 PM ET",
+          "value": "BUG +6.4%; IGV +3.3%; Nasdaq about +0.6%"
         },
         {
-          "label": "11:31 AM ET",
-          "value": "Nasdaq -0.03% to 23,819; Dow -0.13% to 50,353; S&P 500 -0.18% to 7,210 (Motley Fool midday)"
+          "label": "AP midday snapshot",
+          "value": "S&P +0.2%; Nasdaq +0.4%; 10-year 4.98%"
         },
         {
-          "label": "Fed pricing",
-          "value": "25bp hike on Dec 9 to 4.00%-4.25% widely priced"
+          "label": "Breadth",
+          "value": "Most S&P 500 constituents lower in AP snapshot"
         }
       ],
-      "key_finding": "The early rebound has slipped to modest losses by midday; the session remains directionless ahead of the Fed.",
+      "key_finding": "Software and cybersecurity strength has broadened from individual earnings-driven moves to sector ETFs, while chip weakness and narrow breadth limit the rebound.",
       "sources": [
         {
-          "title": "Motley Fool - Stock Market Midday, Dec. 8",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+          "title": "MarketWatch / FactSet",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates/card/cybersecurity-software-and-megacap-leaders-are-driving-tuesday-s-midday-tech-rebound-M5XHd9tUVsePBCFT2Slf"
         },
         {
-          "title": "StockVolt (AP) - Wall Street Wavers at Midday",
-          "url": "https://stockvolt.com/stories/wall-street-wavers-at-midday-as-big-tech-weighs-on-stocks-ahead-of-the-fed-decis-193760"
+          "title": "AP market report",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        },
+        {
+          "title": "SailPoint Q3 release via Public",
+          "url": "https://www.pubt.io/view/902CCF5DB2D3EEB026105F202A9C1031802F9AA7"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261208-1030-intraday-fade"
+      "supersedes": "scout-20261208-1230-midday-slip"
+    },
+    {
+      "id": "scout-20261208-1330-oil-risk",
+      "observed_at": "2026-12-08T13:28:46-05:00",
+      "title": "Brent fades from morning high despite persistent Hormuz shipping stress",
+      "summary": "Reuters morning reported Brent $90.65 (+0.85%) and WTI $82.45 (+1.05%) at 6:25 AM ET. AP midday reported Brent near $89.82, below that morning print; synchronized WTI, XLE/XOP and fresh freight quotes unavailable. MARAD still lists active Hormuz and Red Sea advisories. UKMTO incidents and earlier Reuters reports confirm elevated shipping risk but specific Iranian claims about mine strikes and incremental cargo losses remain unverified. December EIA outlook scheduled today, but official page accessed this sweep still showed November 10 release; do not infer new forecast figures. No fresh independently verified pipeline/refinery disruption or sanctions change established. API due later today, EIA weekly inventory Wednesday; watch official outlook, verified transit and cargo volumes, freight, price and relative strength.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "6:25 AM ET Reuters",
+          "value": "Brent $90.65; WTI $82.45"
+        },
+        {
+          "label": "AP midday",
+          "value": "Brent near $89.82; exact quote time unavailable"
+        },
+        {
+          "label": "Official EIA outlook",
+          "value": "December update not yet verifiable from retrieved page"
+        },
+        {
+          "label": "Next data",
+          "value": "API Dec 8; EIA weekly Dec 9"
+        }
+      ],
+      "key_finding": "Oil prices have not sustained their morning rebound; physical-flow risk persists without a verified incremental export loss.",
+      "sources": [
+        {
+          "title": "Reuters morning oil report",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-hormuz-shipping-risk-outweighs-surplus-concern"
+        },
+        {
+          "title": "AP midday market report",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "UKMTO incidents",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=666a08e0-ad9c-4c86-8d04-96bc61d87f01"
+        },
+        {
+          "title": "EIA outlook",
+          "url": "https://www.eia.gov/outlooks/steo/outlook.php"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261208-1030-oil"
+    },
+    {
+      "id": "scout-20261208-1230-cybersecurity-sailpoint",
+      "observed_at": "2026-12-08T12:55:31-05:00",
+      "title": "SailPoint results lift cybersecurity and software shares",
+      "summary": "Fact: SailPoint reported fiscal Q3 revenue $328.6 million (+17%), total annual recurring revenue $1.30 billion (+25%, ahead of $1.29 billion consensus per Barchart) and AI-driven ARR above $120 million, ahead of its $100 million year-end target, in its Dec 8 release. Shares rose 10.77% per Nexqual and more than 12% per Barchart intraday; Barron's put the gain at 6.3% to $25.06 in its later report — intraday prints differ by time. The move lifted peers: Okta +10.2% to +10.5%, Datadog +9.9% to +10%, Fortinet +7.4%, CrowdStrike, Zscaler and F5 up more than 6% per Barchart and BestStocks. Inference: identity-security demand tied to AI agents is supporting the group despite the broader fade; peer moves are sympathy, not company-specific news for most names. Unresolved: whether the group holds gains into the close.",
+      "tickers": [
+        "SAIL",
+        "OKTA",
+        "DDOG",
+        "FTNT",
+        "CRWD",
+        "ZS"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "SailPoint Q3",
+          "value": "Revenue $328.6M (+17%); total ARR $1.30B (+25%); AI ARR >$120M"
+        },
+        {
+          "label": "Intraday movers",
+          "value": "SAIL +10.77% to +12%; OKTA +10.2%; DDOG +10.0%; FTNT +7.4% (delayed quotes)"
+        }
+      ],
+      "key_finding": "SailPoint's ARR beat, led by AI identity security, is driving a broad cybersecurity/software advance against a flat-to-down tape.",
+      "sources": [
+        {
+          "title": "SailPoint fiscal Q3 2027 results (company release via Public)",
+          "url": "https://www.pubt.io/view/902CCF5DB2D3EEB026105F202A9C1031802F9AA7"
+        },
+        {
+          "title": "Barchart - Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
+          "url": "https://www.barchart.com/story/news/9190353/stocks-erase-early-gains-as-nvidia-and-bitcoin-turn-lower"
+        },
+        {
+          "title": "Barron's - SailPoint Stock Rises as It Cashes In on Keeping AI Agents in Check",
+          "url": "https://www.barrons.com/articles/sailpoint-earnings-stock-price-ai-cybersecurity-80f6566e"
+        },
+        {
+          "title": "Nexqual - Biggest Stock Moves December 8, 2026",
+          "url": "https://nexqual.com/moves/2026-12-08"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
     },
     {
       "id": "scout-20261208-1230-cable-charter",
@@ -94,173 +214,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261208-1230-cybersecurity-sailpoint",
-      "observed_at": "2026-12-08T12:55:31-05:00",
-      "title": "SailPoint results lift cybersecurity and software shares",
-      "summary": "Fact: SailPoint reported fiscal Q3 revenue $328.6 million (+17%), total annual recurring revenue $1.30 billion (+25%, ahead of $1.29 billion consensus per Barchart) and AI-driven ARR above $120 million, ahead of its $100 million year-end target, in its Dec 8 release. Shares rose 10.77% per Nexqual and more than 12% per Barchart intraday; Barron's put the gain at 6.3% to $25.06 in its later report \u2014 intraday prints differ by time. The move lifted peers: Okta +10.2% to +10.5%, Datadog +9.9% to +10%, Fortinet +7.4%, CrowdStrike, Zscaler and F5 up more than 6% per Barchart and BestStocks. Inference: identity-security demand tied to AI agents is supporting the group despite the broader fade; peer moves are sympathy, not company-specific news for most names. Unresolved: whether the group holds gains into the close.",
-      "tickers": [
-        "SAIL",
-        "OKTA",
-        "DDOG",
-        "FTNT",
-        "CRWD",
-        "ZS"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "SailPoint Q3",
-          "value": "Revenue $328.6M (+17%); total ARR $1.30B (+25%); AI ARR >$120M"
-        },
-        {
-          "label": "Intraday movers",
-          "value": "SAIL +10.77% to +12%; OKTA +10.2%; DDOG +10.0%; FTNT +7.4% (delayed quotes)"
-        }
-      ],
-      "key_finding": "SailPoint's ARR beat, led by AI identity security, is driving a broad cybersecurity/software advance against a flat-to-down tape.",
-      "sources": [
-        {
-          "title": "SailPoint fiscal Q3 2027 results (company release via Public)",
-          "url": "https://www.pubt.io/view/902CCF5DB2D3EEB026105F202A9C1031802F9AA7"
-        },
-        {
-          "title": "Barchart - Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
-          "url": "https://www.barchart.com/story/news/9190353/stocks-erase-early-gains-as-nvidia-and-bitcoin-turn-lower"
-        },
-        {
-          "title": "Barron's - SailPoint Stock Rises as It Cashes In on Keeping AI Agents in Check",
-          "url": "https://www.barrons.com/articles/sailpoint-earnings-stock-price-ai-cybersecurity-80f6566e"
-        },
-        {
-          "title": "Nexqual - Biggest Stock Moves December 8, 2026",
-          "url": "https://nexqual.com/moves/2026-12-08"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261208-1230-tesla-spacex",
-      "observed_at": "2026-12-08T12:55:31-05:00",
-      "title": "Tesla extends fall after SpaceX merger talks collapse",
-      "summary": "Fact: Tesla and SpaceX said in Dec 7 filings they terminated merger talks, unable to agree on terms including valuation, dissolving their special committees. Tesla fell 10.4% Monday to $368.12, erasing about $168 billion in market value per Barron's. On Tuesday Tesla extended the decline: down 3.33% in the Motley Fool midday report, $356.34 (-3.20%) at 12:08 PM ET, and $358.62 (-2.58%) at 12:51 PM ET per MarketBeat, while SpaceX rose 4.61% to $134.10 at 12:51 PM ET per MarketBeat. Baird downgraded Tesla to neutral and cut its target to $375; JPMorgan cut its target to $380 per WSJ reporting. Inference: Tesla is being repriced on its standalone business after the merger premium unwound; analyst cuts add pressure. Unresolved: whether a combination is revisited \u2014 prediction-market odds cited by Investopedia put a deal by 2028 at 60%.",
-      "tickers": [
-        "TSLA",
-        "SPCX"
-      ],
-      "sectors": [
-        "Automotive",
-        "Aerospace"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 7 close",
-          "value": "TSLA -10.4% to $368.12; about $168B market value erased"
-        },
-        {
-          "label": "12:08 PM ET Dec 8",
-          "value": "TSLA $356.34 (-3.20%)"
-        },
-        {
-          "label": "12:51 PM ET Dec 8",
-          "value": "TSLA $358.62 (-2.58%); SPCX $134.10 (+4.61%) (MarketBeat)"
-        },
-        {
-          "label": "Analyst actions",
-          "value": "Baird downgrade to neutral, target $375; JPMorgan target cut to $380"
-        }
-      ],
-      "key_finding": "Tesla's SpaceX merger premium continues to unwind for a second session while SpaceX itself recovers.",
-      "sources": [
-        {
-          "title": "Motley Fool - Stock Market Midday, Dec. 8",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
-        },
-        {
-          "title": "MarketBeat - Tesla's Price Falls as SpaceX Merger Talks Collapse",
-          "url": "https://www.marketbeat.com/articles/tesla-loses-its-spacex-merger-premiumcan-the-stock-stand-on-its-own/"
-        },
-        {
-          "title": "WSJ - A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger",
-          "url": "https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c"
-        },
-        {
-          "title": "Barron's - Review & Preview: Tech Turbulence",
-          "url": "https://www.barrons.com/articles/nvidia-spacex-tesla-musk-review-preview-b6a3a187"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261208-0930-trade-productivity",
-      "observed_at": "2026-12-08T09:28:52-05:00",
-      "title": "Technology imports surge as productivity accelerates ahead of Fed decision",
-      "summary": "Official 8:30 AM ET releases show October goods and services deficit $120.3B versus $104.5B revised September and $119B WSJ consensus. Capital goods imports rose $14.5B month over month, including computer accessories $6.8B, semiconductors $2.2B, telecom equipment $1.5B and electrical apparatus $1.3B. BLS revised Q3 nonfarm productivity growth to 4.9% annualized and unit labor costs to -2.0%, versus 4.0% and -1.2% expected in ALM First's Dec 2 calendar. Manufacturing productivity fell 0.5%. The trade data support continued hardware demand but are nominal, lagged, and not proof of AI end-user profitability or causation of aggregate productivity. AP's earlier premarket report put Nasdaq futures +0.8%; a synchronized post-release move is not established. Watch Dec 9 Fed, Synopsys and Broadcom earnings, and Dec 10 CPI.",
-      "tickers": [
-        "SMH",
-        "QQQ",
-        "XLK",
-        "XLI"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Networking",
-        "Data-center power",
-        "Macro",
-        "International"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "8:30 AM ET trade release",
-          "value": "Deficit $120.3B; capital goods imports +$14.5B month over month"
-        },
-        {
-          "label": "Hardware imports",
-          "value": "Computer accessories +$6.8B; chips +$2.2B; telecom equipment +$1.5B; electrical apparatus +$1.3B"
-        },
-        {
-          "label": "8:30 AM ET productivity release",
-          "value": "Q3 productivity +4.9%; unit labor costs -2.0%, annualized"
-        },
-        {
-          "label": "Market confirmation",
-          "value": "Earlier Nasdaq futures +0.8%; post-release reaction not verified"
-        }
-      ],
-      "key_finding": "Official data provide tangible evidence of hardware demand despite the recent AI equity selloff; aggregate productivity acceleration is encouraging but cannot be attributed to AI from these data.",
-      "sources": [
-        {
-          "title": "BEA and Census trade release",
-          "url": "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf"
-        },
-        {
-          "title": "BLS productivity and costs",
-          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
-        },
-        {
-          "title": "WSJ trade reporting",
-          "url": "https://www.wsj.com/economy/trade/u-s-trade-deficit-widens-in-october-c369d215"
-        },
-        {
-          "title": "ALM First expectations",
-          "url": "https://www.almfirst.com/resources/beyond-the-headlines/december-2-2026-headlines"
-        },
-        {
-          "title": "AP premarket report",
-          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
       "id": "scout-20261208-0830-cogt",
       "observed_at": "2026-12-08T08:32:09-05:00",
       "title": "Cogent falls 28.9% premarket on FDA safety-program requirement",
@@ -300,168 +253,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261208-0830-bkv",
-      "observed_at": "2026-12-08T08:32:09-05:00",
-      "title": "BKV withdraws $475 million equity offering after selloff",
-      "summary": "Company announced withdrawal due to adverse market conditions. Dec 7 closing decline was 35.77% per Nexqual. SEC filing describes conditional bridge financing up to $1.475 billion for the $2 billion Eagle Ford deal. Acquisition cancellation has not been announced. Financing cost and leverage remain uncertain; watch revised funding and closing terms.",
-      "tickers": [
-        "BKV",
-        "SM"
-      ],
-      "sectors": [
-        "Energy",
-        "Natural gas"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 7 close",
-          "value": "BKV -35.77%"
-        },
-        {
-          "label": "Equity offering",
-          "value": "$475 million withdrawn"
-        },
-        {
-          "label": "Bridge",
-          "value": "Up to $1.475 billion, conditional"
-        }
-      ],
-      "key_finding": "Funding uncertainty has increased; withdrawal is not cancellation of the acquisition.",
-      "sources": [
-        {
-          "title": "Company announcement",
-          "url": "https://www.businesswire.com/news/home/20261207334665/en/"
-        },
-        {
-          "title": "SEC filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_8k.htm"
-        },
-        {
-          "title": "Market snapshot",
-          "url": "https://nexqual.com/markets"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1425-bkv-sm"
-    },
-    {
-      "id": "scout-20261208-1030-oil",
-      "observed_at": "2026-12-08T11:20:53-05:00",
-      "title": "Crude turns up about 1% as Hormuz risk outweighs surplus concern",
-      "summary": "Fact: Reuters reported Brent crude +0.85% to $90.65 and WTI +1.05% to $82.45 at 1125 GMT, reversing an overnight decline (Brent $89.34, WTI $81.01 at 0115 GMT) and an early $90.09 / $81.93 print at 1002 GMT. Investopedia's morning report put WTI up about 1% to $82.50 and Brent up 1% to $90.80. Reuters, citing Iranian state media, said oil tankers exploded and caught fire after colliding with naval mines in the Strait of Hormuz on Monday; Reuters versions differ on the count (three versus four tankers), which remains unresolved. UKMTO reported an LNG tanker struck by an unknown projectile northeast of Khasab, Oman. Inference: Hormuz shipping risk is outweighing improving-supply signs intraday, but no quantified new cargo loss was established. Watch verified cargo movements, freight, API and EIA data.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "0115 GMT",
-          "value": "Brent $89.34 (-0.61%); WTI $81.01 (-0.71%)"
-        },
-        {
-          "label": "1002 GMT",
-          "value": "Brent $90.09 (+0.22%); WTI $81.93 (+0.42%)"
-        },
-        {
-          "label": "1125 GMT",
-          "value": "Brent $90.65 (+0.85%); WTI $82.45 (+1.05%)"
-        },
-        {
-          "label": "Morning report",
-          "value": "WTI about $82.50 (+1%); Brent about $90.80 (+1%) (Investopedia)"
-        },
-        {
-          "label": "Hormuz incidents",
-          "value": "Tanker mine collisions reported Monday (count differs by Reuters version); LNG tanker struck near Khasab per UKMTO"
-        }
-      ],
-      "key_finding": "Crude reversed overnight weakness to about +1% as Hormuz risk outweighed surplus concern; tanker count and cargo impact remain unverified.",
-      "sources": [
-        {
-          "title": "Reuters via Euronext - Oil prices rise as Hormuz shipping risk outweighs surplus concern",
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-hormuz-shipping-risk-outweighs-surplus-concern"
-        },
-        {
-          "title": "Reuters via WTBX - Oil prices steady as surplus concern outweighs Hormuz shipping risk",
-          "url": "https://wtbx.com/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
-        },
-        {
-          "title": "Investopedia - 5 Things Investors Need to Know About Tuesday's Markets",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261208-0830-oil"
-    },
-    {
-      "id": "scout-20261208-0830-ai",
-      "observed_at": "2026-12-08T08:32:09-05:00",
-      "title": "AI infrastructure rebounds ahead of Fed and earnings",
-      "summary": "AP and Barrons report Nvidia +1.6% premarket after Monday -5.7%; AMD, Bloom Energy and Coherent also advanced per Barrons. Exact individual quote times unavailable. Prior close SMH -3.96%, IGV -2.14%, XBI -1.76% per Faircurve. Barrons 7:30 AM ET snapshot shows 10-year yield 5.019% and VIX futures +9%. Japan and China indexes advanced. Recovery does not resolve Nvidia filing or AI return-on-capital concerns. Watch Synopsys, Broadcom, Fed and breadth.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "BE",
-        "COHR",
-        "SMH",
-        "IGV",
-        "XBI"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Software",
-        "Networking",
-        "Data-center power",
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket",
-          "value": "NVDA +1.6%; exact quote time unavailable"
-        },
-        {
-          "label": "7:30 AM ET",
-          "value": "10-year 5.019%; VIX futures +9%"
-        },
-        {
-          "label": "Dec 7 close",
-          "value": "SMH -3.96%; IGV -2.14%"
-        }
-      ],
-      "key_finding": "Early rebound is not yet durable sector rotation or evidence of improved fundamentals.",
-      "sources": [
-        {
-          "title": "AP",
-          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-        },
-        {
-          "title": "Barrons",
-          "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206"
-        },
-        {
-          "title": "Sector data",
-          "url": "https://faircurve.io/insights/global-pulse/global-market-pulse-2026-12-08"
-        },
-        {
-          "title": "Market snapshot",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-climb-in-premarket-trading-cogent-biosciences-ollie-s-bargain-outlet-lag-6dc16f91"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1830-rotation"
     }
   ],
-  "last_checked_at": "2026-12-08T12:55:31-05:00",
+  "last_checked_at": "2026-12-08T13:28:46-05:00",
   "last_check_status": "new_findings"
 }
