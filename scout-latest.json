@@ -1,8 +1,213 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-07T18:33:36-05:00",
-  "as_of_et": "12/7/2026, 6:33 PM ET",
+  "generated_at": "2026-12-08T08:32:09-05:00",
+  "as_of_et": "12/8/2026, 8:32 AM ET",
   "items": [
+    {
+      "id": "scout-20261208-0830-cogt",
+      "observed_at": "2026-12-08T08:32:09-05:00",
+      "title": "Cogent falls 28.9% premarket on FDA safety-program requirement",
+      "summary": "Company disclosed Dec 7 at 4:30 PM ET that FDA requires additional risk-management measures for potential nonadvanced systemic mastocytosis approval; December 30 decision expected to slip. Reuters reported a 24% extended-hours decline; Barron's 7:30 AM ET report showed -28.9%. Existing GIST approval remains separate. Liver safety, access restrictions and launch economics are material uncertainties. Watch revised FDA timeline, safety program and ASH data.",
+      "tickers": [
+        "COGT"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotech"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "7:30 AM ET premarket",
+          "value": "-28.9%"
+        },
+        {
+          "label": "FDA decision",
+          "value": "Dec 30 target expected to be extended"
+        }
+      ],
+      "key_finding": "Regulatory delay and potential commercialization friction, not a confirmed rejection.",
+      "sources": [
+        {
+          "title": "Company release",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://d2233.cms.socastsrm.com/2026/12/07/us-fda-safety-program-likely-to-delay-cogent-blood-disorder-drug-decision/"
+        },
+        {
+          "title": "Barrons",
+          "url": "https://www.barrons.com/articles/s-p-500-futures-climb-in-premarket-trading-cogent-biosciences-ollie-s-bargain-outlet-lag-6dc16f91"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261208-0830-bkv",
+      "observed_at": "2026-12-08T08:32:09-05:00",
+      "title": "BKV withdraws $475 million equity offering after selloff",
+      "summary": "Company announced withdrawal due to adverse market conditions. Dec 7 closing decline was 35.77% per Nexqual. SEC filing describes conditional bridge financing up to $1.475 billion for the $2 billion Eagle Ford deal. Acquisition cancellation has not been announced. Financing cost and leverage remain uncertain; watch revised funding and closing terms.",
+      "tickers": [
+        "BKV",
+        "SM"
+      ],
+      "sectors": [
+        "Energy",
+        "Natural gas"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 7 close",
+          "value": "BKV -35.77%"
+        },
+        {
+          "label": "Equity offering",
+          "value": "$475 million withdrawn"
+        },
+        {
+          "label": "Bridge",
+          "value": "Up to $1.475 billion, conditional"
+        }
+      ],
+      "key_finding": "Funding uncertainty has increased; withdrawal is not cancellation of the acquisition.",
+      "sources": [
+        {
+          "title": "Company announcement",
+          "url": "https://www.businesswire.com/news/home/20261207334665/en/"
+        },
+        {
+          "title": "SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_8k.htm"
+        },
+        {
+          "title": "Market snapshot",
+          "url": "https://nexqual.com/markets"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1425-bkv-sm"
+    },
+    {
+      "id": "scout-20261208-0830-oil",
+      "observed_at": "2026-12-08T08:32:09-05:00",
+      "title": "Hormuz risk persists as crude reverses overnight weakness",
+      "summary": "UKMTO incident 237 reports an LNG tanker fire, crew safe and no reported environmental impact. December 4 UKMTO overview puts traffic about 80% below pre-conflict levels. Reuters midnight ET Brent $89.63 (-0.3%) and WTI $81.26 (-0.4%); Barrons 7:30 AM ET reports Brent +0.60%. Reuters reports SPR down 3.4 million barrels to 267.1 million and China November imports 12.24 million barrels/day. No quantified new cargo loss or fresh freight quote established. Watch verified cargo movements, freight, API and EIA.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Midnight ET",
+          "value": "Brent $89.63; WTI $81.26"
+        },
+        {
+          "label": "7:30 AM ET",
+          "value": "Brent +0.60%"
+        },
+        {
+          "label": "UKMTO",
+          "value": "Traffic about 80% below pre-conflict levels"
+        },
+        {
+          "label": "Dec 7 close",
+          "value": "XOP -0.66%; XLE -0.67%"
+        }
+      ],
+      "key_finding": "Physical transit stress remains significant, but incremental export losses and sustained price confirmation are unproven.",
+      "sources": [
+        {
+          "title": "UKMTO incidents",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=666a08e0-ad9c-4c86-8d04-96bc61d87f01"
+        },
+        {
+          "title": "UKMTO transit overview",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_vra_overview_u.pdf"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.brecorder.com/news/amp/40452589"
+        },
+        {
+          "title": "Barrons",
+          "url": "https://www.barrons.com/articles/s-p-500-futures-climb-in-premarket-trading-cogent-biosciences-ollie-s-bargain-outlet-lag-6dc16f91"
+        },
+        {
+          "title": "Sector data",
+          "url": "https://faircurve.io/insights/global-pulse/global-market-pulse-2026-12-08"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1730-oil-transits"
+    },
+    {
+      "id": "scout-20261208-0830-ai",
+      "observed_at": "2026-12-08T08:32:09-05:00",
+      "title": "AI infrastructure rebounds ahead of Fed and earnings",
+      "summary": "AP and Barrons report Nvidia +1.6% premarket after Monday -5.7%; AMD, Bloom Energy and Coherent also advanced per Barrons. Exact individual quote times unavailable. Prior close SMH -3.96%, IGV -2.14%, XBI -1.76% per Faircurve. Barrons 7:30 AM ET snapshot shows 10-year yield 5.019% and VIX futures +9%. Japan and China indexes advanced. Recovery does not resolve Nvidia filing or AI return-on-capital concerns. Watch Synopsys, Broadcom, Fed and breadth.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "BE",
+        "COHR",
+        "SMH",
+        "IGV",
+        "XBI"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Software",
+        "Networking",
+        "Data-center power",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket",
+          "value": "NVDA +1.6%; exact quote time unavailable"
+        },
+        {
+          "label": "7:30 AM ET",
+          "value": "10-year 5.019%; VIX futures +9%"
+        },
+        {
+          "label": "Dec 7 close",
+          "value": "SMH -3.96%; IGV -2.14%"
+        }
+      ],
+      "key_finding": "Early rebound is not yet durable sector rotation or evidence of improved fundamentals.",
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        },
+        {
+          "title": "Barrons",
+          "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206"
+        },
+        {
+          "title": "Sector data",
+          "url": "https://faircurve.io/insights/global-pulse/global-market-pulse-2026-12-08"
+        },
+        {
+          "title": "Market snapshot",
+          "url": "https://www.barrons.com/articles/s-p-500-futures-climb-in-premarket-trading-cogent-biosciences-ollie-s-bargain-outlet-lag-6dc16f91"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261207-1830-rotation"
+    },
     {
       "id": "scout-20261207-1830-tol",
       "observed_at": "2026-12-07T18:33:36-05:00",
@@ -58,244 +263,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261207-1830-rotation",
-      "observed_at": "2026-12-07T18:33:36-05:00",
-      "title": "Closing sector divergence: communications rise while technology and industrials lead losses",
-      "summary": "Two end-of-day summaries report communication services +1.74%, healthcare -0.02%, technology -2.23%, industrials -2.19%, utilities -0.56% and energy -0.67%. AP independently confirms S&P 500 -1.0%, Nasdaq -1.5%, Dow -0.7% and Russell 2000 -1.7%. One sector rose while ten declined, per ByLiem; VIX approximately 23.4 and 10-year Treasury yield about 5%. The sector snapshots may share underlying market data, so they do not establish independent causal explanations. Relative healthcare and communications resilience contrasts with AI hardware weakness; widespread order cancellation remains unverified. Watch sustained breadth, Nvidia filing, Broadcom earnings and the Fed decision. No synchronized final XOP quote established.",
-      "tickers": [
-        "XLC",
-        "XLV",
-        "XLK",
-        "XLI",
-        "XLU",
-        "XLE",
-        "QQQ",
-        "IWM"
-      ],
-      "sectors": [
-        "Sector rotation",
-        "Semiconductors",
-        "Software",
-        "Utilities",
-        "Healthcare",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 7 close",
-          "value": "XLC +1.74%; XLV -0.02%; XLK -2.23%; XLI -2.19%"
-        },
-        {
-          "label": "Broad market",
-          "value": "S&P -1.0%; Nasdaq -1.5%; Russell 2000 -1.7%"
-        },
-        {
-          "label": "Risk indicators",
-          "value": "VIX approximately 23.4; 10-year yield approximately 5%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Breadth, Dec 9 Fed, Nvidia filing, Broadcom earnings"
-        }
-      ],
-      "key_finding": "Closing sector data show broad selling with selective resilience, not a uniform move out of every technology-linked business.",
-      "sources": [
-        {
-          "title": "AP closing indexes",
-          "url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
-        },
-        {
-          "title": "ByLiem sector close",
-          "url": "https://byliem.com/en/heatmap/us/2026-12-07"
-        },
-        {
-          "title": "Portfolio Terminal closing sectors",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-7-2026"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1630-close"
-    },
-    {
-      "id": "scout-20261207-1730-oil-transits",
-      "observed_at": "2026-12-07T17:34:28-05:00",
-      "title": "Hormuz commodity transits slowed sharply over weekend despite crude price reversal",
-      "summary": "Additional evidence from earlier Monday reporting: Reuters cited Kpler tracking of five commodity vessels crossing on Saturday and none registered Sunday, versus 31 the previous weekend. Separate AIS tracker hormuz.now counted five commercial ships Saturday and seven Sunday, using a broader vessel definition and excluding ships with AIS off; the datasets are not directly comparable. UKMTO's Dec 7 incident 236 reports a tanker strike without reported vessel damage or environmental impact. Reuters and AP also report unverified Iranian claims of tanker fires; overlap with UKMTO incidents remains unclear. Brent and WTI settled at $89.89 and $81.59, both down 1.9%. The observed slowdown adds physical-transit evidence, not proof of a quantified incremental loss of oil exports or a complete closure. Alternative routes, supply buffers and recovering flows can offset some impact. Fresh synchronized XLE/XOP and freight prices remain unavailable. Watch subsequent cargo loadings, verified vessel movements, freight and the Dec 9 EIA release.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Kpler via Reuters, Dec 7 report",
-          "value": "5 commodity vessels Dec 5; 0 registered Dec 6; 31 previous weekend"
-        },
-        {
-          "label": "Independent AIS tracker, Dec 7 9:54 AM ET snapshot",
-          "value": "5 commercial ships Dec 5; 7 Dec 6; different coverage from Kpler"
-        },
-        {
-          "label": "Dec 7 crude settlement",
-          "value": "Brent $89.89 (-1.9%); WTI $81.59 (-1.9%)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Cargo volumes, transit counts, freight, XLE/XOP and Dec 9 EIA"
-        }
-      ],
-      "key_finding": "Observed commodity-vessel traffic deterioration is a stronger physical-transit signal than attack headlines alone, but neither incremental barrel losses nor renewed price confirmation is established.",
-      "sources": [
-        {
-          "title": "Reuters shipping report via Gulf Times",
-          "url": "https://www.gulf-times.com/article/731298/shipping-slows-through-strait-of-hormuz-after-tanker-attacks"
-        },
-        {
-          "title": "Independent AIS commercial vessel tracker",
-          "url": "https://hormuz.now/traffic/2026-12"
-        },
-        {
-          "title": "UKMTO incident 236",
-          "url": "https://www.ukmto.org/recent-incidents?gsid=3b7b1e0a-963e-4c5f-9bca-6cf8aa7dd1b4"
-        },
-        {
-          "title": "Reuters on unverified claims",
-          "url": "https://malaysia.news.yahoo.com/iran-says-four-oil-tankers-180852521.html"
-        },
-        {
-          "title": "AP independent reporting",
-          "url": "https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91"
-        },
-        {
-          "title": "MarketWatch crude settlement",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision/card/rising-crude-supplies-outweigh-concerns-over-middle-east-tanker-attacks-oil-prices-settle-at-two-week-lows--073rlrgw6aTg4vIGcUlN"
-        },
-        {
-          "title": "MARAD advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261207-1530-oil"
-    },
-    {
-      "id": "scout-20261207-1630-shop",
-      "observed_at": "2026-12-07T16:27:02-05:00",
-      "title": "Shopify bucks tech selloff with roughly 9% gain",
-      "summary": "Unusual Whales reported Shopify at $155.28 (+9.6%) at 10:35 AM ET; GuruFocus independently reported +9.7% at 10:15 AM ET. Bullstory's daily movers table lists +9.13%, but its timing is unclear. Shopify's Nov 3 results show Q3 revenue +32% to $3.742 billion and free cash flow margin 22%. Adobe's Dec 1 Cyber Monday report shows $15.6 billion in US online spending (+9.5% year over year); it predates today's rally and is not a newly released Shopify-specific catalyst. Relative resilience is noteworthy, but causality and durability are unproven. Watch holiday merchant sales, Q4 revenue and cash margins.",
-      "tickers": [
-        "SHOP"
-      ],
-      "sectors": [
-        "Commerce software",
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:15 AM ET",
-          "value": "$155.57 (+9.7%)"
-        },
-        {
-          "label": "10:35 AM ET",
-          "value": "$155.28 (+9.6%)"
-        },
-        {
-          "label": "Q3 company results",
-          "value": "Revenue +32%; free cash flow margin 22%"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Holiday merchant sales, Q4 results and sustained relative strength"
-        }
-      ],
-      "key_finding": "Strong positive divergence from falling chip stocks, with company fundamentals supporting further research but no verified new company-specific catalyst.",
-      "sources": [
-        {
-          "title": "Unusual Whales",
-          "url": "https://unusualwhales.com/news/shopify-stock-jumps-biggest-rise-since-august-2026-12-07"
-        },
-        {
-          "title": "GuruFocus",
-          "url": "https://www.gurufocus.com/news/9242490/shopify-shop-stock-is-up-97-today-record-cyber-monday-online-spending"
-        },
-        {
-          "title": "Shopify Q3 results",
-          "url": "https://www.shopify.com/news/shopify-q3-2026-financial-results"
-        },
-        {
-          "title": "Adobe Dec 1 report",
-          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261207-1425-bkv-sm",
-      "observed_at": "2026-12-07T14:25:59-05:00",
-      "title": "BKV plunges 30% while SM Energy gains on $2B Eagle Ford transaction",
-      "summary": "Both companies filed a definitive $2 billion cash asset purchase agreement on Dec 7. Reuters reported BKV down as much as 28.1% and SM up 10.2% in early trading; Nexqual's 12:10 PM ET snapshot showed BKV $12.45 (-30.11%) and SM $32.41 (+9.48%). BKV launched a $475 million equity offering and expects additional debt financing; SM intends to use net proceeds for debt reduction, estimating $120 million in annual interest savings. Buyer dilution, leverage and execution risk contrast with seller deleveraging. Closing expected Q1 2027, subject to conditions. Watch offering pricing, debt terms, closing and realized cash flows.",
-      "tickers": [
-        "BKV",
-        "SM"
-      ],
-      "sectors": [
-        "Energy",
-        "Natural gas",
-        "Corporate events"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "12:10 PM ET",
-          "value": "BKV $12.45 (-30.11%); SM $32.41 (+9.48%)"
-        },
-        {
-          "label": "Transaction",
-          "value": "$2 billion; approximately 95,000 net acres"
-        },
-        {
-          "label": "Funding",
-          "value": "$475 million BKV equity offering; additional debt planned"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Offering price, debt financing, Q1 2027 closing"
-        }
-      ],
-      "key_finding": "A large buyer-seller divergence reflects materially different financing and balance-sheet implications; an acquisition is not an immediate change to physical production.",
-      "sources": [
-        {
-          "title": "BKV SEC filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_8k.htm"
-        },
-        {
-          "title": "SM SEC release",
-          "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000159/exhibit99112072026.htm"
-        },
-        {
-          "title": "Reuters early-session report",
-          "url": "https://boereport.com/2026/12/07/bkv-plunges-after-beginning-475-mln-stock-offering-for-sm-energy-deal/amp/"
-        },
-        {
-          "title": "Nexqual 12:10 PM ET snapshot",
-          "url": "https://nexqual.com/discover/movers"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-07T18:33:36-05:00",
+  "last_checked_at": "2026-12-08T08:32:09-05:00",
   "last_check_status": "new_findings"
 }
