@@ -1,8 +1,70 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T09:28:52-05:00",
-  "as_of_et": "12/8/2026, 9:28 AM ET",
+  "generated_at": "2026-12-08T11:20:53-05:00",
+  "as_of_et": "12/8/2026, 11:20 AM ET",
   "items": [
+    {
+      "id": "scout-20261208-1030-intraday-fade",
+      "observed_at": "2026-12-08T11:20:53-05:00",
+      "title": "Early rebound fades by mid-morning as indexes slip back to flat",
+      "summary": "Fact: indexes opened higher (Dow +0.13% to 50,487.98, S&P 500 +0.14% to 7,232.76, Nasdaq +0.18% to 23,867.73 at the open per Jin10/Gate reports) and extended by 9:50 AM ET to Dow +0.33%, S&P 500 +0.60% and Nasdaq +1.01% at 24,067.44 per delayed quotes. Software led the early advance per Bloomingbit (Microsoft +3%, CrowdStrike +5% shortly after the open). By 10:50-10:51 AM ET delayed quotes showed Dow -0.15% to -0.18%, S&P 500 -0.01% to -0.05% and Nasdaq +0.20% to +0.23%. Inference: the premarket rebound is not holding ahead of the Dec 9 Fed decision; no new catalyst for the fade was identified in this sweep. Unresolved: afternoon breadth and whether the fade extends into the close. Watch the Dec 9 Fed decision, Synopsys and Broadcom earnings, and Nvidia's Dec 9 filing deadline.",
+      "tickers": [
+        "SPX",
+        "IXIC",
+        "DJI",
+        "MSFT",
+        "CRWD"
+      ],
+      "sectors": [
+        "Software",
+        "Cybersecurity",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Open",
+          "value": "Dow +0.13% to 50,487.98; S&P 500 +0.14% to 7,232.76; Nasdaq +0.18% to 23,867.73"
+        },
+        {
+          "label": "9:50 AM ET",
+          "value": "Dow +0.33%; S&P 500 +0.60%; Nasdaq +1.01% at 24,067.44 (delayed quotes)"
+        },
+        {
+          "label": "Early leadership",
+          "value": "Software led; Microsoft +3%, CrowdStrike +5% shortly after open"
+        },
+        {
+          "label": "10:50-10:51 AM ET",
+          "value": "Dow -0.15% to -0.18%; S&P 500 -0.01% to -0.05%; Nasdaq +0.20% to +0.23% (delayed quotes)"
+        }
+      ],
+      "key_finding": "The morning rebound faded to roughly flat by mid-morning; early software strength did not carry the indexes.",
+      "sources": [
+        {
+          "title": "Binance News (Jin10) - Dow opens up 67.37 points",
+          "url": "https://www.binance.com/en/square/post/12-08-2026-stocks-dow-opens-up-67-37-points-0-13-to-50-487-98-s-p-500-gains-10-19-points-0-14-on-december-8-396694489850942"
+        },
+        {
+          "title": "JBizNews - Stocks open higher as Fed meeting gets underway",
+          "url": "https://jbiznews.com/stocks-open-higher-as-fed-meeting-gets-underway/"
+        },
+        {
+          "title": "Bloomingbit - U.S. stocks rise intraday as software shares gain",
+          "url": "https://en.bloomingbit.io/feed/news/126189"
+        },
+        {
+          "title": "IsTheDow - live Dow update",
+          "url": "https://www.isthedow.com/"
+        },
+        {
+          "title": "IsTheDow - live Nasdaq update",
+          "url": "https://www.isthedow.com/nasdaq-up-or-down"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261208-0930-trade-productivity",
       "observed_at": "2026-12-08T09:28:52-05:00",
@@ -154,10 +216,10 @@
       "supersedes": "scout-20261207-1425-bkv-sm"
     },
     {
-      "id": "scout-20261208-0830-oil",
-      "observed_at": "2026-12-08T08:32:09-05:00",
-      "title": "Hormuz risk persists as crude reverses overnight weakness",
-      "summary": "UKMTO incident 237 reports an LNG tanker fire, crew safe and no reported environmental impact. December 4 UKMTO overview puts traffic about 80% below pre-conflict levels. Reuters midnight ET Brent $89.63 (-0.3%) and WTI $81.26 (-0.4%); Barrons 7:30 AM ET reports Brent +0.60%. Reuters reports SPR down 3.4 million barrels to 267.1 million and China November imports 12.24 million barrels/day. No quantified new cargo loss or fresh freight quote established. Watch verified cargo movements, freight, API and EIA.",
+      "id": "scout-20261208-1030-oil",
+      "observed_at": "2026-12-08T11:20:53-05:00",
+      "title": "Crude turns up about 1% as Hormuz risk outweighs surplus concern",
+      "summary": "Fact: Reuters reported Brent crude +0.85% to $90.65 and WTI +1.05% to $82.45 at 1125 GMT, reversing an overnight decline (Brent $89.34, WTI $81.01 at 0115 GMT) and an early $90.09 / $81.93 print at 1002 GMT. Investopedia's morning report put WTI up about 1% to $82.50 and Brent up 1% to $90.80. Reuters, citing Iranian state media, said oil tankers exploded and caught fire after colliding with naval mines in the Strait of Hormuz on Monday; Reuters versions differ on the count (three versus four tankers), which remains unresolved. UKMTO reported an LNG tanker struck by an unknown projectile northeast of Khasab, Oman. Inference: Hormuz shipping risk is outweighing improving-supply signs intraday, but no quantified new cargo loss was established. Watch verified cargo movements, freight, API and EIA data.",
       "tickers": [
         "CL",
         "BRN",
@@ -171,47 +233,43 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Midnight ET",
-          "value": "Brent $89.63; WTI $81.26"
+          "label": "0115 GMT",
+          "value": "Brent $89.34 (-0.61%); WTI $81.01 (-0.71%)"
         },
         {
-          "label": "7:30 AM ET",
-          "value": "Brent +0.60%"
+          "label": "1002 GMT",
+          "value": "Brent $90.09 (+0.22%); WTI $81.93 (+0.42%)"
         },
         {
-          "label": "UKMTO",
-          "value": "Traffic about 80% below pre-conflict levels"
+          "label": "1125 GMT",
+          "value": "Brent $90.65 (+0.85%); WTI $82.45 (+1.05%)"
         },
         {
-          "label": "Dec 7 close",
-          "value": "XOP -0.66%; XLE -0.67%"
+          "label": "Morning report",
+          "value": "WTI about $82.50 (+1%); Brent about $90.80 (+1%) (Investopedia)"
+        },
+        {
+          "label": "Hormuz incidents",
+          "value": "Tanker mine collisions reported Monday (count differs by Reuters version); LNG tanker struck near Khasab per UKMTO"
         }
       ],
-      "key_finding": "Physical transit stress remains significant, but incremental export losses and sustained price confirmation are unproven.",
+      "key_finding": "Crude reversed overnight weakness to about +1% as Hormuz risk outweighed surplus concern; tanker count and cargo impact remain unverified.",
       "sources": [
         {
-          "title": "UKMTO incidents",
-          "url": "https://www.ukmto.org/recent-incidents?gsid=666a08e0-ad9c-4c86-8d04-96bc61d87f01"
+          "title": "Reuters via Euronext - Oil prices rise as Hormuz shipping risk outweighs surplus concern",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-hormuz-shipping-risk-outweighs-surplus-concern"
         },
         {
-          "title": "UKMTO transit overview",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261204-ukmto_vra_overview_u.pdf"
+          "title": "Reuters via WTBX - Oil prices steady as surplus concern outweighs Hormuz shipping risk",
+          "url": "https://wtbx.com/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
         },
         {
-          "title": "Reuters",
-          "url": "https://www.brecorder.com/news/amp/40452589"
-        },
-        {
-          "title": "Barrons",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-climb-in-premarket-trading-cogent-biosciences-ollie-s-bargain-outlet-lag-6dc16f91"
-        },
-        {
-          "title": "Sector data",
-          "url": "https://faircurve.io/insights/global-pulse/global-market-pulse-2026-12-08"
+          "title": "Investopedia - 5 Things Investors Need to Know About Tuesday's Markets",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261207-1730-oil-transits"
+      "supersedes": "scout-20261208-0830-oil"
     },
     {
       "id": "scout-20261208-0830-ai",
@@ -272,6 +330,6 @@
       "supersedes": "scout-20261207-1830-rotation"
     }
   ],
-  "last_checked_at": "2026-12-08T09:28:52-05:00",
+  "last_checked_at": "2026-12-08T11:20:53-05:00",
   "last_check_status": "new_findings"
 }
