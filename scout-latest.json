@@ -1,65 +1,197 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T11:20:53-05:00",
-  "as_of_et": "12/8/2026, 11:20 AM ET",
+  "generated_at": "2026-12-08T12:55:31-05:00",
+  "as_of_et": "12/8/2026, 12:55 PM ET",
   "items": [
     {
-      "id": "scout-20261208-1030-intraday-fade",
-      "observed_at": "2026-12-08T11:20:53-05:00",
-      "title": "Early rebound fades by mid-morning as indexes slip back to flat",
-      "summary": "Fact: indexes opened higher (Dow +0.13% to 50,487.98, S&P 500 +0.14% to 7,232.76, Nasdaq +0.18% to 23,867.73 at the open per Jin10/Gate reports) and extended by 9:50 AM ET to Dow +0.33%, S&P 500 +0.60% and Nasdaq +1.01% at 24,067.44 per delayed quotes. Software led the early advance per Bloomingbit (Microsoft +3%, CrowdStrike +5% shortly after the open). By 10:50-10:51 AM ET delayed quotes showed Dow -0.15% to -0.18%, S&P 500 -0.01% to -0.05% and Nasdaq +0.20% to +0.23%. Inference: the premarket rebound is not holding ahead of the Dec 9 Fed decision; no new catalyst for the fade was identified in this sweep. Unresolved: afternoon breadth and whether the fade extends into the close. Watch the Dec 9 Fed decision, Synopsys and Broadcom earnings, and Nvidia's Dec 9 filing deadline.",
+      "id": "scout-20261208-1230-midday-slip",
+      "observed_at": "2026-12-08T12:55:31-05:00",
+      "title": "Indexes slip into negative territory by midday ahead of Fed decision",
+      "summary": "Fact: The Motley Fool midday report at 11:31 AM ET put the Nasdaq Composite down 0.03% to 23,819, the Dow down 0.13% to 50,353 and the S&P 500 down 0.18% to 7,210, extending the morning fade reported earlier. AP via StockVolt at 11:04 AM ET had the S&P 500 down 0.2%, the Dow down 99 points (0.2%) and the Nasdaq up 0.1%. Inference: indexes are wavering with no durable rebound ahead of the Dec 9 Fed decision, where futures price a 25bp hike to 4.00%-4.25%. Unresolved: afternoon direction and breadth into the close. Watch the Dec 9 Fed decision and projections, Synopsys and Broadcom earnings, and Nvidia's Dec 9 filing deadline.",
       "tickers": [
         "SPX",
         "IXIC",
-        "DJI",
-        "MSFT",
-        "CRWD"
+        "DJI"
       ],
       "sectors": [
-        "Software",
-        "Cybersecurity",
         "Macro"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Open",
-          "value": "Dow +0.13% to 50,487.98; S&P 500 +0.14% to 7,232.76; Nasdaq +0.18% to 23,867.73"
+          "label": "11:04 AM ET",
+          "value": "S&P 500 -0.2%; Dow -99 points (-0.2%); Nasdaq +0.1% (AP via StockVolt)"
         },
         {
-          "label": "9:50 AM ET",
-          "value": "Dow +0.33%; S&P 500 +0.60%; Nasdaq +1.01% at 24,067.44 (delayed quotes)"
+          "label": "11:31 AM ET",
+          "value": "Nasdaq -0.03% to 23,819; Dow -0.13% to 50,353; S&P 500 -0.18% to 7,210 (Motley Fool midday)"
         },
         {
-          "label": "Early leadership",
-          "value": "Software led; Microsoft +3%, CrowdStrike +5% shortly after open"
-        },
-        {
-          "label": "10:50-10:51 AM ET",
-          "value": "Dow -0.15% to -0.18%; S&P 500 -0.01% to -0.05%; Nasdaq +0.20% to +0.23% (delayed quotes)"
+          "label": "Fed pricing",
+          "value": "25bp hike on Dec 9 to 4.00%-4.25% widely priced"
         }
       ],
-      "key_finding": "The morning rebound faded to roughly flat by mid-morning; early software strength did not carry the indexes.",
+      "key_finding": "The early rebound has slipped to modest losses by midday; the session remains directionless ahead of the Fed.",
       "sources": [
         {
-          "title": "Binance News (Jin10) - Dow opens up 67.37 points",
-          "url": "https://www.binance.com/en/square/post/12-08-2026-stocks-dow-opens-up-67-37-points-0-13-to-50-487-98-s-p-500-gains-10-19-points-0-14-on-december-8-396694489850942"
+          "title": "Motley Fool - Stock Market Midday, Dec. 8",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
         },
         {
-          "title": "JBizNews - Stocks open higher as Fed meeting gets underway",
-          "url": "https://jbiznews.com/stocks-open-higher-as-fed-meeting-gets-underway/"
+          "title": "StockVolt (AP) - Wall Street Wavers at Midday",
+          "url": "https://stockvolt.com/stories/wall-street-wavers-at-midday-as-big-tech-weighs-on-stocks-ahead-of-the-fed-decis-193760"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261208-1030-intraday-fade"
+    },
+    {
+      "id": "scout-20261208-1230-cable-charter",
+      "observed_at": "2026-12-08T12:55:31-05:00",
+      "title": "Charter surges about 13% and Comcast about 7% as cable reset gains traction",
+      "summary": "Fact: Charter Communications rose 13.25% to $181.22 by 11:31 AM ET per BestStocks delayed data, and about 13% per TIKR, after CEO Chris Winfrey on Monday outlined $2 billion in cost cuts at full run rate within 18 months, on top of about $1 billion in Cox merger synergies, with network construction spending falling in 2027. Comcast rose about 7% per TIKR and the Motley Fool midday report (Comcast +7.16%, Cisco +6.75% among pockets of strength). TIKR also cited AT&T's CEO calling Q4 typically a weak broadband quarter, easing fiber pressure on cable. Inference: investors are repricing cable free cash flow on the cost plan plus a softer fiber rival quarter; delivery of the cuts is not yet proven. Unresolved: Charter Q4 internet subscriber numbers.",
+      "tickers": [
+        "CHTR",
+        "CMCSA",
+        "CSCO"
+      ],
+      "sectors": [
+        "Telecommunications",
+        "Cable",
+        "Media"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "11:31 AM ET",
+          "value": "CHTR +13.25% to $181.22 (BestStocks, delayed)"
         },
         {
-          "title": "Bloomingbit - U.S. stocks rise intraday as software shares gain",
-          "url": "https://en.bloomingbit.io/feed/news/126189"
+          "label": "Midday",
+          "value": "CMCSA +7.16%; CSCO +6.75% (Motley Fool)"
         },
         {
-          "title": "IsTheDow - live Dow update",
-          "url": "https://www.isthedow.com/"
+          "label": "Cost plan",
+          "value": "$2 billion cuts in 18 months plus about $1 billion Cox synergies (CEO remarks Monday)"
+        }
+      ],
+      "key_finding": "Cable is the day's clear sector winner on Charter's $2 billion cost plan and softer AT&T broadband commentary.",
+      "sources": [
+        {
+          "title": "TIKR - Charter Soars 13%, Comcast Up 7%",
+          "url": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter"
         },
         {
-          "title": "IsTheDow - live Nasdaq update",
-          "url": "https://www.isthedow.com/nasdaq-up-or-down"
+          "title": "BestStocks - Stocks on the Move Today, Dec 8",
+          "url": "https://Beststocks.com/market-today"
+        },
+        {
+          "title": "Motley Fool - Stock Market Midday, Dec. 8",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261208-1230-cybersecurity-sailpoint",
+      "observed_at": "2026-12-08T12:55:31-05:00",
+      "title": "SailPoint results lift cybersecurity and software shares",
+      "summary": "Fact: SailPoint reported fiscal Q3 revenue $328.6 million (+17%), total annual recurring revenue $1.30 billion (+25%, ahead of $1.29 billion consensus per Barchart) and AI-driven ARR above $120 million, ahead of its $100 million year-end target, in its Dec 8 release. Shares rose 10.77% per Nexqual and more than 12% per Barchart intraday; Barron's put the gain at 6.3% to $25.06 in its later report \u2014 intraday prints differ by time. The move lifted peers: Okta +10.2% to +10.5%, Datadog +9.9% to +10%, Fortinet +7.4%, CrowdStrike, Zscaler and F5 up more than 6% per Barchart and BestStocks. Inference: identity-security demand tied to AI agents is supporting the group despite the broader fade; peer moves are sympathy, not company-specific news for most names. Unresolved: whether the group holds gains into the close.",
+      "tickers": [
+        "SAIL",
+        "OKTA",
+        "DDOG",
+        "FTNT",
+        "CRWD",
+        "ZS"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "SailPoint Q3",
+          "value": "Revenue $328.6M (+17%); total ARR $1.30B (+25%); AI ARR >$120M"
+        },
+        {
+          "label": "Intraday movers",
+          "value": "SAIL +10.77% to +12%; OKTA +10.2%; DDOG +10.0%; FTNT +7.4% (delayed quotes)"
+        }
+      ],
+      "key_finding": "SailPoint's ARR beat, led by AI identity security, is driving a broad cybersecurity/software advance against a flat-to-down tape.",
+      "sources": [
+        {
+          "title": "SailPoint fiscal Q3 2027 results (company release via Public)",
+          "url": "https://www.pubt.io/view/902CCF5DB2D3EEB026105F202A9C1031802F9AA7"
+        },
+        {
+          "title": "Barchart - Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
+          "url": "https://www.barchart.com/story/news/9190353/stocks-erase-early-gains-as-nvidia-and-bitcoin-turn-lower"
+        },
+        {
+          "title": "Barron's - SailPoint Stock Rises as It Cashes In on Keeping AI Agents in Check",
+          "url": "https://www.barrons.com/articles/sailpoint-earnings-stock-price-ai-cybersecurity-80f6566e"
+        },
+        {
+          "title": "Nexqual - Biggest Stock Moves December 8, 2026",
+          "url": "https://nexqual.com/moves/2026-12-08"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261208-1230-tesla-spacex",
+      "observed_at": "2026-12-08T12:55:31-05:00",
+      "title": "Tesla extends fall after SpaceX merger talks collapse",
+      "summary": "Fact: Tesla and SpaceX said in Dec 7 filings they terminated merger talks, unable to agree on terms including valuation, dissolving their special committees. Tesla fell 10.4% Monday to $368.12, erasing about $168 billion in market value per Barron's. On Tuesday Tesla extended the decline: down 3.33% in the Motley Fool midday report, $356.34 (-3.20%) at 12:08 PM ET, and $358.62 (-2.58%) at 12:51 PM ET per MarketBeat, while SpaceX rose 4.61% to $134.10 at 12:51 PM ET per MarketBeat. Baird downgraded Tesla to neutral and cut its target to $375; JPMorgan cut its target to $380 per WSJ reporting. Inference: Tesla is being repriced on its standalone business after the merger premium unwound; analyst cuts add pressure. Unresolved: whether a combination is revisited \u2014 prediction-market odds cited by Investopedia put a deal by 2028 at 60%.",
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "sectors": [
+        "Automotive",
+        "Aerospace"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 7 close",
+          "value": "TSLA -10.4% to $368.12; about $168B market value erased"
+        },
+        {
+          "label": "12:08 PM ET Dec 8",
+          "value": "TSLA $356.34 (-3.20%)"
+        },
+        {
+          "label": "12:51 PM ET Dec 8",
+          "value": "TSLA $358.62 (-2.58%); SPCX $134.10 (+4.61%) (MarketBeat)"
+        },
+        {
+          "label": "Analyst actions",
+          "value": "Baird downgrade to neutral, target $375; JPMorgan target cut to $380"
+        }
+      ],
+      "key_finding": "Tesla's SpaceX merger premium continues to unwind for a second session while SpaceX itself recovers.",
+      "sources": [
+        {
+          "title": "Motley Fool - Stock Market Midday, Dec. 8",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+        },
+        {
+          "title": "MarketBeat - Tesla's Price Falls as SpaceX Merger Talks Collapse",
+          "url": "https://www.marketbeat.com/articles/tesla-loses-its-spacex-merger-premiumcan-the-stock-stand-on-its-own/"
+        },
+        {
+          "title": "WSJ - A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger",
+          "url": "https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c"
+        },
+        {
+          "title": "Barron's - Review & Preview: Tech Turbulence",
+          "url": "https://www.barrons.com/articles/nvidia-spacex-tesla-musk-review-preview-b6a3a187"
         }
       ],
       "status": "new",
@@ -330,6 +462,6 @@
       "supersedes": "scout-20261207-1830-rotation"
     }
   ],
-  "last_checked_at": "2026-12-08T11:20:53-05:00",
+  "last_checked_at": "2026-12-08T12:55:31-05:00",
   "last_check_status": "new_findings"
 }
