@@ -1,8 +1,71 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T08:32:09-05:00",
-  "as_of_et": "12/8/2026, 8:32 AM ET",
+  "generated_at": "2026-12-08T09:28:52-05:00",
+  "as_of_et": "12/8/2026, 9:28 AM ET",
   "items": [
+    {
+      "id": "scout-20261208-0930-trade-productivity",
+      "observed_at": "2026-12-08T09:28:52-05:00",
+      "title": "Technology imports surge as productivity accelerates ahead of Fed decision",
+      "summary": "Official 8:30 AM ET releases show October goods and services deficit $120.3B versus $104.5B revised September and $119B WSJ consensus. Capital goods imports rose $14.5B month over month, including computer accessories $6.8B, semiconductors $2.2B, telecom equipment $1.5B and electrical apparatus $1.3B. BLS revised Q3 nonfarm productivity growth to 4.9% annualized and unit labor costs to -2.0%, versus 4.0% and -1.2% expected in ALM First's Dec 2 calendar. Manufacturing productivity fell 0.5%. The trade data support continued hardware demand but are nominal, lagged, and not proof of AI end-user profitability or causation of aggregate productivity. AP's earlier premarket report put Nasdaq futures +0.8%; a synchronized post-release move is not established. Watch Dec 9 Fed, Synopsys and Broadcom earnings, and Dec 10 CPI.",
+      "tickers": [
+        "SMH",
+        "QQQ",
+        "XLK",
+        "XLI"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Networking",
+        "Data-center power",
+        "Macro",
+        "International"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "8:30 AM ET trade release",
+          "value": "Deficit $120.3B; capital goods imports +$14.5B month over month"
+        },
+        {
+          "label": "Hardware imports",
+          "value": "Computer accessories +$6.8B; chips +$2.2B; telecom equipment +$1.5B; electrical apparatus +$1.3B"
+        },
+        {
+          "label": "8:30 AM ET productivity release",
+          "value": "Q3 productivity +4.9%; unit labor costs -2.0%, annualized"
+        },
+        {
+          "label": "Market confirmation",
+          "value": "Earlier Nasdaq futures +0.8%; post-release reaction not verified"
+        }
+      ],
+      "key_finding": "Official data provide tangible evidence of hardware demand despite the recent AI equity selloff; aggregate productivity acceleration is encouraging but cannot be attributed to AI from these data.",
+      "sources": [
+        {
+          "title": "BEA and Census trade release",
+          "url": "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf"
+        },
+        {
+          "title": "BLS productivity and costs",
+          "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+        },
+        {
+          "title": "WSJ trade reporting",
+          "url": "https://www.wsj.com/economy/trade/u-s-trade-deficit-widens-in-october-c369d215"
+        },
+        {
+          "title": "ALM First expectations",
+          "url": "https://www.almfirst.com/resources/beyond-the-headlines/december-2-2026-headlines"
+        },
+        {
+          "title": "AP premarket report",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261208-0830-cogt",
       "observed_at": "2026-12-08T08:32:09-05:00",
@@ -207,64 +270,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261207-1830-rotation"
-    },
-    {
-      "id": "scout-20261207-1830-tol",
-      "observed_at": "2026-12-07T18:33:36-05:00",
-      "title": "Toll Brothers falls after hours as housing demand weakens ahead of Fed",
-      "summary": "The 4:30 PM ET company release reported quarterly EPS $4.11 versus $4.58 a year ago and $4.86 consensus reported by WSJ. Net signed contracts fell to 2,217 from 2,598; backlog value fell to $4.81B from $5.49B. The company attributed slower demand to rising mortgage rates and uncertainty. Wall Street Observer reported $137.12 (-5.3%) at 4:40 PM ET; WSJ later reported approximately -7% in extended trading without a precise quote time. FY2026 operating cash flow was $1.2B; cash $1.66B and net debt-to-capital 10.9%. The results suggest rate sensitivity extends beyond technology, but one luxury builder is not proof of economy-wide contraction. Watch the Dec 8 earnings call, mortgage rates, orders and Dec 9 Fed decision.",
-      "tickers": [
-        "TOL",
-        "ITB",
-        "XHB"
-      ],
-      "sectors": [
-        "Housing",
-        "Macro",
-        "Interest rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "4:40 PM ET extended trading",
-          "value": "$137.12 (-5.3%)"
-        },
-        {
-          "label": "Q4 EPS",
-          "value": "$4.11 versus $4.86 consensus and $4.58 prior year"
-        },
-        {
-          "label": "Demand",
-          "value": "Signed contracts -14.7% year over year; backlog $4.81B"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec 8 8:30 AM ET call; mortgage rates; Dec 9 Fed"
-        }
-      ],
-      "key_finding": "A material earnings miss and weaker orders show rate-related demand stress beyond the AI trade.",
-      "sources": [
-        {
-          "title": "Company results via GlobeNewswire",
-          "url": "https://whig.marketminute.com/article/gnwcq-2026-12-7-toll-brothers-reports-fy-2026-fourth-quarter-results"
-        },
-        {
-          "title": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/toll-bros-says-rising-rates-weighed-further-on-housing-demand-0f083d55"
-        },
-        {
-          "title": "Timed extended-hours quote",
-          "url": "https://wallstreetobserver.com/articles/toll-brothers-earnings-fiscal-fourth-quarter"
-        },
-        {
-          "title": "Barron's",
-          "url": "https://www.barrons.com/articles/toll-brothers-earnings-stock-price-7226959a"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-08T08:32:09-05:00",
+  "last_checked_at": "2026-12-08T09:28:52-05:00",
   "last_check_status": "new_findings"
 }
