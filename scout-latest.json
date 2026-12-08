@@ -1,13 +1,111 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T16:35:17-05:00",
-  "as_of_et": "12/8/2026, 4:35 PM ET",
+  "generated_at": "2026-12-08T17:27:24-05:00",
+  "as_of_et": "12/8/2026, 5:27 PM ET",
   "items": [
     {
-      "id": "scout-20261208-1630-oil-steo",
-      "observed_at": "2026-12-08T16:35:17-05:00",
-      "title": "EIA confirms larger November oil shut-ins even as global stocks rebuild",
-      "summary": "December 8 EIA outlook, now retrieved from its archive, estimates Middle East production shut-ins of 3.19 million b/d in November versus 1.80 million in October; December forecast 2.89 million. Global stocks nevertheless estimated to build more than 1.2 million b/d in Q4; December Brent forecast about $95/b, 2027 average $85/b. Forecast inputs finalized Dec 3, excluding subsequent tanker incidents and today's sanctions. Treasury and OFAC now officially confirm Dec 8 petroleum network designations; Treasury claims Iran has not loaded oil under the blockade, not independently verified here. WSJ reports Dec 8 settlements Brent $90.75 (+1.0%), WTI $82.29 (+0.9%). Dec 4 Baltic report via I3investor indicates Middle East Gulf-China VLCC equivalent daily earnings $1.05M, still elevated despite weekly decline; not a fresh intraday freight quote. No additional quantified post-Dec 3 production loss verified. API Dec 8 figures not yet retrieved; watch Dec 9 EIA inventories, Dec 11 IEA/rig count/CFTC and Dec 14 OPEC, plus verified cargo flows and fresh freight/energy ETF quotes.",
+      "id": "scout-20261208-1730-iva",
+      "observed_at": "2026-12-08T17:27:24-05:00",
+      "title": "Inventiva ADR collapses after pivotal liver-disease trial readout delay",
+      "summary": "Inventiva's Dec 8 4:01 PM ET release says Phase 3 NATiV3 biopsy readings cannot be reliably interpreted; company plans FDA consultation and a Q1 2027 update on the timing of results, previously expected Q4 2026. It says delay is not safety-related and cash runway extends through end Q2 2027. MarketChameleon 4:26 PM ET snapshot shows IVA $0.50 (-83.2%) on 7.1M after-hours shares. Efficacy has not been established or disproved; potential reread failure, additional data requirements and financing are material risks. Watch FDA agreement, revised readout timetable and cash runway.",
+      "tickers": [
+        "IVA"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotech",
+        "International ADR"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "4:26 PM ET extended hours",
+          "value": "$0.50 (-83.2%); 7.1M shares"
+        },
+        {
+          "label": "Trial",
+          "value": "Histology readings unreliable; results delayed"
+        },
+        {
+          "label": "Cash runway",
+          "value": "Through end Q2 2027 per company"
+        }
+      ],
+      "key_finding": "This is a substantive trial-data and financing risk, not merely sentiment-driven selling; no efficacy conclusion is available.",
+      "sources": [
+        {
+          "title": "Company announcement",
+          "url": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-NATiV3-Update-EN-12.08.26.pdf"
+        },
+        {
+          "title": "Timed wire",
+          "url": "https://www.quantisnow.com/insight/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-6820615"
+        },
+        {
+          "title": "Independent extended-hours prices",
+          "url": "https://marketchameleon.com/Reports/AfterHoursTrading"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261208-1730-snps",
+      "observed_at": "2026-12-08T17:27:24-05:00",
+      "title": "Synopsys beats expectations, rallies after hours",
+      "summary": "Company news index reports record Q4 revenue of $2.612B and FY2026 revenue $9.774B. Investor's Business Daily reports adjusted Q4 EPS $4.42 vs $4.12 consensus and revenue $2.61B vs $2.56B; next quarter guidance $5.27 adjusted EPS and $2.85B revenue versus $4.50 and $2.70B estimates. It reports $449 after hours, more than 6% higher after a regular-session close of $419.81 (+5%); precise extended-hours quote time unavailable. The full primary earnings release was not retrievable and IBD's fiscal period label conflicts with the October quarter identified by MarketBeat; treat detailed EPS and guidance as preliminary pending primary confirmation. Strong reported results support EDA demand but do not prove broad semiconductor recovery. Watch management's call, design IP growth, Ansys integration and Broadcom results.",
+      "tickers": [
+        "SNPS",
+        "CDNS",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Engineering software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported extended hours",
+          "value": "$449, >6%; exact quote time unavailable"
+        },
+        {
+          "label": "Company-reported Q4 revenue",
+          "value": "$2.612B"
+        },
+        {
+          "label": "Reported adjusted EPS",
+          "value": "$4.42 vs $4.12 expected; primary confirmation pending"
+        },
+        {
+          "label": "Reported next quarter guidance",
+          "value": "$5.27 EPS; $2.85B revenue; primary confirmation pending"
+        }
+      ],
+      "key_finding": "Reported earnings strength is a company-specific signal of chip-design software demand, with detailed guidance awaiting primary verification.",
+      "sources": [
+        {
+          "title": "Company news index",
+          "url": "https://news.synopsys.com/home?cmp=q3earnings-hsp-announcement&l=5"
+        },
+        {
+          "title": "IBD results and price reaction",
+          "url": "https://www.investors.com/news/technology/synopsys-stock-fiscal-q4-2026-earnings-snps/"
+        },
+        {
+          "title": "Pre-release consensus",
+          "url": "https://www.marketbeat.com/earnings/reports/2026-12-8-synopsys-inc-stock/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261208-1730-oil",
+      "observed_at": "2026-12-08T17:27:24-05:00",
+      "title": "Oil supply risk remains elevated; additional maritime incident reported, API figures pending",
+      "summary": "December 8 EIA outlook, now retrieved from its archive, estimates Middle East production shut-ins of 3.19 million b/d in November versus 1.80 million in October; December forecast 2.89 million. Global stocks nevertheless estimated to build more than 1.2 million b/d in Q4; December Brent forecast about $95/b, 2027 average $85/b. Forecast inputs finalized Dec 3, excluding subsequent tanker incidents and today's sanctions. Treasury and OFAC now officially confirm Dec 8 petroleum network designations; Treasury claims Iran has not loaded oil under the blockade, not independently verified here. WSJ reports Dec 8 settlements Brent $90.75 (+1.0%), WTI $82.29 (+0.9%). Dec 4 Baltic report via I3investor indicates Middle East Gulf-China VLCC equivalent daily earnings $1.05M, still elevated despite weekly decline; not a fresh intraday freight quote. No additional quantified post-Dec 3 production loss verified. API Dec 8 figures not yet retrieved; watch Dec 9 EIA inventories, Dec 11 IEA/rig count/CFTC and Dec 14 OPEC, plus verified cargo flows and fresh freight/energy ETF quotes. Newly retrieved UKMTO report 238 describes a Dec 8 cargo vessel incident off Yemen; crew safe and no damage reported. No incremental petroleum cargo loss is established. API calendars still show Dec 8 actual blank, with 1.5M barrel build expected; Dow Jones survey expects EIA commercial crude +0.7M, gasoline +1.9M, distillates +1.3M. These are forecasts, not actuals. Fidelity XLE +0.42% at 2:15 PM ET and Yahoo XOP +0.46% without matching quote time, so synchronized closing relative strength remains unverified.",
       "tickers": [
         "BRN",
         "CL",
@@ -44,9 +142,21 @@
         {
           "label": "Forecast cutoff",
           "value": "December 3; excludes newer incidents"
+        },
+        {
+          "label": "UKMTO Dec 8 report 238",
+          "value": "Cargo vessel crew safe; no reported damage"
+        },
+        {
+          "label": "API Dec 8",
+          "value": "Actual unavailable; forecast +1.5M barrels"
+        },
+        {
+          "label": "EIA Dec 9 survey",
+          "value": "Crude +0.7M, gasoline +1.9M, distillates +1.3M; forecasts"
         }
       ],
-      "key_finding": "Official estimates show increased physical production disruption, but inventory builds and weak demand offset some price pressure. New sanctions are confirmed; incremental post-cutoff export losses are not.",
+      "key_finding": "Official production disruption estimates and maritime risks persist, but the newly retrieved incident has no verified oil-flow loss and inventory figures remain pending.",
       "sources": [
         {
           "title": "EIA December report",
@@ -79,10 +189,30 @@
         {
           "title": "API figures pending",
           "url": "https://www.investing.com/economic-calendar/united-states-api-weekly-crude-stock-656"
+        },
+        {
+          "title": "UKMTO recent incidents",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=de183c87-991a-45f4-ba50-ee0a2d51e556"
+        },
+        {
+          "title": "API calendar",
+          "url": "https://tradingeconomics.com/united-states/api-crude-oil-stock-change"
+        },
+        {
+          "title": "Dow Jones inventory survey",
+          "url": "https://www.marketscreener.com/news/u-s-crude-oil-inventories-forecast-to-post-small-build-ce7850dadd8ff322"
+        },
+        {
+          "title": "XLE timed quote",
+          "url": "https://digital.fidelity.com/prgw/digital/research/quote?symbols=XLE"
+        },
+        {
+          "title": "XOP quote",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261208-1530-oil-confirmation"
+      "supersedes": "scout-20261208-1630-oil-steo"
     },
     {
       "id": "scout-20261208-1630-close-rotation",
@@ -153,98 +283,6 @@
       "supersedes": "scout-20261208-1330-software-rotation"
     },
     {
-      "id": "scout-20261208-1530-lg-energy",
-      "observed_at": "2026-12-08T15:30:26-05:00",
-      "title": "LG Energy Solution restarts 13 of 15 plants following cyberattack",
-      "summary": "Newly surfaced in this sweep: Reuters and Yonhap report 13 of 15 global battery plants operating again as of 8 AM Korea time Dec 8 after a Dec 6 cyberattack halted production. Yonhap reports Dec 8 Korean close +7.95% to KRW326,000; Reuters reported +7.2% without a precise quote time. China and Indonesia facilities remain offline, with expected phased restarts as early as Wednesday. Korean authorities are investigating; ransomware and data theft remain unconfirmed. Fast restoration reduces immediate supply interruption risk, but total production losses, customer delivery impacts and recovery costs are unknown. Watch remaining restarts and customer disclosures.",
-      "tickers": [
-        "373220.KS"
-      ],
-      "sectors": [
-        "International",
-        "Energy storage",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 8 Korean close, Yonhap",
-          "value": "+7.95%; KRW326,000"
-        },
-        {
-          "label": "Operating facilities",
-          "value": "13 of 15; China and Indonesia pending"
-        },
-        {
-          "label": "Next indicator",
-          "value": "Dec 9 restart progress and incident investigation"
-        }
-      ],
-      "key_finding": "Operational recovery is concrete; the financial and supply-chain effects of the cyber incident are not yet quantified.",
-      "sources": [
-        {
-          "title": "Reuters",
-          "url": "https://www.marketscreener.com/news/lg-energy-solution-resumes-operations-at-13-of-its-15-plants-after-cyberattack-ce7851d3de89f025"
-        },
-        {
-          "title": "Yonhap",
-          "url": "https://en.yna.co.kr/view/AEN20261208007000320?section=economy-finance%2Feconomy"
-        },
-        {
-          "title": "SBS",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883356"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261208-1530-crl",
-      "observed_at": "2026-12-08T15:30:26-05:00",
-      "title": "Charles River prices $1 billion convertible refinancing following 5.4% decline",
-      "summary": "Newly surfaced in this sweep, not a new afternoon announcement: Dec 8 7 AM ET company release prices $1B of 0.50% convertible notes due 2032 at $455.81 initial conversion price, 32.5% above Dec 7 close of $344.00. Pharma Bottlenecks reports Dec 7 decline of 5.4%. Company expects $979.8M net proceeds, including repayment of 4.25% 2028 notes and part of its revolver; $73.2M capped-call cost and $602 cap price. The refinancing may reduce interest expense, but dilution above the hedge cap, cash settlement and leverage remain risks. No fresh Dec 8 cash-session quote or demand deterioration verified. Watch Dec 10 closing, debt retirement and research-services bookings.",
-      "tickers": [
-        "CRL"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech services",
-        "Financing"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 7 close",
-          "value": "$344.00; -5.4% per Pharma Bottlenecks"
-        },
-        {
-          "label": "Dec 8 7 AM ET pricing",
-          "value": "$1B; 0.50% coupon; conversion $455.81"
-        },
-        {
-          "label": "Next indicator",
-          "value": "Expected Dec 10 closing; debt repayment and bookings"
-        }
-      ],
-      "key_finding": "A potentially financing-related dislocation merits fundamental monitoring; not proof of weaker customer demand or undervaluation.",
-      "sources": [
-        {
-          "title": "Company release via Business Wire",
-          "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-charles-river-laboratories-prices-offering-of-10-billion-convertible-senior-notes"
-        },
-        {
-          "title": "TheFly",
-          "url": "https://www.tipranks.com/news/the-fly/charles-river-prices-offering-of-1b-convertible-senior-notes-thefly-news"
-        },
-        {
-          "title": "Pharma Bottlenecks",
-          "url": "https://www.pharmabottlenecks.com/brief/2026-12-08"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
       "id": "scout-20261208-1430-nvda-indictment",
       "observed_at": "2026-12-08T14:32:34-05:00",
       "title": "Newly unsealed chip-diversion indictment adds export-control scrutiny",
@@ -301,6 +339,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-08T16:35:17-05:00",
+  "last_checked_at": "2026-12-08T17:27:24-05:00",
   "last_check_status": "new_findings"
 }
