@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T14:32:34-05:00",
-  "as_of_et": "12/8/2026, 2:32 PM ET",
+  "generated_at": "2026-12-08T15:30:26-05:00",
+  "as_of_et": "12/8/2026, 3:30 PM ET",
   "items": [
     {
-      "id": "scout-20261208-1430-oil-sanctions",
-      "observed_at": "2026-12-08T14:32:34-05:00",
-      "title": "New US sanctions on Iranian oil shipping network; physical supply impact unquantified",
-      "summary": "AP and Fox Business report new Treasury sanctions on a network accused of facilitating Iranian petroleum shipments, including two vessels designated as blocked property. Reuters separately reported eight older Iran-linked tankers removed from sanctions Dec 7, apparently for scrapping, not return to service. The new official notice was not yet visible on the retrieved OFAC index. UKMTO latest listed incidents dated Dec 7 and MARAD advisories remain active. AP early-afternoon Brent $90.15, exact quote time unavailable; Reuters 5:02 AM ET WTI $81.93 (+0.42%). No synchronized XLE/XOP or freight quote, incremental barrel loss, new refinery/pipeline disruption or December EIA outlook verified. Sanctions are an enforcement signal, not a measured reduction in exports; watch official designation notice, cargo loadings, transit and freight, API and EIA inventory data.",
+      "id": "scout-20261208-1530-oil-confirmation",
+      "observed_at": "2026-12-08T15:30:26-05:00",
+      "title": "Crude near prior settlement despite shipping sanctions and physical transit risk",
+      "summary": "AP and Fox Business report new Treasury sanctions on a network accused of facilitating Iranian petroleum shipments, including two vessels designated as blocked property. Reuters separately reported eight older Iran-linked tankers removed from sanctions Dec 7, apparently for scrapping, not return to service. The new official notice was not yet visible on the retrieved OFAC index. UKMTO latest listed incidents dated Dec 7 and MARAD advisories remain active. AP early-afternoon Brent $90.15, exact quote time unavailable; Reuters 5:02 AM ET WTI $81.93 (+0.42%). No synchronized XLE/XOP or freight quote, incremental barrel loss, new refinery/pipeline disruption or December EIA outlook verified. Sanctions are an enforcement signal, not a measured reduction in exports; watch official designation notice, cargo loadings, transit and freight, API and EIA inventory data. Afternoon WSJ puts Brent $89.87 and WTI $81.57, both close to Dec 7 settlement; AP separately reports Brent $90.47, with precise quote times unavailable. Reuters Dec 7 preliminary Vortexa data indicate regional loadings above 80% of prewar levels in November, not equivalent to Hormuz transit throughput. MARAD confirms active Hormuz and Red Sea advisories; official EIA page still displays Nov 10 outlook and OFAC Iran page lists Dec 7 as latest action. No fresh cargo loss or sustained price breakout verified.",
       "tickers": [
         "BRN",
         "CL",
@@ -39,9 +39,17 @@
         {
           "label": "Next checks",
           "value": "Official OFAC notice, physical cargo flows, API/EIA, freight and relative strength"
+        },
+        {
+          "label": "Afternoon WSJ",
+          "value": "Brent $89.87; WTI $81.57; exact quote time unavailable"
+        },
+        {
+          "label": "November preliminary regional loadings",
+          "value": "Above 80% of prewar levels; different metric from Hormuz transit"
         }
       ],
-      "key_finding": "Fresh enforcement escalation raises shipping compliance risk, but no incremental physical oil loss or sustained price breakout is verified.",
+      "key_finding": "The afternoon oil price response remains muted despite elevated shipping risk. Regional loadings and Strait transit data measure different things.",
       "sources": [
         {
           "title": "AP sanctions report",
@@ -78,10 +86,114 @@
         {
           "title": "EIA outlook",
           "url": "https://www.eia.gov/outlooks/steo/outlook.php"
+        },
+        {
+          "title": "WSJ crude",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc"
+        },
+        {
+          "title": "Reuters regional loadings",
+          "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+        },
+        {
+          "title": "OFAC Iran actions",
+          "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261208-1330-oil-risk"
+      "supersedes": "scout-20261208-1430-oil-sanctions"
+    },
+    {
+      "id": "scout-20261208-1530-lg-energy",
+      "observed_at": "2026-12-08T15:30:26-05:00",
+      "title": "LG Energy Solution restarts 13 of 15 plants following cyberattack",
+      "summary": "Newly surfaced in this sweep: Reuters and Yonhap report 13 of 15 global battery plants operating again as of 8 AM Korea time Dec 8 after a Dec 6 cyberattack halted production. Yonhap reports Dec 8 Korean close +7.95% to KRW326,000; Reuters reported +7.2% without a precise quote time. China and Indonesia facilities remain offline, with expected phased restarts as early as Wednesday. Korean authorities are investigating; ransomware and data theft remain unconfirmed. Fast restoration reduces immediate supply interruption risk, but total production losses, customer delivery impacts and recovery costs are unknown. Watch remaining restarts and customer disclosures.",
+      "tickers": [
+        "373220.KS"
+      ],
+      "sectors": [
+        "International",
+        "Energy storage",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 Korean close, Yonhap",
+          "value": "+7.95%; KRW326,000"
+        },
+        {
+          "label": "Operating facilities",
+          "value": "13 of 15; China and Indonesia pending"
+        },
+        {
+          "label": "Next indicator",
+          "value": "Dec 9 restart progress and incident investigation"
+        }
+      ],
+      "key_finding": "Operational recovery is concrete; the financial and supply-chain effects of the cyber incident are not yet quantified.",
+      "sources": [
+        {
+          "title": "Reuters",
+          "url": "https://www.marketscreener.com/news/lg-energy-solution-resumes-operations-at-13-of-its-15-plants-after-cyberattack-ce7851d3de89f025"
+        },
+        {
+          "title": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261208007000320?section=economy-finance%2Feconomy"
+        },
+        {
+          "title": "SBS",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883356"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261208-1530-crl",
+      "observed_at": "2026-12-08T15:30:26-05:00",
+      "title": "Charles River prices $1 billion convertible refinancing following 5.4% decline",
+      "summary": "Newly surfaced in this sweep, not a new afternoon announcement: Dec 8 7 AM ET company release prices $1B of 0.50% convertible notes due 2032 at $455.81 initial conversion price, 32.5% above Dec 7 close of $344.00. Pharma Bottlenecks reports Dec 7 decline of 5.4%. Company expects $979.8M net proceeds, including repayment of 4.25% 2028 notes and part of its revolver; $73.2M capped-call cost and $602 cap price. The refinancing may reduce interest expense, but dilution above the hedge cap, cash settlement and leverage remain risks. No fresh Dec 8 cash-session quote or demand deterioration verified. Watch Dec 10 closing, debt retirement and research-services bookings.",
+      "tickers": [
+        "CRL"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotech services",
+        "Financing"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 7 close",
+          "value": "$344.00; -5.4% per Pharma Bottlenecks"
+        },
+        {
+          "label": "Dec 8 7 AM ET pricing",
+          "value": "$1B; 0.50% coupon; conversion $455.81"
+        },
+        {
+          "label": "Next indicator",
+          "value": "Expected Dec 10 closing; debt repayment and bookings"
+        }
+      ],
+      "key_finding": "A potentially financing-related dislocation merits fundamental monitoring; not proof of weaker customer demand or undervaluation.",
+      "sources": [
+        {
+          "title": "Company release via Business Wire",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-charles-river-laboratories-prices-offering-of-10-billion-convertible-senior-notes"
+        },
+        {
+          "title": "TheFly",
+          "url": "https://www.tipranks.com/news/the-fly/charles-river-prices-offering-of-1b-convertible-senior-notes-thefly-news"
+        },
+        {
+          "title": "Pharma Bottlenecks",
+          "url": "https://www.pharmabottlenecks.com/brief/2026-12-08"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
     },
     {
       "id": "scout-20261208-1430-nvda-indictment",
@@ -140,63 +252,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261208-1430-ibm-cisco",
-      "observed_at": "2026-12-08T14:32:34-05:00",
-      "title": "IBM and Cisco gains extend selective technology rotation",
-      "summary": "MarketWatch afternoon report shows Cisco +7.3% and IBM +6.3%, contributing roughly 149 Dow points together; exact quote times unavailable. IBD and CNBC TV18 describe IBM's post-quantum encryption opportunity and a Dec 7 analyst target increase; IBM confirms Quantum Day Dec 10. Cisco's gain extends its midday advance already reported; no new company-specific catalyst verified. AP early afternoon reports Nasdaq +0.6%, S&P +0.3% and most S&P constituents lower, with AMD and Broadcom weak. Encryption migration may support IBM consulting, software and infrastructure sales over several years, but monetization and magnitude are uncertain. Watch IBM event, closing breadth, Synopsys and Broadcom earnings, and Fed.",
-      "tickers": [
-        "IBM",
-        "CSCO",
-        "BUG",
-        "IGV"
-      ],
-      "sectors": [
-        "Networking",
-        "Software",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Afternoon MarketWatch",
-          "value": "CSCO +7.3%; IBM +6.3%; exact quote time unavailable"
-        },
-        {
-          "label": "AP early afternoon",
-          "value": "Nasdaq +0.6%; S&P +0.3%; majority of constituents lower"
-        },
-        {
-          "label": "Next catalyst",
-          "value": "IBM Quantum Day Dec 10"
-        }
-      ],
-      "key_finding": "Selective networking and security-related gains contrast with chip weakness; revenue conversion and breadth remain unconfirmed.",
-      "sources": [
-        {
-          "title": "MarketWatch price report",
-          "url": "https://www.marketwatch.com/data-news/cisco-ibm-share-gains-contribute-to-dow-s-137-point-jump-b4980031-f47056edec97"
-        },
-        {
-          "title": "Investor's Business Daily",
-          "url": "https://www.investors.com/news/technology/ibm-stock-post-quantum-encryption-ai/"
-        },
-        {
-          "title": "CNBC TV18",
-          "url": "https://www.tradingview.com/news/cnbctv%3Aaebe16a09094b%3A0/"
-        },
-        {
-          "title": "IBM event",
-          "url": "https://www.ibm.com/investor/events/ibm-quantum-day-2026"
-        },
-        {
-          "title": "AP markets",
-          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
       "id": "scout-20261208-1330-software-rotation",
       "observed_at": "2026-12-08T13:28:46-05:00",
       "title": "Cybersecurity ETF jumps 6.4% as software leads afternoon rebound",
@@ -247,58 +302,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261208-1230-midday-slip"
-    },
-    {
-      "id": "scout-20261208-1230-cybersecurity-sailpoint",
-      "observed_at": "2026-12-08T12:55:31-05:00",
-      "title": "SailPoint results lift cybersecurity and software shares",
-      "summary": "Fact: SailPoint reported fiscal Q3 revenue $328.6 million (+17%), total annual recurring revenue $1.30 billion (+25%, ahead of $1.29 billion consensus per Barchart) and AI-driven ARR above $120 million, ahead of its $100 million year-end target, in its Dec 8 release. Shares rose 10.77% per Nexqual and more than 12% per Barchart intraday; Barron's put the gain at 6.3% to $25.06 in its later report — intraday prints differ by time. The move lifted peers: Okta +10.2% to +10.5%, Datadog +9.9% to +10%, Fortinet +7.4%, CrowdStrike, Zscaler and F5 up more than 6% per Barchart and BestStocks. Inference: identity-security demand tied to AI agents is supporting the group despite the broader fade; peer moves are sympathy, not company-specific news for most names. Unresolved: whether the group holds gains into the close.",
-      "tickers": [
-        "SAIL",
-        "OKTA",
-        "DDOG",
-        "FTNT",
-        "CRWD",
-        "ZS"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "SailPoint Q3",
-          "value": "Revenue $328.6M (+17%); total ARR $1.30B (+25%); AI ARR >$120M"
-        },
-        {
-          "label": "Intraday movers",
-          "value": "SAIL +10.77% to +12%; OKTA +10.2%; DDOG +10.0%; FTNT +7.4% (delayed quotes)"
-        }
-      ],
-      "key_finding": "SailPoint's ARR beat, led by AI identity security, is driving a broad cybersecurity/software advance against a flat-to-down tape.",
-      "sources": [
-        {
-          "title": "SailPoint fiscal Q3 2027 results (company release via Public)",
-          "url": "https://www.pubt.io/view/902CCF5DB2D3EEB026105F202A9C1031802F9AA7"
-        },
-        {
-          "title": "Barchart - Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
-          "url": "https://www.barchart.com/story/news/9190353/stocks-erase-early-gains-as-nvidia-and-bitcoin-turn-lower"
-        },
-        {
-          "title": "Barron's - SailPoint Stock Rises as It Cashes In on Keeping AI Agents in Check",
-          "url": "https://www.barrons.com/articles/sailpoint-earnings-stock-price-ai-cybersecurity-80f6566e"
-        },
-        {
-          "title": "Nexqual - Biggest Stock Moves December 8, 2026",
-          "url": "https://nexqual.com/moves/2026-12-08"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-08T14:32:34-05:00",
+  "last_checked_at": "2026-12-08T15:30:26-05:00",
   "last_check_status": "new_findings"
 }
