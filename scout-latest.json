@@ -1,8 +1,201 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T13:28:46-05:00",
-  "as_of_et": "12/8/2026, 1:28 PM ET",
+  "generated_at": "2026-12-08T14:32:34-05:00",
+  "as_of_et": "12/8/2026, 2:32 PM ET",
   "items": [
+    {
+      "id": "scout-20261208-1430-oil-sanctions",
+      "observed_at": "2026-12-08T14:32:34-05:00",
+      "title": "New US sanctions on Iranian oil shipping network; physical supply impact unquantified",
+      "summary": "AP and Fox Business report new Treasury sanctions on a network accused of facilitating Iranian petroleum shipments, including two vessels designated as blocked property. Reuters separately reported eight older Iran-linked tankers removed from sanctions Dec 7, apparently for scrapping, not return to service. The new official notice was not yet visible on the retrieved OFAC index. UKMTO latest listed incidents dated Dec 7 and MARAD advisories remain active. AP early-afternoon Brent $90.15, exact quote time unavailable; Reuters 5:02 AM ET WTI $81.93 (+0.42%). No synchronized XLE/XOP or freight quote, incremental barrel loss, new refinery/pipeline disruption or December EIA outlook verified. Sanctions are an enforcement signal, not a measured reduction in exports; watch official designation notice, cargo loadings, transit and freight, API and EIA inventory data.",
+      "tickers": [
+        "BRN",
+        "CL",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 sanctions reporting",
+          "value": "New Iranian oil network designations; two vessels blocked"
+        },
+        {
+          "label": "Dec 7 Reuters",
+          "value": "Eight aged tankers delisted; likely scrapping"
+        },
+        {
+          "label": "Early afternoon AP",
+          "value": "Brent $90.15; exact quote time unavailable"
+        },
+        {
+          "label": "5:02 AM ET Reuters",
+          "value": "WTI $81.93 (+0.42%)"
+        },
+        {
+          "label": "Next checks",
+          "value": "Official OFAC notice, physical cargo flows, API/EIA, freight and relative strength"
+        }
+      ],
+      "key_finding": "Fresh enforcement escalation raises shipping compliance risk, but no incremental physical oil loss or sustained price breakout is verified.",
+      "sources": [
+        {
+          "title": "AP sanctions report",
+          "url": "https://apnews.com/article/4320ba3cca0e468421aa5a514b46f512"
+        },
+        {
+          "title": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network"
+        },
+        {
+          "title": "Reuters delisting",
+          "url": "https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135"
+        },
+        {
+          "title": "OFAC index",
+          "url": "https://ofac.treasury.gov/press-releases"
+        },
+        {
+          "title": "UKMTO incidents",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=688435d9-c865-4fa3-b51e-b0618561bd5c"
+        },
+        {
+          "title": "MARAD",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "AP markets",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        },
+        {
+          "title": "Reuters crude",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-steady-surplus-concern-outweighs-hormuz-shipping-risk"
+        },
+        {
+          "title": "EIA outlook",
+          "url": "https://www.eia.gov/outlooks/steo/outlook.php"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261208-1330-oil-risk"
+    },
+    {
+      "id": "scout-20261208-1430-nvda-indictment",
+      "observed_at": "2026-12-08T14:32:34-05:00",
+      "title": "Newly unsealed chip-diversion indictment adds export-control scrutiny",
+      "summary": "AP and MarketWatch report a newly unsealed indictment alleging an executive working for Megaspeed participated with two previously charged individuals in diverting Nvidia-powered servers to China. The earlier related case alleged approximately $2.5 billion of server diversion; that amount is not a new revenue loss. Nvidia and its CEO are not charged in this indictment. MarketWatch reported Nvidia roughly flat Tuesday; WSJ reports shares down about 13% since Dec 3 Senate hearing. Exact current quote time unavailable. DOJ/Commerce Nov 17 statement confirms a prior investigation and Nvidia's June 2025 no-sell listing of Megaspeed. Allegations remain unproven. Watch overdue quarterly filing, Dec 10 House appearance, export-control decisions and any company-specific enforcement action.",
+      "tickers": [
+        "NVDA",
+        "SMCI",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Export controls"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 reported trading",
+          "value": "NVDA roughly flat; precise quote time unavailable"
+        },
+        {
+          "label": "Since Dec 3 hearing",
+          "value": "About -13% per WSJ"
+        },
+        {
+          "label": "Legal development",
+          "value": "Newly unsealed indictment; Nvidia not charged"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Quarterly filing, Dec 10 hearing, company-specific enforcement"
+        }
+      ],
+      "key_finding": "New legal evidence raises distribution-channel compliance uncertainty, not proof of Nvidia liability or quantified demand destruction.",
+      "sources": [
+        {
+          "title": "AP indictment reporting",
+          "url": "https://apnews.com/article/67fe564c3127ff479cc61f6b170ee8e5"
+        },
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700"
+        },
+        {
+          "title": "DOJ/Commerce prior statement",
+          "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+        },
+        {
+          "title": "WSJ markets",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/what-s-moving-markets-today--rgf0AgDKuYqgOHVCyD01"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261208-1430-ibm-cisco",
+      "observed_at": "2026-12-08T14:32:34-05:00",
+      "title": "IBM and Cisco gains extend selective technology rotation",
+      "summary": "MarketWatch afternoon report shows Cisco +7.3% and IBM +6.3%, contributing roughly 149 Dow points together; exact quote times unavailable. IBD and CNBC TV18 describe IBM's post-quantum encryption opportunity and a Dec 7 analyst target increase; IBM confirms Quantum Day Dec 10. Cisco's gain extends its midday advance already reported; no new company-specific catalyst verified. AP early afternoon reports Nasdaq +0.6%, S&P +0.3% and most S&P constituents lower, with AMD and Broadcom weak. Encryption migration may support IBM consulting, software and infrastructure sales over several years, but monetization and magnitude are uncertain. Watch IBM event, closing breadth, Synopsys and Broadcom earnings, and Fed.",
+      "tickers": [
+        "IBM",
+        "CSCO",
+        "BUG",
+        "IGV"
+      ],
+      "sectors": [
+        "Networking",
+        "Software",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Afternoon MarketWatch",
+          "value": "CSCO +7.3%; IBM +6.3%; exact quote time unavailable"
+        },
+        {
+          "label": "AP early afternoon",
+          "value": "Nasdaq +0.6%; S&P +0.3%; majority of constituents lower"
+        },
+        {
+          "label": "Next catalyst",
+          "value": "IBM Quantum Day Dec 10"
+        }
+      ],
+      "key_finding": "Selective networking and security-related gains contrast with chip weakness; revenue conversion and breadth remain unconfirmed.",
+      "sources": [
+        {
+          "title": "MarketWatch price report",
+          "url": "https://www.marketwatch.com/data-news/cisco-ibm-share-gains-contribute-to-dow-s-137-point-jump-b4980031-f47056edec97"
+        },
+        {
+          "title": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/technology/ibm-stock-post-quantum-encryption-ai/"
+        },
+        {
+          "title": "CNBC TV18",
+          "url": "https://www.tradingview.com/news/cnbctv%3Aaebe16a09094b%3A0/"
+        },
+        {
+          "title": "IBM event",
+          "url": "https://www.ibm.com/investor/events/ibm-quantum-day-2026"
+        },
+        {
+          "title": "AP markets",
+          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261208-1330-software-rotation",
       "observed_at": "2026-12-08T13:28:46-05:00",
@@ -56,66 +249,6 @@
       "supersedes": "scout-20261208-1230-midday-slip"
     },
     {
-      "id": "scout-20261208-1330-oil-risk",
-      "observed_at": "2026-12-08T13:28:46-05:00",
-      "title": "Brent fades from morning high despite persistent Hormuz shipping stress",
-      "summary": "Reuters morning reported Brent $90.65 (+0.85%) and WTI $82.45 (+1.05%) at 6:25 AM ET. AP midday reported Brent near $89.82, below that morning print; synchronized WTI, XLE/XOP and fresh freight quotes unavailable. MARAD still lists active Hormuz and Red Sea advisories. UKMTO incidents and earlier Reuters reports confirm elevated shipping risk but specific Iranian claims about mine strikes and incremental cargo losses remain unverified. December EIA outlook scheduled today, but official page accessed this sweep still showed November 10 release; do not infer new forecast figures. No fresh independently verified pipeline/refinery disruption or sanctions change established. API due later today, EIA weekly inventory Wednesday; watch official outlook, verified transit and cargo volumes, freight, price and relative strength.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "6:25 AM ET Reuters",
-          "value": "Brent $90.65; WTI $82.45"
-        },
-        {
-          "label": "AP midday",
-          "value": "Brent near $89.82; exact quote time unavailable"
-        },
-        {
-          "label": "Official EIA outlook",
-          "value": "December update not yet verifiable from retrieved page"
-        },
-        {
-          "label": "Next data",
-          "value": "API Dec 8; EIA weekly Dec 9"
-        }
-      ],
-      "key_finding": "Oil prices have not sustained their morning rebound; physical-flow risk persists without a verified incremental export loss.",
-      "sources": [
-        {
-          "title": "Reuters morning oil report",
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-hormuz-shipping-risk-outweighs-surplus-concern"
-        },
-        {
-          "title": "AP midday market report",
-          "url": "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "UKMTO incidents",
-          "url": "https://www.ukmto.org/recent-incidents?gsid=666a08e0-ad9c-4c86-8d04-96bc61d87f01"
-        },
-        {
-          "title": "EIA outlook",
-          "url": "https://www.eia.gov/outlooks/steo/outlook.php"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261208-1030-oil"
-    },
-    {
       "id": "scout-20261208-1230-cybersecurity-sailpoint",
       "observed_at": "2026-12-08T12:55:31-05:00",
       "title": "SailPoint results lift cybersecurity and software shares",
@@ -164,97 +297,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261208-1230-cable-charter",
-      "observed_at": "2026-12-08T12:55:31-05:00",
-      "title": "Charter surges about 13% and Comcast about 7% as cable reset gains traction",
-      "summary": "Fact: Charter Communications rose 13.25% to $181.22 by 11:31 AM ET per BestStocks delayed data, and about 13% per TIKR, after CEO Chris Winfrey on Monday outlined $2 billion in cost cuts at full run rate within 18 months, on top of about $1 billion in Cox merger synergies, with network construction spending falling in 2027. Comcast rose about 7% per TIKR and the Motley Fool midday report (Comcast +7.16%, Cisco +6.75% among pockets of strength). TIKR also cited AT&T's CEO calling Q4 typically a weak broadband quarter, easing fiber pressure on cable. Inference: investors are repricing cable free cash flow on the cost plan plus a softer fiber rival quarter; delivery of the cuts is not yet proven. Unresolved: Charter Q4 internet subscriber numbers.",
-      "tickers": [
-        "CHTR",
-        "CMCSA",
-        "CSCO"
-      ],
-      "sectors": [
-        "Telecommunications",
-        "Cable",
-        "Media"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "11:31 AM ET",
-          "value": "CHTR +13.25% to $181.22 (BestStocks, delayed)"
-        },
-        {
-          "label": "Midday",
-          "value": "CMCSA +7.16%; CSCO +6.75% (Motley Fool)"
-        },
-        {
-          "label": "Cost plan",
-          "value": "$2 billion cuts in 18 months plus about $1 billion Cox synergies (CEO remarks Monday)"
-        }
-      ],
-      "key_finding": "Cable is the day's clear sector winner on Charter's $2 billion cost plan and softer AT&T broadband commentary.",
-      "sources": [
-        {
-          "title": "TIKR - Charter Soars 13%, Comcast Up 7%",
-          "url": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter"
-        },
-        {
-          "title": "BestStocks - Stocks on the Move Today, Dec 8",
-          "url": "https://Beststocks.com/market-today"
-        },
-        {
-          "title": "Motley Fool - Stock Market Midday, Dec. 8",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261208-0830-cogt",
-      "observed_at": "2026-12-08T08:32:09-05:00",
-      "title": "Cogent falls 28.9% premarket on FDA safety-program requirement",
-      "summary": "Company disclosed Dec 7 at 4:30 PM ET that FDA requires additional risk-management measures for potential nonadvanced systemic mastocytosis approval; December 30 decision expected to slip. Reuters reported a 24% extended-hours decline; Barron's 7:30 AM ET report showed -28.9%. Existing GIST approval remains separate. Liver safety, access restrictions and launch economics are material uncertainties. Watch revised FDA timeline, safety program and ASH data.",
-      "tickers": [
-        "COGT"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "7:30 AM ET premarket",
-          "value": "-28.9%"
-        },
-        {
-          "label": "FDA decision",
-          "value": "Dec 30 target expected to be extended"
-        }
-      ],
-      "key_finding": "Regulatory delay and potential commercialization friction, not a confirmed rejection.",
-      "sources": [
-        {
-          "title": "Company release",
-          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://d2233.cms.socastsrm.com/2026/12/07/us-fda-safety-program-likely-to-delay-cogent-blood-disorder-drug-decision/"
-        },
-        {
-          "title": "Barrons",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-climb-in-premarket-trading-cogent-biosciences-ollie-s-bargain-outlet-lag-6dc16f91"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-08T13:28:46-05:00",
+  "last_checked_at": "2026-12-08T14:32:34-05:00",
   "last_check_status": "new_findings"
 }
