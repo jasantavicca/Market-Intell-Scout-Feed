@@ -1,8 +1,255 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T12:28:10-05:00",
-  "as_of_et": "December 9, 2026 at 12:28 PM ET",
+  "generated_at": "2026-12-09T15:14:57-05:00",
+  "as_of_et": "December 9, 2026 at 3:14 PM ET",
   "items": [
+    {
+      "id": "scout-20261209-1430-fed-decision",
+      "observed_at": "2026-12-09T15:14:57-05:00",
+      "title": "Fed hikes 25bp unanimously to 4.00%-4.25%; dots signal two more hikes in 2027; stocks slide",
+      "summary": "The Federal Reserve raised its benchmark rate by 25 basis points to 4.00%-4.25% at 2:00 PM ET Dec 9, unanimously (12-0), as widely expected. The surprise was the projections: the median dot signals at least another 50 basis points of hikes in 2027 (versus a median of zero in September), with 8 of 18 officials projecting a third 2027 hike and Chair Kevin Warsh again not submitting a projection. The Fed also raised its growth forecast, and projections show rates falling in 2028. Stocks slid to session lows after the statement: the AP reported the S&P 500 down 0.8%, the Dow down 402 points (-0.8%) and the Nasdaq down 0.7% as of 2:10 PM ET; Reuters market reaction put the S&P 500 and Nasdaq down about 1%. Treasury yields pulled back per Reuters/Kitco. Warsh's 2:30 PM ET press conference was still in progress at this check; November CPI on Dec 10 is the next data catalyst.",
+      "tickers": [
+        "SPX",
+        "NDX",
+        "DJIA",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro",
+        "Rates",
+        "Broad market"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Decision 2:00 PM ET",
+          "value": "+25bp to 4.00%-4.25%; unanimous 12-0 vote"
+        },
+        {
+          "label": "2027 dot plot (18 projections, Warsh not submitting)",
+          "value": "Median at least +50bp in 2027; 8 officials see a third hike; 1 sees two cuts"
+        },
+        {
+          "label": "Market reaction 2:10 PM ET (AP)",
+          "value": "S&P 500 -0.8%; Dow -402 pts (-0.8%); Nasdaq -0.7%; session lows"
+        },
+        {
+          "label": "Next catalysts",
+          "value": "Warsh press conference 2:30 PM ET Dec 9; November CPI Dec 10"
+        }
+      ],
+      "key_finding": "The hike was priced in; the hawkish 2027 dots (two more hikes, possibly three) drove stocks to session lows.",
+      "sources": [
+        {
+          "title": "Reuters - Fed unanimously raises rates by a quarter point",
+          "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/"
+        },
+        {
+          "title": "AP via Reflector - US stocks fall after Fed hikes and indicates more to come",
+          "url": "https://www.reflector.com/news/national/us-stocks-fall-after-the-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/article_6d25d40f-11ba-5f27-a9a8-c1c2365eaa1d.html"
+        },
+        {
+          "title": "USA Today - Fed hikes rates to fight inflation",
+          "url": "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261209-0930-fed-open"
+    },
+    {
+      "id": "scout-20261209-1330-plab-guidance",
+      "observed_at": "2026-12-09T15:14:57-05:00",
+      "title": "Photronics falls about 23% on weak Q1 guidance despite Q4 beat",
+      "summary": "Photronics reported fiscal Q4 revenue of $220.3 million, up 2.1% year over year and above consensus, with adjusted EPS of $0.55 versus $0.48 expected, on record high-end IC sales. But fiscal Q1 2027 guidance was well below expectations: revenue of $203 million to $223 million versus $228.6 million consensus, non-GAAP EPS of $0.26 to $0.39 versus $0.53, and operating margin of 14% to 18% versus 20.6% in Q4. Management cited tight memory supplies and elevated memory prices delaying consumer electronics launches and chip design releases. Shares fell 22.85% to $19.52 as of 1:25 PM ET, a fresh 52-week low, even as the company plans $300 million to $350 million of fiscal 2027 capex. The beat is fact; whether memory tightness persists beyond Q1 is unresolved.",
+      "tickers": [
+        "PLAB"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Photomasks",
+        "Equipment"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Q4 fiscal 2026",
+          "value": "Revenue $220.3M (+2.1% YoY); adjusted EPS $0.55 vs $0.48 consensus"
+        },
+        {
+          "label": "Q1 fiscal 2027 guidance",
+          "value": "Revenue $203M-$223M vs $228.6M consensus; EPS $0.26-$0.39 vs $0.53; operating margin 14%-18%"
+        },
+        {
+          "label": "Dec 9 1:25 PM ET",
+          "value": "PLAB $19.52, -22.85% (Motley Fool)"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Memory supply/pricing, design-release pace, fiscal 2027 capex execution"
+        }
+      ],
+      "key_finding": "A Q4 beat was overwhelmed by Q1 guidance far below consensus, with tight memory conditions cited as the main headwind.",
+      "sources": [
+        {
+          "title": "Motley Fool - Why Photronics stock is crashing today",
+          "url": "https://www.fool.com/investing/2026/12/09/why-photronics-stock-is-crashing-today/"
+        },
+        {
+          "title": "Barron's - Photronics stock sinks as memory crunch claims another victim",
+          "url": "https://www.barrons.com/articles/photronics-earnings-stock-price-84e28669"
+        },
+        {
+          "title": "TIKR - Photronics sinks 22% on weak outlook",
+          "url": "https://www.tikr.com/blog/photronics-sinks-22-on-weak-outlook-as-ceo-blames-tight-memory-conditions"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-1330-chwy-woof",
+      "observed_at": "2026-12-09T15:14:57-05:00",
+      "title": "Chewy surges about 29% on raised outlook; Petco sinks about 21% on cut",
+      "summary": "Chewy's fiscal Q3 sales rose 8.3% to $3.38 billion, beating the $3.34 billion consensus, with adjusted EPS of $0.39 versus $0.38 expected and gross margin of 30.1%. Chewy raised full-year net sales guidance to $13.56 billion-$13.59 billion from $13.46 billion-$13.57 billion, and its board approved a $1.25 billion increase to its buyback program on Dec 8. Shares surged 29% to $26.55, heading for their best single-day gain ever per Dow Jones Market Data via Barron's. Rival Petco moved the other way: Q3 sales fell 0.3% to $1.46 billion, it cut full-year sales guidance to a 0.3%-0.5% decline from flat to +1.5% growth, warned Q4 sales would dip more than expected, and shares sank 21% to $1.86. The divergence is reported fact; Petco cited owners skipping non-essential vet tests and weaker discretionary spending, while Chewy reported no broad trade-down.",
+      "tickers": [
+        "CHWY",
+        "WOOF"
+      ],
+      "sectors": [
+        "Consumer Discretionary",
+        "Pet retail",
+        "E-commerce"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Chewy Q3",
+          "value": "Sales $3.38B (+8.3%) vs $3.34B consensus; adjusted EPS $0.39 vs $0.38"
+        },
+        {
+          "label": "Chewy guidance and buyback",
+          "value": "FY sales raised to $13.56B-$13.59B; buyback authorization +$1.25B"
+        },
+        {
+          "label": "Dec 9 intraday",
+          "value": "CHWY +29% to $26.55; WOOF -21% to $1.86 (Barron's)"
+        },
+        {
+          "label": "Petco guidance",
+          "value": "FY sales cut to -0.3% to -0.5%, from flat to +1.5%"
+        }
+      ],
+      "key_finding": "Same pet-spending backdrop produced opposite outcomes: Chewy raised guidance and surged, Petco cut guidance and fell to a two-year low area.",
+      "sources": [
+        {
+          "title": "Barron's - What the Chewy-Petco divide reveals",
+          "url": "https://www.barrons.com/articles/chewy-earnings-stock-price-f3e5b6ff"
+        },
+        {
+          "title": "Motley Fool - Stock market midday Dec 9: Chewy soars almost 30%",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-1330-micron-buyback",
+      "observed_at": "2026-12-09T15:14:57-05:00",
+      "title": "Micron jumps about 10% as CHIPS Act buyback restriction expires",
+      "summary": "Micron's two-year restriction on large-scale share repurchases, a condition of its $6.2 billion CHIPS Act funding awarded Dec 9, 2024, expired today. The board had expanded the repurchase authorization to $35.16 billion on Oct 8, effective Dec 9. Shares rose 10.39% to $734.24 as of 10:53 AM ET per Motley Fool, and Investor's Business Daily also reported a gain of about 10% giving the S&P 500 and Nasdaq a boost. The authorization permits buybacks; it does not require Micron to spend any set amount, and actual purchase timing is not yet disclosed, with fiscal Q1 earnings due Dec 17. Inference that buybacks will support the stock is market commentary, not a company commitment.",
+      "tickers": [
+        "MU"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Memory",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Restriction expiry",
+          "value": "Two-year CHIPS Act buyback limit ended Dec 9, 2026; $35.16B authorization now effective"
+        },
+        {
+          "label": "Dec 9 10:53 AM ET",
+          "value": "MU $734.24, +10.39% (Motley Fool)"
+        },
+        {
+          "label": "Authorization terms",
+          "value": "Expanded Oct 8 from prior program; no required spend amount"
+        },
+        {
+          "label": "Next indicator",
+          "value": "Fiscal Q1 results Dec 17; any disclosed repurchase activity"
+        }
+      ],
+      "key_finding": "Micron can now buy back stock at scale under a $35.16B authorization, and shares jumped about 10%, but no actual repurchase amount or timing has been disclosed.",
+      "sources": [
+        {
+          "title": "Motley Fool - Why Micron stock suddenly popped today",
+          "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/"
+        },
+        {
+          "title": "Investor's Business Daily - Stock market today live coverage Dec 9",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/"
+        },
+        {
+          "title": "TipRanks - Micron bouncing back as buyback restriction expires",
+          "url": "https://www.tipranks.com/news/article/hold-your-horses-says-investor-about-micron-stock"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-1330-existing-home-sales",
+      "observed_at": "2026-12-09T15:14:57-05:00",
+      "title": "Existing-home sales fall 6.2% in November to lowest since July 2010",
+      "summary": "The National Association of Realtors reported Dec 9 that November existing-home sales fell 6.2% month over month and 14.7% year over year to a seasonally adjusted annual rate of 3.49 million, the lowest since July 2010 (3.45 million), below the 3.65 million economists polled by Reuters had forecast. October was revised to 3.72 million. Inventory fell 3.2% to 1.5 million units, and the median existing-home price was $409,400, down 0.1% year over year. Reuters attributed the drop to higher mortgage rates depressing demand. This is a reported data release, released hours before the Federal Reserve's 2:00 PM ET decision; it does not by itself establish the Fed's response.",
+      "tickers": [
+        "XHB",
+        "ITB"
+      ],
+      "sectors": [
+        "Housing",
+        "Macro",
+        "Real estate"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "NAR November",
+          "value": "Sales 3.49M SAAR, -6.2% MoM, -14.7% YoY; lowest since July 2010"
+        },
+        {
+          "label": "Consensus",
+          "value": "3.65M expected (Reuters economist poll)"
+        },
+        {
+          "label": "Inventory and price",
+          "value": "Inventory 1.5M units (-3.2%); median price $409,400 (-0.1% YoY)"
+        },
+        {
+          "label": "Next catalyst",
+          "value": "Fed decision 2:00 PM ET Dec 9; November CPI Dec 10"
+        }
+      ],
+      "key_finding": "Housing activity fell to a 2010 low in November as high mortgage rates sidelined buyers, a weak-demand data point landing the same day as the Fed decision.",
+      "sources": [
+        {
+          "title": "National Association of Realtors - Existing-home sales decreased 6.2% in November",
+          "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
+        },
+        {
+          "title": "Reuters - US existing home sales drop to nearly 16-1/2-year low in November",
+          "url": "https://www.reuters.com/business/us-existing-home-sales-drop-nearly-16-12-year-low-november-2026-12-09/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261209-1230-iva-mdgl",
       "observed_at": "2026-12-09T12:28:10-05:00",
@@ -157,62 +404,6 @@
       "supersedes": "scout-20261209-0730-oil"
     },
     {
-      "id": "scout-20261209-0930-fed-open",
-      "observed_at": "2026-12-09T09:56:16-05:00",
-      "title": "Indexes open lower ahead of Fed decision; 25bp hike widely expected",
-      "summary": "U.S. stocks opened lower Dec 9 ahead of the Federal Reserve's 2:00 PM ET decision. USA Today live coverage at 9:38 AM ET reported the Dow down 0.1%, the S&P 500 down 0.1% and the Nasdaq down 0.2% shortly after the open. Earlier, TipRanks reported futures at 8:30 AM ET down 0.43% for the Nasdaq-100, 0.22% for the S&P 500 and 0.32% for the Dow. Traders priced roughly a 95% chance of a 25-basis-point hike to 4.00%-4.25%, according to CME FedWatch cited by USA Today, TipRanks and Reuters reporting; all 101 economists in a Reuters survey expected a quarter-point increase. The decision itself, the Summary of Economic Projections and Chair Kevin Warsh's 2:30 PM ET press conference remain pending and unresolved at this check.",
-      "tickers": [
-        "SPX",
-        "NDX",
-        "DJIA"
-      ],
-      "sectors": [
-        "Macro",
-        "Rates",
-        "Broad market"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 9 shortly after open, USA Today 9:38 AM ET",
-          "value": "Dow -0.1%; S&P 500 -0.1%; Nasdaq -0.2%"
-        },
-        {
-          "label": "Dec 9 8:30 AM ET futures",
-          "value": "Nasdaq-100 -0.43%; S&P 500 -0.22%; Dow -0.32%"
-        },
-        {
-          "label": "CME FedWatch",
-          "value": "Roughly 95% odds of +25bp to 4.00%-4.25%"
-        },
-        {
-          "label": "Next catalyst",
-          "value": "Fed decision 2:00 PM ET; press conference 2:30 PM ET Dec 9"
-        }
-      ],
-      "key_finding": "The expected hike is priced in; the market-moving risk is the projections and guidance for 2027, not the quarter-point move itself.",
-      "sources": [
-        {
-          "title": "USA Today live Fed coverage",
-          "url": "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/"
-        },
-        {
-          "title": "TipRanks futures ahead of Fed decision",
-          "url": "https://www.tipranks.com/news/stock-futures-under-pressure-as-investors-await-feds-interest-rate-decision"
-        },
-        {
-          "title": "Investopedia 5 things Dec 9",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-09-2026-12356734"
-        },
-        {
-          "title": "Reuters futures via Morningstar",
-          "url": "https://www.morningstar.com/news/dow-jones/202612092160/stock-futures-slide-with-nvidia-filing-fed-in-focus"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
       "id": "scout-20261209-0730-ora-pricing",
       "observed_at": "2026-12-09T07:36:09-05:00",
       "title": "Ormat upsizes equity offering to $600M; premarket shares near offer price",
@@ -267,6 +458,6 @@
       "supersedes": "scout-20261208-2030-ora"
     }
   ],
-  "last_checked_at": "2026-12-09T12:28:10-05:00",
+  "last_checked_at": "2026-12-09T15:14:57-05:00",
   "last_check_status": "new_findings"
 }
