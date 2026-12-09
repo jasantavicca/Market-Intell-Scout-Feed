@@ -1,8 +1,109 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T10:56:19-05:00",
-  "as_of_et": "12/9/2026, 10:56 AM ET",
+  "generated_at": "2026-12-09T12:28:10-05:00",
+  "as_of_et": "December 9, 2026 at 12:28 PM ET",
   "items": [
+    {
+      "id": "scout-20261209-1230-iva-mdgl",
+      "observed_at": "2026-12-09T12:28:10-05:00",
+      "title": "Inventiva plunges on Phase 3 biopsy-read delay; Madrigal gains",
+      "summary": "Inventiva disclosed Dec 8 that Phase 3 NATiV3 liver histology reads cannot be reliably interpreted. Reuters Dec 9 reported Paris shares down 84% and US ADS down 82% to $0.52 premarket; MarketWatch reported Madrigal up 9.5% Wednesday, with precise quote time unavailable. Inventiva plans FDA consultation and a Q1 2027 timing update, not necessarily results. Cash runway through Q2 2027 increases financing risk. The delay is not reported as safety-related and does not establish drug efficacy failure.",
+      "tickers": [
+        "IVA",
+        "MDGL"
+      ],
+      "sectors": [
+        "Biotech",
+        "International",
+        "MASH"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reuters Dec 9, published 13:41 on Euronext",
+          "value": "Paris shares -84%; US ADS -82% premarket to $0.52"
+        },
+        {
+          "label": "MarketWatch Dec 9",
+          "value": "MDGL +9.5%; exact quote time unavailable"
+        },
+        {
+          "label": "Next indicators",
+          "value": "FDA agreement on reread, Q1 2027 timeline update, funding runway"
+        }
+      ],
+      "key_finding": "Competitive timing favors the incumbent temporarily, but the clinical outcome is unknown and financing risk is material.",
+      "sources": [
+        {
+          "title": "SEC company release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1756594/000117184326007960/exh_991.htm"
+        },
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/inventiva-shares-slump-84-after-delay-key-drug-trial"
+        },
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-1230-semi-capex",
+      "observed_at": "2026-12-09T12:28:10-05:00",
+      "title": "SEMI raises 2028 chip equipment forecast 21.6% to $279B",
+      "summary": "SEMI's Dec 9 year-end forecast raises 2028 equipment sales to $279B from July's $229.5B. Forecasts for 2026 and 2027 are $182B and $240B. DRAM equipment is projected at $78.8B in 2028 versus $56.9B in July. DIGITIMES independently reports the revision. Reuters separately reported mixed chip trading today; this is a structural demand signal rather than proof of a uniform stock rally. Actual customer orders, export restrictions and capex execution remain key risks.",
+      "tickers": [
+        "AMAT",
+        "LRCX",
+        "ASML",
+        "KLAC",
+        "TER"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Equipment"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 9 SEMI forecast",
+          "value": "2026 $182B (+35.1% YoY); 2027 $240B; 2028 $279B"
+        },
+        {
+          "label": "2028 revision versus July",
+          "value": "+$49.5B (+21.6%)"
+        },
+        {
+          "label": "2028 DRAM equipment",
+          "value": "$78.8B vs $56.9B July forecast"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Equipment bookings, memory capex, export controls"
+        }
+      ],
+      "key_finding": "A substantial upward revision supports a broader AI equipment investment cycle, but forecasts are not realized sales.",
+      "sources": [
+        {
+          "title": "SEMI year-end forecast",
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports"
+        },
+        {
+          "title": "SEMI July baseline",
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports"
+        },
+        {
+          "title": "DIGITIMES",
+          "url": "https://www.digitimes.com/news/a20261209VL226/equipment-forecast-sales-semi-2028.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261209-1030-eia",
       "observed_at": "2026-12-09T10:56:19-05:00",
@@ -112,110 +213,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261209-0930-smci",
-      "observed_at": "2026-12-09T09:56:16-05:00",
-      "title": "Supermicro says it is not a target in DOJ superseding indictment; shares rise",
-      "summary": "Supermicro's Dec 8 company statement says it is not charged with wrongdoing and has never been a target of the U.S. Department of Justice investigation connected to March 2026 charges against three individuals formerly associated with the company, that Megaspeed was blocked in February 2025 after failing its compliance process and was never a customer or end user, and that an independent investigation found compliance personnel acted in good faith. Bloomberg Tax summarized the same statement. Shares rose 3.72% after hours to $23.22 per TraderKnows/WallStInsiders reporting, and were reported up about 1% in early Wednesday trading by a separate market report. The underlying allegations against the individuals remain unresolved and unproven.",
-      "tickers": [
-        "SMCI"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Servers",
-        "Export controls"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 8 after hours",
-          "value": "$23.22 (+3.72%) reported"
-        },
-        {
-          "label": "Company statement Dec 8",
-          "value": "Not charged; never a target; Megaspeed blocked Feb 2025"
-        },
-        {
-          "label": "Alleged scheme in indictment reporting",
-          "value": "About $2.5B in servers allegedly diverted; allegations unproven"
-        }
-      ],
-      "key_finding": "The company statement reduces direct legal exposure for Supermicro itself, but the case against former associates and export-control scrutiny remain open.",
-      "sources": [
-        {
-          "title": "Supermicro company statement",
-          "url": "https://www.supermicro.com/en/pressreleases/supermicro-issues-statement-us-department-justice-superseding-indictment"
-        },
-        {
-          "title": "Bloomberg Tax Supermicro statement summary",
-          "url": "https://news.bloombergtax.com/tech-and-telecom-law/supermicro-says-doj-superseding-indictment-clears-its-conduct"
-        },
-        {
-          "title": "TraderKnows Supermicro shares rise after hours",
-          "url": "https://www.traderknows.com/en/news/ce5f2f3bbc2e4c8d9de65b5d2c067d73"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261209-0830-mbx-results",
-      "observed_at": "2026-12-09T08:26:02-05:00",
-      "title": "MBX jumps after early obesity trial reports up to 10.6% weight loss",
-      "summary": "Dec 9 company 7 AM ET release and SEC 8-K report preliminary randomized Phase 1 results for MBX 4291: 54 participants, 41 active and 13 placebo. Best cohort mean weight change -10.6% at 12 weeks versus -0.3% pooled placebo, with monthly dosing reached in month two. No serious adverse events reported; two adverse-event discontinuations in higher starting-dose cohort. Finviz shows $68.67 (+40.17%) at 7:25 AM ET; GuruFocus reports $65.99 (+34.7%) at 7:30 AM ET, both premarket. This supersedes the prior anticipation item with actual clinical data. Small early-phase cohorts, short follow-up, no head-to-head comparison and later-stage financing remain risks. Phase 2b expected second half of 2027.",
-      "tickers": [
-        "MBX"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotech",
-        "Obesity therapeutics"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 9 7:25 AM ET premarket",
-          "value": "$68.67 (+40.17%)"
-        },
-        {
-          "label": "Dec 9 7:30 AM ET premarket",
-          "value": "$65.99 (+34.7%)"
-        },
-        {
-          "label": "Phase 1 12-week mean weight change",
-          "value": "Best cohort -10.6%; pooled placebo -0.3%; total n=54"
-        },
-        {
-          "label": "Safety",
-          "value": "No serious adverse events reported; two adverse-event discontinuations"
-        },
-        {
-          "label": "Next catalyst",
-          "value": "Phase 2b initiation expected H2 2027"
-        }
-      ],
-      "key_finding": "Early randomized data support the monthly dosing concept, but do not establish long-term efficacy, comparative superiority or commercial success.",
-      "sources": [
-        {
-          "title": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-20261209.htm"
-        },
-        {
-          "title": "Company release",
-          "url": "https://www.globenewswire.com/de/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
-        },
-        {
-          "title": "GuruFocus timed quote",
-          "url": "https://www.gurufocus.com/news/9247479/why-is-mbx-biosciences-mbx-stock-up-in-premarket-trading-today-obesity-trial-data"
-        },
-        {
-          "title": "Finviz timed quote",
-          "url": "https://finviz.com/stock?t=MBX"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261209-0730-mbx"
-    },
-    {
       "id": "scout-20261209-0730-ora-pricing",
       "observed_at": "2026-12-09T07:36:09-05:00",
       "title": "Ormat upsizes equity offering to $600M; premarket shares near offer price",
@@ -270,6 +267,6 @@
       "supersedes": "scout-20261208-2030-ora"
     }
   ],
-  "last_checked_at": "2026-12-09T10:56:19-05:00",
+  "last_checked_at": "2026-12-09T12:28:10-05:00",
   "last_check_status": "new_findings"
 }
