@@ -23,8 +23,8 @@ workflow enforces; flag the disagreement to Joseph, do not improvise.
 
 ## Schedule
 
-- Daily (weekends included), hourly at :30, 09:30–16:30 America/Detroit
-  (8 slots/day).
+- Daily (weekends included), hourly at :30 from 07:30 through 20:30
+  America/Detroit, inclusive (14 slots/day).
 - Each slot: one research sweep, one feed write, one read-back verification.
 
 ## The feed contract (do not change without Joseph's approval)
