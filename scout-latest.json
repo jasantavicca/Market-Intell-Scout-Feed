@@ -1,62 +1,195 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T20:35:17-05:00",
-  "as_of_et": "12/8/2026, 8:35 PM ET",
+  "generated_at": "2026-12-09T07:36:09-05:00",
+  "as_of_et": "12/9/2026, 7:36 AM ET",
   "items": [
     {
-      "id": "scout-20261208-2030-ora",
-      "observed_at": "2026-12-08T20:35:17-05:00",
-      "title": "Ormat declines 6.6% after $500M equity offering; growth funding versus dilution",
-      "summary": "Newly surfaced this sweep: Ormat announced a proposed $500M common-stock offering at 4:40 PM ET Dec 8, with an additional $75M underwriter option. MarketChameleon reports ORA down 6.6% ($6.00) at 7:14 PM ET on 12,201 shares; earlier 6:04 PM snapshot was $84.00 (-7.3%). These are extended-hours observations, not final or current prices. Proceeds may finance 2027 projects, acquisitions, working capital or debt repayment; pricing and completion remain uncertain. Nov 4 results showed Q3 revenue +10.2%, net income +32.2%, adjusted EBITDA +11.1%, while electricity revenue fell 2.1% and storage revenue rose 145.2%, aided by favorable merchant pricing. The offering adds a financing/dilution risk to an otherwise growing geothermal and storage business; no evidence of a new operating guidance cut in this release. Watch final offering price and share count, allocation of proceeds, project returns, contracted power capacity and storage pricing.",
+      "id": "scout-20261209-0730-ora-pricing",
+      "observed_at": "2026-12-09T07:36:09-05:00",
+      "title": "Ormat upsizes equity offering to $600M; premarket shares near offer price",
+      "summary": "Ormat's Dec 8 11:53 PM ET announcement prices 7,117,438 shares at $84.30, approximately $600M gross, 20% above initial $500M proposal. Additional 1,067,615-share option could bring gross proceeds to roughly $690M. Investing.com reports $84.42 (-6.8%) premarket in its Dec 9 report; precise quote time not stated. The company expects closing Dec 10. Funding for projects, acquisitions or debt repayment remains broad, with no new operating guidance reduction announced. Q3 revenue +10.2% and adjusted EBITDA +11.1% previously reported; larger dilution and project economics remain material risks, especially ahead of expected Fed tightening. Watch closing, share count and capital allocation.",
       "tickers": [
         "ORA"
       ],
       "sectors": [
         "Data-center power",
         "Geothermal",
-        "Energy storage",
         "Utilities"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Dec 8 7:14 PM ET extended hours",
-          "value": "-6.6% ($6.00); 12,201 shares"
+          "label": "Dec 8 11:53 PM ET",
+          "value": "7,117,438 shares at $84.30; approximately $600M gross"
         },
         {
-          "label": "Proposed equity financing",
-          "value": "$500M plus up to $75M underwriter option; not yet priced"
+          "label": "Dec 9 premarket",
+          "value": "$84.42 (-6.8%) reported; precise quote time unavailable"
         },
         {
-          "label": "Q3 year-over-year results",
-          "value": "Revenue +10.2%; net income +32.2%; adjusted EBITDA +11.1%"
+          "label": "Underwriter option",
+          "value": "1,067,615 additional shares; approximately $690M total if exercised"
         },
         {
-          "label": "Segment divergence",
-          "value": "Electricity revenue -2.1%; storage revenue +145.2%"
+          "label": "Expected close",
+          "value": "Dec 10, subject to conditions"
         }
       ],
-      "key_finding": "A material financing-driven dislocation in a profitable power infrastructure company; dilution and capital allocation must be evaluated separately from operating growth.",
+      "key_finding": "Financing size is now 20% larger than proposed; the dislocation reflects measurable dilution risk rather than a newly reported operating deterioration.",
       "sources": [
         {
-          "title": "Ormat offering announcement",
-          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417807/26372/en/ormat-announces-launch-of-public-offering-of-common-stock.html"
+          "title": "Ormat pricing release",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3417934/26372/en/ormat-announces-pricing-of-upsized-public-offering-of-common-stock.html"
         },
         {
-          "title": "Investing.com offering coverage",
-          "url": "https://in.investing.com/news/stock-market-news/ormat-technologies-launches-500m-common-stock-offering-93CH-5747196"
+          "title": "Investing.com premarket reporting",
+          "url": "https://ng.investing.com/news/stock-market-news/why-is-ormat-technologies-stock-sliding-today-93CH-2851536"
         },
         {
-          "title": "MarketChameleon 7:14 PM ET snapshot",
-          "url": "https://marketchameleon.com/?pap_aid=aeromir"
+          "title": "SEC preliminary prospectus",
+          "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm"
         },
         {
-          "title": "Ormat third-quarter results",
+          "title": "Ormat Q3 results",
           "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261208-2030-ora"
+    },
+    {
+      "id": "scout-20261209-0730-mbx",
+      "observed_at": "2026-12-09T07:36:09-05:00",
+      "title": "MBX rebounds ahead of imminent obesity-drug Phase 1 readout",
+      "summary": "MBX closed Dec 8 at $48.99 (-15.64%) per RTTNews, then rose to $58.43 (+19.3%) at 4:05 AM ET Dec 9 per SEPT. Company announced a 12-week Phase 1 multiple ascending dose readout for investigational monthly GLP-1/GIP candidate MBX 4291, with an 8 AM ET call. No efficacy results confirmed in checked sources yet. The move is catalyst anticipation, not proof of clinical success or fundamental strength; early-stage safety, weight-loss magnitude, tolerability and financing remain risks. Watch actual release, placebo-adjusted weight loss, discontinuations and trial size.",
+      "tickers": [
+        "MBX"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotech"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 regular close",
+          "value": "$48.99 (-15.64%)"
+        },
+        {
+          "label": "Dec 9 4:05 AM ET premarket",
+          "value": "$58.43 (+19.3%)"
+        },
+        {
+          "label": "Dec 9 8 AM ET",
+          "value": "Scheduled results call; efficacy not yet verified"
+        }
+      ],
+      "key_finding": "A high-volatility clinical catalyst is imminent; price movement alone cannot establish the drug's efficacy.",
+      "sources": [
+        {
+          "title": "Company results call announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html"
+        },
+        {
+          "title": "RTTNews via Nasdaq",
+          "url": "https://www.nasdaq.com/articles/mbx-release-phase-1-mad-data-mbx-4291-obesity-dec-9-shares-spike-overnight"
+        },
+        {
+          "title": "SEPT timed premarket observation",
+          "url": "https://septinvesting.com/news/2026-12-09"
         }
       ],
       "status": "new",
       "supersedes": null
+    },
+    {
+      "id": "scout-20261209-0730-oil",
+      "observed_at": "2026-12-09T07:36:09-05:00",
+      "title": "API fuel builds deepen inventory counterweight; Saudi incident adds localized risk",
+      "summary": "Reuters confirms Dec 8 private API estimates: crude +2.23M barrels, gasoline +5.15M, distillates +5.06M. Reuters crude consensus +1.3M differs from earlier calendar +1.5M. At 2:11 AM ET Dec 9, Brent $90.72 (-0.03%), WTI $82.28 (down $0.01), near prior settlements. Saudi coalition confirmed Dec 8 attack on a private gas station; Energy Ministry reporting indicates some operations briefly suspended while services continued. No quantified upstream or export losses verified from that incident. MARAD standing Hormuz and Red Sea advisories remain active; latest retrieved UKMTO incident 238 already known. Treasury's Dec 8 sanctions and Iranian export claims are official statements, not independent physical-flow verification. Dec 8 Gulf-China VLCC freight $202.70/tonne per CommodityScope is single-source, no comparable same-route prior quote verified. Dec 8 XLE +0.27%, XOP -0.43%; no synchronized fresh ETF quotes. Watch EIA 10:30 AM ET, actual export loadings, refinery utilization, freight and Dec 11 IEA/rig count/CFTC, Dec 14 OPEC.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Shipping",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 API private estimate",
+          "value": "Crude +2.23M; gasoline +5.15M; distillates +5.06M barrels"
+        },
+        {
+          "label": "Dec 9 2:11 AM ET",
+          "value": "Brent $90.72; WTI $82.28"
+        },
+        {
+          "label": "Saudi incident",
+          "value": "Localized fuel-station interruption; no quantified export loss"
+        },
+        {
+          "label": "Dec 8 freight (single-source)",
+          "value": "Gulf-China VLCC $202.70/tonne; trend unverified"
+        },
+        {
+          "label": "Dec 8 ETF close",
+          "value": "XLE +0.27%; XOP -0.43%"
+        },
+        {
+          "label": "Next confirmation",
+          "value": "EIA Dec 9 10:30 AM ET"
+        }
+      ],
+      "key_finding": "Large reported product inventory builds offset geopolitical risk; near-flat early oil prices do not confirm a new physical supply shock.",
+      "sources": [
+        {
+          "title": "Reuters oil and API update",
+          "url": "https://uk.marketscreener.com/news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-ce7850dadf8cf22d"
+        },
+        {
+          "title": "Saudi Press Agency",
+          "url": "https://www.spa.gov.sa/en/N2746192"
+        },
+        {
+          "title": "Arab News Energy Ministry reporting",
+          "url": "https://arabnews.maestronewsroom.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushait-injures-4-workers-3015658"
+        },
+        {
+          "title": "MARAD advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "UKMTO latest notices",
+          "url": "https://www.ukmto.org/recent-incidents?gsid=646bb556-74ab-45ae-b68f-9ba64b7462ce"
+        },
+        {
+          "title": "Treasury sanctions",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706"
+        },
+        {
+          "title": "CommodityScope freight lanes",
+          "url": "https://commodityscope.com/freight/flows?category=clean-tanker"
+        },
+        {
+          "title": "EIA release schedule",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+        },
+        {
+          "title": "XLE history",
+          "url": "https://finance.yahoo.com/quote/XLE/history/"
+        },
+        {
+          "title": "XOP history",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261208-1930-api"
     },
     {
       "id": "scout-20261208-1930-mod",
@@ -117,83 +250,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261208-1930-api",
-      "observed_at": "2026-12-08T19:32:14-05:00",
-      "title": "API reports larger-than-expected US crude build, offsetting shipping risk",
-      "summary": "Dec 8 API private inventory estimate, newly retrieved from Investing.com and TradingKey, shows +2.231M barrels versus +1.5M expected; Investing.com reports prior -1.191M. Some calendar views are stale and TradingKey disagrees on prior figure; current actual and consensus agree. Not official EIA data. Earlier Dec 8 settlements Brent $90.75 (+1.0%) and WTI $82.29 (+0.9%); XLE +0.27%, XOP -0.43% at regular close. No verified post-API futures reaction. UKMTO latest report remains incident 238; no new quantified petroleum loss. Previous EIA estimates 3.19M b/d November Middle East shut-ins and global Q4 inventory build >1.2M b/d. No fresh freight quote or new refinery/pipeline loss verified. Watch Dec 9 EIA crude, products, refinery utilization and sustained oil equity confirmation; Dec 11 rig count/CFTC and IEA, Dec 14 OPEC.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 8 API release",
-          "value": "Crude +2.231M barrels vs +1.5M forecast"
-        },
-        {
-          "label": "Prior week per Investing.com",
-          "value": "-1.191M; TradingKey prior figure differs"
-        },
-        {
-          "label": "Dec 8 settlement",
-          "value": "Brent $90.75; WTI $82.29"
-        },
-        {
-          "label": "Dec 8 4 PM ET",
-          "value": "XLE +0.27%; XOP -0.43%"
-        },
-        {
-          "label": "Post-API market reaction",
-          "value": "Not verified"
-        }
-      ],
-      "key_finding": "Private inventory estimate provides a counterweight to physical shipping risk; official EIA confirmation and post-release prices are still pending.",
-      "sources": [
-        {
-          "title": "Investing.com API report",
-          "url": "https://www.investing.com/news/economic-indicators/crude-stockpiles-surge-as-api-reports-higher-than-expected-increase-93CH-5074863"
-        },
-        {
-          "title": "TradingKey API calendar",
-          "url": "https://www.tradingkey.com/tools/calendar/United-States-API-Weekly-Crude-Oil-Stock-20260721"
-        },
-        {
-          "title": "UKMTO latest incidents",
-          "url": "https://www.ukmto.org/ukmto-products/notices"
-        },
-        {
-          "title": "WSJ settlement",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc"
-        },
-        {
-          "title": "XLE closing history",
-          "url": "https://finance.yahoo.com/quote/XLE/history/"
-        },
-        {
-          "title": "XOP closing history",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        },
-        {
-          "title": "EIA December outlook",
-          "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
-        },
-        {
-          "title": "Baker Hughes rig count",
-          "url": "https://rigcount.bakerhughes.com/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261208-1830-oil-equities"
-    },
-    {
       "id": "scout-20261208-1730-iva",
       "observed_at": "2026-12-08T17:27:24-05:00",
       "title": "Inventiva ADR collapses after pivotal liver-disease trial readout delay",
@@ -238,60 +294,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261208-1830-snps-confirmed",
-      "observed_at": "2026-12-08T18:31:33-05:00",
-      "title": "Synopsys earnings now primary-source verified; backlog reaches $14B",
-      "summary": "Company's Dec 8 4:05 PM ET release confirms Q4 revenue $2.612B (+15.8% year over year), adjusted EPS $4.42 and GAAP EPS $0.84 versus $2.39 prior year. Backlog approximately $14B, up over $3B sequentially. FY27 revenue guidance $11.1-11.2B and adjusted EPS $19.04-19.12; Q1 revenue midpoint $2.85B and adjusted EPS midpoint $5.27. FY26 revenue $9.774B includes $3.03B Ansys contribution; acquisition effects and GAAP earnings weakness temper the growth interpretation. Wall Street Observer reports $448 (+6.6%) at 4:12 PM ET; not current quote. Guidance assumes unchanged export restrictions. Watch backlog conversion, design IP, Ansys integration, GAAP profitability, Broadcom and export policy.",
-      "tickers": [
-        "SNPS",
-        "CDNS",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Engineering software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "4:12 PM ET extended hours",
-          "value": "$448 (+6.6%) per Wall Street Observer"
-        },
-        {
-          "label": "Q4",
-          "value": "Revenue $2.612B; adjusted EPS $4.42; GAAP EPS $0.84"
-        },
-        {
-          "label": "Backlog",
-          "value": "Approximately $14B; >$3B sequential increase"
-        },
-        {
-          "label": "FY27 guidance",
-          "value": "Revenue $11.1-11.2B; adjusted EPS $19.04-19.12"
-        }
-      ],
-      "key_finding": "Primary release confirms the earlier earnings report and substantial contracted demand, with integration and export-control risks.",
-      "sources": [
-        {
-          "title": "Company earnings release",
-          "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html"
-        },
-        {
-          "title": "Wall Street Observer timed price",
-          "url": "https://wallstreetobserver.com/articles/synopsys-earnings-fiscal-2027-outlook"
-        },
-        {
-          "title": "IBD consensus and reaction",
-          "url": "https://www.investors.com/news/technology/synopsys-stock-fiscal-q4-2026-earnings-snps/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261208-1730-snps"
     }
   ],
-  "last_checked_at": "2026-12-08T20:35:17-05:00",
+  "last_checked_at": "2026-12-09T07:36:09-05:00",
   "last_check_status": "new_findings"
 }
