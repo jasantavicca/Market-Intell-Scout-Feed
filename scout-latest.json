@@ -1,8 +1,63 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-08T19:32:14-05:00",
-  "as_of_et": "12/8/2026, 7:32 PM ET",
+  "generated_at": "2026-12-08T20:35:17-05:00",
+  "as_of_et": "12/8/2026, 8:35 PM ET",
   "items": [
+    {
+      "id": "scout-20261208-2030-ora",
+      "observed_at": "2026-12-08T20:35:17-05:00",
+      "title": "Ormat declines 6.6% after $500M equity offering; growth funding versus dilution",
+      "summary": "Newly surfaced this sweep: Ormat announced a proposed $500M common-stock offering at 4:40 PM ET Dec 8, with an additional $75M underwriter option. MarketChameleon reports ORA down 6.6% ($6.00) at 7:14 PM ET on 12,201 shares; earlier 6:04 PM snapshot was $84.00 (-7.3%). These are extended-hours observations, not final or current prices. Proceeds may finance 2027 projects, acquisitions, working capital or debt repayment; pricing and completion remain uncertain. Nov 4 results showed Q3 revenue +10.2%, net income +32.2%, adjusted EBITDA +11.1%, while electricity revenue fell 2.1% and storage revenue rose 145.2%, aided by favorable merchant pricing. The offering adds a financing/dilution risk to an otherwise growing geothermal and storage business; no evidence of a new operating guidance cut in this release. Watch final offering price and share count, allocation of proceeds, project returns, contracted power capacity and storage pricing.",
+      "tickers": [
+        "ORA"
+      ],
+      "sectors": [
+        "Data-center power",
+        "Geothermal",
+        "Energy storage",
+        "Utilities"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 7:14 PM ET extended hours",
+          "value": "-6.6% ($6.00); 12,201 shares"
+        },
+        {
+          "label": "Proposed equity financing",
+          "value": "$500M plus up to $75M underwriter option; not yet priced"
+        },
+        {
+          "label": "Q3 year-over-year results",
+          "value": "Revenue +10.2%; net income +32.2%; adjusted EBITDA +11.1%"
+        },
+        {
+          "label": "Segment divergence",
+          "value": "Electricity revenue -2.1%; storage revenue +145.2%"
+        }
+      ],
+      "key_finding": "A material financing-driven dislocation in a profitable power infrastructure company; dilution and capital allocation must be evaluated separately from operating growth.",
+      "sources": [
+        {
+          "title": "Ormat offering announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417807/26372/en/ormat-announces-launch-of-public-offering-of-common-stock.html"
+        },
+        {
+          "title": "Investing.com offering coverage",
+          "url": "https://in.investing.com/news/stock-market-news/ormat-technologies-launches-500m-common-stock-offering-93CH-5747196"
+        },
+        {
+          "title": "MarketChameleon 7:14 PM ET snapshot",
+          "url": "https://marketchameleon.com/?pap_aid=aeromir"
+        },
+        {
+          "title": "Ormat third-quarter results",
+          "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261208-1930-mod",
       "observed_at": "2026-12-08T19:32:14-05:00",
@@ -235,57 +290,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261208-1730-snps"
-    },
-    {
-      "id": "scout-20261208-1830-navn",
-      "observed_at": "2026-12-08T18:31:33-05:00",
-      "title": "Navan jumps 12.6% after revenue beat and first GAAP operating profit",
-      "summary": "Dec 8 company release at 4:05 PM ET reports fiscal Q3 revenue $273M (+40% year over year), gross bookings $3.8B (+46%), adjusted operating margin 19% versus 13%, and GAAP operating income $2M versus a $79M loss. GAAP net loss remains $9M. Investing.com reported revenue consensus $254.4M and approximately 12% extended-hours gain; MarketChameleon 4:26 PM ET shows $32.36 (+12.6%). FY27 revenue outlook raised to $963-965M and preliminary FY28 growth mid-30s percent. This is a company-specific enterprise travel and expense software demand signal; usage revenue dominates and travel activity, competition and durable profitability remain risks. Watch bookings, signed customer conversion, Q4 operating margin guidance of 3% non-GAAP and formal FY28 outlook.",
-      "tickers": [
-        "NAVN"
-      ],
-      "sectors": [
-        "Software",
-        "Enterprise technology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "4:26 PM ET extended hours",
-          "value": "$32.36 (+12.6%)"
-        },
-        {
-          "label": "Q3 revenue",
-          "value": "$273M (+40%); consensus $254.4M"
-        },
-        {
-          "label": "GAAP operating income",
-          "value": "$2M; net loss $9M"
-        },
-        {
-          "label": "FY27 revenue outlook",
-          "value": "$963-965M"
-        }
-      ],
-      "key_finding": "Revenue growth and first GAAP operating profit support operating leverage; sustainability and valuation remain unproven.",
-      "sources": [
-        {
-          "title": "Company release via Business Wire syndication",
-          "url": "https://fwnbc.marketminute.com/article/bizwire-2026-12-8-navan-announces-strong-third-quarter-fiscal-year-2027-results-and-provides-fiscal-year-2028-outlook"
-        },
-        {
-          "title": "Investing.com via StreetInsider",
-          "url": "https://new.streetinsider.com/Investing/Navan%2Bstock%2Bclimbs%2B12%25%2Bon%2Brevenue%2Bbeat%2Band%2Braised%2Boutlook/27452073.html"
-        },
-        {
-          "title": "MarketChameleon timed quote",
-          "url": "https://marketchameleon.com/Reports/AfterHoursTrading"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-08T19:32:14-05:00",
+  "last_checked_at": "2026-12-08T20:35:17-05:00",
   "last_check_status": "new_findings"
 }
