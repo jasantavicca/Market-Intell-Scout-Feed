@@ -1,8 +1,60 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T09:56:16-05:00",
-  "as_of_et": "12/9/2026, 9:56 AM ET",
+  "generated_at": "2026-12-09T10:56:19-05:00",
+  "as_of_et": "12/9/2026, 10:56 AM ET",
   "items": [
+    {
+      "id": "scout-20261209-1030-eia",
+      "observed_at": "2026-12-09T10:56:19-05:00",
+      "title": "EIA confirms crude and fuel builds; oil higher Wednesday morning",
+      "summary": "The U.S. Energy Information Administration release at 10:30 AM ET on Dec 9, for the week ending Dec 4, showed commercial crude inventories up 2.36 million barrels against a 1.50 million-barrel consensus and a prior 3.29 million build, according to Helious's live capture of the print; OilPrice, reporting the same EIA data, put the crude build at 2.4 million barrels, bringing stockpiles to 424.6 million barrels, 1% below the five-year average. OilPrice also reported gasoline inventories up 4.4 million barrels and distillate inventories up 5.9 million barrels, with distillates 5% below the five-year average. Separately, OilPrice reported crude trading higher Wednesday morning, Brent at $91.34 (+0.65%) and WTI at $83.03 (+0.96%) at 9:59 AM ET in New York. This official release confirms and supersedes the Dec 8 API estimates carried in the prior oil item; no quantified new physical supply disruption was verified in this slot, and the Federal Reserve decision at 2:00 PM ET remains the next major catalyst.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "EIA week ending Dec 4, released Dec 9 10:30 AM ET",
+          "value": "Crude +2.36M barrels (Helious) / +2.4M (OilPrice); consensus 1.50M; prior +3.29M"
+        },
+        {
+          "label": "Commercial crude stockpiles",
+          "value": "424.6M barrels; 1% below five-year average"
+        },
+        {
+          "label": "EIA gasoline and distillates",
+          "value": "Gasoline +4.4M barrels; distillates +5.9M barrels; distillates 5% below five-year average"
+        },
+        {
+          "label": "Dec 9 9:59 AM ET prices, OilPrice",
+          "value": "Brent $91.34 (+0.65%); WTI $83.03 (+0.96%)"
+        },
+        {
+          "label": "Prior API estimate, Dec 8",
+          "value": "Crude +2.23M; gasoline +5.15M; distillates +5.06M barrels"
+        }
+      ],
+      "key_finding": "Official EIA data confirm another crude build and large fuel builds, reinforcing the inventory counterweight to shipping-risk premiums; the market-moving event remaining today is the Fed decision at 2:00 PM ET.",
+      "sources": [
+        {
+          "title": "OilPrice EIA inventory report",
+          "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html"
+        },
+        {
+          "title": "Helious EIA crude oil inventories",
+          "url": "https://helious.io/data/eia-crude-stocks"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261209-0730-oil"
+    },
     {
       "id": "scout-20261209-0930-fed-open",
       "observed_at": "2026-12-09T09:56:16-05:00",
@@ -375,95 +427,6 @@
       "supersedes": "scout-20261208-2030-ora"
     },
     {
-      "id": "scout-20261209-0730-oil",
-      "observed_at": "2026-12-09T07:36:09-05:00",
-      "title": "API fuel builds deepen inventory counterweight; Saudi incident adds localized risk",
-      "summary": "Reuters confirms Dec 8 private API estimates: crude +2.23M barrels, gasoline +5.15M, distillates +5.06M. Reuters crude consensus +1.3M differs from earlier calendar +1.5M. At 2:11 AM ET Dec 9, Brent $90.72 (-0.03%), WTI $82.28 (down $0.01), near prior settlements. Saudi coalition confirmed Dec 8 attack on a private gas station; Energy Ministry reporting indicates some operations briefly suspended while services continued. No quantified upstream or export losses verified from that incident. MARAD standing Hormuz and Red Sea advisories remain active; latest retrieved UKMTO incident 238 already known. Treasury's Dec 8 sanctions and Iranian export claims are official statements, not independent physical-flow verification. Dec 8 Gulf-China VLCC freight $202.70/tonne per CommodityScope is single-source, no comparable same-route prior quote verified. Dec 8 XLE +0.27%, XOP -0.43%; no synchronized fresh ETF quotes. Watch EIA 10:30 AM ET, actual export loadings, refinery utilization, freight and Dec 11 IEA/rig count/CFTC, Dec 14 OPEC.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Shipping",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 8 API private estimate",
-          "value": "Crude +2.23M; gasoline +5.15M; distillates +5.06M barrels"
-        },
-        {
-          "label": "Dec 9 2:11 AM ET",
-          "value": "Brent $90.72; WTI $82.28"
-        },
-        {
-          "label": "Saudi incident",
-          "value": "Localized fuel-station interruption; no quantified export loss"
-        },
-        {
-          "label": "Dec 8 freight (single-source)",
-          "value": "Gulf-China VLCC $202.70/tonne; trend unverified"
-        },
-        {
-          "label": "Dec 8 ETF close",
-          "value": "XLE +0.27%; XOP -0.43%"
-        },
-        {
-          "label": "Next confirmation",
-          "value": "EIA Dec 9 10:30 AM ET"
-        }
-      ],
-      "key_finding": "Large reported product inventory builds offset geopolitical risk; near-flat early oil prices do not confirm a new physical supply shock.",
-      "sources": [
-        {
-          "title": "Reuters oil and API update",
-          "url": "https://uk.marketscreener.com/news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-ce7850dadf8cf22d"
-        },
-        {
-          "title": "Saudi Press Agency",
-          "url": "https://www.spa.gov.sa/en/N2746192"
-        },
-        {
-          "title": "Arab News Energy Ministry reporting",
-          "url": "https://arabnews.maestronewsroom.com/saudi-arabia/attack-on-gas-facility-in-saudi-arabias-khamis-mushait-injures-4-workers-3015658"
-        },
-        {
-          "title": "MARAD advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "UKMTO latest notices",
-          "url": "https://www.ukmto.org/recent-incidents?gsid=646bb556-74ab-45ae-b68f-9ba64b7462ce"
-        },
-        {
-          "title": "Treasury sanctions",
-          "url": "https://home.treasury.gov/news/press-releases/sb0706"
-        },
-        {
-          "title": "CommodityScope freight lanes",
-          "url": "https://commodityscope.com/freight/flows?category=clean-tanker"
-        },
-        {
-          "title": "EIA release schedule",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
-        },
-        {
-          "title": "XLE history",
-          "url": "https://finance.yahoo.com/quote/XLE/history/"
-        },
-        {
-          "title": "XOP history",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261208-1930-api"
-    },
-    {
       "id": "scout-20261208-1930-mod",
       "observed_at": "2026-12-08T19:32:14-05:00",
       "title": "Samsung agrees to $14.5B Modexus acquisition; cooling infrastructure gains strategic validation",
@@ -522,6 +485,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-09T09:56:16-05:00",
+  "last_checked_at": "2026-12-09T10:56:19-05:00",
   "last_check_status": "new_findings"
 }
