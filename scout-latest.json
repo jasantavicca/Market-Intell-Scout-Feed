@@ -1,8 +1,213 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T08:26:02-05:00",
-  "as_of_et": "12/9/2026, 8:26 AM ET",
+  "generated_at": "2026-12-09T09:56:16-05:00",
+  "as_of_et": "12/9/2026, 9:56 AM ET",
   "items": [
+    {
+      "id": "scout-20261209-0930-fed-open",
+      "observed_at": "2026-12-09T09:56:16-05:00",
+      "title": "Indexes open lower ahead of Fed decision; 25bp hike widely expected",
+      "summary": "U.S. stocks opened lower Dec 9 ahead of the Federal Reserve's 2:00 PM ET decision. USA Today live coverage at 9:38 AM ET reported the Dow down 0.1%, the S&P 500 down 0.1% and the Nasdaq down 0.2% shortly after the open. Earlier, TipRanks reported futures at 8:30 AM ET down 0.43% for the Nasdaq-100, 0.22% for the S&P 500 and 0.32% for the Dow. Traders priced roughly a 95% chance of a 25-basis-point hike to 4.00%-4.25%, according to CME FedWatch cited by USA Today, TipRanks and Reuters reporting; all 101 economists in a Reuters survey expected a quarter-point increase. The decision itself, the Summary of Economic Projections and Chair Kevin Warsh's 2:30 PM ET press conference remain pending and unresolved at this check.",
+      "tickers": [
+        "SPX",
+        "NDX",
+        "DJIA"
+      ],
+      "sectors": [
+        "Macro",
+        "Rates",
+        "Broad market"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 9 shortly after open, USA Today 9:38 AM ET",
+          "value": "Dow -0.1%; S&P 500 -0.1%; Nasdaq -0.2%"
+        },
+        {
+          "label": "Dec 9 8:30 AM ET futures",
+          "value": "Nasdaq-100 -0.43%; S&P 500 -0.22%; Dow -0.32%"
+        },
+        {
+          "label": "CME FedWatch",
+          "value": "Roughly 95% odds of +25bp to 4.00%-4.25%"
+        },
+        {
+          "label": "Next catalyst",
+          "value": "Fed decision 2:00 PM ET; press conference 2:30 PM ET Dec 9"
+        }
+      ],
+      "key_finding": "The expected hike is priced in; the market-moving risk is the projections and guidance for 2027, not the quarter-point move itself.",
+      "sources": [
+        {
+          "title": "USA Today live Fed coverage",
+          "url": "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/"
+        },
+        {
+          "title": "TipRanks futures ahead of Fed decision",
+          "url": "https://www.tipranks.com/news/stock-futures-under-pressure-as-investors-await-feds-interest-rate-decision"
+        },
+        {
+          "title": "Investopedia 5 things Dec 9",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-09-2026-12356734"
+        },
+        {
+          "title": "Reuters futures via Morningstar",
+          "url": "https://www.morningstar.com/news/dow-jones/202612092160/stock-futures-slide-with-nvidia-filing-fed-in-focus"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-0930-avav",
+      "observed_at": "2026-12-09T09:56:16-05:00",
+      "title": "AeroVironment surges into the open on record revenue, backlog and raised guidance",
+      "summary": "AeroVironment reported fiscal Q2 record revenue of $549.5M, up 16%, non-GAAP EPS of $0.89 versus consensus near $0.39-$0.42, and record funded backlog of $2.0B, up 80%, and raised fiscal 2027 guidance. Shares rose 15.92% premarket to $121.30 at 4:25 AM ET per StockInvest, about 13% premarket to $118.25 per Barron's, and continued higher after the open: Finnhub data showed $130.825 at 9:47 AM ET, up 25.02% versus the $104.64 previous close. The move is earnings-driven; sustainability after a sharp one-day repricing remains unproven.",
+      "tickers": [
+        "AVAV"
+      ],
+      "sectors": [
+        "Aerospace & Defense",
+        "Drones"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 9 4:25 AM ET premarket",
+          "value": "$121.30 (+15.92%)"
+        },
+        {
+          "label": "Dec 9 premarket, Barron's",
+          "value": "$118.25 (+13%)"
+        },
+        {
+          "label": "Dec 9 9:47 AM ET regular session, Finnhub",
+          "value": "$130.825 (+25.02% vs $104.64 prior close)"
+        },
+        {
+          "label": "Fiscal Q2",
+          "value": "Revenue $549.5M (+16%); EPS $0.89; funded backlog $2.0B (+80%)"
+        }
+      ],
+      "key_finding": "Record backlog and a guidance raise support the move, but the size of the one-day jump leaves little room for execution disappointment.",
+      "sources": [
+        {
+          "title": "StockInvest premarket briefing",
+          "url": "https://stockinvest.us/digest/digest-us-premarket-2026-12-09"
+        },
+        {
+          "title": "Barron's AeroVironment earnings",
+          "url": "https://www.barrons.com/articles/aerovironment-earnings-stock-price-b49412a4"
+        },
+        {
+          "title": "Seeking Alpha AeroVironment rallies",
+          "url": "https://seekingalpha.com/news/4680675-aerovironment-rallies-as-record-backlog-and-revenue-lift-earnings-outlook"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-0930-lulu",
+      "observed_at": "2026-12-09T09:56:16-05:00",
+      "title": "Lululemon falls on outlook cut and footwear exit",
+      "summary": "Lululemon reported Dec 8 after the close: Q3 revenue fell 9% to $2.34B, comparable sales fell 13%, and EPS was $1.74 including $0.56 from tariff refunds. The company cut full-year revenue guidance to $10.26B-$10.36B, a 7%-8% decline versus a prior 5%-7% decline forecast, guided Q4 revenue down 14%-17%, and said it will exit footwear in the first half of 2027 at $30M-$35M of Q4 charges. Reuters reported shares down about 4% in extended trading Dec 8; TradingView/GuruFocus reported -8.7% premarket Dec 9; Investopedia reported shares down about 5% in early trading Dec 9. Softer Cyber Five sales were cited by the company.",
+      "tickers": [
+        "LULU"
+      ],
+      "sectors": [
+        "Retail",
+        "Consumer discretionary",
+        "Apparel"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 extended trading, Reuters",
+          "value": "Down about 4%; down about 52% year to date"
+        },
+        {
+          "label": "Dec 9 premarket, TradingView/GuruFocus",
+          "value": "-8.7% premarket"
+        },
+        {
+          "label": "Q3",
+          "value": "Revenue $2.34B (-9%); comparable sales -13%; EPS $1.74 incl. $0.56 tariff refunds"
+        },
+        {
+          "label": "Full-year guidance",
+          "value": "Revenue $10.26B-$10.36B (-7% to -8%)"
+        }
+      ],
+      "key_finding": "The profit beat was overshadowed by falling sales, a third outlook cut and a weaker holiday start; the footwear exit is a simplification step, not yet evidence of a turnaround.",
+      "sources": [
+        {
+          "title": "Reuters Lululemon cuts forecast, exits footwear",
+          "url": "https://www.reuters.com/business/retail-consumer/lululemon-cuts-annual-revenue-forecast-exit-footwear-business-2026-12-08/"
+        },
+        {
+          "title": "WSJ Lululemon exits footwear",
+          "url": "https://www.wsj.com/business/earnings/lululemon-exits-footwear-cuts-outlook-amid-sluggish-holiday-sales-cec07f43"
+        },
+        {
+          "title": "TradingView/GuruFocus Lululemon premarket",
+          "url": "https://www.tradingview.com/news/gurufocus:a02e6b0f2094b:0-lululemon-quits-footwear-as-us-slump-deepens/"
+        },
+        {
+          "title": "StockAnalysis Lululemon Q3",
+          "url": "https://stockanalysis.com/news/lulu-q3-fy2026-earnings-footwear-exit/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-0930-smci",
+      "observed_at": "2026-12-09T09:56:16-05:00",
+      "title": "Supermicro says it is not a target in DOJ superseding indictment; shares rise",
+      "summary": "Supermicro's Dec 8 company statement says it is not charged with wrongdoing and has never been a target of the U.S. Department of Justice investigation connected to March 2026 charges against three individuals formerly associated with the company, that Megaspeed was blocked in February 2025 after failing its compliance process and was never a customer or end user, and that an independent investigation found compliance personnel acted in good faith. Bloomberg Tax summarized the same statement. Shares rose 3.72% after hours to $23.22 per TraderKnows/WallStInsiders reporting, and were reported up about 1% in early Wednesday trading by a separate market report. The underlying allegations against the individuals remain unresolved and unproven.",
+      "tickers": [
+        "SMCI"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Servers",
+        "Export controls"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 8 after hours",
+          "value": "$23.22 (+3.72%) reported"
+        },
+        {
+          "label": "Company statement Dec 8",
+          "value": "Not charged; never a target; Megaspeed blocked Feb 2025"
+        },
+        {
+          "label": "Alleged scheme in indictment reporting",
+          "value": "About $2.5B in servers allegedly diverted; allegations unproven"
+        }
+      ],
+      "key_finding": "The company statement reduces direct legal exposure for Supermicro itself, but the case against former associates and export-control scrutiny remain open.",
+      "sources": [
+        {
+          "title": "Supermicro company statement",
+          "url": "https://www.supermicro.com/en/pressreleases/supermicro-issues-statement-us-department-justice-superseding-indictment"
+        },
+        {
+          "title": "Bloomberg Tax Supermicro statement summary",
+          "url": "https://news.bloombergtax.com/tech-and-telecom-law/supermicro-says-doj-superseding-indictment-clears-its-conduct"
+        },
+        {
+          "title": "TraderKnows Supermicro shares rise after hours",
+          "url": "https://www.traderknows.com/en/news/ce5f2f3bbc2e4c8d9de65b5d2c067d73"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261209-0830-mbx-results",
       "observed_at": "2026-12-09T08:26:02-05:00",
@@ -317,6 +522,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-09T08:26:02-05:00",
+  "last_checked_at": "2026-12-09T09:56:16-05:00",
   "last_check_status": "new_findings"
 }
