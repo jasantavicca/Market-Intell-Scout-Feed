@@ -1,66 +1,115 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T15:56:50-05:00",
-  "as_of_et": "December 9, 2026 at 3:56 PM ET",
+  "generated_at": "2026-12-09T16:58:06-05:00",
+  "as_of_et": "December 9, 2026 at 4:58 PM ET",
   "items": [
     {
-      "id": "scout-20261209-1530-fed-presser",
-      "observed_at": "2026-12-09T15:56:50-05:00",
-      "title": "Stocks deepen losses after Warsh press conference; software slides, yields ease",
-      "summary": "Stocks extended losses after Chair Kevin Warsh's press conference, in which he called fourth-quarter growth quite strong, said tighter policy should temper risk taking, and stressed inflation remains too high. A late-afternoon snapshot put the Dow down 502 points (-1.0%), the S&P 500 down 1.15% and the Nasdaq down 1.16%. Software shares were among the weakest, with Salesforce down over 4% and CrowdStrike over 3%. Treasury yields eased, with the 10-year near 4.94%. November CPI on Dec 10 is the next catalyst.",
+      "id": "scout-20261209-1630-fed-close",
+      "observed_at": "2026-12-09T16:58:06-05:00",
+      "title": "Stocks erase post-Fed selloff to close flat; chips surge, yields ease",
+      "summary": "Stocks erased a post-Fed selloff to close nearly flat on Dec 9. The S&P 500 rose 0.01% to 7,258.07, the Dow slipped 0.01% to 50,735.17 and the Nasdaq Composite rose 0.16% to 24,063.38, after the S&P had fallen as much as 1.4% following the unanimous 25-basis-point hike to 4.00%-4.25% and 2027 projections implying two more hikes. Treasury yields eased, with the 10-year near 4.92%. Chip shares surged. November CPI on Dec 10 is the next catalyst.",
       "tickers": [
         "SPX",
         "NDX",
         "DJIA",
-        "CRM",
-        "CRWD"
+        "MU"
       ],
       "sectors": [
         "Macro",
         "Rates",
-        "Software",
+        "Semiconductors",
         "Broad market"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Press conference 2:30 PM ET",
-          "value": "Warsh: Q4 growth appears quite strong; tighter policy should temper investor risk taking; inflation remains too high (Reuters)"
+          "label": "Close Dec 9",
+          "value": "S&P 500 7,258.07 (+0.01%); Dow 50,735.17 (-0.01%); Nasdaq Composite 24,063.38 (+0.16%) (AP/WSJ)"
         },
         {
-          "label": "Late-afternoon snapshot",
-          "value": "Dow 50,242.01, -502.07 pts (-0.99%); S&P 500 7,173.75, -1.15%; Nasdaq 23,748.21, -1.16% (InvestingLive)"
+          "label": "Intraday swing",
+          "value": "S&P 500 fell as much as 1.4% after the Fed decision before clawing back to flat (AP)"
         },
         {
-          "label": "Software weakness",
-          "value": "Salesforce down over 4%; CrowdStrike down over 3%; Snowflake down over 2% (IBD)"
+          "label": "Fed decision",
+          "value": "Unanimous 12-0 hike of 25bp to 4.00%-4.25%; 2027 dot median 4.625% implies two more hikes"
         },
         {
-          "label": "Rates and dollar",
-          "value": "10-year Treasury yield about 4.94%-4.95%; 2-year 4.79%; dollar index +0.4% at 105.12 (Reuters/IBD)"
+          "label": "Rates",
+          "value": "10-year Treasury yield about 4.92%, down about 9bp on the day"
         },
         {
           "label": "Next catalyst",
-          "value": "November CPI on Dec 10; closing levels still to be confirmed after the 4:00 PM ET close"
+          "value": "November CPI on Dec 10"
         }
       ],
-      "key_finding": "The press conference, not the priced-in hike, deepened the selloff: Warsh's hawkish tone pushed the major indexes down about 1% or more while Treasury yields fell.",
+      "key_finding": "The afternoon selloff did not hold: indexes closed essentially flat despite a hawkish hike and higher 2027 dots, as yields fell and chip shares rallied.",
       "sources": [
         {
-          "title": "Reuters via Kitco - Fed unanimously raises rates; Treasury yields pull back",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+          "title": "Associated Press via WPTF - The Closing Bell: Wall Street swings sharply, ends nearly where it began",
+          "url": "https://www.wptf.com/2026/12/09/19829/"
         },
         {
-          "title": "Investor's Business Daily - Stock Market Today: Nasdaq slumps on hawkish Warsh comments",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/"
+          "title": "New York Post - Fed hikes interest rates, predicts more to come in 2027",
+          "url": "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year/"
         },
         {
-          "title": "InvestingLive - US stocks hit the skids after presser",
-          "url": "https://investinglive.com/stocks/us-stocks-hit-the-skids-after-presser/"
+          "title": "Strategitz - Global Markets Close 12/09/26: Fed Hikes, Markets Shrug It Off",
+          "url": "https://strategitz.substack.com/p/global-markets-close-120926-fed-hikes"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261209-1430-fed-decision"
+      "supersedes": "scout-20261209-1530-fed-presser"
+    },
+    {
+      "id": "scout-20261209-1630-broadcom-earnings",
+      "observed_at": "2026-12-09T16:58:06-05:00",
+      "title": "Broadcom beats on Q4 revenue and EPS, guides Q1 well above consensus",
+      "summary": "Broadcom reported fiscal fourth-quarter results after the close on Dec 9. Revenue rose 97% year over year to $35.44 billion, above the $34.88 billion consensus, with non-GAAP EPS of $3.91 versus $3.83 expected and GAAP EPS of $3.22. AI semiconductor revenue rose 245% to $22.3 billion. Broadcom guided fiscal first-quarter revenue to about $38.7 billion, above consensus, and shares rose modestly in after-hours trading. Its earnings call was set for 5:00 PM ET.",
+      "tickers": [
+        "AVGO"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Q4 fiscal 2026",
+          "value": "Revenue $35.44B (+97% YoY) vs $34.88B consensus; non-GAAP EPS $3.91 vs $3.83; GAAP EPS $3.22 (company release via PR Newswire)"
+        },
+        {
+          "label": "AI revenue",
+          "value": "AI semiconductor revenue $22.3B, +245% YoY"
+        },
+        {
+          "label": "Q1 fiscal 2027 guidance",
+          "value": "Revenue about $38.7B, above consensus near $37B-$37.2B"
+        },
+        {
+          "label": "After hours Dec 9",
+          "value": "Shares rose modestly in extended trading after the release (IBD)"
+        }
+      ],
+      "key_finding": "Broadcom's AI-driven quarter beat on both revenue and EPS and its next-quarter guide came in well above consensus; the after-hours move was modest at first check.",
+      "sources": [
+        {
+          "title": "Broadcom via PR Newswire - Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+        },
+        {
+          "title": "Investor's Business Daily - Broadcom stock, fiscal Q4 2026 earnings",
+          "url": "https://www.investors.com/news/technology/broadcom-stock-avgo-fiscal-q4-2026-earnings/"
+        },
+        {
+          "title": "TradingKey - US stocks split after Fed hike; Broadcom context",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262342519-us-stocks-fed-rate-hike-2027-outlook-micron-rise-tradingkey"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
     },
     {
       "id": "scout-20261209-1330-plab-guidance",
@@ -208,55 +257,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261209-1330-existing-home-sales",
-      "observed_at": "2026-12-09T15:14:57-05:00",
-      "title": "Existing-home sales fall 6.2% in November to lowest since July 2010",
-      "summary": "The National Association of Realtors reported Dec 9 that November existing-home sales fell 6.2% month over month and 14.7% year over year to a seasonally adjusted annual rate of 3.49 million, the lowest since July 2010 (3.45 million), below the 3.65 million economists polled by Reuters had forecast. October was revised to 3.72 million. Inventory fell 3.2% to 1.5 million units, and the median existing-home price was $409,400, down 0.1% year over year. Reuters attributed the drop to higher mortgage rates depressing demand. This is a reported data release, released hours before the Federal Reserve's 2:00 PM ET decision; it does not by itself establish the Fed's response.",
-      "tickers": [
-        "XHB",
-        "ITB"
-      ],
-      "sectors": [
-        "Housing",
-        "Macro",
-        "Real estate"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "NAR November",
-          "value": "Sales 3.49M SAAR, -6.2% MoM, -14.7% YoY; lowest since July 2010"
-        },
-        {
-          "label": "Consensus",
-          "value": "3.65M expected (Reuters economist poll)"
-        },
-        {
-          "label": "Inventory and price",
-          "value": "Inventory 1.5M units (-3.2%); median price $409,400 (-0.1% YoY)"
-        },
-        {
-          "label": "Next catalyst",
-          "value": "Fed decision 2:00 PM ET Dec 9; November CPI Dec 10"
-        }
-      ],
-      "key_finding": "Housing activity fell to a 2010 low in November as high mortgage rates sidelined buyers, a weak-demand data point landing the same day as the Fed decision.",
-      "sources": [
-        {
-          "title": "National Association of Realtors - Existing-home sales decreased 6.2% in November",
-          "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
-        },
-        {
-          "title": "Reuters - US existing home sales drop to nearly 16-1/2-year low in November",
-          "url": "https://www.reuters.com/business/us-existing-home-sales-drop-nearly-16-12-year-low-november-2026-12-09/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-09T15:56:50-05:00",
+  "last_checked_at": "2026-12-09T16:58:06-05:00",
   "last_check_status": "new_findings"
 }
