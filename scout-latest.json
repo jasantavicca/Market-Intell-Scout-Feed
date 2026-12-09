@@ -1,8 +1,117 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T16:58:06-05:00",
-  "as_of_et": "December 9, 2026 at 4:58 PM ET",
+  "generated_at": "2026-12-09T18:27:56-05:00",
+  "as_of_et": "December 9, 2026 at 6:27 PM ET",
   "items": [
+    {
+      "id": "scout-20261209-1730-adbe",
+      "observed_at": "2026-12-09T18:27:56-05:00",
+      "title": "Adobe drops roughly 7% after hours as FY27 sales guidance misses",
+      "summary": "Adobe's Q4 revenue rose 11% to $6.87B and adjusted EPS reached $6.38, both above estimates. FY27 revenue guidance of $27.9–28.1B missed the $29.05B consensus despite an extra fiscal week; ending ARR growth is projected near 3%. Shares fell 6.9% to 7.8% in reported extended trading. FY26 operating cash flow was $10.45B, but creative subscription growth and AI monetization remain the key risks.",
+      "tickers": [
+        "ADBE"
+      ],
+      "sectors": [
+        "Software",
+        "AI"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 9 extended trading; reviewed 6:27 PM ET",
+          "value": "WSJ -6.9%; Barron's -7.8%; exact individual quote times not provided"
+        },
+        {
+          "label": "FY27 revenue guidance",
+          "value": "$27.9–28.1B versus $29.05B consensus; includes approximately $520M from extra week"
+        },
+        {
+          "label": "FY27 recurring revenue",
+          "value": "Ending ARR growth approximately 3%; creativity subscription revenue relatively flat"
+        },
+        {
+          "label": "Next indicators",
+          "value": "AI revenue conversion, paid seats, recurring revenue growth and margin execution"
+        }
+      ],
+      "key_finding": "Strong cash generation contrasts with slower prospective growth; the selloff reflects a measurable guidance shortfall, not simply generic AI fears.",
+      "sources": [
+        {
+          "title": "Adobe earnings release",
+          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+        },
+        {
+          "title": "Wall Street Journal earnings and extended trading",
+          "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
+        },
+        {
+          "title": "MarketWatch guidance and software reaction",
+          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
+        },
+        {
+          "title": "Barron's after-hours report",
+          "url": "https://www.barrons.com/articles/adobe-earnings-stock-price-7c4d98ac"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-1730-oil-close",
+      "observed_at": "2026-12-09T18:27:56-05:00",
+      "title": "Oil settles lower despite persistent Hormuz shipping risk; US crude stocks build",
+      "summary": "Dow Jones reported Dec 9 settlements of WTI $82.01 (-0.3%) and Brent $89.70 (-1.2%); EIA data independently show commercial crude stocks rose 2.361M barrels to 424.555M, while SPR fell 3.386M to 267.072M. The Financial Times reports US officials urged more tanker traffic through Hormuz, but shipowners remain concerned about insurance and safety. MARAD advisories remain active. No incremental quantified physical supply loss was verified.",
+      "tickers": [
+        "CL",
+        "BRN",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Dec 9 settlements, Dow Jones single price source",
+          "value": "WTI $82.01 (-0.3%); Brent $89.70 (-1.2%)"
+        },
+        {
+          "label": "EIA week ending Dec 4",
+          "value": "Commercial crude +2.361M barrels; SPR -3.386M barrels"
+        },
+        {
+          "label": "Leading signal, FT single-source reporting",
+          "value": "US urging more tanker transit; industry cites persistent safety and insurance concerns"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Verified transit and export volumes, new maritime notices, freight rates and energy ETF relative strength; no verified fresh physical loss"
+        }
+      ],
+      "key_finding": "Inventory builds and lower settlement prices counterbalance persistent maritime risk; policy pressure to increase transit is not proof that flows have recovered.",
+      "sources": [
+        {
+          "title": "EIA weekly stocks",
+          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+        },
+        {
+          "title": "Dow Jones oil settlement report",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab"
+        },
+        {
+          "title": "Financial Times shipping report",
+          "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261209-1630-fed-close",
       "observed_at": "2026-12-09T16:58:06-05:00",
@@ -160,105 +269,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261209-1330-chwy-woof",
-      "observed_at": "2026-12-09T15:14:57-05:00",
-      "title": "Chewy surges about 29% on raised outlook; Petco sinks about 21% on cut",
-      "summary": "Chewy's fiscal Q3 sales rose 8.3% to $3.38 billion, beating the $3.34 billion consensus, with adjusted EPS of $0.39 versus $0.38 expected and gross margin of 30.1%. Chewy raised full-year net sales guidance to $13.56 billion-$13.59 billion from $13.46 billion-$13.57 billion, and its board approved a $1.25 billion increase to its buyback program on Dec 8. Shares surged 29% to $26.55, heading for their best single-day gain ever per Dow Jones Market Data via Barron's. Rival Petco moved the other way: Q3 sales fell 0.3% to $1.46 billion, it cut full-year sales guidance to a 0.3%-0.5% decline from flat to +1.5% growth, warned Q4 sales would dip more than expected, and shares sank 21% to $1.86. The divergence is reported fact; Petco cited owners skipping non-essential vet tests and weaker discretionary spending, while Chewy reported no broad trade-down.",
-      "tickers": [
-        "CHWY",
-        "WOOF"
-      ],
-      "sectors": [
-        "Consumer Discretionary",
-        "Pet retail",
-        "E-commerce"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Chewy Q3",
-          "value": "Sales $3.38B (+8.3%) vs $3.34B consensus; adjusted EPS $0.39 vs $0.38"
-        },
-        {
-          "label": "Chewy guidance and buyback",
-          "value": "FY sales raised to $13.56B-$13.59B; buyback authorization +$1.25B"
-        },
-        {
-          "label": "Dec 9 intraday",
-          "value": "CHWY +29% to $26.55; WOOF -21% to $1.86 (Barron's)"
-        },
-        {
-          "label": "Petco guidance",
-          "value": "FY sales cut to -0.3% to -0.5%, from flat to +1.5%"
-        }
-      ],
-      "key_finding": "Same pet-spending backdrop produced opposite outcomes: Chewy raised guidance and surged, Petco cut guidance and fell to a two-year low area.",
-      "sources": [
-        {
-          "title": "Barron's - What the Chewy-Petco divide reveals",
-          "url": "https://www.barrons.com/articles/chewy-earnings-stock-price-f3e5b6ff"
-        },
-        {
-          "title": "Motley Fool - Stock market midday Dec 9: Chewy soars almost 30%",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261209-1330-micron-buyback",
-      "observed_at": "2026-12-09T15:14:57-05:00",
-      "title": "Micron jumps about 10% as CHIPS Act buyback restriction expires",
-      "summary": "Micron's two-year restriction on large-scale share repurchases, a condition of its $6.2 billion CHIPS Act funding awarded Dec 9, 2024, expired today. The board had expanded the repurchase authorization to $35.16 billion on Oct 8, effective Dec 9. Shares rose 10.39% to $734.24 as of 10:53 AM ET per Motley Fool, and Investor's Business Daily also reported a gain of about 10% giving the S&P 500 and Nasdaq a boost. The authorization permits buybacks; it does not require Micron to spend any set amount, and actual purchase timing is not yet disclosed, with fiscal Q1 earnings due Dec 17. Inference that buybacks will support the stock is market commentary, not a company commitment.",
-      "tickers": [
-        "MU"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Memory",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Restriction expiry",
-          "value": "Two-year CHIPS Act buyback limit ended Dec 9, 2026; $35.16B authorization now effective"
-        },
-        {
-          "label": "Dec 9 10:53 AM ET",
-          "value": "MU $734.24, +10.39% (Motley Fool)"
-        },
-        {
-          "label": "Authorization terms",
-          "value": "Expanded Oct 8 from prior program; no required spend amount"
-        },
-        {
-          "label": "Next indicator",
-          "value": "Fiscal Q1 results Dec 17; any disclosed repurchase activity"
-        }
-      ],
-      "key_finding": "Micron can now buy back stock at scale under a $35.16B authorization, and shares jumped about 10%, but no actual repurchase amount or timing has been disclosed.",
-      "sources": [
-        {
-          "title": "Motley Fool - Why Micron stock suddenly popped today",
-          "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/"
-        },
-        {
-          "title": "Investor's Business Daily - Stock market today live coverage Dec 9",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/"
-        },
-        {
-          "title": "TipRanks - Micron bouncing back as buyback restriction expires",
-          "url": "https://www.tipranks.com/news/article/hold-your-horses-says-investor-about-micron-stock"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-09T16:58:06-05:00",
+  "last_checked_at": "2026-12-09T18:27:56-05:00",
   "last_check_status": "new_findings"
 }
