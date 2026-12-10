@@ -1,8 +1,100 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-10T08:54:47-05:00",
-  "as_of_et": "December 10, 2026 at 08:54 AM EST",
+  "generated_at": "2026-12-10T09:31:13-05:00",
+  "as_of_et": "December 10, 2026 at 09:31 AM EST",
   "items": [
+    {
+      "id": "scout-20261210-0931-hormuz-transits",
+      "observed_at": "2026-12-10T09:31:13-05:00",
+      "title": "Hormuz ship traffic rebounds from weekend lows, but remains restricted",
+      "summary": "Hormuz.now counted 38 AIS-visible commercial crossings on December 9, including 17 tankers, up from 22 total the previous day. A separate tracker estimated 5.9 million barrels of outbound oil over the 24 hours to 9:01 a.m. ET Thursday, using assumed full cargoes. These suggest an uneven recovery, not verified export normalization. Oil inventories and security risks remain opposing price drivers.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Maritime shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 9 UTC commercial crossings",
+          "value": "38 including 17 tankers; 22 total December 8, according to hormuz.now"
+        },
+        {
+          "label": "December 10, 9:01 a.m. ET tracker estimate",
+          "value": "5.9 million barrels outbound over 24 hours, estimated from vessel capacity, not verified cargo volumes"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Sustained tanker transits, confirmed cargo loads, freight rates and new maritime advisories"
+        }
+      ],
+      "key_finding": "Two AIS-based datasets point to renewed movements but cannot establish a durable recovery in actual oil flows.",
+      "sources": [
+        {
+          "title": "Hormuz.now, December traffic archive, updated December 10 at 9:27 a.m. ET",
+          "url": "https://hormuz.now/traffic/2026-12"
+        },
+        {
+          "title": "Strait of Hormuz Ship Monitor, December 10 9:01 a.m. ET snapshot",
+          "url": "https://hormuz.data-tracking.net/"
+        },
+        {
+          "title": "EIA December 8 Short-Term Energy Outlook",
+          "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261210-0931-nscale-financing",
+      "observed_at": "2026-12-10T09:31:13-05:00",
+      "title": "Nscale financing delay exposes AI infrastructure and power-build risk",
+      "summary": "Nscale announced a managed construction pause at its West Virginia Monarch campus on December 9. Local reporting on December 10 cites a potential $44.6 billion Anthropic agreement, contingent on delivery, and a newly permitted 2.16 GW off-grid power plant. The Nasdaq-100 tracking ETF QQQ was down 0.93% in a December 10 premarket snapshot. Funding closure is expected in Q1 2027, not guaranteed.",
+      "tickers": [
+        "NVDA",
+        "QQQ"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Data center power"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 10 premarket QQQ proxy",
+          "value": "QQQ -0.93% versus prior close per Stock Analysis; not an opening cash-index quote"
+        },
+        {
+          "label": "Project status",
+          "value": "Managed construction ramp-down announced December 9; financing anticipated in Q1 2027"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Binding financing, revised construction schedule, Anthropic delivery milestones and power equipment commitments"
+        }
+      ],
+      "key_finding": "A major AI campus is experiencing financing friction despite contracted demand and a recently issued power permit.",
+      "sources": [
+        {
+          "title": "WV News, December 10 project reporting and company statement",
+          "url": "https://www.wvnews.com/news/wvnews/nscale-announces-temporary-pause-in-construction-at-monarch-compute-campus-amid-financing-efforts/article_5c0af76b-e735-4913-8d56-86827727d00d.html"
+        },
+        {
+          "title": "Reuters, December 9 construction pause",
+          "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+        },
+        {
+          "title": "Stock Analysis, December 10 premarket snapshot",
+          "url": "https://stockanalysis.com/markets/premarket/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "title": "U.S. consumer prices fell 0.1% in November as gasoline dropped",
       "summary": "U.S. consumer prices fell 0.1% in November, while core CPI rose 0.2%. Headline inflation was 3.7% year over year and core inflation was 2.9%. The data followed the Fed’s quarter-point increase to 4.00%–4.25% on December 9. Lower gasoline prices helped pull down the headline index, while core prices continued to rise.",
@@ -136,95 +228,8 @@
       "supersedes": null,
       "id": "scout-20261210-0854-birkenstock-guidance",
       "observed_at": "2026-12-10T08:54:47-05:00"
-    },
-    {
-      "title": "Ciena falls premarket after adjusted EPS misses estimates",
-      "summary": "Ciena reported fiscal fourth-quarter adjusted EPS of $1.89 versus a $2.08 analyst consensus cited by Investing.com. The company authorized up to $5 billion in share repurchases and reported record orders and backlog. Unusual Whales recorded Ciena down 5.2% premarket in its 7:44 a.m. ET update. Converting backlog into sales and sustaining margins are the next tests.",
-      "tickers": [
-        "CIEN"
-      ],
-      "sectors": [
-        "Optical networking",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 premarket update, 7:44 a.m. ET",
-          "value": "CIEN −5.2% to $250.50, per Unusual Whales"
-        },
-        {
-          "label": "Fiscal Q4 adjusted EPS",
-          "value": "$1.89 versus $2.08 consensus cited by Investing.com"
-        },
-        {
-          "label": "Capital allocation",
-          "value": "Board authorized up to $5 billion of share repurchases"
-        }
-      ],
-      "key_finding": "The earnings miss weighed on shares despite record orders and a new buyback authorization.",
-      "sources": [
-        {
-          "title": "Ciena, December 10 results release",
-          "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results"
-        },
-        {
-          "title": "Investing.com, December 10 earnings reaction",
-          "url": "https://ca.investing.com/news/earnings/ciena-stock-drops-after-q4-earnings-miss-estimates-5006779"
-        },
-        {
-          "title": "Unusual Whales, December 10 premarket data",
-          "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null,
-      "id": "scout-20261210-0854-ciena-earnings",
-      "observed_at": "2026-12-10T08:54:47-05:00"
-    },
-    {
-      "title": "SEALSQ rallies premarket after Texas Instruments agreements",
-      "summary": "SEALSQ disclosed long-term purchase, licensing and development agreements with Texas Instruments. SEALSQ estimates the agreements could generate up to about $50 million over seven years, depending on volumes and milestones. Texas Instruments generally has no minimum purchase obligation. StockTitan recorded SEALSQ up 17.97% premarket at 8:02 a.m. ET.",
-      "tickers": [
-        "LAES",
-        "TXN"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Embedded security"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 premarket, 8:02 a.m. ET",
-          "value": "LAES +17.97% versus the December 9 close, per StockTitan"
-        },
-        {
-          "label": "Issuer estimate",
-          "value": "Up to approximately $50 million over seven years, conditional"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Development milestones, production orders and realized revenue"
-        }
-      ],
-      "key_finding": "The agreements create a commercialization path, with revenue dependent on milestones and purchase volumes.",
-      "sources": [
-        {
-          "title": "SEALSQ, December 9 Form 6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/ea0314731-6k_sealsq.htm"
-        },
-        {
-          "title": "StockTitan, December 10 market data",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null,
-      "id": "scout-20261210-0854-sealsq-ti-agreements",
-      "observed_at": "2026-12-10T08:54:47-05:00"
     }
   ],
-  "last_checked_at": "2026-12-10T08:54:47-05:00",
+  "last_checked_at": "2026-12-10T09:31:13-05:00",
   "last_check_status": "new_findings"
 }
