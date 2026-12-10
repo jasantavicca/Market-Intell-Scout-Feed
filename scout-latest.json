@@ -1,8 +1,60 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-10T10:33:29-05:00",
-  "as_of_et": "December 10, 2026 at 10:33 AM EST",
+  "generated_at": "2026-12-10T11:30:00-05:00",
+  "as_of_et": "December 10, 2026 at 11:30 AM EST",
   "items": [
+    {
+      "id": "scout-20261210-1128-broad-market-selloff",
+      "observed_at": "2026-12-10T11:28:18-05:00",
+      "title": "U.S. selloff broadens as rate expectations pressure valuations",
+      "summary": "The Dow fell 992 points at 10:30 a.m. ET; the S&P 500 and Nasdaq Composite lost 1.4% and 1.3%. A subsequent delayed market snapshot still showed broad losses. November inflation matched expectations but remains above target, and the Fed signaled further tightening. Broadcom's gains offered limited support while Nvidia and Caterpillar weakened. This is market confirmation of rate-sensitive risk, not evidence of an immediate earnings recession.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "NVDA",
+        "AVGO",
+        "CAT"
+      ],
+      "sectors": [
+        "U.S. macro",
+        "Interest rates",
+        "AI infrastructure",
+        "Industrials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 10, 10:30 a.m. ET (AP)",
+          "value": "Dow -992 points (-2.0%); S&P 500 -1.4%; Nasdaq Composite -1.3%."
+        },
+        {
+          "label": "December 10, 11:16 a.m. ET page update (15-minute delayed)",
+          "value": "S&P 500 -1.68%; Nasdaq 100 -1.76%; Dow -2.06%."
+        },
+        {
+          "label": "Rates and next indicators",
+          "value": "AP reported a morning 10-year yield high of 4.99%, then 4.93%; monitor Treasury yields, breadth and Fed futures. A reversal in yields and broader stock participation would weaken the risk-off signal."
+        }
+      ],
+      "key_finding": "The decline accelerated after the opening rebound, with weakness spreading beyond AI despite strong Broadcom results.",
+      "sources": [
+        {
+          "title": "Associated Press, December 10, 10:30 a.m. market observations",
+          "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919"
+        },
+        {
+          "title": "MarketWatch, December 10, 10:48 a.m. Dow update",
+          "url": "https://www.marketwatch.com/data-news/caterpillar-nvidia-corp-share-losses-contribute-to-dow-s-850-point-drop-0073e871-bcc7bf7dff09"
+        },
+        {
+          "title": "StockSetups, December 10, 11:16 a.m. delayed market snapshot",
+          "url": "https://stocksetups.com/today"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261210-1033-ciena-inventory-charge",
       "observed_at": "2026-12-10T10:33:29-05:00",
@@ -182,54 +234,8 @@
       "supersedes": null,
       "id": "scout-20261210-0854-november-cpi",
       "observed_at": "2026-12-10T08:54:47-05:00"
-    },
-    {
-      "title": "Vanda jumps after Bausch Health discloses $7 cash proposal",
-      "summary": "Bausch Health disclosed a nonbinding $7-a-share cash proposal for Vanda Pharmaceuticals on December 10. StockTitan recorded Vanda up 39.11% from the previous close in premarket trading at 8:02 a.m. ET. A deal would expand Bausch’s drug portfolio, but the proposal leaves Vanda’s response, terms and completion uncertain.",
-      "tickers": [
-        "VNDA",
-        "BHC"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Pharmaceuticals"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 premarket, 8:02 a.m. ET",
-          "value": "VNDA +39.11% versus the December 9 close, per StockTitan"
-        },
-        {
-          "label": "Proposal",
-          "value": "$7.00 per share in cash, nonbinding"
-        },
-        {
-          "label": "Next indicator",
-          "value": "Vanda’s response and any definitive agreement"
-        }
-      ],
-      "key_finding": "The premarket move followed disclosure of a nonbinding $7 cash proposal.",
-      "sources": [
-        {
-          "title": "Bausch Health, December 10 proposal release",
-          "url": "https://www.stocktitan.net/news/BHC/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-sabjwk2rddal.html"
-        },
-        {
-          "title": "StockTitan, December 10 market data",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
-        },
-        {
-          "title": "Investing.com, December 10 reporting on the Bausch approach",
-          "url": "https://uk.investing.com/news/stock-market-news/vanda-pharmaceuticals-stock-jumps-40-on-bausch-health-takeover-approach-5029794"
-        }
-      ],
-      "status": "new",
-      "supersedes": null,
-      "id": "scout-20261210-0854-vanda-bausch-proposal",
-      "observed_at": "2026-12-10T08:54:47-05:00"
     }
   ],
-  "last_checked_at": "2026-12-10T10:33:29-05:00",
+  "last_checked_at": "2026-12-10T11:30:00-05:00",
   "last_check_status": "new_findings"
 }
