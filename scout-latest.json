@@ -1,8 +1,52 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T20:26:09-05:00",
-  "as_of_et": "December 9, 2026 at 8:26 PM ET",
+  "generated_at": "2026-12-10T08:20:32-05:00",
+  "as_of_et": "December 10, 2026 at 08:20 AM EST",
   "items": [
+    {
+      "id": "scout-20261210-0730-kospi-chip-rally",
+      "observed_at": "2026-12-10T08:20:32-05:00",
+      "title": "Korean chipmakers lead KOSPI 1.7% higher after Broadcom outlook",
+      "summary": "The KOSPI closed 1.71% higher on December 10, led by Samsung Electronics and SK hynix, after Broadcom's stronger-than-expected earnings. The index gave up part of its 3.10% opening gain, and foreign investors were net sellers. The rally shows that the U.S. chip rebound reached Korean memory shares, while the fade from the open leaves the strength of that follow-through uncertain.",
+      "tickers": [
+        "005930.KS",
+        "000660.KS",
+        "AVGO"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "South Korea"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 10 Seoul close",
+          "value": "KOSPI 5,351.09 (+1.71%) after opening up 3.10%"
+        },
+        {
+          "label": "Memory shares at the close",
+          "value": "Samsung Electronics +2.47%, SK hynix +3.17%"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Whether foreign flows turn positive and whether memory shares hold the gains after the next U.S. session"
+        }
+      ],
+      "key_finding": "Korean memory stocks extended the chip rebound, though the index pared its early gains and foreign investors sold on balance.",
+      "sources": [
+        {
+          "title": "The Korea Times, December 10 Korean market close",
+          "url": "https://www.koreatimes.co.kr/economy/20261210/kospi-climbs-nearly-2-as-chip-stocks-rally-fed-concerns-fade"
+        },
+        {
+          "title": "ChosunBiz, December 10 Korean market close",
+          "url": "https://biz.chosun.com/en/en-finance/2026/12/10/NLGYWXF4M5BS5FPWQTHY6VIL3M/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261209-2030-nvda-filing",
       "observed_at": "2026-12-09T20:26:09-05:00",
@@ -214,66 +258,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261209-1630-fed-close",
-      "observed_at": "2026-12-09T16:58:06-05:00",
-      "title": "Stocks erase post-Fed selloff to close flat; chips surge, yields ease",
-      "summary": "Stocks erased a post-Fed selloff to close nearly flat on Dec 9. The S&P 500 rose 0.01% to 7,258.07, the Dow slipped 0.01% to 50,735.17 and the Nasdaq Composite rose 0.16% to 24,063.38, after the S&P had fallen as much as 1.4% following the unanimous 25-basis-point hike to 4.00%-4.25% and 2027 projections implying two more hikes. Treasury yields eased, with the 10-year near 4.92%. Chip shares surged. November CPI on Dec 10 is the next catalyst.",
-      "tickers": [
-        "SPX",
-        "NDX",
-        "DJIA",
-        "MU"
-      ],
-      "sectors": [
-        "Macro",
-        "Rates",
-        "Semiconductors",
-        "Broad market"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Close Dec 9",
-          "value": "S&P 500 7,258.07 (+0.01%); Dow 50,735.17 (-0.01%); Nasdaq Composite 24,063.38 (+0.16%) (AP/WSJ)"
-        },
-        {
-          "label": "Intraday swing",
-          "value": "S&P 500 fell as much as 1.4% after the Fed decision before clawing back to flat (AP)"
-        },
-        {
-          "label": "Fed decision",
-          "value": "Unanimous 12-0 hike of 25bp to 4.00%-4.25%; 2027 dot median 4.625% implies two more hikes"
-        },
-        {
-          "label": "Rates",
-          "value": "10-year Treasury yield about 4.92%, down about 9bp on the day"
-        },
-        {
-          "label": "Next catalyst",
-          "value": "November CPI on Dec 10"
-        }
-      ],
-      "key_finding": "The afternoon selloff did not hold: indexes closed essentially flat despite a hawkish hike and higher 2027 dots, as yields fell and chip shares rallied.",
-      "sources": [
-        {
-          "title": "Associated Press via WPTF - The Closing Bell: Wall Street swings sharply, ends nearly where it began",
-          "url": "https://www.wptf.com/2026/12/09/19829/"
-        },
-        {
-          "title": "New York Post - Fed hikes interest rates, predicts more to come in 2027",
-          "url": "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year/"
-        },
-        {
-          "title": "Strategitz - Global Markets Close 12/09/26: Fed Hikes, Markets Shrug It Off",
-          "url": "https://strategitz.substack.com/p/global-markets-close-120926-fed-hikes"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261209-1530-fed-presser"
     }
   ],
-  "last_checked_at": "2026-12-09T20:26:09-05:00",
+  "last_checked_at": "2026-12-10T08:20:32-05:00",
   "last_check_status": "new_findings"
 }
