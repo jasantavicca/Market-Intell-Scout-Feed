@@ -1,8 +1,53 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-10T09:31:13-05:00",
-  "as_of_et": "December 10, 2026 at 09:31 AM EST",
+  "generated_at": "2026-12-10T10:33:29-05:00",
+  "as_of_et": "December 10, 2026 at 10:33 AM EST",
   "items": [
+    {
+      "id": "scout-20261210-1033-ciena-inventory-charge",
+      "observed_at": "2026-12-10T10:33:29-05:00",
+      "title": "Ciena drops about 7% despite 33% revenue growth as inventory charge hits earnings",
+      "summary": "Ciena shares fell about 7% in early Thursday trading after adjusted quarterly EPS of $1.89 missed the $2.08 consensus. Revenue rose 33% to $1.80 billion and management raised fiscal 2027 revenue guidance to $8.6 billion at the midpoint. An excess and obsolete inventory charge weighed on margins. Optical demand remains strong, but execution risk and the durability of margin recovery warrant scrutiny.",
+      "tickers": [
+        "CIEN"
+      ],
+      "sectors": [
+        "Networking",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 10 early regular-session trading",
+          "value": "CIEN approximately -7%, per Investor's Business Daily; no precise quote timestamp supplied"
+        },
+        {
+          "label": "Fiscal Q4 operating results",
+          "value": "Revenue $1.80B (+33% YoY); adjusted EPS $1.89 versus $2.08 consensus; gross margin impacted by approximately 3.4 percentage points"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Fiscal Q1 margin recovery, optical backlog conversion, further inventory charges and customer capital spending"
+        }
+      ],
+      "key_finding": "The earnings miss contrasts with strong revenue growth and higher guidance; the selloff is not by itself evidence of weakening optical demand.",
+      "sources": [
+        {
+          "title": "Ciena fiscal fourth-quarter results, December 10",
+          "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx"
+        },
+        {
+          "title": "Investor's Business Daily, December 10 market reaction",
+          "url": "https://www.investors.com/news/technology/ciena-stock-earnings-cien-fiscal-q42026/"
+        },
+        {
+          "title": "Investing.com, December 10 premarket report",
+          "url": "https://ca.investing.com/news/earnings/ciena-stock-drops-after-q4-earnings-miss-estimates-5006779"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261210-0931-hormuz-transits",
       "observed_at": "2026-12-10T09:31:13-05:00",
@@ -183,53 +228,8 @@
       "supersedes": null,
       "id": "scout-20261210-0854-vanda-bausch-proposal",
       "observed_at": "2026-12-10T08:54:47-05:00"
-    },
-    {
-      "title": "Birkenstock falls premarket after forecasting slower growth",
-      "summary": "Birkenstock projected fiscal 2027 revenue growth of 5% to 6% at constant currency, down from 15% in fiscal 2026. It budgeted flat revenue in the Americas and said the U.S. holiday season had started softer than expected. StockTitan recorded the shares down 14.31% premarket at 8:02 a.m. ET. Full-season demand and inventory clearance remain open questions.",
-      "tickers": [
-        "BIRK"
-      ],
-      "sectors": [
-        "International equities",
-        "Footwear"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 premarket, 8:02 a.m. ET",
-          "value": "BIRK −14.31% versus the December 9 close, per StockTitan"
-        },
-        {
-          "label": "Fiscal 2027 guidance",
-          "value": "5% to 6% constant-currency revenue growth, with the Americas budgeted flat"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Holiday sell-through, inventory and promotions"
-        }
-      ],
-      "key_finding": "Birkenstock’s outlook points to slower growth as U.S. holiday demand starts soft.",
-      "sources": [
-        {
-          "title": "Birkenstock, December 10 fiscal results release",
-          "url": "https://www.stocktitan.net/news/BIRK/birkenstock-reports-fiscal-2026-results-revenue-growth-of-15-in-ekijiwnj3rgr.html"
-        },
-        {
-          "title": "Reuters, December 10 guidance reporting",
-          "url": "https://www.marketscreener.com/news/birkenstock-forecasts-sales-profit-below-estimates-ce7850dbd18bff26"
-        },
-        {
-          "title": "StockTitan, December 10 market data",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null,
-      "id": "scout-20261210-0854-birkenstock-guidance",
-      "observed_at": "2026-12-10T08:54:47-05:00"
     }
   ],
-  "last_checked_at": "2026-12-10T09:31:13-05:00",
+  "last_checked_at": "2026-12-10T10:33:29-05:00",
   "last_check_status": "new_findings"
 }
