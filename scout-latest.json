@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-10T13:56:26-05:00",
-  "as_of_et": "December 10, 2026 at 1:56 PM EST",
+  "generated_at": "2026-12-10T16:05:04-05:00",
+  "as_of_et": "December 10, 2026 at 4:05 PM EST",
   "items": [
     {
-      "id": "scout-20261210-1339-selloff-deepens-afternoon",
-      "observed_at": "2026-12-10T13:39:00-05:00",
-      "title": "Selloff deepens into the afternoon as indexes hit fresh session lows",
-      "summary": "U.S. stocks fell to fresh session lows early Thursday afternoon. At 1:16 p.m. ET the S&P 500 was down 2.52% and the Dow had lost 1,380.75 points, extending the morning selloff. The Nasdaq 100 loss reached about 2.5% and Nvidia fell about 5%. Caterpillar led Dow losses on questions about its backlog exposure to the paused Nscale data center. The afternoon leg shows selling broadening, not stabilizing.",
+      "id": "scout-20261210-1542-selloff-widens-late-afternoon",
+      "observed_at": "2026-12-10T15:42:00-05:00",
+      "title": "Selloff widens late in the session as Dow loss reaches about 3%",
+      "summary": "U.S. stocks fell further late Thursday. A 3:26 p.m. ET market flash put the Dow down 3.00%, about 1,522 points, at 49,211.64, with the S&P 500 off 2.79% and the Nasdaq Composite down 2.92%. A separate 3:42 p.m. report also described a Dow loss over 1,400 points, tied to November inflation keeping further Fed rate increases in view and renewed AI selling, with Nvidia near a 2026 low. The late leg extends the afternoon selloff already in the feed.",
       "tickers": [
         "SPY",
         "QQQ",
@@ -24,39 +24,39 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "December 10, 1:16 p.m. ET market pulse",
-          "value": "S&P 500 -2.52% intraday; Dow -1,380.75 points."
+          "label": "December 10, 3:26 p.m. ET market flash",
+          "value": "Dow -3.00% at 49,211.64, down 1,522 points; S&P 500 -2.79% at 7,055.22; Nasdaq Composite -2.92% at 23,361.47."
         },
         {
-          "label": "December 10, 1:01-1:02 p.m. ET market pulse",
-          "value": "Nasdaq 100 intraday loss extended to about 2.5%; S&P 500 touched a three-week low as Nvidia fell about 5%."
+          "label": "December 10, 3:20 p.m. ET snapshot",
+          "value": "Dow -2.86%, S&P 500 -2.67%, Nasdaq -2.79%; Caterpillar -7.5%."
         },
         {
-          "label": "Midday update, sources as of 12:06-12:57 p.m. ET",
-          "value": "Dow down more than 2.5% and more than 1,300 points; S&P 500 and Nasdaq each off more than 2%; Broadcom a rare gainer."
+          "label": "December 10, 3:42 p.m. ET report",
+          "value": "Dow loss over 1,400 points; report links selling to November CPI keeping further Fed hikes in view and Nvidia nearing a 2026 low."
         },
         {
           "label": "Next indicators",
-          "value": "Whether indexes hold session lows into the close, Treasury yields, market breadth, and any recovery in Nvidia and Caterpillar."
+          "value": "Closing levels, whether selling stabilizes into the close, Treasury yields, market breadth, and any recovery in Nvidia and Caterpillar."
         }
       ],
-      "key_finding": "Selling intensified after midday instead of stabilizing, with losses broadening beyond AI names into industrials and the wider index.",
+      "key_finding": "The selloff widened again late in the session instead of stabilizing, with the Dow's intraday loss reaching about 3% before the close.",
       "sources": [
         {
-          "title": "BORSA 321 Market Pulse, December 10 afternoon updates (synced 1:39 p.m. ET)",
-          "url": "https://borsa321.com/tools/market-pulse"
+          "title": "PRO Flash, December 10 3:26 p.m. ET index flash (Sina Finance wire)",
+          "url": "https://news.pro.gold/en/n/4835039"
         },
         {
-          "title": "Trade and Ticker midday update, December 10 (sources as of 12:06-12:57 p.m. ET)",
-          "url": "https://tradeandticker.com/podcast/2026-12-10/lunch"
+          "title": "The Quick News, December 10 3:42 p.m. ET: Dow plunges over 1,400 points as CPI data cements Fed hikes",
+          "url": "https://www.thequick.news/article/dow-plunges-1400-points-cpi-fed-hike-selloff"
         },
         {
-          "title": "InvestingLive, December 10: Dow leads a broad stock selloff as early rebounds fail",
-          "url": "https://investinglive.com/stocks/dow-leads-a-broad-stock-selloff-as-early-rebounds-fail/"
+          "title": "Market Catalyst, December 10 3:20 p.m. ET market snapshot",
+          "url": "https://bsky.app/profile/marketcatalystus.bsky.social/post/3n4dpbankgl2l"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261210-1128-broad-market-selloff"
+      "supersedes": "scout-20261210-1339-selloff-deepens-afternoon"
     },
     {
       "id": "scout-20261210-1033-ciena-inventory-charge",
@@ -239,6 +239,6 @@
       "observed_at": "2026-12-10T08:54:47-05:00"
     }
   ],
-  "last_checked_at": "2026-12-10T13:56:26-05:00",
+  "last_checked_at": "2026-12-10T16:05:04-05:00",
   "last_check_status": "new_findings"
 }
