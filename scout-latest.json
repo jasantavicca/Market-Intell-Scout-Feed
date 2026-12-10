@@ -1,265 +1,230 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-10T08:20:32-05:00",
-  "as_of_et": "December 10, 2026 at 08:20 AM EST",
+  "generated_at": "2026-12-10T08:54:47-05:00",
+  "as_of_et": "December 10, 2026 at 08:54 AM EST",
   "items": [
     {
-      "id": "scout-20261210-0730-kospi-chip-rally",
-      "observed_at": "2026-12-10T08:20:32-05:00",
-      "title": "Korean chipmakers lead KOSPI 1.7% higher after Broadcom outlook",
-      "summary": "The KOSPI closed 1.71% higher on December 10, led by Samsung Electronics and SK hynix, after Broadcom's stronger-than-expected earnings. The index gave up part of its 3.10% opening gain, and foreign investors were net sellers. The rally shows that the U.S. chip rebound reached Korean memory shares, while the fade from the open leaves the strength of that follow-through uncertain.",
-      "tickers": [
-        "005930.KS",
-        "000660.KS",
-        "AVGO"
-      ],
+      "title": "U.S. consumer prices fell 0.1% in November as gasoline dropped",
+      "summary": "U.S. consumer prices fell 0.1% in November, while core CPI rose 0.2%. Headline inflation was 3.7% year over year and core inflation was 2.9%. The data followed the Fed’s quarter-point increase to 4.00%–4.25% on December 9. Lower gasoline prices helped pull down the headline index, while core prices continued to rise.",
+      "tickers": [],
       "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "South Korea"
+        "U.S. macro",
+        "Interest rates"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "December 10 Seoul close",
-          "value": "KOSPI 5,351.09 (+1.71%) after opening up 3.10%"
+          "label": "December 10 release, 8:30 a.m. ET",
+          "value": "Headline CPI −0.1% month over month and +3.7% year over year"
         },
         {
-          "label": "Memory shares at the close",
-          "value": "Samsung Electronics +2.47%, SK hynix +3.17%"
+          "label": "Core CPI",
+          "value": "Up 0.2% month over month and 2.9% year over year"
         },
         {
           "label": "Next indicators",
-          "value": "Whether foreign flows turn positive and whether memory shares hold the gains after the next U.S. session"
+          "value": "Core PCE and the next inflation report will help show whether the slowdown broadens"
         }
       ],
-      "key_finding": "Korean memory stocks extended the chip rebound, though the index pared its early gains and foreign investors sold on balance.",
+      "key_finding": "Lower gasoline prices pulled down headline CPI, while core prices continued to rise.",
       "sources": [
         {
-          "title": "The Korea Times, December 10 Korean market close",
-          "url": "https://www.koreatimes.co.kr/economy/20261210/kospi-climbs-nearly-2-as-chip-stocks-rally-fed-concerns-fade"
+          "title": "Axios, December 10 inflation report",
+          "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
         },
         {
-          "title": "ChosunBiz, December 10 Korean market close",
-          "url": "https://biz.chosun.com/en/en-finance/2026/12/10/NLGYWXF4M5BS5FPWQTHY6VIL3M/"
+          "title": "Associated Press, December 10 inflation report",
+          "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb"
+        },
+        {
+          "title": "Federal Reserve, December 9 rate decision",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         }
       ],
       "status": "new",
-      "supersedes": null
+      "supersedes": null,
+      "id": "scout-20261210-0854-november-cpi",
+      "observed_at": "2026-12-10T08:54:47-05:00"
     },
     {
-      "id": "scout-20261209-2030-nvda-filing",
-      "observed_at": "2026-12-09T20:26:09-05:00",
-      "title": "Nvidia files overdue 10-Q; export-control exposure remains unresolved",
-      "summary": "Nvidia filed its delayed quarterly report Dec 9 within the grace period. It disclosed investigations by U.S. regulators and potential material penalties related to Taiwan shipments. The company said identified control weaknesses had not caused a misstatement of reported results. WSJ and Barron's reported approximately 2% and 2.3% after-hours gains, respectively. Filing relief does not resolve governance, export compliance or enforcement exposure.",
+      "title": "Vanda jumps after Bausch Health discloses $7 cash proposal",
+      "summary": "Bausch Health disclosed a nonbinding $7-a-share cash proposal for Vanda Pharmaceuticals on December 10. StockTitan recorded Vanda up 39.11% from the previous close in premarket trading at 8:02 a.m. ET. A deal would expand Bausch’s drug portfolio, but the proposal leaves Vanda’s response, terms and completion uncertain.",
       "tickers": [
-        "NVDA"
+        "VNDA",
+        "BHC"
       ],
       "sectors": [
-        "Semiconductors",
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 10 premarket, 8:02 a.m. ET",
+          "value": "VNDA +39.11% versus the December 9 close, per StockTitan"
+        },
+        {
+          "label": "Proposal",
+          "value": "$7.00 per share in cash, nonbinding"
+        },
+        {
+          "label": "Next indicator",
+          "value": "Vanda’s response and any definitive agreement"
+        }
+      ],
+      "key_finding": "The premarket move followed disclosure of a nonbinding $7 cash proposal.",
+      "sources": [
+        {
+          "title": "Bausch Health, December 10 proposal release",
+          "url": "https://www.stocktitan.net/news/BHC/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-sabjwk2rddal.html"
+        },
+        {
+          "title": "StockTitan, December 10 market data",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+        },
+        {
+          "title": "Investing.com, December 10 reporting on the Bausch approach",
+          "url": "https://uk.investing.com/news/stock-market-news/vanda-pharmaceuticals-stock-jumps-40-on-bausch-health-takeover-approach-5029794"
+        }
+      ],
+      "status": "new",
+      "supersedes": null,
+      "id": "scout-20261210-0854-vanda-bausch-proposal",
+      "observed_at": "2026-12-10T08:54:47-05:00"
+    },
+    {
+      "title": "Birkenstock falls premarket after forecasting slower growth",
+      "summary": "Birkenstock projected fiscal 2027 revenue growth of 5% to 6% at constant currency, down from 15% in fiscal 2026. It budgeted flat revenue in the Americas and said the U.S. holiday season had started softer than expected. StockTitan recorded the shares down 14.31% premarket at 8:02 a.m. ET. Full-season demand and inventory clearance remain open questions.",
+      "tickers": [
+        "BIRK"
+      ],
+      "sectors": [
+        "International equities",
+        "Footwear"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 10 premarket, 8:02 a.m. ET",
+          "value": "BIRK −14.31% versus the December 9 close, per StockTitan"
+        },
+        {
+          "label": "Fiscal 2027 guidance",
+          "value": "5% to 6% constant-currency revenue growth, with the Americas budgeted flat"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Holiday sell-through, inventory and promotions"
+        }
+      ],
+      "key_finding": "Birkenstock’s outlook points to slower growth as U.S. holiday demand starts soft.",
+      "sources": [
+        {
+          "title": "Birkenstock, December 10 fiscal results release",
+          "url": "https://www.stocktitan.net/news/BIRK/birkenstock-reports-fiscal-2026-results-revenue-growth-of-15-in-ekijiwnj3rgr.html"
+        },
+        {
+          "title": "Reuters, December 10 guidance reporting",
+          "url": "https://www.marketscreener.com/news/birkenstock-forecasts-sales-profit-below-estimates-ce7850dbd18bff26"
+        },
+        {
+          "title": "StockTitan, December 10 market data",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null,
+      "id": "scout-20261210-0854-birkenstock-guidance",
+      "observed_at": "2026-12-10T08:54:47-05:00"
+    },
+    {
+      "title": "Ciena falls premarket after adjusted EPS misses estimates",
+      "summary": "Ciena reported fiscal fourth-quarter adjusted EPS of $1.89 versus a $2.08 analyst consensus cited by Investing.com. The company authorized up to $5 billion in share repurchases and reported record orders and backlog. Unusual Whales recorded Ciena down 5.2% premarket in its 7:44 a.m. ET update. Converting backlog into sales and sustaining margins are the next tests.",
+      "tickers": [
+        "CIEN"
+      ],
+      "sectors": [
+        "Optical networking",
         "AI infrastructure"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Extended trading Dec 9; exact quote times unavailable",
-          "value": "WSJ approximately +2%; Barron's +2.3%"
+          "label": "December 10 premarket update, 7:44 a.m. ET",
+          "value": "CIEN −5.2% to $250.50, per Unusual Whales"
         },
         {
-          "label": "Filing",
-          "value": "10-Q submitted within grace period; material control weaknesses remain"
+          "label": "Fiscal Q4 adjusted EPS",
+          "value": "$1.89 versus $2.08 consensus cited by Investing.com"
         },
         {
-          "label": "Risk",
-          "value": "Potential material penalties for export compliance; SEC, Justice and Commerce investigations"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Dec 10 congressional testimony, regulatory findings, control remediation and customer demand"
+          "label": "Capital allocation",
+          "value": "Board authorized up to $5 billion of share repurchases"
         }
       ],
-      "key_finding": "The filing removes an immediate deadline risk, but possible export-control penalties and governance failures remain material.",
+      "key_finding": "The earnings miss weighed on shares despite record orders and a new buyback authorization.",
       "sources": [
         {
-          "title": "Associated Press – potential export-related fines",
-          "url": "https://apnews.com/article/4d11f1f603f376e65ce56a45adeed408"
+          "title": "Ciena, December 10 results release",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results"
         },
         {
-          "title": "Business Insider – quarterly report and investigations",
-          "url": "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12"
+          "title": "Investing.com, December 10 earnings reaction",
+          "url": "https://ca.investing.com/news/earnings/ciena-stock-drops-after-q4-earnings-miss-estimates-5006779"
         },
         {
-          "title": "WSJ – extended trading recap",
-          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1"
-        },
-        {
-          "title": "Barron's – closing and after-hours recap",
-          "url": "https://www.barrons.com/articles/stocks-today-fed-inflation-review-preview-514f7e70"
+          "title": "Unusual Whales, December 10 premarket data",
+          "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/"
         }
       ],
       "status": "new",
-      "supersedes": null
+      "supersedes": null,
+      "id": "scout-20261210-0854-ciena-earnings",
+      "observed_at": "2026-12-10T08:54:47-05:00"
     },
     {
-      "id": "scout-20261209-2030-avgo-outlook",
-      "observed_at": "2026-12-09T20:26:09-05:00",
-      "title": "Broadcom adds $20B buyback authorization; Q1 AI revenue outlook reaches $26B",
-      "summary": "Broadcom's Dec 9 Q4 revenue grew 97% to $35.44B, including $22.3B AI semiconductor revenue, up 245%. Q1 guidance of $38.7B includes $26B from AI chips. The board authorized $20B of repurchases through 2027 and raised its quarterly dividend to $0.72. WSJ reported a 3% extended-trading gain. Customer concentration, production capacity and execution remain risks despite strong demand.",
+      "title": "SEALSQ rallies premarket after Texas Instruments agreements",
+      "summary": "SEALSQ disclosed long-term purchase, licensing and development agreements with Texas Instruments. SEALSQ estimates the agreements could generate up to about $50 million over seven years, depending on volumes and milestones. Texas Instruments generally has no minimum purchase obligation. StockTitan recorded SEALSQ up 17.97% premarket at 8:02 a.m. ET.",
       "tickers": [
-        "AVGO"
+        "LAES",
+        "TXN"
       ],
       "sectors": [
         "Semiconductors",
-        "AI infrastructure",
-        "Networking"
+        "Embedded security"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Q1 guidance",
-          "value": "$38.7B total; $26B AI semiconductor revenue"
+          "label": "December 10 premarket, 8:02 a.m. ET",
+          "value": "LAES +17.97% versus the December 9 close, per StockTitan"
         },
         {
-          "label": "Capital return",
-          "value": "$20B repurchase authorization; quarterly dividend $0.72"
-        },
-        {
-          "label": "Dec 9 extended trading",
-          "value": "Approximately +3% per WSJ recap; exact quote time unavailable"
+          "label": "Issuer estimate",
+          "value": "Up to approximately $50 million over seven years, conditional"
         },
         {
           "label": "Next indicators",
-          "value": "Custom accelerator volume, networking demand, margin and customer concentration"
+          "value": "Development milestones, production orders and realized revenue"
         }
       ],
-      "key_finding": "The AI revenue outlook strengthens evidence of custom accelerator demand; repurchases supplement but do not eliminate execution risk.",
+      "key_finding": "The agreements create a commercialization path, with revenue dependent on milestones and purchase volumes.",
       "sources": [
         {
-          "title": "Broadcom fiscal Q4 release",
-          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+          "title": "SEALSQ, December 9 Form 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/ea0314731-6k_sealsq.htm"
         },
         {
-          "title": "WSJ – buyback and earnings outlook",
-          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16"
-        },
-        {
-          "title": "WSJ – stock recap",
-          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261209-1630-broadcom-earnings"
-    },
-    {
-      "id": "scout-20261209-1730-adbe",
-      "observed_at": "2026-12-09T18:27:56-05:00",
-      "title": "Adobe drops roughly 7% after hours as FY27 sales guidance misses",
-      "summary": "Adobe's Q4 revenue rose 11% to $6.87B and adjusted EPS reached $6.38, both above estimates. FY27 revenue guidance of $27.9–28.1B missed the $29.05B consensus despite an extra fiscal week; ending ARR growth is projected near 3%. Shares fell 6.9% to 7.8% in reported extended trading. FY26 operating cash flow was $10.45B, but creative subscription growth and AI monetization remain the key risks.",
-      "tickers": [
-        "ADBE"
-      ],
-      "sectors": [
-        "Software",
-        "AI"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 9 extended trading; reviewed 6:27 PM ET",
-          "value": "WSJ -6.9%; Barron's -7.8%; exact individual quote times not provided"
-        },
-        {
-          "label": "FY27 revenue guidance",
-          "value": "$27.9–28.1B versus $29.05B consensus; includes approximately $520M from extra week"
-        },
-        {
-          "label": "FY27 recurring revenue",
-          "value": "Ending ARR growth approximately 3%; creativity subscription revenue relatively flat"
-        },
-        {
-          "label": "Next indicators",
-          "value": "AI revenue conversion, paid seats, recurring revenue growth and margin execution"
-        }
-      ],
-      "key_finding": "Strong cash generation contrasts with slower prospective growth; the selloff reflects a measurable guidance shortfall, not simply generic AI fears.",
-      "sources": [
-        {
-          "title": "Adobe earnings release",
-          "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
-        },
-        {
-          "title": "Wall Street Journal earnings and extended trading",
-          "url": "https://www.wsj.com/business/earnings/adobe-reports-higher-profit-in-first-release-under-new-ceo-5131bdfe"
-        },
-        {
-          "title": "MarketWatch guidance and software reaction",
-          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
-        },
-        {
-          "title": "Barron's after-hours report",
-          "url": "https://www.barrons.com/articles/adobe-earnings-stock-price-7c4d98ac"
+          "title": "StockTitan, December 10 market data",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
         }
       ],
       "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261209-1730-oil-close",
-      "observed_at": "2026-12-09T18:27:56-05:00",
-      "title": "Oil settles lower despite persistent Hormuz shipping risk; US crude stocks build",
-      "summary": "Dow Jones reported Dec 9 settlements of WTI $82.01 (-0.3%) and Brent $89.70 (-1.2%); EIA data independently show commercial crude stocks rose 2.361M barrels to 424.555M, while SPR fell 3.386M to 267.072M. The Financial Times reports US officials urged more tanker traffic through Hormuz, but shipowners remain concerned about insurance and safety. MARAD advisories remain active. No incremental quantified physical supply loss was verified.",
-      "tickers": [
-        "CL",
-        "BRN",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Oil shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec 9 settlements, Dow Jones single price source",
-          "value": "WTI $82.01 (-0.3%); Brent $89.70 (-1.2%)"
-        },
-        {
-          "label": "EIA week ending Dec 4",
-          "value": "Commercial crude +2.361M barrels; SPR -3.386M barrels"
-        },
-        {
-          "label": "Leading signal, FT single-source reporting",
-          "value": "US urging more tanker transit; industry cites persistent safety and insurance concerns"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Verified transit and export volumes, new maritime notices, freight rates and energy ETF relative strength; no verified fresh physical loss"
-        }
-      ],
-      "key_finding": "Inventory builds and lower settlement prices counterbalance persistent maritime risk; policy pressure to increase transit is not proof that flows have recovered.",
-      "sources": [
-        {
-          "title": "EIA weekly stocks",
-          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
-        },
-        {
-          "title": "Dow Jones oil settlement report",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab"
-        },
-        {
-          "title": "Financial Times shipping report",
-          "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
+      "supersedes": null,
+      "id": "scout-20261210-0854-sealsq-ti-agreements",
+      "observed_at": "2026-12-10T08:54:47-05:00"
     }
   ],
-  "last_checked_at": "2026-12-10T08:20:32-05:00",
+  "last_checked_at": "2026-12-10T08:54:47-05:00",
   "last_check_status": "new_findings"
 }
