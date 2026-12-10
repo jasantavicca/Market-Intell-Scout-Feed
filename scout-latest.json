@@ -1,8 +1,111 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-09T18:27:56-05:00",
-  "as_of_et": "December 9, 2026 at 6:27 PM ET",
+  "generated_at": "2026-12-09T20:26:09-05:00",
+  "as_of_et": "December 9, 2026 at 8:26 PM ET",
   "items": [
+    {
+      "id": "scout-20261209-2030-nvda-filing",
+      "observed_at": "2026-12-09T20:26:09-05:00",
+      "title": "Nvidia files overdue 10-Q; export-control exposure remains unresolved",
+      "summary": "Nvidia filed its delayed quarterly report Dec 9 within the grace period. It disclosed investigations by U.S. regulators and potential material penalties related to Taiwan shipments. The company said identified control weaknesses had not caused a misstatement of reported results. WSJ and Barron's reported approximately 2% and 2.3% after-hours gains, respectively. Filing relief does not resolve governance, export compliance or enforcement exposure.",
+      "tickers": [
+        "NVDA"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Extended trading Dec 9; exact quote times unavailable",
+          "value": "WSJ approximately +2%; Barron's +2.3%"
+        },
+        {
+          "label": "Filing",
+          "value": "10-Q submitted within grace period; material control weaknesses remain"
+        },
+        {
+          "label": "Risk",
+          "value": "Potential material penalties for export compliance; SEC, Justice and Commerce investigations"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Dec 10 congressional testimony, regulatory findings, control remediation and customer demand"
+        }
+      ],
+      "key_finding": "The filing removes an immediate deadline risk, but possible export-control penalties and governance failures remain material.",
+      "sources": [
+        {
+          "title": "Associated Press – potential export-related fines",
+          "url": "https://apnews.com/article/4d11f1f603f376e65ce56a45adeed408"
+        },
+        {
+          "title": "Business Insider – quarterly report and investigations",
+          "url": "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12"
+        },
+        {
+          "title": "WSJ – extended trading recap",
+          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1"
+        },
+        {
+          "title": "Barron's – closing and after-hours recap",
+          "url": "https://www.barrons.com/articles/stocks-today-fed-inflation-review-preview-514f7e70"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261209-2030-avgo-outlook",
+      "observed_at": "2026-12-09T20:26:09-05:00",
+      "title": "Broadcom adds $20B buyback authorization; Q1 AI revenue outlook reaches $26B",
+      "summary": "Broadcom's Dec 9 Q4 revenue grew 97% to $35.44B, including $22.3B AI semiconductor revenue, up 245%. Q1 guidance of $38.7B includes $26B from AI chips. The board authorized $20B of repurchases through 2027 and raised its quarterly dividend to $0.72. WSJ reported a 3% extended-trading gain. Customer concentration, production capacity and execution remain risks despite strong demand.",
+      "tickers": [
+        "AVGO"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Networking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Q1 guidance",
+          "value": "$38.7B total; $26B AI semiconductor revenue"
+        },
+        {
+          "label": "Capital return",
+          "value": "$20B repurchase authorization; quarterly dividend $0.72"
+        },
+        {
+          "label": "Dec 9 extended trading",
+          "value": "Approximately +3% per WSJ recap; exact quote time unavailable"
+        },
+        {
+          "label": "Next indicators",
+          "value": "Custom accelerator volume, networking demand, margin and customer concentration"
+        }
+      ],
+      "key_finding": "The AI revenue outlook strengthens evidence of custom accelerator demand; repurchases supplement but do not eliminate execution risk.",
+      "sources": [
+        {
+          "title": "Broadcom fiscal Q4 release",
+          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+        },
+        {
+          "title": "WSJ – buyback and earnings outlook",
+          "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16"
+        },
+        {
+          "title": "WSJ – stock recap",
+          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261209-1630-broadcom-earnings"
+    },
     {
       "id": "scout-20261209-1730-adbe",
       "observed_at": "2026-12-09T18:27:56-05:00",
@@ -169,108 +272,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261209-1530-fed-presser"
-    },
-    {
-      "id": "scout-20261209-1630-broadcom-earnings",
-      "observed_at": "2026-12-09T16:58:06-05:00",
-      "title": "Broadcom beats on Q4 revenue and EPS, guides Q1 well above consensus",
-      "summary": "Broadcom reported fiscal fourth-quarter results after the close on Dec 9. Revenue rose 97% year over year to $35.44 billion, above the $34.88 billion consensus, with non-GAAP EPS of $3.91 versus $3.83 expected and GAAP EPS of $3.22. AI semiconductor revenue rose 245% to $22.3 billion. Broadcom guided fiscal first-quarter revenue to about $38.7 billion, above consensus, and shares rose modestly in after-hours trading. Its earnings call was set for 5:00 PM ET.",
-      "tickers": [
-        "AVGO"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Q4 fiscal 2026",
-          "value": "Revenue $35.44B (+97% YoY) vs $34.88B consensus; non-GAAP EPS $3.91 vs $3.83; GAAP EPS $3.22 (company release via PR Newswire)"
-        },
-        {
-          "label": "AI revenue",
-          "value": "AI semiconductor revenue $22.3B, +245% YoY"
-        },
-        {
-          "label": "Q1 fiscal 2027 guidance",
-          "value": "Revenue about $38.7B, above consensus near $37B-$37.2B"
-        },
-        {
-          "label": "After hours Dec 9",
-          "value": "Shares rose modestly in extended trading after the release (IBD)"
-        }
-      ],
-      "key_finding": "Broadcom's AI-driven quarter beat on both revenue and EPS and its next-quarter guide came in well above consensus; the after-hours move was modest at first check.",
-      "sources": [
-        {
-          "title": "Broadcom via PR Newswire - Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
-          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
-        },
-        {
-          "title": "Investor's Business Daily - Broadcom stock, fiscal Q4 2026 earnings",
-          "url": "https://www.investors.com/news/technology/broadcom-stock-avgo-fiscal-q4-2026-earnings/"
-        },
-        {
-          "title": "TradingKey - US stocks split after Fed hike; Broadcom context",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262342519-us-stocks-fed-rate-hike-2027-outlook-micron-rise-tradingkey"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261209-1330-plab-guidance",
-      "observed_at": "2026-12-09T15:14:57-05:00",
-      "title": "Photronics falls about 23% on weak Q1 guidance despite Q4 beat",
-      "summary": "Photronics reported fiscal Q4 revenue of $220.3 million, up 2.1% year over year and above consensus, with adjusted EPS of $0.55 versus $0.48 expected, on record high-end IC sales. But fiscal Q1 2027 guidance was well below expectations: revenue of $203 million to $223 million versus $228.6 million consensus, non-GAAP EPS of $0.26 to $0.39 versus $0.53, and operating margin of 14% to 18% versus 20.6% in Q4. Management cited tight memory supplies and elevated memory prices delaying consumer electronics launches and chip design releases. Shares fell 22.85% to $19.52 as of 1:25 PM ET, a fresh 52-week low, even as the company plans $300 million to $350 million of fiscal 2027 capex. The beat is fact; whether memory tightness persists beyond Q1 is unresolved.",
-      "tickers": [
-        "PLAB"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Photomasks",
-        "Equipment"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Q4 fiscal 2026",
-          "value": "Revenue $220.3M (+2.1% YoY); adjusted EPS $0.55 vs $0.48 consensus"
-        },
-        {
-          "label": "Q1 fiscal 2027 guidance",
-          "value": "Revenue $203M-$223M vs $228.6M consensus; EPS $0.26-$0.39 vs $0.53; operating margin 14%-18%"
-        },
-        {
-          "label": "Dec 9 1:25 PM ET",
-          "value": "PLAB $19.52, -22.85% (Motley Fool)"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Memory supply/pricing, design-release pace, fiscal 2027 capex execution"
-        }
-      ],
-      "key_finding": "A Q4 beat was overwhelmed by Q1 guidance far below consensus, with tight memory conditions cited as the main headwind.",
-      "sources": [
-        {
-          "title": "Motley Fool - Why Photronics stock is crashing today",
-          "url": "https://www.fool.com/investing/2026/12/09/why-photronics-stock-is-crashing-today/"
-        },
-        {
-          "title": "Barron's - Photronics stock sinks as memory crunch claims another victim",
-          "url": "https://www.barrons.com/articles/photronics-earnings-stock-price-84e28669"
-        },
-        {
-          "title": "TIKR - Photronics sinks 22% on weak outlook",
-          "url": "https://www.tikr.com/blog/photronics-sinks-22-on-weak-outlook-as-ceo-blames-tight-memory-conditions"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-09T18:27:56-05:00",
+  "last_checked_at": "2026-12-09T20:26:09-05:00",
   "last_check_status": "new_findings"
 }
