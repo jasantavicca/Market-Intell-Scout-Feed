@@ -1,13 +1,62 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-10T16:05:04-05:00",
-  "as_of_et": "December 10, 2026 at 4:05 PM EST",
+  "generated_at": "2026-12-10T16:56:47-05:00",
+  "as_of_et": "December 10, 2026 at 4:56 PM EST",
   "items": [
     {
-      "id": "scout-20261210-1542-selloff-widens-late-afternoon",
-      "observed_at": "2026-12-10T15:42:00-05:00",
-      "title": "Selloff widens late in the session as Dow loss reaches about 3%",
-      "summary": "U.S. stocks fell further late Thursday. A 3:26 p.m. ET market flash put the Dow down 3.00%, about 1,522 points, at 49,211.64, with the S&P 500 off 2.79% and the Nasdaq Composite down 2.92%. A separate 3:42 p.m. report also described a Dow loss over 1,400 points, tied to November inflation keeping further Fed rate increases in view and renewed AI selling, with Nvidia near a 2026 low. The late leg extends the afternoon selloff already in the feed.",
+      "id": "scout-20261210-1650-costco-q1-beat",
+      "observed_at": "2026-12-10T16:50:00-05:00",
+      "title": "Costco beats estimates after the close; shares roughly flat after hours",
+      "summary": "Costco reported fiscal first-quarter results after Thursday's close. Diluted earnings were $5.66 per share versus a consensus near $4.95, and total revenue was $75.77 billion versus about $74.92 billion expected. Net sales rose 12.7% to $74.36 billion and comparable sales rose 11.0%. The company said tax benefits and tariff refunds added $0.73 per share, so underlying earnings were closer to estimates. Shares were roughly flat after hours.",
+      "tickers": [
+        "COST"
+      ],
+      "sectors": [
+        "Consumer retail",
+        "Consumer staples"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fiscal Q1 2027 results (12 weeks ended November 22, 2026)",
+          "value": "EPS $5.66 versus about $4.95 consensus; total revenue $75.77B; net sales $74.36B, up 12.7%; comparable sales up 11.0%."
+        },
+        {
+          "label": "One-off items in EPS",
+          "value": "Company cited $0.13 stock-compensation tax benefit, $0.34 special-dividend tax benefit, and $0.26 in tariff refunds, totaling $0.73 per share."
+        },
+        {
+          "label": "After-hours reaction, 4:50 p.m. ET snapshot",
+          "value": "COST about $1,068.50, up roughly 0.2% versus the $1,066.32 regular-session close."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Management commentary on the 5:00 p.m. ET call, holiday-season sales, and membership fee trends."
+        }
+      ],
+      "key_finding": "Costco's headline beat was flattered by $0.73 per share of one-off benefits; the sales figures themselves, up 12.7% with comparable sales up 11.0%, were the cleaner strength.",
+      "sources": [
+        {
+          "title": "Costco Wholesale first quarter fiscal 2027 operating results, December 10 (company release via Stockwatch)",
+          "url": "https://www.stockwatch.com/News/Item/U-z9893984-U!COST-20261210/U/COST"
+        },
+        {
+          "title": "Reuters, December 10: Costco beats quarterly estimates on resilient demand",
+          "url": "https://979weve.com/2026/12/10/costco-beats-quarterly-estimates-on-resilient-demand/"
+        },
+        {
+          "title": "MarketBeat, December 10: Costco releases quarterly earnings results, beats estimates by $0.71 EPS",
+          "url": "https://www.marketbeat.com/instant-alerts/earnings-costco-wholesale-nasdaq-cost-releases-quarterly-earnings-results-beats-estimates-by-071-eps-2026-12-10/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261210-1645-close-selloff-final",
+      "observed_at": "2026-12-10T16:45:00-05:00",
+      "title": "Stocks close down about 3% as the selloff holds into the bell",
+      "summary": "U.S. stocks closed sharply lower Thursday, with no late recovery. The Dow fell 3.13%, down 1,586.58 points, to 49,148.59; the S&P 500 lost 2.91% to 7,046.57 and the Nasdaq Composite fell 3.03% to 23,334.34. Closing reports tied the drop to November inflation keeping further Fed rate increases in view and renewed AI funding worries, with Nvidia down about 5.5% on the day.",
       "tickers": [
         "SPY",
         "QQQ",
@@ -24,39 +73,39 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "December 10, 3:26 p.m. ET market flash",
-          "value": "Dow -3.00% at 49,211.64, down 1,522 points; S&P 500 -2.79% at 7,055.22; Nasdaq Composite -2.92% at 23,361.47."
+          "label": "December 10 closing levels",
+          "value": "Dow 49,148.59 (-3.13%, -1,586.58 points); S&P 500 7,046.57 (-2.91%); Nasdaq Composite 23,334.34 (-3.03%); Russell 2000 2,653.02 (-2.99%)."
         },
         {
-          "label": "December 10, 3:20 p.m. ET snapshot",
-          "value": "Dow -2.86%, S&P 500 -2.67%, Nasdaq -2.79%; Caterpillar -7.5%."
+          "label": "December 10, 4:45 p.m. ET close recap",
+          "value": "All 11 sectors lower; about 94% of S&P 500 stocks fell; Nvidia -5.50%, Caterpillar -7.82%."
         },
         {
-          "label": "December 10, 3:42 p.m. ET report",
-          "value": "Dow loss over 1,400 points; report links selling to November CPI keeping further Fed hikes in view and Nvidia nearing a 2026 low."
+          "label": "Versus the 3:26 p.m. ET flash in the prior item",
+          "value": "Final Dow loss of 1,586.58 points exceeded the late-afternoon flash loss of about 1,522 points."
         },
         {
           "label": "Next indicators",
-          "value": "Closing levels, whether selling stabilizes into the close, Treasury yields, market breadth, and any recovery in Nvidia and Caterpillar."
+          "value": "Friday follow-through, Treasury yields, market breadth, and whether Nvidia and other AI-linked names stabilize."
         }
       ],
-      "key_finding": "The selloff widened again late in the session instead of stabilizing, with the Dow's intraday loss reaching about 3% before the close.",
+      "key_finding": "The selloff held into the close and finished slightly worse than the late-afternoon flash, leaving all three major indexes down about 3% on the day.",
       "sources": [
         {
-          "title": "PRO Flash, December 10 3:26 p.m. ET index flash (Sina Finance wire)",
-          "url": "https://news.pro.gold/en/n/4835039"
+          "title": "The Motley Fool, December 10 closing report: Dow plunges nearly 1,600 points",
+          "url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
         },
         {
-          "title": "The Quick News, December 10 3:42 p.m. ET: Dow plunges over 1,400 points as CPI data cements Fed hikes",
-          "url": "https://www.thequick.news/article/dow-plunges-1400-points-cpi-fed-hike-selloff"
+          "title": "Portfolio Terminal, stock market close December 10, 2026",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
         },
         {
-          "title": "Market Catalyst, December 10 3:20 p.m. ET market snapshot",
-          "url": "https://bsky.app/profile/marketcatalystus.bsky.social/post/3n4dpbankgl2l"
+          "title": "Meta Trading Club, close recap December 10, 2026 (4:45 PM ET)",
+          "url": "https://www.metatradingclub.com/close-recap-dec-10-2026-stock-market-selloff-dow-drops/"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261210-1339-selloff-deepens-afternoon"
+      "supersedes": "scout-20261210-1542-selloff-widens-late-afternoon"
     },
     {
       "id": "scout-20261210-1033-ciena-inventory-charge",
@@ -194,51 +243,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "title": "U.S. consumer prices fell 0.1% in November as gasoline dropped",
-      "summary": "U.S. consumer prices fell 0.1% in November, while core CPI rose 0.2%. Headline inflation was 3.7% year over year and core inflation was 2.9%. The data followed the Fed’s quarter-point increase to 4.00%–4.25% on December 9. Lower gasoline prices helped pull down the headline index, while core prices continued to rise.",
-      "tickers": [],
-      "sectors": [
-        "U.S. macro",
-        "Interest rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 release, 8:30 a.m. ET",
-          "value": "Headline CPI −0.1% month over month and +3.7% year over year"
-        },
-        {
-          "label": "Core CPI",
-          "value": "Up 0.2% month over month and 2.9% year over year"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Core PCE and the next inflation report will help show whether the slowdown broadens"
-        }
-      ],
-      "key_finding": "Lower gasoline prices pulled down headline CPI, while core prices continued to rise.",
-      "sources": [
-        {
-          "title": "Axios, December 10 inflation report",
-          "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
-        },
-        {
-          "title": "Associated Press, December 10 inflation report",
-          "url": "https://apnews.com/article/inflation-prices-economy-federal-reserve-91b06fd7c2ed9c66f1bc146f8c0138eb"
-        },
-        {
-          "title": "Federal Reserve, December 9 rate decision",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-        }
-      ],
-      "status": "new",
-      "supersedes": null,
-      "id": "scout-20261210-0854-november-cpi",
-      "observed_at": "2026-12-10T08:54:47-05:00"
     }
   ],
-  "last_checked_at": "2026-12-10T16:05:04-05:00",
+  "last_checked_at": "2026-12-10T16:56:47-05:00",
   "last_check_status": "new_findings"
 }
