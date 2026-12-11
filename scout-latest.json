@@ -1,8 +1,140 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-10T16:56:47-05:00",
-  "as_of_et": "December 10, 2026 at 4:56 PM EST",
+  "generated_at": "2026-12-11T08:01:33-05:00",
+  "as_of_et": "December 11, 2026 at 8:01 AM EST",
   "items": [
+    {
+      "title": "Brent drops nearly 6% as traders reprice Iran risk; Hormuz traffic remains constrained",
+      "summary": "Brent futures were down 5.9% at 7:30 a.m. ET. The U.S. House passed an Iran war-powers resolution Thursday evening, and reports of a change in Israeli leadership added to expectations for de-escalation. U.S. crude inventories also rose 2.4 million barrels. UKMTO still rates Hormuz risk severe, and available transit data does not establish a sustained recovery in loaded cargoes.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Maritime shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Friday futures snapshots",
+          "value": "At 6:21 a.m. ET the Financial Times reported Brent $85.15 (-5.6%) and WTI $77.24 (down a similar amount). At 7:30 a.m. ET Barron's reported Brent -5.93%."
+        },
+        {
+          "label": "Leading political signal",
+          "value": "The House passed H. Con. Res. 126 by 213–208 at 5:38 p.m. ET Thursday. The vote itself establishes no change in tanker access or export volumes."
+        },
+        {
+          "label": "Physical-flow evidence",
+          "value": "JMIC's December 10 assessment kept Hormuz at severe; its AIS and facilitated-transit counts use different coverage. December 11 AIS estimates indicate continued movement, with cargo volumes inferred."
+        },
+        {
+          "label": "Thursday energy equity closes",
+          "value": "XLE -1.64% and XOP -1.85%, versus S&P 500 -2.91%; Friday cash-session confirmation pending."
+        },
+        {
+          "label": "Risk and next indicators",
+          "value": "Renewed disruption could restore the risk premium. Watch sustained loaded outbound traffic, verified port loadings, tanker freight and insurance, and whether Friday oil weakness carries into XLE and XOP."
+        }
+      ],
+      "key_finding": "Futures are pricing lower disruption risk and a softer supply-demand balance; a durable physical recovery still needs confirmation from cargo and port data.",
+      "sources": [
+        {
+          "title": "U.S. House Clerk, December 10 roll call",
+          "url": "https://clerk.house.gov/Votes/2026354"
+        },
+        {
+          "title": "Financial Times, Friday morning Brent and WTI snapshot",
+          "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
+        },
+        {
+          "title": "Barron's / Dow Jones and FactSet, 7:30 a.m. ET futures snapshot",
+          "url": "https://www.barrons.com/articles/s-p-500-futures-up-in-premarket-trading-healthequity-maase-lead-000dd798"
+        },
+        {
+          "title": "Associated Press, Friday crude and global market snapshot",
+          "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
+        },
+        {
+          "title": "UKMTO / JMIC December 10 advisory",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf?rev=fcaf505a80a54872ae460d36258bb929"
+        },
+        {
+          "title": "Hormuz AIS crossing tracker",
+          "url": "https://hormuz.data-tracking.net/"
+        },
+        {
+          "title": "CME, December 9 EIA petroleum report recap",
+          "url": "https://www.cmegroup.com/education/events/econoday/672432"
+        },
+        {
+          "title": "Stock Analysis, XLE price history",
+          "url": "https://stockanalysis.com/etf/xle/history/"
+        },
+        {
+          "title": "Stock Analysis, XOP price history",
+          "url": "https://stockanalysis.com/etf/xop/history/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261210-0931-hormuz-transits",
+      "id": "scout-20261211-0801-crude-drops-hormuz-still-restricted",
+      "observed_at": "2026-12-11T08:01:33-05:00"
+    },
+    {
+      "title": "Asian chip shares slide while U.S. futures recover early losses",
+      "summary": "Friday's Asian closes extended Thursday's tech rout. The Kospi lost 5.4%, Taiwan's Taiex fell 5.3%, and the Nikkei fell 3.8%. TSMC's Taiwan listing fell 4.7% and SK Hynix fell 8.1%, per MarketWatch. Investors were weighing tighter financial conditions and AI project financing. S&P 500 futures had recovered to +0.31% by 7:30 a.m. ET.",
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "SMH",
+        "SPY"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "International equities",
+        "U.S. macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 11 Asian cash closes",
+          "value": "Kospi -5.4%, Taiex -5.3%, Nikkei -3.8%. The TSMC move refers to Taiwan-listed shares, with U.S. ADR confirmation pending."
+        },
+        {
+          "label": "7:30 a.m. ET U.S. premarket",
+          "value": "S&P 500 futures +0.31%, Dow futures +0.22%, VIX futures -3.97%, and 10-year Treasury yield 4.907%, per Barron's."
+        },
+        {
+          "label": "Fundamentals and next indicators",
+          "value": "Follow binding project financing, supplier order changes, U.S. semiconductor breadth and whether TSM's ADR confirms the local move after the open. Order cuts or fresh funding delays would give the price move more fundamental weight."
+        }
+      ],
+      "key_finding": "The selloff spread across Asian chip markets. The premarket U.S. rebound left open whether that weakness would carry into Friday's U.S. cash session.",
+      "sources": [
+        {
+          "title": "Associated Press, Friday global cash-market recap",
+          "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
+        },
+        {
+          "title": "MarketWatch, Asian chipmakers and local index closes",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding/card/asia-stocks-slide-following-wall-street-s-ai-rout-QZ78HTjMRslp9a22kdor"
+        },
+        {
+          "title": "Barron's / Dow Jones and FactSet, 7:30 a.m. ET futures snapshot",
+          "url": "https://www.barrons.com/articles/s-p-500-futures-up-in-premarket-trading-healthequity-maase-lead-000dd798"
+        },
+        {
+          "title": "Reuters, Asian session and AI financing context",
+          "url": "https://au.marketscreener.com/news/stocks-dive-on-ai-financing-worries-lifting-bonds-and-dollar-ce7850d8dd81ff2d"
+        }
+      ],
+      "status": "new",
+      "supersedes": null,
+      "id": "scout-20261211-0801-asia-chip-selloff-us-futures-steady",
+      "observed_at": "2026-12-11T08:01:33-05:00"
+    },
     {
       "id": "scout-20261210-1650-costco-q1-beat",
       "observed_at": "2026-12-10T16:50:00-05:00",
@@ -151,100 +283,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261210-0931-hormuz-transits",
-      "observed_at": "2026-12-10T09:31:13-05:00",
-      "title": "Hormuz ship traffic rebounds from weekend lows, but remains restricted",
-      "summary": "Hormuz.now counted 38 AIS-visible commercial crossings on December 9, including 17 tankers, up from 22 total the previous day. A separate tracker estimated 5.9 million barrels of outbound oil over the 24 hours to 9:01 a.m. ET Thursday, using assumed full cargoes. These suggest an uneven recovery, not verified export normalization. Oil inventories and security risks remain opposing price drivers.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Maritime shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 9 UTC commercial crossings",
-          "value": "38 including 17 tankers; 22 total December 8, according to hormuz.now"
-        },
-        {
-          "label": "December 10, 9:01 a.m. ET tracker estimate",
-          "value": "5.9 million barrels outbound over 24 hours, estimated from vessel capacity, not verified cargo volumes"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Sustained tanker transits, confirmed cargo loads, freight rates and new maritime advisories"
-        }
-      ],
-      "key_finding": "Two AIS-based datasets point to renewed movements but cannot establish a durable recovery in actual oil flows.",
-      "sources": [
-        {
-          "title": "Hormuz.now, December traffic archive, updated December 10 at 9:27 a.m. ET",
-          "url": "https://hormuz.now/traffic/2026-12"
-        },
-        {
-          "title": "Strait of Hormuz Ship Monitor, December 10 9:01 a.m. ET snapshot",
-          "url": "https://hormuz.data-tracking.net/"
-        },
-        {
-          "title": "EIA December 8 Short-Term Energy Outlook",
-          "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261210-0931-nscale-financing",
-      "observed_at": "2026-12-10T09:31:13-05:00",
-      "title": "Nscale financing delay exposes AI infrastructure and power-build risk",
-      "summary": "Nscale announced a managed construction pause at its West Virginia Monarch campus on December 9. Local reporting on December 10 cites a potential $44.6 billion Anthropic agreement, contingent on delivery, and a newly permitted 2.16 GW off-grid power plant. The Nasdaq-100 tracking ETF QQQ was down 0.93% in a December 10 premarket snapshot. Funding closure is expected in Q1 2027, not guaranteed.",
-      "tickers": [
-        "NVDA",
-        "QQQ"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Data center power"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 premarket QQQ proxy",
-          "value": "QQQ -0.93% versus prior close per Stock Analysis; not an opening cash-index quote"
-        },
-        {
-          "label": "Project status",
-          "value": "Managed construction ramp-down announced December 9; financing anticipated in Q1 2027"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Binding financing, revised construction schedule, Anthropic delivery milestones and power equipment commitments"
-        }
-      ],
-      "key_finding": "A major AI campus is experiencing financing friction despite contracted demand and a recently issued power permit.",
-      "sources": [
-        {
-          "title": "WV News, December 10 project reporting and company statement",
-          "url": "https://www.wvnews.com/news/wvnews/nscale-announces-temporary-pause-in-construction-at-monarch-compute-campus-amid-financing-efforts/article_5c0af76b-e735-4913-8d56-86827727d00d.html"
-        },
-        {
-          "title": "Reuters, December 9 construction pause",
-          "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
-        },
-        {
-          "title": "Stock Analysis, December 10 premarket snapshot",
-          "url": "https://stockanalysis.com/markets/premarket/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-10T16:56:47-05:00",
+  "last_checked_at": "2026-12-11T08:01:33-05:00",
   "last_check_status": "new_findings"
 }
