@@ -1,8 +1,116 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-11T08:01:33-05:00",
-  "as_of_et": "December 11, 2026 at 8:01 AM EST",
+  "generated_at": "2026-12-11T09:56:47-05:00",
+  "as_of_et": "December 11, 2026 at 9:56 AM EST",
   "items": [
+    {
+      "id": "scout-20261211-0956-energy-stocks-slide-at-open",
+      "observed_at": "2026-12-11T09:56:47-05:00",
+      "title": "Energy stocks fall about 4% at the open as crude's drop reaches the cash session",
+      "summary": "Energy shares confirmed the morning's crude selloff when U.S. trading opened. The energy sector fund XLE was down 4.4% at 9:54 a.m. ET, and a Nasdaq-based sector reading at 9:34 a.m. ET put XLE down 4.1%, with ExxonMobil down 4.8% and Chevron down 4.9%. The broader market was nearly flat at the same time, so the selling was concentrated in energy rather than part of a general decline.",
+      "tickers": [
+        "XLE",
+        "XOM",
+        "CVX",
+        "COP"
+      ],
+      "sectors": [
+        "Oil and energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "9:54 a.m. ET cash-session quote",
+          "value": "XLE traded at $59.06, down 4.43% from Thursday's $61.79 close, per a Finnhub quote snapshot taken at 9:54 a.m. ET."
+        },
+        {
+          "label": "9:34 a.m. ET Nasdaq-based sector reading",
+          "value": "XLE $59.25, down 4.11%; EOG -5.73%, ConocoPhillips -5.40%, Chevron -4.88%, ExxonMobil -4.84%."
+        },
+        {
+          "label": "Premarket lead-in",
+          "value": "Before the open, ExxonMobil was down about 3.3% and Chevron about 3.2%, and the U.S. oil fund USO was down 4.3% as crude futures fell to their lowest since August."
+        },
+        {
+          "label": "Contrast with the broad market",
+          "value": "At 9:45 a.m. ET the S&P 500 was down 0.02% at 7,044.98 and the Nasdaq Composite down 0.06%, while the energy sector was down about 4.1%."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Whether crude holds its morning lows into the 1:00 p.m. ET Baker Hughes rig count, and whether energy shares recover with crude or keep falling on their own."
+        }
+      ],
+      "key_finding": "The crude selloff is now an equity move: energy shares fell about 4% in the first half hour of trading while the broad market was flat.",
+      "sources": [
+        {
+          "title": "Finnhub, XLE quote snapshot, 9:54 a.m. ET",
+          "url": "https://finnhub.io/?q=%22XLE%22"
+        },
+        {
+          "title": "CoinBatmi / Nasdaq data, Energy Select Sector SPDR brief, 9:34 a.m. ET",
+          "url": "https://coinbatmi.com/news/2026-12-11-equity-xle"
+        },
+        {
+          "title": "WiseView, stock market today December 11, 2026, 9:45 a.m. ET session recap",
+          "url": "https://wiseview.ai/news/stock-market-today-2026-12-11"
+        },
+        {
+          "title": "MarketReader Minute, oil ETFs sink as energy stocks slump, December 11 premarket",
+          "url": "https://newsletter.marketreader.com/oil-etfs-sink-as-energy-stocks-slump-meta-airbnb-rise-on-upgrades-marketreader-minute/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261211-0956-corcept-fda-extension-shares-jump",
+      "observed_at": "2026-12-11T09:56:47-05:00",
+      "title": "Corcept jumps after FDA extends relacorilant review to March 2027",
+      "summary": "Corcept Therapeutics said the Food and Drug Administration extended its review of relacorilant for hypercortisolism (Cushing's syndrome) by 90 days, moving the target action date from December 17 to March 17, 2027, after weeks of talks over the product label. Shares rose sharply, with reports putting the gain above 25% in premarket trading. The extension follows a December 2025 complete response letter, so approval is not assured; the label talks are the unresolved point.",
+      "tickers": [
+        "CORT"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "New target action date",
+          "value": "March 17, 2027, a 90-day extension from December 17, 2026, announced Friday after weeks of negotiations over relacorilant's product label."
+        },
+        {
+          "label": "Market reaction",
+          "value": "Shares jumped more than 25% in premarket trading; one market report put the rise at about 31% to $90.29. Short interest near 11.6% of the float may have amplified the move; that amplification is inference, not established fact."
+        },
+        {
+          "label": "Application history",
+          "value": "The application follows a complete response letter dated December 30, 2025. The FDA has not approved the drug, and the extension is not an approval."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Any company or FDA detail on the disputed label points, including reported liver-injury concerns from the trials, ahead of the March 17, 2027 action date."
+        }
+      ],
+      "key_finding": "Investors read a delay spent negotiating the label as a step toward approval rather than another rejection, but the decision is now three months away and still open.",
+      "sources": [
+        {
+          "title": "TradingView / Seeking Alpha, Corcept says FDA extended review period for hormonal disorder therapy",
+          "url": "https://www.tradingview.com/news/seekingalpha:3718ebba8094b:0-corcept-says-fda-extended-review-period-for-hormonal-disorder-therapy/"
+        },
+        {
+          "title": "TradingView, Corcept Therapeutics gets 90-day FDA review extension (BusinessWire release summary)",
+          "url": "https://www.tradingview.com/news/tradingview:a3bbeb138d611:0-corcept-therapeutics-incorporated-cort-gets-90-day-fda-review-extension/"
+        },
+        {
+          "title": "OpenBell, FDA delays Corcept's key drug decision, December 11",
+          "url": "https://news.openbell.live/news/cort-fda-delays-corcepts-key-drug-decision-so-why-did-shares-surge-31-2026-12-11"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "title": "Brent drops nearly 6% as traders reprice Iran risk; Hormuz traffic remains constrained",
       "summary": "Brent futures were down 5.9% at 7:30 a.m. ET. The U.S. House passed an Iran war-powers resolution Thursday evening, and reports of a change in Israeli leadership added to expectations for de-escalation. U.S. crude inventories also rose 2.4 million barrels. UKMTO still rates Hormuz risk severe, and available transit data does not establish a sustained recovery in loaded cargoes.",
@@ -183,108 +291,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261210-1645-close-selloff-final",
-      "observed_at": "2026-12-10T16:45:00-05:00",
-      "title": "Stocks close down about 3% as the selloff holds into the bell",
-      "summary": "U.S. stocks closed sharply lower Thursday, with no late recovery. The Dow fell 3.13%, down 1,586.58 points, to 49,148.59; the S&P 500 lost 2.91% to 7,046.57 and the Nasdaq Composite fell 3.03% to 23,334.34. Closing reports tied the drop to November inflation keeping further Fed rate increases in view and renewed AI funding worries, with Nvidia down about 5.5% on the day.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "NVDA",
-        "CAT"
-      ],
-      "sectors": [
-        "U.S. macro",
-        "Interest rates",
-        "AI infrastructure",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 closing levels",
-          "value": "Dow 49,148.59 (-3.13%, -1,586.58 points); S&P 500 7,046.57 (-2.91%); Nasdaq Composite 23,334.34 (-3.03%); Russell 2000 2,653.02 (-2.99%)."
-        },
-        {
-          "label": "December 10, 4:45 p.m. ET close recap",
-          "value": "All 11 sectors lower; about 94% of S&P 500 stocks fell; Nvidia -5.50%, Caterpillar -7.82%."
-        },
-        {
-          "label": "Versus the 3:26 p.m. ET flash in the prior item",
-          "value": "Final Dow loss of 1,586.58 points exceeded the late-afternoon flash loss of about 1,522 points."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Friday follow-through, Treasury yields, market breadth, and whether Nvidia and other AI-linked names stabilize."
-        }
-      ],
-      "key_finding": "The selloff held into the close and finished slightly worse than the late-afternoon flash, leaving all three major indexes down about 3% on the day.",
-      "sources": [
-        {
-          "title": "The Motley Fool, December 10 closing report: Dow plunges nearly 1,600 points",
-          "url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
-        },
-        {
-          "title": "Portfolio Terminal, stock market close December 10, 2026",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
-        },
-        {
-          "title": "Meta Trading Club, close recap December 10, 2026 (4:45 PM ET)",
-          "url": "https://www.metatradingclub.com/close-recap-dec-10-2026-stock-market-selloff-dow-drops/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261210-1542-selloff-widens-late-afternoon"
-    },
-    {
-      "id": "scout-20261210-1033-ciena-inventory-charge",
-      "observed_at": "2026-12-10T10:33:29-05:00",
-      "title": "Ciena drops about 7% despite 33% revenue growth as inventory charge hits earnings",
-      "summary": "Ciena shares fell about 7% in early Thursday trading after adjusted quarterly EPS of $1.89 missed the $2.08 consensus. Revenue rose 33% to $1.80 billion and management raised fiscal 2027 revenue guidance to $8.6 billion at the midpoint. An excess and obsolete inventory charge weighed on margins. Optical demand remains strong, but execution risk and the durability of margin recovery warrant scrutiny.",
-      "tickers": [
-        "CIEN"
-      ],
-      "sectors": [
-        "Networking",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 10 early regular-session trading",
-          "value": "CIEN approximately -7%, per Investor's Business Daily; no precise quote timestamp supplied"
-        },
-        {
-          "label": "Fiscal Q4 operating results",
-          "value": "Revenue $1.80B (+33% YoY); adjusted EPS $1.89 versus $2.08 consensus; gross margin impacted by approximately 3.4 percentage points"
-        },
-        {
-          "label": "Next indicators",
-          "value": "Fiscal Q1 margin recovery, optical backlog conversion, further inventory charges and customer capital spending"
-        }
-      ],
-      "key_finding": "The earnings miss contrasts with strong revenue growth and higher guidance; the selloff is not by itself evidence of weakening optical demand.",
-      "sources": [
-        {
-          "title": "Ciena fiscal fourth-quarter results, December 10",
-          "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx"
-        },
-        {
-          "title": "Investor's Business Daily, December 10 market reaction",
-          "url": "https://www.investors.com/news/technology/ciena-stock-earnings-cien-fiscal-q42026/"
-        },
-        {
-          "title": "Investing.com, December 10 premarket report",
-          "url": "https://ca.investing.com/news/earnings/ciena-stock-drops-after-q4-earnings-miss-estimates-5006779"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-11T08:01:33-05:00",
+  "last_checked_at": "2026-12-11T09:56:47-05:00",
   "last_check_status": "new_findings"
 }
