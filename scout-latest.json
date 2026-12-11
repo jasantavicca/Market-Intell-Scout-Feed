@@ -1,8 +1,110 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-11T09:56:47-05:00",
-  "as_of_et": "December 11, 2026 at 9:56 AM EST",
+  "generated_at": "2026-12-11T12:12:28-05:00",
+  "as_of_et": "December 11, 2026 at 12:12 PM EST",
   "items": [
+    {
+      "id": "scout-20261211-1212-airlines-jump-as-crude-falls",
+      "observed_at": "2026-12-11T12:12:28-05:00",
+      "title": "Airline shares jump 6% to 9% as crude's fall cuts fuel costs",
+      "summary": "Airline shares were the mirror image of the energy slide on Friday morning. United rose 8.1% to $110.40 at 10:15 a.m. ET and Southwest rose 7.8%, with Delta up 5.6%, as U.S. crude fell 7.4% to $75.89 a barrel at 10:05 a.m. ET. Reports tied the rally directly to cheaper jet fuel after the House Iran vote and Israel's leadership change raised de-escalation hopes. Whether the gains hold depends on crude staying low.",
+      "tickers": [
+        "UAL",
+        "LUV",
+        "DAL",
+        "AAL"
+      ],
+      "sectors": [
+        "Airlines",
+        "Transportation"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:15 a.m. ET quotes",
+          "value": "United $110.40, up 8.1%; Southwest up 7.8%; Delta up 5.6%, per Mostly Markets' morning quotes."
+        },
+        {
+          "label": "Crude at 10:05 a.m. ET",
+          "value": "U.S. crude down 7.4% at $75.89 a barrel, per Mostly Markets; a separate 9:59 a.m. ET reading had United up 7.8% and Delta up 5.4% with Brent down 8.7%."
+        },
+        {
+          "label": "Broader confirmation",
+          "value": "Investor's Business Daily reported United and Southwest leading the S&P 500 with jumps of roughly 9% each, Delta up more than 6%, and cruise lines Royal Caribbean and Carnival up more than 3%."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Whether crude holds near its morning lows into the afternoon and whether airline shares keep their gains if crude rebounds."
+        }
+      ],
+      "key_finding": "The crude selloff is redistributing gains as well as losses: airlines rose 6% to 9% on lower fuel costs while energy shares fell about 4%.",
+      "sources": [
+        {
+          "title": "Mostly Markets, United, Southwest and Delta shares jump, published 10:30 a.m. ET",
+          "url": "https://mostlymarkets.org/news/2026-12-11/united-southwest-and-delta-shares-jump-what-happened/"
+        },
+        {
+          "title": "Investor's Business Daily, stock market today live coverage, December 11",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/"
+        },
+        {
+          "title": "Cranes Financial News, oil prices fall to a four-month low, updated 9:59 a.m. ET",
+          "url": "https://cranesfinancialnews.com/2026/12/oil-prices-four-month-low-iran-december-11-2026/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261211-1212-gamestop-falls-on-share-sale-filing",
+      "observed_at": "2026-12-11T12:12:28-05:00",
+      "title": "GameStop falls about 12% after filing to sell up to 600 million shares",
+      "summary": "GameStop shares fell 11.6% to $22.31 at 10:04 a.m. ET after the company filed on December 10 to sell up to 600 million new shares through Jefferies. A full sale would more than double the roughly 504.9 million shares outstanding. The company said proceeds could help fund its proposed eBay acquisition, but there is no binding agreement, and the filing does not show that any shares have been sold yet.",
+      "tickers": [
+        "GME",
+        "EBAY"
+      ],
+      "sectors": [
+        "Consumer retail",
+        "Video games"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:04 a.m. ET quote",
+          "value": "GameStop fell 11.57% to $22.31 at 10:04 a.m. ET, per Quiver Quantitative."
+        },
+        {
+          "label": "Filing terms",
+          "value": "December 10 prospectus supplement for up to 600 million Class A shares, sold over time through Jefferies; full sale would lift shares outstanding from about 504.9 million to about 1.105 billion."
+        },
+        {
+          "label": "Earlier reaction",
+          "value": "Shares fell about 13% after hours Thursday and about 14% in premarket trading Friday, per multiple market reports of the same filing."
+        },
+        {
+          "label": "Next indicators",
+          "value": "How many shares GameStop actually sells, and any new step on eBay, where it holds about a 9.9% stake; there is no binding acquisition agreement."
+        }
+      ],
+      "key_finding": "A filing that could more than double GameStop's share count cut the stock about 12% in Friday morning trading, before any new shares were shown to have been sold.",
+      "sources": [
+        {
+          "title": "Quiver Quantitative, GameStop shares fall nearly 12% after filing to sell up to 600 million shares",
+          "url": "https://www.quiverquant.com/news/GameStop+Shares+Fall+Nearly+12%25+After+Filing+to+Sell+Up+to+600+Million+Shares"
+        },
+        {
+          "title": "Stock Analysis, GameStop falls 13% after hours on plan to sell up to 600M shares in eBay pursuit",
+          "url": "https://stockanalysis.com/news/gamestop-600-million-share-offering-ebay-bid/"
+        },
+        {
+          "title": "Investopedia, 5 things investors need to know about Friday's markets, December 11",
+          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261211-0956-energy-stocks-slide-at-open",
       "observed_at": "2026-12-11T09:56:47-05:00",
@@ -188,111 +290,8 @@
       "supersedes": "scout-20261210-0931-hormuz-transits",
       "id": "scout-20261211-0801-crude-drops-hormuz-still-restricted",
       "observed_at": "2026-12-11T08:01:33-05:00"
-    },
-    {
-      "title": "Asian chip shares slide while U.S. futures recover early losses",
-      "summary": "Friday's Asian closes extended Thursday's tech rout. The Kospi lost 5.4%, Taiwan's Taiex fell 5.3%, and the Nikkei fell 3.8%. TSMC's Taiwan listing fell 4.7% and SK Hynix fell 8.1%, per MarketWatch. Investors were weighing tighter financial conditions and AI project financing. S&P 500 futures had recovered to +0.31% by 7:30 a.m. ET.",
-      "tickers": [
-        "TSM",
-        "NVDA",
-        "SMH",
-        "SPY"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "International equities",
-        "U.S. macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 11 Asian cash closes",
-          "value": "Kospi -5.4%, Taiex -5.3%, Nikkei -3.8%. The TSMC move refers to Taiwan-listed shares, with U.S. ADR confirmation pending."
-        },
-        {
-          "label": "7:30 a.m. ET U.S. premarket",
-          "value": "S&P 500 futures +0.31%, Dow futures +0.22%, VIX futures -3.97%, and 10-year Treasury yield 4.907%, per Barron's."
-        },
-        {
-          "label": "Fundamentals and next indicators",
-          "value": "Follow binding project financing, supplier order changes, U.S. semiconductor breadth and whether TSM's ADR confirms the local move after the open. Order cuts or fresh funding delays would give the price move more fundamental weight."
-        }
-      ],
-      "key_finding": "The selloff spread across Asian chip markets. The premarket U.S. rebound left open whether that weakness would carry into Friday's U.S. cash session.",
-      "sources": [
-        {
-          "title": "Associated Press, Friday global cash-market recap",
-          "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
-        },
-        {
-          "title": "MarketWatch, Asian chipmakers and local index closes",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding/card/asia-stocks-slide-following-wall-street-s-ai-rout-QZ78HTjMRslp9a22kdor"
-        },
-        {
-          "title": "Barron's / Dow Jones and FactSet, 7:30 a.m. ET futures snapshot",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-up-in-premarket-trading-healthequity-maase-lead-000dd798"
-        },
-        {
-          "title": "Reuters, Asian session and AI financing context",
-          "url": "https://au.marketscreener.com/news/stocks-dive-on-ai-financing-worries-lifting-bonds-and-dollar-ce7850d8dd81ff2d"
-        }
-      ],
-      "status": "new",
-      "supersedes": null,
-      "id": "scout-20261211-0801-asia-chip-selloff-us-futures-steady",
-      "observed_at": "2026-12-11T08:01:33-05:00"
-    },
-    {
-      "id": "scout-20261210-1650-costco-q1-beat",
-      "observed_at": "2026-12-10T16:50:00-05:00",
-      "title": "Costco beats estimates after the close; shares roughly flat after hours",
-      "summary": "Costco reported fiscal first-quarter results after Thursday's close. Diluted earnings were $5.66 per share versus a consensus near $4.95, and total revenue was $75.77 billion versus about $74.92 billion expected. Net sales rose 12.7% to $74.36 billion and comparable sales rose 11.0%. The company said tax benefits and tariff refunds added $0.73 per share, so underlying earnings were closer to estimates. Shares were roughly flat after hours.",
-      "tickers": [
-        "COST"
-      ],
-      "sectors": [
-        "Consumer retail",
-        "Consumer staples"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Fiscal Q1 2027 results (12 weeks ended November 22, 2026)",
-          "value": "EPS $5.66 versus about $4.95 consensus; total revenue $75.77B; net sales $74.36B, up 12.7%; comparable sales up 11.0%."
-        },
-        {
-          "label": "One-off items in EPS",
-          "value": "Company cited $0.13 stock-compensation tax benefit, $0.34 special-dividend tax benefit, and $0.26 in tariff refunds, totaling $0.73 per share."
-        },
-        {
-          "label": "After-hours reaction, 4:50 p.m. ET snapshot",
-          "value": "COST about $1,068.50, up roughly 0.2% versus the $1,066.32 regular-session close."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Management commentary on the 5:00 p.m. ET call, holiday-season sales, and membership fee trends."
-        }
-      ],
-      "key_finding": "Costco's headline beat was flattered by $0.73 per share of one-off benefits; the sales figures themselves, up 12.7% with comparable sales up 11.0%, were the cleaner strength.",
-      "sources": [
-        {
-          "title": "Costco Wholesale first quarter fiscal 2027 operating results, December 10 (company release via Stockwatch)",
-          "url": "https://www.stockwatch.com/News/Item/U-z9893984-U!COST-20261210/U/COST"
-        },
-        {
-          "title": "Reuters, December 10: Costco beats quarterly estimates on resilient demand",
-          "url": "https://979weve.com/2026/12/10/costco-beats-quarterly-estimates-on-resilient-demand/"
-        },
-        {
-          "title": "MarketBeat, December 10: Costco releases quarterly earnings results, beats estimates by $0.71 EPS",
-          "url": "https://www.marketbeat.com/instant-alerts/earnings-costco-wholesale-nasdaq-cost-releases-quarterly-earnings-results-beats-estimates-by-071-eps-2026-12-10/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-11T09:56:47-05:00",
+  "last_checked_at": "2026-12-11T12:12:28-05:00",
   "last_check_status": "new_findings"
 }
