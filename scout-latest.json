@@ -1,60 +1,215 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-11T12:56:12-05:00",
-  "as_of_et": "December 11, 2026 at 12:56 PM EST",
+  "generated_at": "2026-12-11T15:56:10-05:00",
+  "as_of_et": "December 11, 2026 at 3:56 PM EST",
   "items": [
     {
-      "id": "scout-20261211-1256-midday-rebound-chips-lead",
-      "observed_at": "2026-12-11T12:56:12-05:00",
-      "title": "Stocks rebound at midday as chipmakers lead the recovery from Thursday's rout",
-      "summary": "U.S. stocks turned higher by midday Friday as chipmakers led a rebound from Thursday's sell-off, when the S&P 500 fell 2.9%. At 11:34 a.m. ET the Nasdaq Composite was up 1.55% and the S&P 500 up 1.06%, with Micron up about 7% and Broadcom up about 7%. A separate 11:55 a.m. reading put the S&P 500 up 0.79%. The rebound was uneven: Nvidia lagged its chip peers and energy shares stayed sharply lower as crude fell.",
+      "id": "scout-20261211-1556-afternoon-rebound-trims-gains",
+      "observed_at": "2026-12-11T15:56:10-05:00",
+      "title": "Afternoon rebound trims gains as the Dow goes flat, but chips and airlines still lead",
+      "summary": "U.S. stocks gave back part of their midday rebound by 2:45 p.m. ET. The S&P 500 was up 0.62% at 7,089.93, down from 7,110.68 at 1:45 p.m., and the Nasdaq Composite was up 1.26% at 23,628.70, while the Dow was nearly flat, up 0.06%. Technology still led, up 1.57%, and energy was still weakest, down 4.35%. Broadcom rose 8.68% and United Airlines 9.92%, while Dell fell 8.99%.",
       "tickers": [
-        "MU",
         "AVGO",
-        "META",
+        "MU",
+        "UAL",
+        "DELL",
         "NVDA"
       ],
       "sectors": [
-        "Semiconductors",
         "Technology",
-        "Broad market"
+        "Broad market",
+        "Energy"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "11:34 a.m. ET snapshot",
-          "value": "Nasdaq Composite up 1.55% to 23,695, S&P 500 up 1.06% to 7,121 and Dow up 0.72% to 49,500, per The Motley Fool's midday report."
+          "label": "2:45 p.m. ET snapshot",
+          "value": "S&P 500 at 7,089.93, up 0.62%; Nasdaq Composite at 23,628.70, up 1.26%; Dow at 49,178.34, up 0.06%, per WiseView's afternoon update."
         },
         {
-          "label": "11:55 a.m. ET snapshot",
-          "value": "S&P 500 up 0.79% at 7,102.30 and Nasdaq Composite up 1.21% at 23,617.02, per SquawkFlow data reported by iShook Finance; levels differ between snapshots as prices moved."
+          "label": "Give-back from 1:45 p.m. ET",
+          "value": "The S&P 500 had been at 7,110.68, up 0.91%, and the Nasdaq Composite at 23,684.45, up 1.50%, at 1:45 p.m. ET, per WiseView."
         },
         {
-          "label": "Chip leaders",
-          "value": "Micron up 7.15% and Broadcom up 7.44% at 11:34 a.m. ET, per The Motley Fool; at 11:55 a.m. ET Micron was up 6.70% at $757.30 and Broadcom up 6.46% at $343.50, with Meta Platforms up about 5% in both readings."
+          "label": "Sector split at 2:45 p.m. ET",
+          "value": "Technology up 1.57% and communication services up 1.47%; energy down 4.35% and utilities down 1.62%, per WiseView."
         },
         {
-          "label": "How the rebound built",
-          "value": "At 10:49 a.m. ET the Nasdaq was up 0.78%, the PHLX Semiconductor index up 2.42%, Broadcom up 5.59% and Micron up 5.51%, per CNBC data reported by MLQ.ai."
+          "label": "Leaders and laggards at 2:45 p.m. ET",
+          "value": "Broadcom up 8.68% at $350.67, Micron up 6.89% and United Airlines up 9.92% at $112.28; Dell down 8.99% at $300.33, per WiseView."
         },
         {
           "label": "Next indicators",
-          "value": "Whether the chip-led gains hold into the close, with Nvidia lagging its peers, and whether energy shares keep falling alongside crude."
+          "value": "Whether the rebound holds into the close, and whether leadership stays narrow in chips and airlines while energy keeps lagging."
         }
       ],
-      "key_finding": "The morning's flat open gave way to a chip-led rebound: by midday the major indexes were up roughly 1% and Micron and Broadcom were up about 7%, partly reversing Thursday's 2.9% S&P 500 drop.",
+      "key_finding": "The rebound is still intact but fading into the afternoon: the indexes are off their 1:45 p.m. highs, the Dow is flat, and leadership has narrowed to chips and airlines while energy and Dell lag.",
       "sources": [
         {
-          "title": "The Motley Fool, Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+          "title": "WiseView, stock market today December 11, 2026, updated 2:45 p.m. ET",
+          "url": "https://wiseview.ai/news/stock-market-today-2026-12-11"
         },
         {
-          "title": "iShook Finance, Stocks Rebound at Midday as Oil's Slide Lifts Airlines and Cruise Lines While Energy Shares Sink; Micron and Broadcom Rally, December 11",
-          "url": "https://ishookfinance.com/stocks-rebound-midday-oil-slide-lifts-airlines-cruise-lines-energy-shares-sink-micron-broadcom-rally-europe-two-week-low-december-11-2026"
+          "title": "TheStreet Pro, Stock Market Today, December 11, midday rebound coverage",
+          "url": "https://tsp-wa.azurewebsites.net/stock-market-today/2026-12-11"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261211-1256-midday-rebound-chips-lead"
+    },
+    {
+      "id": "scout-20261211-1556-rig-count-rises-to-608",
+      "observed_at": "2026-12-11T15:56:10-05:00",
+      "title": "Baker Hughes rig count rises by 1 to 608 as crude holds its sharp fall",
+      "summary": "Baker Hughes reported at 1:00 p.m. ET that the U.S. rig count rose by one to 608, the highest since April 2024, with oil rigs up two to 472 and gas rigs down one to 126. The increase was the first in three weeks and left the count 60 rigs above a year earlier. It came while crude traded sharply lower, with WTI settling at $77.20 a barrel, down 5.75%.",
+      "tickers": [
+        "BKR",
+        "XLE"
+      ],
+      "sectors": [
+        "Oil and energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "1:00 p.m. ET release",
+          "value": "U.S. total rig count 608, up 1 from 607 the prior week, per Baker Hughes data reported by Econoday and Reuters."
         },
         {
-          "title": "MLQ.ai, Nasdaq rises 0.8% after Thursday's rout as chips rebound and oil sinks",
-          "url": "https://mlq.ai/news/nasdaq-rises-08-after-thursdays-rout-as-chips-rebound-and-oil-sinks/"
+          "label": "Breakdown",
+          "value": "Oil rigs up 2 to 472, gas rigs down 1 to 126 and miscellaneous rigs unchanged at 10, per Econoday's release summary."
+        },
+        {
+          "label": "Context",
+          "value": "Total is the highest since April 2024, the first increase in three weeks, and 60 rigs, or 11%, above a year earlier, per the Reuters report."
+        },
+        {
+          "label": "Crude backdrop",
+          "value": "WTI crude settled at $77.20 a barrel, down $4.71, or 5.75%, per SquawkNews settlement reporting; Brent was near $85.08, down 5.66%, before the release, per Oilprice.com reporting."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Whether rig gains continue in coming weeks if crude stays near its lows, and whether U.S. production holds at the record 14.215 million barrels a day reported for the week ending December 4."
+        }
+      ],
+      "key_finding": "Drilling activity edged up even as crude fell sharply: total rigs reached their highest since April 2024, led by oil rigs at 472.",
+      "sources": [
+        {
+          "title": "Econoday, Baker Hughes Rig Count, released December 11, 2026 at 1:00 p.m. ET",
+          "url": "https://global.econoday.com/byevent?fid=682745&year=2026&lid=0"
+        },
+        {
+          "title": "World Energy News, U.S. oil and gas rig count rises to 608, highest since April 2024 (Reuters)",
+          "url": "https://www.worldenergynews.com/news/oil-and-gas-rig-count-rises-608-780475"
+        },
+        {
+          "title": "PrimeXBT / Oilprice.com, U.S. oil rig count rises to 608 as WTI and Brent fall sharply",
+          "url": "https://primexbt.com/news/us-oil-rig-count-rises-to-608-as-wti-and-brent-fall-sharply/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261211-1556-goolsbee-warns-services-inflation",
+      "observed_at": "2026-12-11T15:56:10-05:00",
+      "title": "Chicago Fed's Goolsbee warns services inflation may be getting worse",
+      "summary": "Chicago Federal Reserve President Austan Goolsbee said Friday that services inflation is very high, not improving and may be getting worse, calling the rise borderline disturbing. He said inflation could require a more aggressive Fed path, and that the central bank risks falling behind. Consumer prices rose 3.7% in the year through November. His remarks were reported by Reuters and Bloomberg, and CNBC was cited for the same warning in afternoon market coverage.",
+      "tickers": [],
+      "sectors": [
+        "Macro",
+        "Federal Reserve"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Services inflation warning",
+          "value": "\"Services inflation in the CPI is very high and not improving and maybe even getting worse,\" Goolsbee said at an event at his regional Fed bank, per Reuters."
+        },
+        {
+          "label": "Policy implication",
+          "value": "\"I think it may warrant more aggressiveness as we go forward,\" Goolsbee said, adding the Fed risks falling behind on inflation, per Reuters and Bloomberg reports."
+        },
+        {
+          "label": "Context",
+          "value": "The Fed raised its benchmark rate Wednesday by a quarter point to 4.00%-4.25%, a move Goolsbee supported; consumer prices rose 3.7% in the year through November and unemployment was 4.0%, per Reuters."
+        },
+        {
+          "label": "Afternoon market note",
+          "value": "WiseView's 2:45 p.m. ET update cited CNBC's report of Goolsbee's inflation warning as stocks trimmed their gains; the 10-year Treasury yield was 4.886% at 2:45 p.m. ET, per WiseView."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Further Fed remarks scheduled today, and whether services inflation readings keep the risk of a steeper rate path in focus."
+        }
+      ],
+      "key_finding": "A senior Fed official is warning the inflation problem sits in services and may be worsening, raising the risk of a steeper rate path even as stocks rebound.",
+      "sources": [
+        {
+          "title": "Kitco News (Reuters), Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/fed-may-need-get-more-aggressive-if-inflation-worsens-goolsbee-says"
+        },
+        {
+          "title": "Bloomberg Law, Fed's Goolsbee sees risk officials are behind on inflation",
+          "url": "https://news.bloomberglaw.com/international-trade/feds-goolsbee-sees-risk-officials-are-behind-on-inflation-1"
+        },
+        {
+          "title": "WiseView, stock market today December 11, 2026, updated 2:45 p.m. ET",
+          "url": "https://wiseview.ai/news/stock-market-today-2026-12-11"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261211-1556-netflix-wins-world-cup-rights",
+      "observed_at": "2026-12-11T15:56:10-05:00",
+      "title": "Netflix wins U.S. rights to 2030 and 2034 men's World Cups, reports say",
+      "summary": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, according to the Associated Press, citing three people with knowledge of the negotiations. Reports put the winning bid at $3.75 billion to $4 billion. Fox said FIFA told it Friday it would not retain the rights. The agreements have not been announced by FIFA or Netflix, and Netflix declined to comment, so the deal is not yet confirmed by the parties.",
+      "tickers": [
+        "NFLX",
+        "FOX"
+      ],
+      "sectors": [
+        "Media",
+        "Streaming"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported bid",
+          "value": "Winning bid valued between $3.75 billion and $4 billion, nearly $700 million more than other offers, per Associated Press reporting."
+        },
+        {
+          "label": "Fox statement",
+          "value": "Fox Sports said Friday it was informed by FIFA it would not retain the men's World Cup rights, per the Associated Press and Sports Business Journal."
+        },
+        {
+          "label": "Unresolved",
+          "value": "The agreements have not been announced by FIFA or Netflix, and Netflix declined to comment; the Associated Press sources spoke on condition of anonymity."
+        },
+        {
+          "label": "Context",
+          "value": "Netflix already holds the U.S. rights to the 2027 and 2031 Women's World Cups, per the Associated Press."
+        },
+        {
+          "label": "Next indicators",
+          "value": "A formal announcement from FIFA or Netflix confirming the deal and its terms."
+        }
+      ],
+      "key_finding": "The biggest U.S. soccer rights are moving from broadcast to streaming: reports say Netflix outbid Fox and Amazon by about $700 million, though neither FIFA nor Netflix has announced the deal.",
+      "sources": [
+        {
+          "title": "theScore, Report: Netflix wins U.S. World Cup broadcast rights (Associated Press)",
+          "url": "https://www.thescore.com/news/3681378"
+        },
+        {
+          "title": "Sports Business Journal, Netflix beats out Fox, Amazon for next two FIFA Men's World Cup rights in U.S.",
+          "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/11/sources-netflix-beats-out-fox-amazon-for-next-two-fifa-mens-world-cup-rights-in-us/"
+        },
+        {
+          "title": "TSN, Netflix wins U.S. broadcast rights to the 2030 and 2034 Men's World Cups (Associated Press)",
+          "url": "https://www.tsn.ca/soccer/fifa-world-cup/article/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/"
         }
       ],
       "status": "new",
@@ -111,166 +266,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261211-1212-gamestop-falls-on-share-sale-filing",
-      "observed_at": "2026-12-11T12:12:28-05:00",
-      "title": "GameStop falls about 12% after filing to sell up to 600 million shares",
-      "summary": "GameStop shares fell 11.6% to $22.31 at 10:04 a.m. ET after the company filed on December 10 to sell up to 600 million new shares through Jefferies. A full sale would more than double the roughly 504.9 million shares outstanding. The company said proceeds could help fund its proposed eBay acquisition, but there is no binding agreement, and the filing does not show that any shares have been sold yet.",
-      "tickers": [
-        "GME",
-        "EBAY"
-      ],
-      "sectors": [
-        "Consumer retail",
-        "Video games"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:04 a.m. ET quote",
-          "value": "GameStop fell 11.57% to $22.31 at 10:04 a.m. ET, per Quiver Quantitative."
-        },
-        {
-          "label": "Filing terms",
-          "value": "December 10 prospectus supplement for up to 600 million Class A shares, sold over time through Jefferies; full sale would lift shares outstanding from about 504.9 million to about 1.105 billion."
-        },
-        {
-          "label": "Earlier reaction",
-          "value": "Shares fell about 13% after hours Thursday and about 14% in premarket trading Friday, per multiple market reports of the same filing."
-        },
-        {
-          "label": "Next indicators",
-          "value": "How many shares GameStop actually sells, and any new step on eBay, where it holds about a 9.9% stake; there is no binding acquisition agreement."
-        }
-      ],
-      "key_finding": "A filing that could more than double GameStop's share count cut the stock about 12% in Friday morning trading, before any new shares were shown to have been sold.",
-      "sources": [
-        {
-          "title": "Quiver Quantitative, GameStop shares fall nearly 12% after filing to sell up to 600 million shares",
-          "url": "https://www.quiverquant.com/news/GameStop+Shares+Fall+Nearly+12%25+After+Filing+to+Sell+Up+to+600+Million+Shares"
-        },
-        {
-          "title": "Stock Analysis, GameStop falls 13% after hours on plan to sell up to 600M shares in eBay pursuit",
-          "url": "https://stockanalysis.com/news/gamestop-600-million-share-offering-ebay-bid/"
-        },
-        {
-          "title": "Investopedia, 5 things investors need to know about Friday's markets, December 11",
-          "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261211-0956-energy-stocks-slide-at-open",
-      "observed_at": "2026-12-11T09:56:47-05:00",
-      "title": "Energy stocks fall about 4% at the open as crude's drop reaches the cash session",
-      "summary": "Energy shares confirmed the morning's crude selloff when U.S. trading opened. The energy sector fund XLE was down 4.4% at 9:54 a.m. ET, and a Nasdaq-based sector reading at 9:34 a.m. ET put XLE down 4.1%, with ExxonMobil down 4.8% and Chevron down 4.9%. The broader market was nearly flat at the same time, so the selling was concentrated in energy rather than part of a general decline.",
-      "tickers": [
-        "XLE",
-        "XOM",
-        "CVX",
-        "COP"
-      ],
-      "sectors": [
-        "Oil and energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "9:54 a.m. ET cash-session quote",
-          "value": "XLE traded at $59.06, down 4.43% from Thursday's $61.79 close, per a Finnhub quote snapshot taken at 9:54 a.m. ET."
-        },
-        {
-          "label": "9:34 a.m. ET Nasdaq-based sector reading",
-          "value": "XLE $59.25, down 4.11%; EOG -5.73%, ConocoPhillips -5.40%, Chevron -4.88%, ExxonMobil -4.84%."
-        },
-        {
-          "label": "Premarket lead-in",
-          "value": "Before the open, ExxonMobil was down about 3.3% and Chevron about 3.2%, and the U.S. oil fund USO was down 4.3% as crude futures fell to their lowest since August."
-        },
-        {
-          "label": "Contrast with the broad market",
-          "value": "At 9:45 a.m. ET the S&P 500 was down 0.02% at 7,044.98 and the Nasdaq Composite down 0.06%, while the energy sector was down about 4.1%."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Whether crude holds its morning lows into the 1:00 p.m. ET Baker Hughes rig count, and whether energy shares recover with crude or keep falling on their own."
-        }
-      ],
-      "key_finding": "The crude selloff is now an equity move: energy shares fell about 4% in the first half hour of trading while the broad market was flat.",
-      "sources": [
-        {
-          "title": "Finnhub, XLE quote snapshot, 9:54 a.m. ET",
-          "url": "https://finnhub.io/?q=%22XLE%22"
-        },
-        {
-          "title": "CoinBatmi / Nasdaq data, Energy Select Sector SPDR brief, 9:34 a.m. ET",
-          "url": "https://coinbatmi.com/news/2026-12-11-equity-xle"
-        },
-        {
-          "title": "WiseView, stock market today December 11, 2026, 9:45 a.m. ET session recap",
-          "url": "https://wiseview.ai/news/stock-market-today-2026-12-11"
-        },
-        {
-          "title": "MarketReader Minute, oil ETFs sink as energy stocks slump, December 11 premarket",
-          "url": "https://newsletter.marketreader.com/oil-etfs-sink-as-energy-stocks-slump-meta-airbnb-rise-on-upgrades-marketreader-minute/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261211-0956-corcept-fda-extension-shares-jump",
-      "observed_at": "2026-12-11T09:56:47-05:00",
-      "title": "Corcept jumps after FDA extends relacorilant review to March 2027",
-      "summary": "Corcept Therapeutics said the Food and Drug Administration extended its review of relacorilant for hypercortisolism (Cushing's syndrome) by 90 days, moving the target action date from December 17 to March 17, 2027, after weeks of talks over the product label. Shares rose sharply, with reports putting the gain above 25% in premarket trading. The extension follows a December 2025 complete response letter, so approval is not assured; the label talks are the unresolved point.",
-      "tickers": [
-        "CORT"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "New target action date",
-          "value": "March 17, 2027, a 90-day extension from December 17, 2026, announced Friday after weeks of negotiations over relacorilant's product label."
-        },
-        {
-          "label": "Market reaction",
-          "value": "Shares jumped more than 25% in premarket trading; one market report put the rise at about 31% to $90.29. Short interest near 11.6% of the float may have amplified the move; that amplification is inference, not established fact."
-        },
-        {
-          "label": "Application history",
-          "value": "The application follows a complete response letter dated December 30, 2025. The FDA has not approved the drug, and the extension is not an approval."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Any company or FDA detail on the disputed label points, including reported liver-injury concerns from the trials, ahead of the March 17, 2027 action date."
-        }
-      ],
-      "key_finding": "Investors read a delay spent negotiating the label as a step toward approval rather than another rejection, but the decision is now three months away and still open.",
-      "sources": [
-        {
-          "title": "TradingView / Seeking Alpha, Corcept says FDA extended review period for hormonal disorder therapy",
-          "url": "https://www.tradingview.com/news/seekingalpha:3718ebba8094b:0-corcept-says-fda-extended-review-period-for-hormonal-disorder-therapy/"
-        },
-        {
-          "title": "TradingView, Corcept Therapeutics gets 90-day FDA review extension (BusinessWire release summary)",
-          "url": "https://www.tradingview.com/news/tradingview:a3bbeb138d611:0-corcept-therapeutics-incorporated-cort-gets-90-day-fda-review-extension/"
-        },
-        {
-          "title": "OpenBell, FDA delays Corcept's key drug decision, December 11",
-          "url": "https://news.openbell.live/news/cort-fda-delays-corcepts-key-drug-decision-so-why-did-shares-surge-31-2026-12-11"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-11T12:56:12-05:00",
+  "last_checked_at": "2026-12-11T15:56:10-05:00",
   "last_check_status": "new_findings"
 }
