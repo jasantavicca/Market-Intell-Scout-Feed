@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-11T15:56:10-05:00",
-  "as_of_et": "December 11, 2026 at 3:56 PM EST",
+  "generated_at": "2026-12-11T16:57:39-05:00",
+  "as_of_et": "December 11, 2026 at 4:57 PM EST",
   "items": [
     {
-      "id": "scout-20261211-1556-afternoon-rebound-trims-gains",
-      "observed_at": "2026-12-11T15:56:10-05:00",
-      "title": "Afternoon rebound trims gains as the Dow goes flat, but chips and airlines still lead",
-      "summary": "U.S. stocks gave back part of their midday rebound by 2:45 p.m. ET. The S&P 500 was up 0.62% at 7,089.93, down from 7,110.68 at 1:45 p.m., and the Nasdaq Composite was up 1.26% at 23,628.70, while the Dow was nearly flat, up 0.06%. Technology still led, up 1.57%, and energy was still weakest, down 4.35%. Broadcom rose 8.68% and United Airlines 9.92%, while Dell fell 8.99%.",
+      "id": "scout-20261211-1657-close-nasdaq-leads-narrow-rebound",
+      "observed_at": "2026-12-11T16:57:39-05:00",
+      "title": "Stocks close mostly higher as the Nasdaq leads a narrow chip-and-airline rebound",
+      "summary": "U.S. stocks closed mostly higher on Friday, December 11. The Nasdaq Composite rose 1.09% to 23,587.96 and the S&P 500 rose 0.28% to 7,066.17, while the Dow slipped 0.31% to 48,993.88. Broadcom rose 8.72%, Micron 6.62% and United Airlines 10.81%, while Dell fell 8.85% and energy lagged as crude stayed sharply lower.",
       "tickers": [
         "AVGO",
         "MU",
@@ -23,39 +23,39 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "2:45 p.m. ET snapshot",
-          "value": "S&P 500 at 7,089.93, up 0.62%; Nasdaq Composite at 23,628.70, up 1.26%; Dow at 49,178.34, up 0.06%, per WiseView's afternoon update."
+          "label": "Closing indexes",
+          "value": "Nasdaq Composite at 23,587.96, up 1.09%; S&P 500 at 7,066.17, up 0.28%; Dow at 48,993.88, down 0.31%, per WiseView's closing report and MostlyMarkets."
         },
         {
-          "label": "Give-back from 1:45 p.m. ET",
-          "value": "The S&P 500 had been at 7,110.68, up 0.91%, and the Nasdaq Composite at 23,684.45, up 1.50%, at 1:45 p.m. ET, per WiseView."
+          "label": "Leaders at the close",
+          "value": "United Airlines up 10.81% at $113.19, Broadcom up 8.72% at $350.80 and Micron up 6.62%, per WiseView's closing prices."
         },
         {
-          "label": "Sector split at 2:45 p.m. ET",
-          "value": "Technology up 1.57% and communication services up 1.47%; energy down 4.35% and utilities down 1.62%, per WiseView."
+          "label": "Laggards at the close",
+          "value": "Dell down 8.85% at $300.80 and the energy sector down 4.81%, per WiseView; Investopedia also reported Chevron down more than 5%."
         },
         {
-          "label": "Leaders and laggards at 2:45 p.m. ET",
-          "value": "Broadcom up 8.68% at $350.67, Micron up 6.89% and United Airlines up 9.92% at $112.28; Dell down 8.99% at $300.33, per WiseView."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Whether the rebound holds into the close, and whether leadership stays narrow in chips and airlines while energy keeps lagging."
+          "label": "Week in view",
+          "value": "The Dow finished the week down 3.5%, the S&P 500 down 3.1% and the Nasdaq down 2.5%, per Investopedia."
         }
       ],
-      "key_finding": "The rebound is still intact but fading into the afternoon: the indexes are off their 1:45 p.m. highs, the Dow is flat, and leadership has narrowed to chips and airlines while energy and Dell lag.",
+      "key_finding": "The rebound held into the close but stayed narrow: the Nasdaq led on chips and airlines, the Dow slipped, and energy lagged, leaving the major indexes down sharply for the week.",
       "sources": [
         {
-          "title": "WiseView, stock market today December 11, 2026, updated 2:45 p.m. ET",
-          "url": "https://wiseview.ai/news/stock-market-today-2026-12-11"
+          "title": "WiseView, Nasdaq jumps 1.09% as Broadcom leads a tech rebound, December 11, 2026 close",
+          "url": "https://wiseview.ai/news/stock-market-close-2026-12-11"
         },
         {
-          "title": "TheStreet Pro, Stock Market Today, December 11, midday rebound coverage",
-          "url": "https://tsp-wa.azurewebsites.net/stock-market-today/2026-12-11"
+          "title": "MostlyMarkets, Stock Market Today: Chipmakers Bounce Back as Oil Drops 6%, but the Dow Slips, December 11, 2026",
+          "url": "https://mostlymarkets.org/news/2026-12-11/stock-market-today-chipmakers-bounce-back-as-oil-drops-6-but-the-dow-slips/"
+        },
+        {
+          "title": "Investopedia, Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound",
+          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261211-1256-midday-rebound-chips-lead"
+      "supersedes": "scout-20261211-1556-afternoon-rebound-trims-gains"
     },
     {
       "id": "scout-20261211-1556-rig-count-rises-to-608",
@@ -268,6 +268,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-11T15:56:10-05:00",
+  "last_checked_at": "2026-12-11T16:57:39-05:00",
   "last_check_status": "new_findings"
 }
