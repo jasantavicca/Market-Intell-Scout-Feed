@@ -1,8 +1,65 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-11T12:12:28-05:00",
-  "as_of_et": "December 11, 2026 at 12:12 PM EST",
+  "generated_at": "2026-12-11T12:56:12-05:00",
+  "as_of_et": "December 11, 2026 at 12:56 PM EST",
   "items": [
+    {
+      "id": "scout-20261211-1256-midday-rebound-chips-lead",
+      "observed_at": "2026-12-11T12:56:12-05:00",
+      "title": "Stocks rebound at midday as chipmakers lead the recovery from Thursday's rout",
+      "summary": "U.S. stocks turned higher by midday Friday as chipmakers led a rebound from Thursday's sell-off, when the S&P 500 fell 2.9%. At 11:34 a.m. ET the Nasdaq Composite was up 1.55% and the S&P 500 up 1.06%, with Micron up about 7% and Broadcom up about 7%. A separate 11:55 a.m. reading put the S&P 500 up 0.79%. The rebound was uneven: Nvidia lagged its chip peers and energy shares stayed sharply lower as crude fell.",
+      "tickers": [
+        "MU",
+        "AVGO",
+        "META",
+        "NVDA"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Technology",
+        "Broad market"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "11:34 a.m. ET snapshot",
+          "value": "Nasdaq Composite up 1.55% to 23,695, S&P 500 up 1.06% to 7,121 and Dow up 0.72% to 49,500, per The Motley Fool's midday report."
+        },
+        {
+          "label": "11:55 a.m. ET snapshot",
+          "value": "S&P 500 up 0.79% at 7,102.30 and Nasdaq Composite up 1.21% at 23,617.02, per SquawkFlow data reported by iShook Finance; levels differ between snapshots as prices moved."
+        },
+        {
+          "label": "Chip leaders",
+          "value": "Micron up 7.15% and Broadcom up 7.44% at 11:34 a.m. ET, per The Motley Fool; at 11:55 a.m. ET Micron was up 6.70% at $757.30 and Broadcom up 6.46% at $343.50, with Meta Platforms up about 5% in both readings."
+        },
+        {
+          "label": "How the rebound built",
+          "value": "At 10:49 a.m. ET the Nasdaq was up 0.78%, the PHLX Semiconductor index up 2.42%, Broadcom up 5.59% and Micron up 5.51%, per CNBC data reported by MLQ.ai."
+        },
+        {
+          "label": "Next indicators",
+          "value": "Whether the chip-led gains hold into the close, with Nvidia lagging its peers, and whether energy shares keep falling alongside crude."
+        }
+      ],
+      "key_finding": "The morning's flat open gave way to a chip-led rebound: by midday the major indexes were up roughly 1% and Micron and Broadcom were up about 7%, partly reversing Thursday's 2.9% S&P 500 drop.",
+      "sources": [
+        {
+          "title": "The Motley Fool, Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+        },
+        {
+          "title": "iShook Finance, Stocks Rebound at Midday as Oil's Slide Lifts Airlines and Cruise Lines While Energy Shares Sink; Micron and Broadcom Rally, December 11",
+          "url": "https://ishookfinance.com/stocks-rebound-midday-oil-slide-lifts-airlines-cruise-lines-energy-shares-sink-micron-broadcom-rally-europe-two-week-low-december-11-2026"
+        },
+        {
+          "title": "MLQ.ai, Nasdaq rises 0.8% after Thursday's rout as chips rebound and oil sinks",
+          "url": "https://mlq.ai/news/nasdaq-rises-08-after-thursdays-rout-as-chips-rebound-and-oil-sinks/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261211-1212-airlines-jump-as-crude-falls",
       "observed_at": "2026-12-11T12:12:28-05:00",
@@ -212,86 +269,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "title": "Brent drops nearly 6% as traders reprice Iran risk; Hormuz traffic remains constrained",
-      "summary": "Brent futures were down 5.9% at 7:30 a.m. ET. The U.S. House passed an Iran war-powers resolution Thursday evening, and reports of a change in Israeli leadership added to expectations for de-escalation. U.S. crude inventories also rose 2.4 million barrels. UKMTO still rates Hormuz risk severe, and available transit data does not establish a sustained recovery in loaded cargoes.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Maritime shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Friday futures snapshots",
-          "value": "At 6:21 a.m. ET the Financial Times reported Brent $85.15 (-5.6%) and WTI $77.24 (down a similar amount). At 7:30 a.m. ET Barron's reported Brent -5.93%."
-        },
-        {
-          "label": "Leading political signal",
-          "value": "The House passed H. Con. Res. 126 by 213–208 at 5:38 p.m. ET Thursday. The vote itself establishes no change in tanker access or export volumes."
-        },
-        {
-          "label": "Physical-flow evidence",
-          "value": "JMIC's December 10 assessment kept Hormuz at severe; its AIS and facilitated-transit counts use different coverage. December 11 AIS estimates indicate continued movement, with cargo volumes inferred."
-        },
-        {
-          "label": "Thursday energy equity closes",
-          "value": "XLE -1.64% and XOP -1.85%, versus S&P 500 -2.91%; Friday cash-session confirmation pending."
-        },
-        {
-          "label": "Risk and next indicators",
-          "value": "Renewed disruption could restore the risk premium. Watch sustained loaded outbound traffic, verified port loadings, tanker freight and insurance, and whether Friday oil weakness carries into XLE and XOP."
-        }
-      ],
-      "key_finding": "Futures are pricing lower disruption risk and a softer supply-demand balance; a durable physical recovery still needs confirmation from cargo and port data.",
-      "sources": [
-        {
-          "title": "U.S. House Clerk, December 10 roll call",
-          "url": "https://clerk.house.gov/Votes/2026354"
-        },
-        {
-          "title": "Financial Times, Friday morning Brent and WTI snapshot",
-          "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
-        },
-        {
-          "title": "Barron's / Dow Jones and FactSet, 7:30 a.m. ET futures snapshot",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-up-in-premarket-trading-healthequity-maase-lead-000dd798"
-        },
-        {
-          "title": "Associated Press, Friday crude and global market snapshot",
-          "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
-        },
-        {
-          "title": "UKMTO / JMIC December 10 advisory",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_121_final-10-dec-2026.pdf?rev=fcaf505a80a54872ae460d36258bb929"
-        },
-        {
-          "title": "Hormuz AIS crossing tracker",
-          "url": "https://hormuz.data-tracking.net/"
-        },
-        {
-          "title": "CME, December 9 EIA petroleum report recap",
-          "url": "https://www.cmegroup.com/education/events/econoday/672432"
-        },
-        {
-          "title": "Stock Analysis, XLE price history",
-          "url": "https://stockanalysis.com/etf/xle/history/"
-        },
-        {
-          "title": "Stock Analysis, XOP price history",
-          "url": "https://stockanalysis.com/etf/xop/history/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261210-0931-hormuz-transits",
-      "id": "scout-20261211-0801-crude-drops-hormuz-still-restricted",
-      "observed_at": "2026-12-11T08:01:33-05:00"
     }
   ],
-  "last_checked_at": "2026-12-11T12:12:28-05:00",
+  "last_checked_at": "2026-12-11T12:56:12-05:00",
   "last_check_status": "new_findings"
 }
