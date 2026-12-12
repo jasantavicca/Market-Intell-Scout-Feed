@@ -1,8 +1,173 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-11T16:57:39-05:00",
-  "as_of_et": "December 11, 2026 at 4:57 PM EST",
+  "generated_at": "2026-12-12T07:38:31-05:00",
+  "as_of_et": "December 12, 2026 at 7:38 AM EST",
   "items": [
+    {
+      "id": "scout-20261212-0736-senate-stopgap-funding-through-march",
+      "observed_at": "2026-12-12T07:36:31-05:00",
+      "status": "new",
+      "supersedes": null,
+      "title": "Senate passes stopgap funding bill 82-14, averting a shutdown",
+      "summary": "The Senate voted 82-14 late Friday to pass the House stopgap spending bill, funding most federal agencies through March 19, 2027, and sending the measure to President Trump, who is expected to sign it. The vote beat a midnight deadline that would have triggered a partial shutdown. Veterans Affairs, military construction and the legislative branch receive full-year funding. The next funding deadline lands in March, when Democrats will control both chambers of Congress.",
+      "tickers": [],
+      "sectors": [
+        "Macro and markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Senate vote",
+          "value": "82-14 late Friday, December 11, after the House passed the bill 344-74 on Wednesday"
+        },
+        {
+          "label": "Funding horizon",
+          "value": "Most agencies funded through March 19, 2027; VA, military construction and the legislative branch funded through fiscal 2027"
+        },
+        {
+          "label": "Status",
+          "value": "Passed both chambers; sent to President Trump, who has said he will sign"
+        }
+      ],
+      "key_finding": "The midnight shutdown deadline passed with funding secured through March 19, 2027; only the presidential signature remains.",
+      "sources": [
+        {
+          "title": "Reuters, US Senate passes stopgap bill to avert weekend government shutdown, December 12, 2026",
+          "url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/"
+        },
+        {
+          "title": "Associated Press via WVLT, Senate advances bill to avert government shutdown, December 11, 2026",
+          "url": "https://www.wvlt.tv/2026/12/11/senate-vote-avoiding-government-shutdown/"
+        },
+        {
+          "title": "CNN, Senate votes to avert government shutdown ahead of midnight deadline, December 11, 2026",
+          "url": "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote?cid=external-feeds_iluminar_meta"
+        }
+      ]
+    },
+    {
+      "id": "scout-20261212-0734-fda-approves-lilly-foundayo-diabetes",
+      "observed_at": "2026-12-12T07:34:31-05:00",
+      "status": "new",
+      "supersedes": null,
+      "title": "FDA approves Lilly's Foundayo GLP-1 pill for type 2 diabetes",
+      "summary": "The FDA on Friday approved Eli Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, to improve blood sugar in adults with type 2 diabetes, expanding the drug beyond its April approval for obesity. Lilly said the ACHIEVE trial program showed stronger blood-sugar and weight results than oral semaglutide, dapagliflozin and insulin glargine. The pill is taken with no food or drink restrictions, a convenience edge over Novo Nordisk's rival Ozempic pill.",
+      "tickers": [
+        "LLY",
+        "NVO"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Approval",
+          "value": "FDA approved Foundayo (orforglipron) for glycemic control in adults with type 2 diabetes on December 11, 2026"
+        },
+        {
+          "label": "Evidence",
+          "value": "Five clinical studies in adults whose blood sugar was not adequately controlled, per the FDA via Reuters; Lilly cites head-to-head ACHIEVE trials against oral semaglutide, dapagliflozin and insulin glargine"
+        },
+        {
+          "label": "Availability",
+          "value": "Now available via LillyDirect, U.S. retail pharmacies and telehealth providers, per Lilly"
+        }
+      ],
+      "key_finding": "Lilly's once-daily GLP-1 pill now covers both obesity and type 2 diabetes in the U.S., widening its position against Novo Nordisk's Ozempic pill.",
+      "sources": [
+        {
+          "title": "Reuters, US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes, December 11, 2026",
+          "url": "https://www.reuters.com/legal/litigation/us-fda-approves-lillys-foundayo-pill-adults-with-type-2-diabetes-2026-12-11/"
+        },
+        {
+          "title": "Eli Lilly press release via PressReach, FDA approves Foundayo (orforglipron) for adults with type 2 diabetes, December 11, 2026",
+          "url": "https://pressreach.com/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes"
+        },
+        {
+          "title": "Morningstar (Dow Jones), Eli Lilly's GLP-1 pill wins approval for type 2 diabetes, December 11, 2026",
+          "url": "https://www.morningstar.com/news/dow-jones/202612116609/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes"
+        }
+      ]
+    },
+    {
+      "id": "scout-20261212-0732-house-vote-stalls-chip-export-curbs",
+      "observed_at": "2026-12-12T07:32:31-05:00",
+      "status": "new",
+      "supersedes": null,
+      "title": "House vote stalls defense bill carrying curbs on AI chip exports to China",
+      "summary": "The House on Friday rejected the rule governing the fiscal 2027 defense bill, 197-224, blocking floor debate and stalling three export-control measures folded into it. The package would have barred export licenses for Nvidia Blackwell-class hardware to China for at least 18 months, capped lower-tier chip shipments at half of U.S. delivery volumes and quadrupled violation penalties. The delay leaves today's licensing rules in place while lawmakers regroup.",
+      "tickers": [
+        "NVDA"
+      ],
+      "sectors": [
+        "Semiconductors and AI"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Vote",
+          "value": "House rejected H.Res. 1691 by 197-224 on December 11, halting consideration of H.R. 11244, the fiscal 2027 defense bill"
+        },
+        {
+          "label": "Stalled measures",
+          "value": "AI Overwatch Act, MATCH Act and Chip Security Act: an 18-month Blackwell license ban for China, 50% volume caps on lower-tier chips, and penalties rising to $1.2 million per violation"
+        },
+        {
+          "label": "Status",
+          "value": "Curbs not enacted; existing export licensing rules remain in force pending a new floor path"
+        }
+      ],
+      "key_finding": "Statutory Blackwell export curbs are stalled, not passed: the current licensing regime holds while Congress regroups.",
+      "sources": [
+        {
+          "title": "East Asia Brief, House vote stalls defense bill curbs on Nvidia AI exports to China, December 12, 2026",
+          "url": "https://eastasiabrief.com/trade-policy/house-vote-stalls-defense-bill-curbs-nvidia-ai-exports-2256"
+        },
+        {
+          "title": "Distill Intelligence, Semiconductors & AI Chips Weekly Briefing, December 11, 2026",
+          "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "scout-20261212-0730-iran-hormuz-israel-port-bar-2027",
+      "observed_at": "2026-12-12T07:30:31-05:00",
+      "status": "new",
+      "supersedes": null,
+      "title": "Iran says ships that call in Israel will be barred from Hormuz from 2027",
+      "summary": "Iran's Persian Gulf Strait Authority says any ship that calls at an Israeli port from January 1, 2027 will be barred from the Strait of Hormuz for 24 months, maritime trade outlets report. Earlier Iranian bans followed a ship's ownership, charterer or destination; this one follows its port history, forcing lines that serve both Israel and the Gulf to choose between them. The rule was reported as Brent settled at $84.77 a barrel on Friday, down 6%.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "New rule",
+          "value": "Ships calling at an Israeli port from January 1, 2027 face a 24-month Hormuz bar, per SAFETY4SEA and The Defense Post reports"
+        },
+        {
+          "label": "What changed",
+          "value": "Enforcement follows a ship's port history rather than its ownership, charterer or destination"
+        },
+        {
+          "label": "Price backdrop",
+          "value": "Brent settled at $84.77 on December 11, down 6.0% to its lowest since August, even as transit rules tightened"
+        }
+      ],
+      "key_finding": "Route access, not price, is becoming the binding constraint: Hormuz rules are tightening while crude falls on de-escalation hopes.",
+      "sources": [
+        {
+          "title": "Geopolitiqs, Oil hits a four-month low as Iran bars ships that call in Israel from Hormuz, December 12, 2026",
+          "url": "https://geopolitiqs.com/tn/2026-12-12/oil-hits-a-four-month-low-as-iran-bars-ships-that-call-in-israel-from-hormuz"
+        },
+        {
+          "title": "SCHUMM Defense, Daily Maritime Intelligence Report, December 12, 2026",
+          "url": "https://schummdefense.com/news/maritime/daily-maritime-intelligence-report-2026-12-12/"
+        }
+      ]
+    },
     {
       "id": "scout-20261211-1657-close-nasdaq-leads-narrow-rebound",
       "observed_at": "2026-12-11T16:57:39-05:00",
@@ -56,218 +221,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261211-1556-afternoon-rebound-trims-gains"
-    },
-    {
-      "id": "scout-20261211-1556-rig-count-rises-to-608",
-      "observed_at": "2026-12-11T15:56:10-05:00",
-      "title": "Baker Hughes rig count rises by 1 to 608 as crude holds its sharp fall",
-      "summary": "Baker Hughes reported at 1:00 p.m. ET that the U.S. rig count rose by one to 608, the highest since April 2024, with oil rigs up two to 472 and gas rigs down one to 126. The increase was the first in three weeks and left the count 60 rigs above a year earlier. It came while crude traded sharply lower, with WTI settling at $77.20 a barrel, down 5.75%.",
-      "tickers": [
-        "BKR",
-        "XLE"
-      ],
-      "sectors": [
-        "Oil and energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "1:00 p.m. ET release",
-          "value": "U.S. total rig count 608, up 1 from 607 the prior week, per Baker Hughes data reported by Econoday and Reuters."
-        },
-        {
-          "label": "Breakdown",
-          "value": "Oil rigs up 2 to 472, gas rigs down 1 to 126 and miscellaneous rigs unchanged at 10, per Econoday's release summary."
-        },
-        {
-          "label": "Context",
-          "value": "Total is the highest since April 2024, the first increase in three weeks, and 60 rigs, or 11%, above a year earlier, per the Reuters report."
-        },
-        {
-          "label": "Crude backdrop",
-          "value": "WTI crude settled at $77.20 a barrel, down $4.71, or 5.75%, per SquawkNews settlement reporting; Brent was near $85.08, down 5.66%, before the release, per Oilprice.com reporting."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Whether rig gains continue in coming weeks if crude stays near its lows, and whether U.S. production holds at the record 14.215 million barrels a day reported for the week ending December 4."
-        }
-      ],
-      "key_finding": "Drilling activity edged up even as crude fell sharply: total rigs reached their highest since April 2024, led by oil rigs at 472.",
-      "sources": [
-        {
-          "title": "Econoday, Baker Hughes Rig Count, released December 11, 2026 at 1:00 p.m. ET",
-          "url": "https://global.econoday.com/byevent?fid=682745&year=2026&lid=0"
-        },
-        {
-          "title": "World Energy News, U.S. oil and gas rig count rises to 608, highest since April 2024 (Reuters)",
-          "url": "https://www.worldenergynews.com/news/oil-and-gas-rig-count-rises-608-780475"
-        },
-        {
-          "title": "PrimeXBT / Oilprice.com, U.S. oil rig count rises to 608 as WTI and Brent fall sharply",
-          "url": "https://primexbt.com/news/us-oil-rig-count-rises-to-608-as-wti-and-brent-fall-sharply/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261211-1556-goolsbee-warns-services-inflation",
-      "observed_at": "2026-12-11T15:56:10-05:00",
-      "title": "Chicago Fed's Goolsbee warns services inflation may be getting worse",
-      "summary": "Chicago Federal Reserve President Austan Goolsbee said Friday that services inflation is very high, not improving and may be getting worse, calling the rise borderline disturbing. He said inflation could require a more aggressive Fed path, and that the central bank risks falling behind. Consumer prices rose 3.7% in the year through November. His remarks were reported by Reuters and Bloomberg, and CNBC was cited for the same warning in afternoon market coverage.",
-      "tickers": [],
-      "sectors": [
-        "Macro",
-        "Federal Reserve"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Services inflation warning",
-          "value": "\"Services inflation in the CPI is very high and not improving and maybe even getting worse,\" Goolsbee said at an event at his regional Fed bank, per Reuters."
-        },
-        {
-          "label": "Policy implication",
-          "value": "\"I think it may warrant more aggressiveness as we go forward,\" Goolsbee said, adding the Fed risks falling behind on inflation, per Reuters and Bloomberg reports."
-        },
-        {
-          "label": "Context",
-          "value": "The Fed raised its benchmark rate Wednesday by a quarter point to 4.00%-4.25%, a move Goolsbee supported; consumer prices rose 3.7% in the year through November and unemployment was 4.0%, per Reuters."
-        },
-        {
-          "label": "Afternoon market note",
-          "value": "WiseView's 2:45 p.m. ET update cited CNBC's report of Goolsbee's inflation warning as stocks trimmed their gains; the 10-year Treasury yield was 4.886% at 2:45 p.m. ET, per WiseView."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Further Fed remarks scheduled today, and whether services inflation readings keep the risk of a steeper rate path in focus."
-        }
-      ],
-      "key_finding": "A senior Fed official is warning the inflation problem sits in services and may be worsening, raising the risk of a steeper rate path even as stocks rebound.",
-      "sources": [
-        {
-          "title": "Kitco News (Reuters), Fed may need to get more aggressive if inflation worsens, Goolsbee says",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/fed-may-need-get-more-aggressive-if-inflation-worsens-goolsbee-says"
-        },
-        {
-          "title": "Bloomberg Law, Fed's Goolsbee sees risk officials are behind on inflation",
-          "url": "https://news.bloomberglaw.com/international-trade/feds-goolsbee-sees-risk-officials-are-behind-on-inflation-1"
-        },
-        {
-          "title": "WiseView, stock market today December 11, 2026, updated 2:45 p.m. ET",
-          "url": "https://wiseview.ai/news/stock-market-today-2026-12-11"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261211-1556-netflix-wins-world-cup-rights",
-      "observed_at": "2026-12-11T15:56:10-05:00",
-      "title": "Netflix wins U.S. rights to 2030 and 2034 men's World Cups, reports say",
-      "summary": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, according to the Associated Press, citing three people with knowledge of the negotiations. Reports put the winning bid at $3.75 billion to $4 billion. Fox said FIFA told it Friday it would not retain the rights. The agreements have not been announced by FIFA or Netflix, and Netflix declined to comment, so the deal is not yet confirmed by the parties.",
-      "tickers": [
-        "NFLX",
-        "FOX"
-      ],
-      "sectors": [
-        "Media",
-        "Streaming"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Reported bid",
-          "value": "Winning bid valued between $3.75 billion and $4 billion, nearly $700 million more than other offers, per Associated Press reporting."
-        },
-        {
-          "label": "Fox statement",
-          "value": "Fox Sports said Friday it was informed by FIFA it would not retain the men's World Cup rights, per the Associated Press and Sports Business Journal."
-        },
-        {
-          "label": "Unresolved",
-          "value": "The agreements have not been announced by FIFA or Netflix, and Netflix declined to comment; the Associated Press sources spoke on condition of anonymity."
-        },
-        {
-          "label": "Context",
-          "value": "Netflix already holds the U.S. rights to the 2027 and 2031 Women's World Cups, per the Associated Press."
-        },
-        {
-          "label": "Next indicators",
-          "value": "A formal announcement from FIFA or Netflix confirming the deal and its terms."
-        }
-      ],
-      "key_finding": "The biggest U.S. soccer rights are moving from broadcast to streaming: reports say Netflix outbid Fox and Amazon by about $700 million, though neither FIFA nor Netflix has announced the deal.",
-      "sources": [
-        {
-          "title": "theScore, Report: Netflix wins U.S. World Cup broadcast rights (Associated Press)",
-          "url": "https://www.thescore.com/news/3681378"
-        },
-        {
-          "title": "Sports Business Journal, Netflix beats out Fox, Amazon for next two FIFA Men's World Cup rights in U.S.",
-          "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/11/sources-netflix-beats-out-fox-amazon-for-next-two-fifa-mens-world-cup-rights-in-us/"
-        },
-        {
-          "title": "TSN, Netflix wins U.S. broadcast rights to the 2030 and 2034 Men's World Cups (Associated Press)",
-          "url": "https://www.tsn.ca/soccer/fifa-world-cup/article/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261211-1212-airlines-jump-as-crude-falls",
-      "observed_at": "2026-12-11T12:12:28-05:00",
-      "title": "Airline shares jump 6% to 9% as crude's fall cuts fuel costs",
-      "summary": "Airline shares were the mirror image of the energy slide on Friday morning. United rose 8.1% to $110.40 at 10:15 a.m. ET and Southwest rose 7.8%, with Delta up 5.6%, as U.S. crude fell 7.4% to $75.89 a barrel at 10:05 a.m. ET. Reports tied the rally directly to cheaper jet fuel after the House Iran vote and Israel's leadership change raised de-escalation hopes. Whether the gains hold depends on crude staying low.",
-      "tickers": [
-        "UAL",
-        "LUV",
-        "DAL",
-        "AAL"
-      ],
-      "sectors": [
-        "Airlines",
-        "Transportation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:15 a.m. ET quotes",
-          "value": "United $110.40, up 8.1%; Southwest up 7.8%; Delta up 5.6%, per Mostly Markets' morning quotes."
-        },
-        {
-          "label": "Crude at 10:05 a.m. ET",
-          "value": "U.S. crude down 7.4% at $75.89 a barrel, per Mostly Markets; a separate 9:59 a.m. ET reading had United up 7.8% and Delta up 5.4% with Brent down 8.7%."
-        },
-        {
-          "label": "Broader confirmation",
-          "value": "Investor's Business Daily reported United and Southwest leading the S&P 500 with jumps of roughly 9% each, Delta up more than 6%, and cruise lines Royal Caribbean and Carnival up more than 3%."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Whether crude holds near its morning lows into the afternoon and whether airline shares keep their gains if crude rebounds."
-        }
-      ],
-      "key_finding": "The crude selloff is redistributing gains as well as losses: airlines rose 6% to 9% on lower fuel costs while energy shares fell about 4%.",
-      "sources": [
-        {
-          "title": "Mostly Markets, United, Southwest and Delta shares jump, published 10:30 a.m. ET",
-          "url": "https://mostlymarkets.org/news/2026-12-11/united-southwest-and-delta-shares-jump-what-happened/"
-        },
-        {
-          "title": "Investor's Business Daily, stock market today live coverage, December 11",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/"
-        },
-        {
-          "title": "Cranes Financial News, oil prices fall to a four-month low, updated 9:59 a.m. ET",
-          "url": "https://cranesfinancialnews.com/2026/12/oil-prices-four-month-low-iran-december-11-2026/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-11T16:57:39-05:00",
+  "last_checked_at": "2026-12-12T07:38:31-05:00",
   "last_check_status": "new_findings"
 }
