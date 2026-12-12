@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-11T16:57:39-05:00",
-  "as_of_et": "December 11, 2026 at 4:57 PM EST",
+  "generated_at": "2026-12-12T07:40:00-05:00",
+  "as_of_et": "December 12, 2026 at 07:40 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261212-0739-test-fixture",
+      "observed_at": "2026-12-12T07:39:00-05:00",
+      "title": "Nonproduction source and publication fixture",
+      "summary": "Synthetic fixture for validating the Scout publication transport.",
+      "tickers": [
+        "AVGO",
+        "MU",
+        "UAL",
+        "DELL",
+        "NVDA"
+      ],
+      "sectors": [
+        "Technology",
+        "Broad market",
+        "Energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Closing indexes",
+          "value": "Nasdaq Composite at 23,587.96, up 1.09%; S&P 500 at 7,066.17, up 0.28%; Dow at 48,993.88, down 0.31%, per WiseView's closing report and MostlyMarkets."
+        },
+        {
+          "label": "Leaders at the close",
+          "value": "United Airlines up 10.81% at $113.19, Broadcom up 8.72% at $350.80 and Micron up 6.62%, per WiseView's closing prices."
+        },
+        {
+          "label": "Laggards at the close",
+          "value": "Dell down 8.85% at $300.80 and the energy sector down 4.81%, per WiseView; Investopedia also reported Chevron down more than 5%."
+        },
+        {
+          "label": "Week in view",
+          "value": "The Dow finished the week down 3.5%, the S&P 500 down 3.1% and the Nasdaq down 2.5%, per Investopedia."
+        }
+      ],
+      "key_finding": "The rebound held into the close but stayed narrow: the Nasdaq led on chips and airlines, the Dow slipped, and energy lagged, leaving the major indexes down sharply for the week.",
+      "sources": [
+        {
+          "title": "Official House roll call, live URL fixture",
+          "url": "https://clerk.house.gov/Votes/2026354"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261211-1657-close-nasdaq-leads-narrow-rebound",
       "observed_at": "2026-12-11T16:57:39-05:00",
@@ -214,60 +260,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261211-1212-airlines-jump-as-crude-falls",
-      "observed_at": "2026-12-11T12:12:28-05:00",
-      "title": "Airline shares jump 6% to 9% as crude's fall cuts fuel costs",
-      "summary": "Airline shares were the mirror image of the energy slide on Friday morning. United rose 8.1% to $110.40 at 10:15 a.m. ET and Southwest rose 7.8%, with Delta up 5.6%, as U.S. crude fell 7.4% to $75.89 a barrel at 10:05 a.m. ET. Reports tied the rally directly to cheaper jet fuel after the House Iran vote and Israel's leadership change raised de-escalation hopes. Whether the gains hold depends on crude staying low.",
-      "tickers": [
-        "UAL",
-        "LUV",
-        "DAL",
-        "AAL"
-      ],
-      "sectors": [
-        "Airlines",
-        "Transportation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:15 a.m. ET quotes",
-          "value": "United $110.40, up 8.1%; Southwest up 7.8%; Delta up 5.6%, per Mostly Markets' morning quotes."
-        },
-        {
-          "label": "Crude at 10:05 a.m. ET",
-          "value": "U.S. crude down 7.4% at $75.89 a barrel, per Mostly Markets; a separate 9:59 a.m. ET reading had United up 7.8% and Delta up 5.4% with Brent down 8.7%."
-        },
-        {
-          "label": "Broader confirmation",
-          "value": "Investor's Business Daily reported United and Southwest leading the S&P 500 with jumps of roughly 9% each, Delta up more than 6%, and cruise lines Royal Caribbean and Carnival up more than 3%."
-        },
-        {
-          "label": "Next indicators",
-          "value": "Whether crude holds near its morning lows into the afternoon and whether airline shares keep their gains if crude rebounds."
-        }
-      ],
-      "key_finding": "The crude selloff is redistributing gains as well as losses: airlines rose 6% to 9% on lower fuel costs while energy shares fell about 4%.",
-      "sources": [
-        {
-          "title": "Mostly Markets, United, Southwest and Delta shares jump, published 10:30 a.m. ET",
-          "url": "https://mostlymarkets.org/news/2026-12-11/united-southwest-and-delta-shares-jump-what-happened/"
-        },
-        {
-          "title": "Investor's Business Daily, stock market today live coverage, December 11",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/"
-        },
-        {
-          "title": "Cranes Financial News, oil prices fall to a four-month low, updated 9:59 a.m. ET",
-          "url": "https://cranesfinancialnews.com/2026/12/oil-prices-four-month-low-iran-december-11-2026/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-11T16:57:39-05:00",
+  "last_checked_at": "2026-12-12T07:40:00-05:00",
   "last_check_status": "new_findings"
 }
