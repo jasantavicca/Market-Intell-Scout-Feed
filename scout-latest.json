@@ -1,15 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-12T12:56:05-05:00",
-  "as_of_et": "December 12, 2026 at 12:56 PM EST",
+  "generated_at": "2026-12-12T13:55:47-05:00",
+  "as_of_et": "December 12, 2026 at 1:55 PM EST",
   "items": [
     {
-      "id": "scout-20261212-0736-senate-stopgap-funding-through-march",
-      "observed_at": "2026-12-12T07:36:31-05:00",
-      "status": "new",
-      "supersedes": null,
-      "title": "Senate passes stopgap funding bill 82-14, averting a shutdown",
-      "summary": "The Senate voted 82-14 late Friday to pass the House stopgap spending bill, funding most federal agencies through March 19, 2027, and sending the measure to President Trump, who is expected to sign it. The vote beat a midnight deadline that would have triggered a partial shutdown. Veterans Affairs, military construction and the legislative branch receive full-year funding. The next funding deadline lands in March, when Democrats will control both chambers of Congress.",
+      "id": "scout-20261212-1353-trump-signs-stopgap-funding-law",
+      "observed_at": "2026-12-12T13:53:00-05:00",
+      "title": "Trump signs stopgap funding bill into law through March 19",
+      "summary": "President Trump signed the stopgap funding bill H.R. 1520 into law on Saturday, December 12, the White House said, funding most federal agencies through March 19, 2027. The Senate passed the bill 82-14 late Friday after the House passed it 344-74. Veterans Affairs, military construction and the legislative branch receive full-year funding, closing the shutdown risk.",
       "tickers": [],
       "sectors": [
         "Macro and markets"
@@ -17,33 +15,35 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Senate vote",
-          "value": "82-14 late Friday, December 11, after the House passed the bill 344-74 on Wednesday"
+          "label": "Signature",
+          "value": "White House said President Trump signed H.R. 1520 into law on Saturday, December 12, 2026"
         },
         {
           "label": "Funding horizon",
-          "value": "Most agencies funded through March 19, 2027; VA, military construction and the legislative branch funded through fiscal 2027"
+          "value": "Most agencies funded through March 19, 2027; VA, military construction and the legislative branch funded for the full fiscal year"
         },
         {
           "label": "Status",
-          "value": "Passed both chambers; sent to President Trump, who has said he will sign"
+          "value": "Signed into law after House passage 344-74 and Senate passage 82-14; shutdown risk closed"
         }
       ],
-      "key_finding": "The midnight shutdown deadline passed with funding secured through March 19, 2027; only the presidential signature remains.",
+      "key_finding": "The stopgap is now law: funding runs through March 19, 2027 and the shutdown threat is closed.",
       "sources": [
         {
-          "title": "Reuters, US Senate passes stopgap bill to avert weekend government shutdown, December 12, 2026",
-          "url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/"
+          "title": "GSM Global News, Trump Signs Stopgap Funding Bill Into Law, Funding Government Through March 19, 2027, December 12, 2026",
+          "url": "https://gsmglobalnews.com/pa/article/d20261212-rt0955-sign1.html"
         },
         {
-          "title": "Associated Press via WVLT, Senate advances bill to avert government shutdown, December 11, 2026",
-          "url": "https://www.wvlt.tv/2026/12/11/senate-vote-avoiding-government-shutdown/"
+          "title": "America's Daily Paper, Trump Signs Stopgap Funding Bill, Averting a Shutdown and Funding the Government Into March, December 12, 2026",
+          "url": "https://americas-sunday-newspaper.vercel.app/stories/f8ae63be-d35a-4239-81c3-7b5d62ed04b1"
         },
         {
-          "title": "CNN, Senate votes to avert government shutdown ahead of midnight deadline, December 11, 2026",
-          "url": "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote?cid=external-feeds_iluminar_meta"
+          "title": "ThinkPattern, Donald Trump Signs Spending Bill to Avert Government Shutdown, December 12, 2026",
+          "url": "https://thinkpattern.ai/story/sy_7446f4fec40b"
         }
-      ]
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261212-0736-senate-stopgap-funding-through-march"
     },
     {
       "id": "scout-20261212-0734-fda-approves-lilly-foundayo-diabetes",
@@ -223,6 +223,6 @@
       "supersedes": "scout-20261211-1556-afternoon-rebound-trims-gains"
     }
   ],
-  "last_checked_at": "2026-12-12T12:56:05-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-12T13:55:47-05:00",
+  "last_check_status": "new_findings"
 }
