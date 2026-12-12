@@ -1,8 +1,38 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-12T07:38:31-05:00",
-  "as_of_et": "December 12, 2026 at 7:38 AM EST",
+  "generated_at": "2026-12-12T08:50:16-05:00",
+  "as_of_et": "December 12, 2026 at 08:50 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261212-0848-test-rehearsal-senate-stopgap",
+      "observed_at": "2026-12-12T08:48:16-05:00",
+      "title": "TEST rehearsal item — Senate stopgap funding (publisher verification only)",
+      "summary": "Nonproduction rehearsal item on a test branch, exercising the Scout v1 publisher, receipt and readback contract. It carries one already-reported fact for validation only: the Senate passed the stopgap funding bill 82-14 late Friday, averting a shutdown and funding most agencies through March 19, 2027. This item is not part of the live feed and must never be promoted to main.",
+      "tickers": [],
+      "sectors": [
+        "Macro and markets"
+      ],
+      "evidence_grade": "corroborated",
+      "status": "new",
+      "supersedes": null,
+      "observations": [
+        {
+          "label": "Rehearsal slot",
+          "value": "2026-12-12 08:30 ET test slot on branch scout-v1-test-muse-dec12"
+        },
+        {
+          "label": "Senate vote",
+          "value": "82-14 late Friday, December 11, per Associated Press reporting"
+        }
+      ],
+      "key_finding": "Rehearsal only: the v1 recovery path composes, validates and receipts a feed update on a test branch.",
+      "sources": [
+        {
+          "title": "Associated Press via WVLT, Senate advances bill to avert government shutdown, December 11, 2026",
+          "url": "https://www.wvlt.tv/2026/12/11/senate-vote-avoiding-government-shutdown/"
+        }
+      ]
+    },
     {
       "id": "scout-20261212-0736-senate-stopgap-funding-through-march",
       "observed_at": "2026-12-12T07:36:31-05:00",
@@ -167,62 +197,8 @@
           "url": "https://schummdefense.com/news/maritime/daily-maritime-intelligence-report-2026-12-12/"
         }
       ]
-    },
-    {
-      "id": "scout-20261211-1657-close-nasdaq-leads-narrow-rebound",
-      "observed_at": "2026-12-11T16:57:39-05:00",
-      "title": "Stocks close mostly higher as the Nasdaq leads a narrow chip-and-airline rebound",
-      "summary": "U.S. stocks closed mostly higher on Friday, December 11. The Nasdaq Composite rose 1.09% to 23,587.96 and the S&P 500 rose 0.28% to 7,066.17, while the Dow slipped 0.31% to 48,993.88. Broadcom rose 8.72%, Micron 6.62% and United Airlines 10.81%, while Dell fell 8.85% and energy lagged as crude stayed sharply lower.",
-      "tickers": [
-        "AVGO",
-        "MU",
-        "UAL",
-        "DELL",
-        "NVDA"
-      ],
-      "sectors": [
-        "Technology",
-        "Broad market",
-        "Energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Closing indexes",
-          "value": "Nasdaq Composite at 23,587.96, up 1.09%; S&P 500 at 7,066.17, up 0.28%; Dow at 48,993.88, down 0.31%, per WiseView's closing report and MostlyMarkets."
-        },
-        {
-          "label": "Leaders at the close",
-          "value": "United Airlines up 10.81% at $113.19, Broadcom up 8.72% at $350.80 and Micron up 6.62%, per WiseView's closing prices."
-        },
-        {
-          "label": "Laggards at the close",
-          "value": "Dell down 8.85% at $300.80 and the energy sector down 4.81%, per WiseView; Investopedia also reported Chevron down more than 5%."
-        },
-        {
-          "label": "Week in view",
-          "value": "The Dow finished the week down 3.5%, the S&P 500 down 3.1% and the Nasdaq down 2.5%, per Investopedia."
-        }
-      ],
-      "key_finding": "The rebound held into the close but stayed narrow: the Nasdaq led on chips and airlines, the Dow slipped, and energy lagged, leaving the major indexes down sharply for the week.",
-      "sources": [
-        {
-          "title": "WiseView, Nasdaq jumps 1.09% as Broadcom leads a tech rebound, December 11, 2026 close",
-          "url": "https://wiseview.ai/news/stock-market-close-2026-12-11"
-        },
-        {
-          "title": "MostlyMarkets, Stock Market Today: Chipmakers Bounce Back as Oil Drops 6%, but the Dow Slips, December 11, 2026",
-          "url": "https://mostlymarkets.org/news/2026-12-11/stock-market-today-chipmakers-bounce-back-as-oil-drops-6-but-the-dow-slips/"
-        },
-        {
-          "title": "Investopedia, Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound",
-          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261211-1556-afternoon-rebound-trims-gains"
     }
   ],
-  "last_checked_at": "2026-12-12T07:38:31-05:00",
+  "last_checked_at": "2026-12-12T08:50:16-05:00",
   "last_check_status": "new_findings"
 }

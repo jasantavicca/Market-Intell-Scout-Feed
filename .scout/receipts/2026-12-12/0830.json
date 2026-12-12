@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-12T08:30:00-05:00",
+  "operator": "muse",
+  "attempt_id": "rehearsal-dec12-0830-attempt-1",
+  "started_at": "2026-12-12T08:50:02-05:00",
+  "completed_at": "2026-12-12T08:50:16-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": "INC-2026-12-12-REH",
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "18a1281a1bdead79a3d86f54604a728752c9511f",
+  "feed_blob_sha": "a40a17c9c33b8ad0b5c18a80a583c0155c053b69",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261212-0848-test-rehearsal-senate-stopgap",
+      "url": "https://www.wvlt.tv/2026/12/11/senate-vote-avoiding-government-shutdown/",
+      "final_url": "https://www.wvlt.tv/2026/12/11/senate-vote-avoiding-government-shutdown/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
