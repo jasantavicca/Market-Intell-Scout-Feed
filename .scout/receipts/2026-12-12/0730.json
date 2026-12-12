@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-12T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "nonproduction-fixture",
+  "started_at": "2026-12-12T07:30:00-05:00",
+  "completed_at": "2026-12-12T07:40:00-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "6192c6990e1b9590e25c03a06415cca4b19a6993",
+  "feed_blob_sha": "beac14c2b1fc940c2b03419256a2e4b1c0a67db8",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261212-0739-test-fixture",
+      "url": "https://clerk.house.gov/Votes/2026354",
+      "final_url": "https://clerk.house.gov/Votes/2026354",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
