@@ -1,25 +1,14 @@
-# Tactical Scout — Shared Runbook (ChatGPT or Muse)
+# Tactical Scout — Shared Runbook (v1.0)
 
-Purpose: one process, two possible operators. The feed file is the product;
-who writes it is interchangeable. Written 2026-11-24 at Joseph's direction.
-Governance updated 2026-12-09 at Joseph's direction to mirror the
-restrictions enforced by the repo's code (`scout/schema.py`,
-`scout/runner.py`, `scout/publish.py` in Market-Intell-Scout-Feed) —
-where this runbook and the code ever disagree, the code is what the
-workflow enforces; flag the disagreement to Joseph, do not improvise.
+The public feed and exact-slot receipt are the publication deliverables.
+ChatGPT is the sole scheduled primary. Muse independently monitors and
+has standing authority to recover an eligible slot after the 20-minute grace
+window. One verified publication closes an exact slot. The standby GitHub
+research runner and repository watchdog are retired at coordinated cutover.
+CI and the shared validation code remain.
 
-## Roles (standing)
-
-- **Primary:** ChatGPT's scheduled automation runs the Scout hourly.
-- **Automatic fallback (Joseph, 2026-11-24):** Muse does nothing while the
-  automation is landing its files. If a slot is missed/unverified past the
-  watchdog's 20-minute grace, Muse runs that slot AUTOMATICALLY — no call
-  from Joseph needed (cron `scout-fallback`, hourly at ~:55 ET). Joseph is
-  notified only when a fallback ran or something is broken. A manual push
-  on Joseph's call remains available anytime.
-- **Never both for the same slot.** Before writing, the operator reads the
-  current feed: if `last_checked_at` already covers the slot being run,
-  stand down — the other operator got there first.
+Use [RUNNER.md](RUNNER.md) for the publisher, receipt, recovery and cutover
+protocol. The public feed contract below governs every operator.
 
 ## Schedule
 
@@ -100,15 +89,10 @@ Item level:
   is newest-first and capped at 5 total.
 
 Publication mechanics:
-- Use the shared gated publisher (`scout/publish.py`) when its
-  repository-scoped token is available. It refuses to publish when
-  `main` has moved since the candidate was built (expected-head
-  check) — rebuild from current `main` instead of overwriting.
-- Writes are limited to `scout-latest.json` and `.scout/heartbeat.json`.
-  Even a heartbeat-only write must validate the existing feed first.
-- Every publication is verified by strict validation of the actual
-  GitHub `main` read-back, without normalization, and a comparison of
-  intended vs. published objects.
+- Use the shared v1 publisher and exact-slot receipts described in RUNNER.md.
+- Publish the feed and receipt together in one conditional commit and verify
+  strict GitHub readback without normalization. Use a fresh head and reconcile
+  before retrying. A later public timestamp does not prove an earlier slot.
 
 Research coverage (operational, not published):
 - Every run researches all seven coverage groups — semiconductors/AI,
@@ -143,63 +127,9 @@ Research coverage (operational, not published):
 - Separate reported fact from inference in the summary; flag what remains
   unresolved (investigations, pending responses, unverified scope).
 
-## Write protocol
+## Research boundaries
 
-1. Read the current `scout-latest.json` on `main` (note its SHA and
-   `last_checked_at`). If it already covers this slot, stop.
-2. Run the sweep; build the new file content in full (schema above).
-   **Count-assert before anything else: `items` length must be 1–5
-   (see Publication restrictions). If it is over 5, trim the oldest /
-   least current items until it is 5 — do not commit an over-cap file
-   and hope; the workflow will reject it.**
-3. **Mandatory validation gate for BOTH ChatGPT and Muse:** use the shared
-   publisher when its repository-scoped token is available. When unavailable,
-   the authenticated GitHub connector is an authorized alternative ONLY if
-   the operator executes equivalent normalization and complete strict validation
-   before the SHA-conditional contents update, and strict validation of the
-   actual readback without normalization. Fetch the shared validator and apply
-   all its checks; if equivalence cannot be established, fail closed.
-   Never publish an unvalidated candidate. Preserve quiet-run items exactly.
-4. An uncorrectable violation must fail before creating a tree or commit. Keep
-   the previous valid feed and public heartbeat. Do not stamp a failed research
-   pass as quiet/successful, drop a bad item, or change its evidence meaning.
-   Successful publication uses a non-forced atomic commit and runs the SAME
-   strict validator on actual GitHub main readback, without normalization, then
-   compares intended and published objects. A mismatch or invalid readback is
-   failure; do not claim success or send a successful external heartbeat.
-5. Report to Joseph in main chat only when: a manual push was called and
-   completed, a write failed, or the read-back disagrees. Routine
-   automated slots stay silent (the watchdog reports misses on its own).
-
-## Manual push (Muse, on Joseph's call)
-
-- Joseph's call names the slot(s) to cover — usually the missed slot(s)
-  only, not the whole day.
-- Muse runs the sweep for the current time (news is weighed as of now,
-  not reconstructed for the missed hour), writes per the protocol, and
-  confirms completion in main chat with the commit and read-back result.
-- The watchdog closes its incident on the next verified check; Muse does
-  not edit the watchdog's state or logs as part of a manual push.
-
-## Boundaries
-
-- Observation and publication only: the Scout never trades, never
-  recommends, and its items carry evidence grades precisely because they
-  are intraday and not the daily edition.
-- No AI names in the feed content.
-- Governance changes (schema, schedule, grades, this runbook) go through
-  Joseph — proposal, his word, then land.
-
-
-## Reliability gate verification (December 7, 2026)
-
-- Regression checks: `python3 -m unittest discover -s tests -v` and
-  `node tests/test-consumer.cjs`. These checks use fixtures and cost no research
-  credits. The consumer regression runs the validator captured from the actual
-  live homepage, including the Eupraxia `single_source` whole-feed failure.
-- The GitHub scheduled runner calls this gate in `GitHub.publish`, not merely
-  in tests. Quiet runs and heartbeat-only probes also validate the feed.
-- External ChatGPT scheduled tasks and Muse fallback must execute the shared
-  publisher; runbook text alone does not prove those task definitions changed.
-  Verify their saved instructions and first real readback before declaring
-  end-to-end coverage. Never enable a second research publisher as a workaround.
+Use the existing seven-group sweep, dated public evidence, and the stated
+evidence-grade rules. Preserve the exact items on a quiet run. An incomplete
+sweep or failed source check never advances the public heartbeat. Quiet and
+recovered checks are recorded without routine owner alerts.

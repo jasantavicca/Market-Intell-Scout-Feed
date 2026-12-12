@@ -84,7 +84,7 @@ class SchemaTests(unittest.TestCase):
         published = json.loads(next(x['content'] for x in writes if x['path'] == r.FEED))
         validate_feed(published)
         self.assertEqual(published['items'], self.feed['items'])
-        self.assertEqual(published['generated_at'], self.feed['generated_at'])
+        self.assertEqual(published['generated_at'], CLOCK.isoformat(timespec='seconds'))
         self.assertEqual(published['last_check_status'], 'no_new_findings')
 
     def test_current_production_feed(self):

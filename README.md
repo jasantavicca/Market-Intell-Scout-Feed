@@ -9,8 +9,8 @@ minutes after that. No site rebuild is needed when new scout items land.
 
 - `scout-latest.json` — the current feed. Latest scout items only
   (max 5). A successful completed research run updates check metadata, even when findings are unchanged.
-- Nothing else belongs here. No private content, no internal notes, no
-  subscriber or financial data. Scout items only, each with its sources.
+- `.scout/receipts/` holds public operational receipts, separate from the feed.
+  Keep secrets, private notes and subscriber data out of the repository.
 
 ## Feed contract — `scout-feed-v1`
 
@@ -52,7 +52,7 @@ Rules:
   dated source link.
 - No raw markdown, no tables in the feed. Long analysis stays in the
   scout's archive record, never here.
-- Successful research always updates `last_checked_at` (ISO 8601 with America/Detroit offset) and `last_check_status` (`new_findings` or `no_new_findings`). No-change runs preserve `items`, `generated_at`, and `as_of_et` exactly. These fields record research completion, not browser fetches, connection probes, starts, failures, or the time of a later metadata repair. Verify the GitHub write by readback; failed delivery must fail the heartbeat.
-- `generated_at` and `as_of_et` describe the latest published findings; `last_checked_at` describes the last successfully completed research pass. Missing check metadata means unknown, never infer it from findings or a probe.
-
-## Check metadata migration\n\nThe initial `last_checked_at` of `2026-11-08T13:33-05:00` comes from the documented November 8 1:33 PM ET completed Scout pass with no new findings. It does not claim that research was rerun when this metadata was added. Existing findings and publication timestamps are preserved.\n
+- A completed sweep updates both Detroit-offset timestamps and the readable
+  ET label. A quiet sweep preserves the items. An exact-slot receipt proves
+  coverage, and the public timestamp reports feed freshness.
+- See [RUNNER.md](RUNNER.md) for the coordinated operator transition.
