@@ -3,12 +3,10 @@ import base64
 import copy
 import datetime as dt
 import hashlib
-import ipaddress
 import json
 import os
 from pathlib import Path
 import re
-import socket
 import sys
 import time
 import urllib.error
@@ -59,6 +57,10 @@ def request(url, token=None, payload=None, method=None, timeout=45):
                 continue
             # Do not log server response bodies or secret-bearing URLs.
             raise RuntimeError('HTTP ' + str(exc.code) + ' from ' + urllib.parse.urlsplit(url).hostname) from None
+        except OSError:
+            if payload is not None or attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
 
 
 class GitHub:
@@ -114,63 +116,13 @@ class GitHub:
         return commit['sha']
 
 
-def public_url(url):
-    p = urllib.parse.urlsplit(url)
-    if p.scheme != 'https' or not p.hostname or p.username or p.password or p.port not in (None, 443):
-        raise ValueError('Source must be public HTTPS')
-    for addr in socket.getaddrinfo(p.hostname, 443, type=socket.SOCK_STREAM):
-        if not ipaddress.ip_address(addr[4][0]).is_global:
-            raise ValueError('Non-public source address')
-    return url
-
-
-class SourceRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        public_url(newurl)
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
-
-
 def working_source(url):
-    public_url(url)
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 TacticalScout source verification'})
-    with urllib.request.build_opener(SourceRedirect()).open(req, timeout=20) as response:
-        response.read(1024)
-        return response.status == 200
-
-
-ITEM_KEYS = {'id', 'observed_at', 'title', 'summary', 'tickers', 'sectors', 'evidence_grade',
-             'observations', 'key_finding', 'sources', 'status', 'supersedes'}
+    from source import verify
+    return verify(url)['http_status'] == 200
 
 
 def validate_item(item):
     validate_schema_item(item)
-    if not isinstance(item, dict) or set(item) != ITEM_KEYS:
-        raise ValueError('Item keys violate scout-feed-v1')
-    if not re.fullmatch(r'scout-\d{8}-\d{4}-[a-z0-9-]+', item['id']):
-        raise ValueError('Invalid item ID')
-    stamp = dt.datetime.fromisoformat(item['observed_at'])
-    if stamp.utcoffset() is None or stamp.utcoffset() != stamp.astimezone(ET).utcoffset():
-        raise ValueError('Observation must carry Detroit offset')
-    for key in ('title', 'summary', 'key_finding'):
-        if not isinstance(item[key], str) or not item[key].strip():
-            raise ValueError('Missing text: ' + key)
-    if len(item['summary'].split()) > 85:
-        raise ValueError('Summary too long')
-    for key in ('tickers', 'sectors'):
-        if not isinstance(item[key], list) or not all(isinstance(x, str) for x in item[key]):
-            raise ValueError('Invalid ' + key)
-    if item['evidence_grade'] not in ('confirmed', 'corroborated', 'single-source', 'unverified'):
-        raise ValueError('Invalid evidence grade')
-    if item['status'] not in ('new', 'updated', 'resolved', 'invalidated'):
-        raise ValueError('Invalid status')
-    if item['supersedes'] is not None and not isinstance(item['supersedes'], str):
-        raise ValueError('Invalid supersedes')
-    for key, fields in [('observations', {'label', 'value'}), ('sources', {'title', 'url'})]:
-        if not isinstance(item[key], list) or not item[key]:
-            raise ValueError('Missing ' + key)
-        for row in item[key]:
-            if set(row) != fields or not all(isinstance(v, str) and v.strip() for v in row.values()):
-                raise ValueError('Invalid ' + key)
 
 
 def fingerprint(item):
@@ -224,7 +176,8 @@ def compose(current, result, clock, check_sources=True):
 def checked_feed(current, updated, completed_at):
     """Record successful research separately from the age of published findings."""
     feed = copy.deepcopy(updated if updated is not None else current)
-    feed['last_checked_at'] = completed_at.isoformat(timespec='seconds')
+    feed['generated_at'] = feed['last_checked_at'] = completed_at.isoformat(timespec='seconds')
+    feed['as_of_et'] = completed_at.strftime('%B %d, %Y at %I:%M %p %Z')
     feed['last_check_status'] = 'new_findings' if updated is not None else 'no_new_findings'
     return feed
 
