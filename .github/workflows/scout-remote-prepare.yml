@@ -12,7 +12,7 @@ on:
         type: string
   push:
     branches: [scout-v1-test-remote-validation]
-    paths: ['.github/workflows/scout-remote-prepare.yml', '.scout/remote-request.json']
+    paths: ['.scout/remote-request.json']
 permissions:
   contents: read
 jobs:
@@ -28,15 +28,6 @@ jobs:
         run: |
           curl --fail --silent --show-error --max-time 20 https://api.github.com/zen
           python3 -m unittest discover -s tests -v
-      - name: Validate actual research source fixture
-        if: github.event_name == 'push'
-        run: |
-          PYTHONPATH=scout python3 - <<'PY'
-          import json
-          from source import verify_findings
-          item = json.loads("{\"id\":\"scout-20261213-1130-hormuz\",\"title\":\"Iran claims five tanker mine incidents; unverified\",\"sources\":[{\"title\":\"Reuters via gCaptain\",\"url\":\"https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/\"},{\"title\":\"Reuters via Investing.com\",\"url\":\"https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013\"},{\"title\":\"Anadolu\",\"url\":\"https://haberintelifi.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551\"}]}")
-          print(json.dumps(verify_findings([item]), indent=2))
-          PY
       - name: Prepare branch-submitted candidate
         if: github.event_name == 'push'
         env:
