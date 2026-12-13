@@ -1,0 +1,59 @@
+{
+  "base": "ca9788490cee7950c78c054364503ccab9dd5edf",
+  "sweep": {
+    "slot": "2026-12-13T11:30:00-05:00",
+    "operator": "chatgpt",
+    "started_at": "2026-12-13T11:57:52-05:00",
+    "completed_at": "2026-12-13T11:58:02-05:00",
+    "incident": null,
+    "coverage": {
+      "semiconductors_ai": "Reuters Broadcom outlook $125B and Micron Thursday catalyst reviewed.",
+      "software_networking": "Reuters Broadcom networking and VMware; Oracle Monday financing catalyst reviewed.",
+      "power_grid": "December 13 data center briefing: ERCOT 286 of 429 lack customer, Nscale financing pause.",
+      "healthcare": "FDA oncology notices and December 13 ASH readouts reviewed; Lilly already in feed.",
+      "international": "December 13 weekend brief and BOJ December 17–18 calendar reviewed.",
+      "oil_shipping": "Reuters and Anadolu five tanker claim, JMIC December 10 advisory and AIS estimates reviewed.",
+      "macro_markets": "Friday weekly losses, VIX and Treasury yields reviewed; Sunday cash market closed."
+    },
+    "items": [
+      {
+        "id": "scout-20261213-1158-iran-five-tankers",
+        "observed_at": "2026-12-13T11:58:02-05:00",
+        "title": "Iran raises claimed Hormuz mine strikes from three to five tankers",
+        "summary": "Reuters and Anadolu report a second Iranian Revolutionary Guards statement raising the claimed total to five. Reuters could not independently verify the incidents. No new confirmed physical-flow loss is established by the claim. Brent last settled at $84.77 Friday; futures reopen Sunday evening.",
+        "tickers": [],
+        "sectors": [
+          "Oil and shipping"
+        ],
+        "evidence_grade": "unverified",
+        "observations": [
+          {
+            "label": "Claim",
+            "value": "Five alleged tanker mine incidents, up from three in the earlier statement."
+          },
+          {
+            "label": "Market backdrop",
+            "value": "Brent $84.77 at Friday settlement; no Sunday futures reaction yet."
+          },
+          {
+            "label": "Next indicators",
+            "value": "UKMTO confirmation, vessel identities, insurer reports and actual export flows."
+          }
+        ],
+        "key_finding": "Escalation in reported shipping risk, not verified tanker losses or additional physical supply disruption.",
+        "sources": [
+          {
+            "title": "Reuters via Investing.com, December 13",
+            "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+          },
+          {
+            "title": "Anadolu, December 13",
+            "url": "https://haberintelifi.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261213-0856-iran-three-tankers-mines-hormuz"
+      }
+    ]
+  }
+}
