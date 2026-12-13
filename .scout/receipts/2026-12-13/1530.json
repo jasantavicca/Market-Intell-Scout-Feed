@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-13T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "ee52efe2d7ea4c709f257449f62eb120",
+  "started_at": "2026-12-13T15:30:04-05:00",
+  "completed_at": "2026-12-13T15:30:19-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "9b0063cafb646f69af8aba3b5593320be6a9711e",
+  "feed_blob_sha": "978fb74903c426536216059c9392e34a9722015b",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261213-1530-wti-managed-money-net-short",
+      "url": "https://www.cftc.gov/dea/futures/petroleum_sf.htm",
+      "final_url": "https://www.cftc.gov/dea/futures/petroleum_sf.htm",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
