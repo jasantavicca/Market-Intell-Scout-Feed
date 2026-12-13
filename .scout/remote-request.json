@@ -1,54 +1,65 @@
 {
-  "base": "cf0ad2120673a6157311508afc0a546c7940d0b0",
+  "base": "ee0ffb5825f36bc40fbdde72fec6caa28e9dd819",
   "sweep": {
-    "slot": "2026-12-13T16:30:00-05:00",
+    "slot": "2026-12-13T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-13T16:30:01-05:00",
-    "completed_at": "2026-12-13T16:30:27-05:00",
+    "started_at": "2026-12-13T18:33:49-05:00",
+    "completed_at": "2026-12-13T18:34:47-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Reuters Friday closing recap and Sunday week-ahead reports on Nvidia export scrutiny, Friday semiconductor rebound, and Micron earnings.",
-      "software_networking": "Reviewed Oracle earnings and AI financing risks, Friday networking/software divergence in Buildout sector recap; no new company-specific networking catalyst surfaced.",
-      "power_grid": "Checked ERCOT December 10 primary eligibility release and December 13 Texas Public Radio coverage; quantified eligible load and upcoming December 17 meeting.",
-      "healthcare": "Checked FDA December 11 rare-disease approval and December 12 biotech filing digest including already-published Vanda CRL; no additional market move confirmed.",
-      "international": "Reviewed Reuters Friday global market recap and Sunday week-ahead coverage of ECB, BOE and BOJ decisions; no new Sunday cash-session pricing.",
-      "oil_shipping": "Checked MARAD active advisories, UKMTO notices, differing AIS transit estimates, Saudi pipeline/Red Sea claims, Friday oil and XLE/XOP moves, EIA inventory and SPR, API December 8, CFTC positioning, Baker Hughes rig count, IEA December report, OPEC report page and OFAC recent actions. No independently established incremental weekend supply loss; timing and coverage conflicts in transit reports preclude a new flow claim.",
-      "macro_markets": "Checked Reuters closing recap and IBD Sunday week-ahead market breadth, rate outlook, earnings and economic releases; Friday prices remain latest cash session."
+      "semiconductors_ai": "Checked the Sunday Nasdaq futures rebound, Friday chip-sector and Nvidia action, and Micron's Thursday reporting catalyst.",
+      "software_networking": "Reviewed Oracle's Monday earnings date and prior Synopsys and Ciena results for AI design software and optical networking demand. No fresh material company update surfaced in those checks.",
+      "power_grid": "Reviewed ERCOT's official Batch Zero audit and data-center impact releases against the finding already on the feed.",
+      "healthcare": "Checked the Sunday ASH readout calendar, including ADC Therapeutics LOTIS-7, plus Friday's Lilly approval and Vanda complete response letter already covered in the feed.",
+      "international": "Checked the Japan Tankan timetable and yen risk, Friday's Asia and Europe selloff, and Monday foreign-market and ADR reopening context.",
+      "oil_shipping": "Reviewed UKMTO/JMIC and MARAD for Hormuz and Red Sea risk, tanker tracking and insurance reporting, and Saudi oil-infrastructure claims. Checked WTI and Brent contract timing and latest comparable settlement, Friday's XLE/XOP weakness, DOE/EIA inventory, refinery and SPR data, OFAC updates and the API, CFTC, Baker Hughes and IEA/OPEC reporting cycle. No reliable comparable reopening crude quote or incremental physical-flow confirmation was established in this pass. Reviewed BP's new US gas partnership.",
+      "macro_markets": "Cross-checked Sunday US index futures up roughly 0.3–0.4% early against Friday cash breadth, Treasury yields and VIX, and reviewed the week-ahead rates and economic data calendar."
     },
     "items": [
       {
-        "id": "scout-20261213-1630-ercot-large-load-audit",
-        "observed_at": "2026-12-13T16:30:27-05:00",
-        "title": "Texas grid audit clears 155.6 GW of proposed large loads for further study",
-        "summary": "ERCOT said December 10 that 234 of 252 Batch Zero large-load proposals, representing 155.6 GW of 166.8 GW of requested capacity, met eligibility criteria to proceed. Texas Public Radio highlighted the audit December 13. The regulator discusses the reports December 17, and ERCOT plans to resume the study in January. Eligibility is not a power-delivery commitment or proof of future realized demand.",
-        "tickers": [],
+        "id": "scout-20261213-1834-bp-socar-us-gas",
+        "observed_at": "2026-12-13T18:34:47-05:00",
+        "title": "BP brings SOCAR into a US natural gas development",
+        "summary": "BP announced a definitive agreement for Azerbaijan's state oil company SOCAR to take a non-operated interest in a north Louisiana gas development. BP's bpx unit will operate the wells and expects drilling to finish in 2027. A separate framework covers possible additional interests and development across roughly 12,000 East Texas acres. Financial terms were undisclosed. BP's US shares had fallen 5.54% Friday before the announcement.",
+        "tickers": [
+          "BP"
+        ],
         "sectors": [
-          "Data-center power, utilities and grid"
+          "Energy",
+          "Natural gas"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Audit",
-            "value": "234 of 252 facilities eligible; 155,555 MW of 166,798 MW proposed peak load; 18 facilities disqualified from Batch Zero."
+            "label": "Market backdrop",
+            "value": "BP's US shares closed at $41.78, down 5.54%, at 4 PM ET Friday. The Sunday announcement came after that close."
           },
           {
-            "label": "Market context",
-            "value": "No Sunday equity trading; this is an infrastructure pipeline indicator, not a new stock-price move."
+            "label": "Definitive deal",
+            "value": "SOCAR takes a non-operated interest in a north Louisiana gas development. bpx retains operatorship and expects drilling to finish in 2027."
           },
           {
-            "label": "Next indicators",
-            "value": "December 17 PUCT meeting, January study restart, actual interconnection agreements, financing and equipment orders."
+            "label": "What to watch",
+            "value": "Monday price reaction, any disclosure of capital or production commitments, and whether the separate framework turns into a signed deal."
           }
         ],
-        "key_finding": "The audit establishes a sizable qualified project pipeline, but construction, financing and grid-capacity constraints will determine actual demand for generation and electrical equipment.",
+        "key_finding": "This is SOCAR's first investment in BP's US onshore business. It brings in a partner while BP keeps operational control. The financial impact remains unclear without deal terms.",
         "sources": [
           {
-            "title": "ERCOT primary release, December 10",
-            "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data"
+            "title": "BP announcement, December 13",
+            "url": "https://www.bp.com/press-and-publications/press-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development"
           },
           {
-            "title": "Texas Public Radio / Houston Public Media, December 13",
-            "url": "https://www.tpr.org/environment/2026-12-13/texas-power-use-could-triple-by-2032-due-to-data-centers-ercot-audit-finds"
+            "title": "Reuters via MarketScreener, December 13",
+            "url": "https://uk.marketscreener.com/news/bp-s-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-ce7850d9da8cff21"
+          },
+          {
+            "title": "Stock Analysis, BP historical prices",
+            "url": "https://stockanalysis.com/stocks/bp/history/"
+          },
+          {
+            "title": "Investing.com, BP ADR historical prices",
+            "url": "https://www.investing.com/equities/bp-plc-historical-data"
           }
         ],
         "status": "new",
