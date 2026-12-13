@@ -1,66 +1,116 @@
 # Tactical Scout v1.0 operations
 
-ChatGPT is the sole scheduled primary, daily at :30 from 07:30 through
-20:30 America/Detroit. Muse monitors the exact slot and may recover it after
-the 20-minute grace window. No GitHub Actions job runs production research.
-CI still validates proposed and published feed data. The old
-`.scout/heartbeat.json` is historical.
+Updated December 13, 2026.
 
-Keep the research-to-publication chain as short as practical. Retained
-dependencies need bounded failure handling and automatic recovery. Record
-recovered failures. Alarm the owner only when publication is still unverified
-after the primary and authorized recovery paths are exhausted.
+Use this procedure for scheduled publication, manual recovery, and
+independent verification. Follow [SCOUT-RUNBOOK.md](SCOUT-RUNBOOK.md)
+for market-research scope, evidence, alerts, and the public feed contract.
 
-## Operator contract
+## Scheduled entry point
 
-1. Obtain the exact slot receipt path `.scout/receipts/YYYY-MM-DD/HHMM.json`,
-   branch head and feed before research. A verified receipt closes the slot.
-   A current public timestamp with a missing receipt calls for reconciliation.
-2. Collect the existing seven-group research output. Add `slot`, `operator`
-   (`chatgpt` or `muse`), the actual Detroit offset timestamps `started_at`
-   and `completed_at`, and `incident` (null for primary, `INC-…` for recovery).
-   Submit within the slot. Preserve the original research timestamps on retry.
-3. Invoke `python3 scout/slot.py publish sweep.json --revision <code-sha>`
-   with a repository-scoped credential, or use the connector route below.
-   The publisher validates the base, composes the feed, validates public DNS
-   and HTTPS 200 for a source on each new item, and serializes strictly.
-   It tests alternate resolvers and source links on failure. It advances the
-   branch without force and verifies the exact feed and receipt at the
-   resulting commit. A quiet sweep preserves the items and advances both
-   completion timestamps.
-4. For a connector runtime, use `slot.py prepare` with the exact current
-   feed and head. Verify any exact-slot receipt before calling prepare. Create
-   one tree containing only the returned feed and receipt, with one parent at
-   the captured head. Advance the branch with the expected SHA and no force.
-   Fetch the receipt from the branch plus both files from the publication
-   commit. Run `slot.py verify` against those files, the commit SHA, and
-   GitHub's returned feed blob SHA. On conflict refetch and reconcile the
-   exact slot before retrying. After an ambiguous write, inspect the
-   already-committed receipt before creating a new commit. Cap retries at
-   three. Do not perform a feed-only write as a fallback.
-5. The immutable receipt in the publication commit stores the feed blob SHA.
-   The containing commit supplies the receipt's commit SHA, which cannot be
-   embedded in that commit. `slot.py inspect <slot>` reconstructs that link
-   and verifies the receipt against the strict feed readback. Record
-   browser-rendered site visibility against this exact commit separately
-   from publishing. A site mismatch does not erase a verified write.
+ChatGPT is the sole scheduled primary. Slots are daily at :30 from 07:30
+through 20:30 America/Detroit, including weekends. Muse independently
+monitors exact slots and may recover an eligible slot after the 20-minute
+grace period. GitHub Actions prepares and validates submitted research.
+The old scheduled GitHub research runner, repository watchdog, and
+`.scout/heartbeat.json` are retired.
 
-## Independent monitoring
+Use the exact scheduled occurrence when provided. If the scheduler wakes
+early, wait until that slot opens before starting the sweep or recording
+`started_at`. When the scheduled occurrence is unavailable, use the next
+eligible slot if its start is within five minutes, otherwise use the
+currently active eligible slot. Stand down if there is no eligible slot.
+Use actual Detroit-offset times throughout. A slot ends one hour after
+it starts. Prepare its sweep before that deadline.
 
-`python3 scout/slot.py monitor <slot>` reports primary verification and public
-feed freshness separately and returns the next action. Muse should act on
-`recover` using the same publisher, recheck immediately before moving the
-branch, and record the incident ID. During recovery, retry bounded transient
-source and GitHub errors. When retries are exhausted, recheck with
-`--recovery-exhausted`. Use the returned per-slot alarm key to deduplicate
-delivery. A recoverable failure and a successful Muse recovery belong in the
-incident record. Preserve exact receipt results, site observations, and incident
-outcomes in the monitoring record. Historical slots without evidence are
-unknown. A repair or absorbed interval cannot count as a primary success.
+## Publication flow
 
-The monitor and publisher are called by the external operators. There is no
-new scheduler. For cutover, prove both operators can run the same validated
-route, then switch their instructions together with merging this change.
-Keep the prior configuration ready for rollback without enabling two primaries.
-Verify the live site's rendered panel, and track 98 slots over seven consecutive
-days. Muse recoveries count separately and leave a primary miss.
+1. **Connect and reconcile.** Use the authenticated GitHub connector for
+   `jasantavicca/Market-Intell-Scout-Feed`. Read the `main` commit SHA,
+   the feed at that commit, its blob SHA, and the exact receipt path
+   `.scout/receipts/YYYY-MM-DD/HHMM.json`. Verify any existing receipt
+   with the feed at its publication commit, then stand down. If the
+   public check time covers the slot and the receipt is missing, reconcile
+   before publishing. This route uses the connector's authentication for
+   GitHub operations and a GitHub-hosted job for source networking.
+   A local publisher token or local public DNS is unnecessary.
+2. **Complete the research.** Apply the governance above and record a
+   sweep with keys `slot`, `operator`, `started_at`, `completed_at`,
+   `incident`, `coverage`, and `items`. Use `chatgpt` and a null
+   incident for the primary. Muse uses `muse` and an `INC-…` incident.
+   The coverage object maps `semiconductors_ai`, `software_networking`,
+   `power_grid`, `healthcare`, `international`, `oil_shipping`, and
+   `macro_markets` to factual descriptions of the completed checks.
+3. **Submit for hosted preparation.** Use the connector to update
+   `.scout/remote-request.json` on `scout-v1-test-remote-validation`
+   with `{"base":"<full main commit SHA>","sweep":{...}}`. Use the current
+   request blob SHA for the update and retain the resulting request
+   commit SHA. A push to that path starts
+   [Scout remote preparation](https://github.com/jasantavicca/Market-Intell-Scout-Feed/blob/scout-v1-test-remote-validation/.github/workflows/scout-remote-prepare.yml).
+   The job reads the submitted payload at the triggering commit and
+   the feed at its declared base. It runs the shared `scout/slot.py prepare`
+   at pinned revision `4c074916e6f7229336973dc7fd160b5006dd1b04`.
+   The source gate checks public DNS and HTTPS 200 and tries alternate
+   links when needed. Discovery excerpts cannot satisfy that gate.
+4. **Verify the prepared candidate.** Find the push run by the exact
+   request commit SHA and require a successful preparation job with
+   `scout-prepared/intended.json` (the `intended.json` file in the
+   `scout-prepared` artifact). The job logs also emit that exact JSON
+   when artifact retrieval is unavailable. Require the intended
+   `scout-latest.json` and only the exact-slot receipt, matching the
+   submitted slot and base. Confirm the receipt's validation revision
+   and the canonical feed blob hash. Use the prepared bytes for each
+   file with the shared serializer, including the final newline.
+5. **Publish atomically.** Recheck the live head and exact receipt
+   immediately before writing. Create a Git tree based on the captured
+   production head's tree with only the two prepared file changes.
+   Create one commit with that head as its sole parent. Verify the
+   staged diff contains exactly the feed and receipt. Update `main`
+   through the connector with `expected_sha` equal to the captured
+   parent and `force=false`. A new head requires reconciliation and
+   fresh preparation against the new base, using the original research
+   timestamps and rechecking the sweep against the new feed.
+6. **Verify GitHub and the website.** Fetch both files at the production
+   commit and confirm the exact receipt is present on `main`. Compare
+   both files byte for byte and confirm their Git blob SHAs. Use
+   `python3 scout/slot.py verify intended.json readback.json --commit <commit-sha> --file-sha <feed-blob-sha>`
+   at the pinned revision, where the readback maps the two paths to the
+   GitHub objects. Verify the production CI result for that commit.
+   Open the [live Tactical Scout panel](https://marketinteloutlook.com/#tactical-scout)
+   read-only in a browser and check that the rendered timestamp, status,
+   and findings match that publication. Record GitHub readback and site
+   visibility separately. When the site shows a later feed, report which
+   slot was visible and whether the intended publication could be verified
+   on the site.
+
+The December 13 11:30 AM ET recovery exercised this route. Hosted
+preparation accepted an alternate source after the first returned HTTP
+403. The conditional write, exact readback, production CI, and rendered
+panel were verified. [Preparation run](https://github.com/jasantavicca/Market-Intell-Scout-Feed/actions/runs/49137395075)
+· [Production commit](https://github.com/jasantavicca/Market-Intell-Scout-Feed/commit/661523c51390423961622fe231c9184f47c3a5c7)
+
+## Recovery and alerts
+
+Use `python3 scout/slot.py monitor <slot>` to distinguish exact-slot
+verification from public feed freshness. Muse acts on `recover` through
+the publication flow above. A verified receipt closes the slot.
+`python3 scout/slot.py inspect <slot>` reconstructs the publication commit
+from receipt history and verifies its feed and blob SHA.
+
+Use at most three attempts for transient source or GitHub failures.
+After a conflict or uncertain write, reconcile the current head and
+receipt before retrying. Preserve the original research timestamps.
+Never force a branch update, use a feed-only fallback, or synthesize a
+heartbeat for incomplete research. A missing historical receipt stays
+unverified. An already-verified commit stands even if the website
+visibility check fails. Continue with read-only website verification
+without rewriting the feed.
+
+Record recovered errors with the exact slot and relevant attempt, run,
+or commit. Successful quiet checks need no alert. When primary and
+authorized recovery are exhausted, use `monitor --recovery-exhausted`
+and its per-slot alarm key to deduplicate owner alerts. Report the
+failed stage, observed error, last verified feed time, and unresolved
+status. Keep independent site observations in the same monitoring record.
+Muse recoveries count separately from primary success. Track the
+coordinated cutover through 98 slots over seven consecutive days.

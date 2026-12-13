@@ -1,20 +1,51 @@
-# Tactical Scout — Shared Runbook (v1.0)
+# Tactical Scout governance (v1.0)
 
-The public feed and exact-slot receipt are the publication deliverables.
-ChatGPT is the sole scheduled primary. Muse independently monitors and
-has standing authority to recover an eligible slot after the 20-minute grace
-window. One verified publication closes an exact slot. The standby GitHub
-research runner and repository watchdog are retired at coordinated cutover.
-CI and the shared validation code remain.
+Updated December 13, 2026.
 
-Use [RUNNER.md](RUNNER.md) for the publisher, receipt, recovery and cutover
-protocol. The public feed contract below governs every operator.
+[RUNNER.md](RUNNER.md) is the operating procedure for the scheduled
+ChatGPT primary and Muse's independent monitoring and recovery. This
+document defines research, evidence, and feed policy.
 
-## Schedule
+## Research mandate
 
-- Daily (weekends included), hourly at :30 from 07:30 through 20:30
-  America/Detroit, inclusive (14 slots/day).
-- Each slot: one research sweep, one feed write, one read-back verification.
+Market research only. The former AI Trading Sandbox remains suspended.
+Never simulate, initiate, approve, recommend, or record trades or track
+former portfolio targets.
+
+Every sweep covers semiconductors and AI infrastructure, software and
+networking, data-center power/utilities/grid, healthcare and biotech,
+international markets and ADRs, oil and shipping, and macro and markets.
+An empty findings list requires a completed pass across all seven groups.
+
+Look for notable movers, outsized dislocations, emerging sector rotation,
+and fundamentally strong companies or funds temporarily depressed by news
+or market conditions. Check consequential announcements, earnings and
+other catalysts, regulatory and export-control actions, M&A, leadership
+changes, breadth, rates, volatility, and macro and geopolitical developments.
+
+Give oil early warning priority. Check Hormuz and Red Sea transit, MARAD
+and UKMTO, tanker and freight stress, pipeline and refinery changes,
+DOE/SPR and OFAC actions, credible escalation or de-escalation, Brent and
+WTI, XLE and XOP relative strength, API and EIA data, and slower CFTC,
+rig-count, IEA and OPEC indicators. Distinguish leading indicators,
+market confirmation, verified physical-flow changes, and noise.
+
+Seek two independently originating sources for each consequential finding,
+prefer primary evidence, and grade single-source and unverified reports
+accordingly. Distinguish reported facts from inference and label
+premarket observations. Use dated public evidence. Keep credentials,
+private notes, and subscriber data out of the public repository.
+
+## Alert policy
+
+Send market alerts for meaningful evidence-backed movers or unusually
+compelling watch-list developments. Include the ticker or sector, move and
+observation time, catalyst, fundamental assessment, significance, risks or
+invalidation, next indicators, and credible source links. Keep the alert
+concise and omit routine trading-policy footers. Quiet checks and recovered
+transient failures are recorded without routine owner alerts. Follow the
+incident handling in [RUNNER.md](RUNNER.md#recovery-and-alerts) for
+publication problems.
 
 ## The feed contract (do not change without Joseph's approval)
 
@@ -30,16 +61,14 @@ protocol. The public feed contract below governs every operator.
 ### Publication restrictions (enforced by the code — every write must comply)
 
 Source of truth: `scout/schema.py` (`validate_feed` / `validate_item`),
-`scout/runner.py` (`compose` / `validate_item`), `scout/publish.py`.
-The GitHub workflow runs the test suite against these rules on every
-push touching the feed; a violating file fails validation.
+`scout/runner.py` (`compose`), `scout/source.py` and `scout/slot.py`.
+The production CI workflow tests the shared rules and website consumer on
+pushes that touch the feed.
 
 Feed level:
 - Exactly the six top-level keys above — no more, no fewer.
   `feed_version` must be exactly `"scout-feed-v1"`.
 - **`items` must contain between 1 and 5 items — never more than 5.**
-  (Root cause of the 2026-12-09 workflow #88 failure: the fallback
-  carried 9 items because this cap was missing from this runbook.)
   When new findings would push the list past 5, the newest findings
   win and the oldest / least current items drop off.
 - `generated_at` and `last_checked_at` must be ISO-8601 timestamps
@@ -53,8 +82,7 @@ Item level:
   letters, digits, hyphens). No duplicate IDs in the feed.
 - `observed_at` must be an ISO-8601 timestamp with the Detroit offset,
   must not be later than the run's `last_checked_at`, and (runner rule)
-  must fall within 30 minutes of the run's clock — never manufacture
-  historical observations.
+  must fall within 30 minutes of the actual sweep completion time.
 - `title`, `summary`, `key_finding` must be non-empty text.
   `summary` is at most 85 words (research instructions target 2–4
   plain-English sentences, roughly 60 words).
@@ -80,7 +108,7 @@ Item level:
 - `sources` is a non-empty list; each entry has exactly `title` and
   `url`, both non-empty strings. A URL must be http/https with a
   hostname, no credentials, no whitespace. The runner additionally
-  requires at least one source per new item to be a working public
+  requires at least one source per new finding to be a working public
   HTTPS URL (resolves publicly, returns 200). No fabricated URLs,
   quotes, prices, or dates.
 - An item whose ID or content already appears in the current feed is
@@ -88,48 +116,9 @@ Item level:
 - A single run contributes at most 5 new findings; the published list
   is newest-first and capped at 5 total.
 
-Publication mechanics:
-- Use the shared v1 publisher and exact-slot receipts described in RUNNER.md.
-- Publish the feed and receipt together in one conditional commit and verify
-  strict GitHub readback without normalization. Use a fresh head and reconcile
-  before retrying. A later public timestamp does not prove an earlier slot.
-
-Research coverage (operational, not published):
-- Every run researches all seven coverage groups — semiconductors/AI,
-  software/networking, power/grid, healthcare, international,
-  oil/shipping, macro/markets — even when nothing qualifies. An empty
-  findings list is valid only after that full pass.
-
-## Heartbeat rule (what the watchdog judges)
-
-- EVERY run updates `last_checked_at` (ISO-8601 with ET offset) and
-  `last_check_status` — `"new_findings"` or `"no_new_findings"` — and
-  commits, even when the sweep found nothing. A quiet run is a completed
-  check; the heartbeat fields are how anyone can prove it.
-- `generated_at` / `as_of_et` move with the write.
-- Items list carries the current findings set, trimmed to the 5-item
-  cap (see Feed contract); a no-findings run leaves the items as they
-  were and only the heartbeat changes.
-
-## Research sweep (per slot)
-
-- Scope: breaking moves in stocks, sectors, and commodities; market-moving
-  news since the previous slot — leadership/governance shocks, M&A,
-  regulatory/export-control actions, large premarket/intraday moves,
-  commodity dislocations.
-- Every item checked against at least two independent sources, primary
-  source preferred (company announcement, official release, filing).
-  Single-source items are graded accordingly, never upgraded silently.
-- Evidence grades are exactly `confirmed`, `corroborated`, `single-source`,
-  and `unverified`. Serialization normalizes recognized case, whitespace and
-  underscore variants (including `single_source`); unknown grades fail closed.
-  Normalization must never upgrade evidence. Label premarket figures as premarket.
-- Separate reported fact from inference in the summary; flag what remains
-  unresolved (investigations, pending responses, unverified scope).
-
-## Research boundaries
-
-Use the existing seven-group sweep, dated public evidence, and the stated
-evidence-grade rules. Preserve the exact items on a quiet run. An incomplete
-sweep or failed source check never advances the public heartbeat. Quiet and
-recovered checks are recorded without routine owner alerts.
+A completed quiet sweep retains the exact items, sets
+`last_check_status` to `no_new_findings`, and advances `generated_at`,
+`as_of_et`, and `last_checked_at` using the actual completion time.
+An incomplete sweep or failed source gate leaves the public feed
+untouched. The public timestamp shows freshness. The exact-slot receipt
+establishes coverage.
