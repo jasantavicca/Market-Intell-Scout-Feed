@@ -1,8 +1,46 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T10:53:57-05:00",
-  "as_of_et": "December 13, 2026 at 10:53 AM UTC-05:00",
+  "generated_at": "2026-12-13T11:58:02-05:00",
+  "as_of_et": "December 13, 2026 at 11:58 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261213-1158-iran-five-tankers",
+      "observed_at": "2026-12-13T11:58:02-05:00",
+      "title": "Iran raises claimed Hormuz mine strikes from three to five tankers",
+      "summary": "Reuters and Anadolu report a second Iranian Revolutionary Guards statement raising the claimed total to five. Reuters could not independently verify the incidents. No new confirmed physical-flow loss is established by the claim. Brent last settled at $84.77 Friday; futures reopen Sunday evening.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping"
+      ],
+      "evidence_grade": "unverified",
+      "observations": [
+        {
+          "label": "Claim",
+          "value": "Five alleged tanker mine incidents, up from three in the earlier statement."
+        },
+        {
+          "label": "Market backdrop",
+          "value": "Brent $84.77 at Friday settlement; no Sunday futures reaction yet."
+        },
+        {
+          "label": "Next indicators",
+          "value": "UKMTO confirmation, vessel identities, insurer reports and actual export flows."
+        }
+      ],
+      "key_finding": "Escalation in reported shipping risk, not verified tanker losses or additional physical supply disruption.",
+      "sources": [
+        {
+          "title": "Reuters via Investing.com, December 13",
+          "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+        },
+        {
+          "title": "Anadolu, December 13",
+          "url": "https://haberintelifi.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261213-0856-iran-three-tankers-mines-hormuz"
+    },
     {
       "id": "scout-20261213-0956-saudi-coalition-intercepts-houthi-drone-riyadh",
       "observed_at": "2026-12-13T09:56:20-05:00",
@@ -170,53 +208,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261212-0736-senate-stopgap-funding-through-march"
-    },
-    {
-      "id": "scout-20261212-0734-fda-approves-lilly-foundayo-diabetes",
-      "observed_at": "2026-12-12T07:34:31-05:00",
-      "status": "new",
-      "supersedes": null,
-      "title": "FDA approves Lilly's Foundayo GLP-1 pill for type 2 diabetes",
-      "summary": "The FDA on Friday approved Eli Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, to improve blood sugar in adults with type 2 diabetes, expanding the drug beyond its April approval for obesity. Lilly said the ACHIEVE trial program showed stronger blood-sugar and weight results than oral semaglutide, dapagliflozin and insulin glargine. The pill is taken with no food or drink restrictions, a convenience edge over Novo Nordisk's rival Ozempic pill.",
-      "tickers": [
-        "LLY",
-        "NVO"
-      ],
-      "sectors": [
-        "Healthcare"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Approval",
-          "value": "FDA approved Foundayo (orforglipron) for glycemic control in adults with type 2 diabetes on December 11, 2026"
-        },
-        {
-          "label": "Evidence",
-          "value": "Five clinical studies in adults whose blood sugar was not adequately controlled, per the FDA via Reuters; Lilly cites head-to-head ACHIEVE trials against oral semaglutide, dapagliflozin and insulin glargine"
-        },
-        {
-          "label": "Availability",
-          "value": "Now available via LillyDirect, U.S. retail pharmacies and telehealth providers, per Lilly"
-        }
-      ],
-      "key_finding": "Lilly's once-daily GLP-1 pill now covers both obesity and type 2 diabetes in the U.S., widening its position against Novo Nordisk's Ozempic pill.",
-      "sources": [
-        {
-          "title": "Reuters, US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes, December 11, 2026",
-          "url": "https://www.reuters.com/legal/litigation/us-fda-approves-lillys-foundayo-pill-adults-with-type-2-diabetes-2026-12-11/"
-        },
-        {
-          "title": "Eli Lilly press release via PressReach, FDA approves Foundayo (orforglipron) for adults with type 2 diabetes, December 11, 2026",
-          "url": "https://pressreach.com/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes"
-        },
-        {
-          "title": "Morningstar (Dow Jones), Eli Lilly's GLP-1 pill wins approval for type 2 diabetes, December 11, 2026",
-          "url": "https://www.morningstar.com/news/dow-jones/202612116609/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes"
-        }
-      ]
     }
   ],
-  "last_checked_at": "2026-12-13T10:53:57-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-13T11:58:02-05:00",
+  "last_check_status": "new_findings"
 }
