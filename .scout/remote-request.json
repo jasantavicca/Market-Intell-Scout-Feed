@@ -1,60 +1,65 @@
 {
-  "base": "baa4e721d53c0d766aa975d4c0bbbc11a2630345",
+  "base": "9b0063cafb646f69af8aba3b5593320be6a9711e",
   "sweep": {
-    "slot": "2026-12-13T14:30:00-05:00",
+    "slot": "2026-12-13T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-13T14:52:20-05:00",
-    "completed_at": "2026-12-13T14:53:35-05:00",
+    "started_at": "2026-12-13T15:30:04-05:00",
+    "completed_at": "2026-12-13T15:30:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Friday's semiconductor rebound and Nvidia export scrutiny against Reuters and AP, and checked the coming Micron earnings catalyst.",
-      "software_networking": "Reviewed Synopsys and Ciena earnings and guidance, Friday software versus networking divergence, and Oracle's scheduled Monday earnings.",
-      "power_grid": "Reviewed Texas large-load and interconnection reporting and the Nscale construction pause in BNY's Asia recap and MarketWatch's Texas grid coverage.",
-      "healthcare": "Checked Lilly's Foundayo diabetes approval, Vanda's imsidolimab complete response letter, and the reported Friday after-hours Vanda move.",
-      "international": "Reviewed Asian cash-market selling and European weakness, yen intervention watch, and the ADR-market recap ahead of Monday reopening.",
-      "oil_shipping": "Reviewed MARAD and UKMTO/JMIC advisories, Hormuz and Red Sea claims, the Saudi pipeline and Jeddah reports, tanker transit and insurance reporting, weekly EIA/SPR and recent OFAC activity, and Friday oil settlements and XLE/XOP relative weakness. Checked the inventory, positioning, rig-count and producer-report cycle against the API/EIA release schedule, CFTC, Baker Hughes and IEA/OPEC background. Conflicting transit reports did not establish an incremental physical disruption during this sweep.",
-      "macro_markets": "Reviewed Friday equity breadth and sector divergence, Treasury yields and volatility, the Fed outlook and upcoming US data, and Sunday futures reopening timing."
+      "semiconductors_ai": "Reviewed Friday semiconductor rebound, Nvidia export-control scrutiny and upcoming Micron earnings against Reuters, IBD and MarketWatch; no new Sunday trading.",
+      "software_networking": "Reviewed Oracle Monday earnings catalyst, AI financing and networking news searches; no new material company announcement identified.",
+      "power_grid": "Reviewed ERCOT Dec 10 data-center impact and eligibility releases and Dec 11 utility sector digest; no new Sunday catalyst identified.",
+      "healthcare": "Reviewed Dec 11 biotech filings/release list including already-published Vanda CRL; no fresh material Sunday finding surfaced.",
+      "international": "Reviewed Reuters global market wrap and Friday Asia/Europe weakness on AI concerns; no new regular-session prices.",
+      "oil_shipping": "Reviewed live AIS estimates with differing coverage, MARAD active Hormuz/Red Sea advisories, UKMTO search, prior tanker claims, Brent/WTI Friday settlement context, XLE/XOP closes, EIA inventory/SPR data, IEA December report, CFTC positions, rig count and searches for API/OPEC/OFAC/DOE and pipeline/refinery developments; no independently verified incremental physical-flow loss; positioning dislocation identified.",
+      "macro_markets": "Reviewed Reuters and AP Friday index close/weekly losses, yields and VIX context and next week's macro and earnings calendar."
     },
     "items": [
       {
-        "id": "scout-20261213-1453-vanda-quimilza-fda-delay",
-        "observed_at": "2026-12-13T14:53:35-05:00",
-        "title": "Vanda fell about 8% after hours after FDA sought manufacturing fixes for Quimilza",
-        "summary": "Vanda said the FDA issued a complete response letter for Quimilza, its investigational treatment for generalized pustular psoriasis, citing deficiencies at a third-party facility and requesting further vial-seal validation. The company said the letter identified no clinical efficacy or safety deficiencies. VNDA fell about 8% in Friday after-hours trading after closing at $5.82.",
+        "id": "scout-20261213-1530-wti-managed-money-net-short",
+        "observed_at": "2026-12-13T15:30:19-05:00",
+        "title": "WTI managed money turns net short ahead of Sunday futures reopening",
+        "summary": "CFTC futures-only data for December 8 show managed money at net short 5,920 NYMEX WTI contracts, versus net long 11,962 a week earlier. Friday's energy selloff followed de-escalation hopes, while weekend Hormuz risk remains unresolved. Positioning is a lagged vulnerability indicator, not evidence of additional physical supply loss or a forecast of an oil rebound.",
         "tickers": [
-          "VNDA"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Healthcare and biotech"
+          "Oil and shipping"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Market reaction",
-            "value": "December 11 after hours: approximately −8% versus the $5.82 regular-session close. Next regular-session reaction pending."
+            "label": "Positioning",
+            "value": "December 8 snapshot: 140,388 long and 146,308 short managed-money contracts; net -5,920, down 17,882 week over week. Released December 11."
           },
           {
-            "label": "Fundamental impact",
-            "value": "Approval timing is delayed. The cited issues concern manufacturing, according to Vanda."
+            "label": "Market context",
+            "value": "Friday December 11: XOP closed down about 5.75%; energy shares weakened as oil fell. No Sunday futures price yet."
           },
           {
-            "label": "What to watch",
-            "value": "Corrective work at the supplier, FDA acceptance of a resubmission, any new review timeline, and Monday regular-session pricing."
+            "label": "Next indicators",
+            "value": "Sunday futures reopening, independently verified transit/export changes and next CFTC report. Continued de-escalation or weaker demand may outweigh positioning."
           }
         ],
-        "key_finding": "The manufacturing delay pushes out a potential new product launch. The timetable depends on remediation and FDA review.",
+        "key_finding": "The shift to net short increases potential sensitivity to a renewed supply-risk shock, but does not establish its occurrence or direction of prices.",
         "sources": [
           {
-            "title": "Vanda Pharmaceuticals via PR Newswire and Stock Titan, December 11",
-            "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-9p4qdy1zdiyt.html"
+            "title": "CFTC disaggregated petroleum futures-only report, December 8 positions",
+            "url": "https://www.cftc.gov/dea/futures/petroleum_sf.htm"
           },
           {
-            "title": "RTTNews via Nasdaq, December 11",
-            "url": "https://www.nasdaq.com/articles/vanda-receives-fda-complete-response-letter-quimilza-application-stock-drops-after-hours"
+            "title": "Arc Research, CFTC positioning calculation, December 11",
+            "url": "https://www.getarcresearch.com/commodities/crude-oil-wti/cot"
           },
           {
-            "title": "Wall Street Observer, December 11",
-            "url": "https://wallstreetobserver.com/articles/vanda-quimilza-complete-response-letter"
+            "title": "Reuters global markets, December 11",
+            "url": "https://www.fidelity.com/news/article/default/202612111111RTRSNEWSCOMBINED_L1N47M0JA_1"
+          },
+          {
+            "title": "XOP historical prices, December 11",
+            "url": "https://stockanalysis.com/etf/xop/history/"
           }
         ],
         "status": "new",
