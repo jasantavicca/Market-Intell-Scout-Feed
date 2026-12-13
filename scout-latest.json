@@ -1,8 +1,52 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T12:30:19-05:00",
-  "as_of_et": "December 13, 2026 at 12:30 PM UTC-05:00",
+  "generated_at": "2026-12-13T14:53:35-05:00",
+  "as_of_et": "December 13, 2026 at 02:53 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261213-1453-vanda-quimilza-fda-delay",
+      "observed_at": "2026-12-13T14:53:35-05:00",
+      "title": "Vanda fell about 8% after hours after FDA sought manufacturing fixes for Quimilza",
+      "summary": "Vanda said the FDA issued a complete response letter for Quimilza, its investigational treatment for generalized pustular psoriasis, citing deficiencies at a third-party facility and requesting further vial-seal validation. The company said the letter identified no clinical efficacy or safety deficiencies. VNDA fell about 8% in Friday after-hours trading after closing at $5.82.",
+      "tickers": [
+        "VNDA"
+      ],
+      "sectors": [
+        "Healthcare and biotech"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Market reaction",
+          "value": "December 11 after hours: approximately −8% versus the $5.82 regular-session close. Next regular-session reaction pending."
+        },
+        {
+          "label": "Fundamental impact",
+          "value": "Approval timing is delayed. The cited issues concern manufacturing, according to Vanda."
+        },
+        {
+          "label": "What to watch",
+          "value": "Corrective work at the supplier, FDA acceptance of a resubmission, any new review timeline, and Monday regular-session pricing."
+        }
+      ],
+      "key_finding": "The manufacturing delay pushes out a potential new product launch. The timetable depends on remediation and FDA review.",
+      "sources": [
+        {
+          "title": "Vanda Pharmaceuticals via PR Newswire and Stock Titan, December 11",
+          "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-9p4qdy1zdiyt.html"
+        },
+        {
+          "title": "RTTNews via Nasdaq, December 11",
+          "url": "https://www.nasdaq.com/articles/vanda-receives-fda-complete-response-letter-quimilza-application-stock-drops-after-hours"
+        },
+        {
+          "title": "Wall Street Observer, December 11",
+          "url": "https://wallstreetobserver.com/articles/vanda-quimilza-complete-response-letter"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261213-1158-iran-five-tankers",
       "observed_at": "2026-12-13T11:58:02-05:00",
@@ -166,50 +210,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261212-1353-trump-signs-stopgap-funding-law",
-      "observed_at": "2026-12-12T13:53:00-05:00",
-      "title": "Trump signs stopgap funding bill into law through March 19",
-      "summary": "President Trump signed the stopgap funding bill H.R. 1520 into law on Saturday, December 12, the White House said, funding most federal agencies through March 19, 2027. The Senate passed the bill 82-14 late Friday after the House passed it 344-74. Veterans Affairs, military construction and the legislative branch receive full-year funding, closing the shutdown risk.",
-      "tickers": [],
-      "sectors": [
-        "Macro and markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Signature",
-          "value": "White House said President Trump signed H.R. 1520 into law on Saturday, December 12, 2026"
-        },
-        {
-          "label": "Funding horizon",
-          "value": "Most agencies funded through March 19, 2027; VA, military construction and the legislative branch funded for the full fiscal year"
-        },
-        {
-          "label": "Status",
-          "value": "Signed into law after House passage 344-74 and Senate passage 82-14; shutdown risk closed"
-        }
-      ],
-      "key_finding": "The stopgap is now law: funding runs through March 19, 2027 and the shutdown threat is closed.",
-      "sources": [
-        {
-          "title": "GSM Global News, Trump Signs Stopgap Funding Bill Into Law, Funding Government Through March 19, 2027, December 12, 2026",
-          "url": "https://gsmglobalnews.com/pa/article/d20261212-rt0955-sign1.html"
-        },
-        {
-          "title": "America's Daily Paper, Trump Signs Stopgap Funding Bill, Averting a Shutdown and Funding the Government Into March, December 12, 2026",
-          "url": "https://americas-sunday-newspaper.vercel.app/stories/f8ae63be-d35a-4239-81c3-7b5d62ed04b1"
-        },
-        {
-          "title": "ThinkPattern, Donald Trump Signs Spending Bill to Avert Government Shutdown, December 12, 2026",
-          "url": "https://thinkpattern.ai/story/sy_7446f4fec40b"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261212-0736-senate-stopgap-funding-through-march"
     }
   ],
-  "last_checked_at": "2026-12-13T12:30:19-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-13T14:53:35-05:00",
+  "last_check_status": "new_findings"
 }
