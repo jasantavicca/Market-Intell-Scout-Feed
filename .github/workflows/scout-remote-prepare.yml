@@ -12,7 +12,7 @@ on:
         type: string
   push:
     branches: [scout-v1-test-remote-validation]
-    paths: ['.github/workflows/scout-remote-prepare.yml']
+    paths: ['.github/workflows/scout-remote-prepare.yml', '.scout/remote-request.json']
 permissions:
   contents: read
 jobs:
@@ -37,6 +37,28 @@ jobs:
           item = json.loads("{\"id\":\"scout-20261213-1130-hormuz\",\"title\":\"Iran claims five tanker mine incidents; unverified\",\"sources\":[{\"title\":\"Reuters via gCaptain\",\"url\":\"https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/\"},{\"title\":\"Reuters via Investing.com\",\"url\":\"https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013\"},{\"title\":\"Anadolu\",\"url\":\"https://haberintelifi.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551\"}]}")
           print(json.dumps(verify_findings([item]), indent=2))
           PY
+      - name: Prepare branch-submitted candidate
+        if: github.event_name == 'push'
+        env:
+          REQUEST_SHA: ${{ github.sha }}
+        run: |
+          url="https://raw.githubusercontent.com/jasantavicca/Market-Intell-Scout-Feed/$REQUEST_SHA/.scout/remote-request.json"
+          status=$(curl --silent --show-error --max-time 20 --output request.json --write-out '%{http_code}' "$url")
+          if [[ "$status" == 404 ]]; then echo "No request submitted"; exit 0; fi
+          [[ "$status" == 200 ]]
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          request = json.loads(Path("request.json").read_text())
+          assert set(request) == {"base", "sweep"}
+          assert re.fullmatch("[0-9a-f]{40}", request["base"])
+          Path("base.txt").write_text(request["base"])
+          Path("sweep.json").write_text(json.dumps(request["sweep"]))
+          PY
+          BASE=$(cat base.txt)
+          curl --fail --silent --show-error --max-time 20 "https://raw.githubusercontent.com/jasantavicca/Market-Intell-Scout-Feed/$BASE/scout-latest.json" > current-feed.json
+          python3 scout/slot.py prepare sweep.json current-feed.json --base "$BASE" --revision 4c074916e6f7229336973dc7fd160b5006dd1b04 > intended.json
+          cat intended.json
       - name: Prepare exact candidate
         if: github.event_name == 'workflow_dispatch'
         env:
@@ -49,7 +71,7 @@ jobs:
           python3 scout/slot.py prepare sweep.json current-feed.json --base "$BASE" --revision 4c074916e6f7229336973dc7fd160b5006dd1b04 > intended.json
           cat intended.json
       - uses: actions/upload-artifact@v4
-        if: github.event_name == 'workflow_dispatch'
+        if: hashFiles('intended.json') != ''
         with:
           name: scout-prepared
           path: intended.json
