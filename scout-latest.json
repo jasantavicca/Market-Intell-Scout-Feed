@@ -1,8 +1,92 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T08:56:12-05:00",
-  "as_of_et": "December 13, 2026 at 8:56 AM EST",
+  "generated_at": "2026-12-13T09:56:20-05:00",
+  "as_of_et": "December 13, 2026 at 9:56 AM EST",
   "items": [
+    {
+      "id": "scout-20261213-0956-saudi-coalition-intercepts-houthi-drone-riyadh",
+      "observed_at": "2026-12-13T09:56:20-05:00",
+      "title": "Saudi coalition says it intercepted a Houthi drone launched toward Riyadh",
+      "summary": "Saudi-led coalition spokesman Maj. Gen. Turki al-Maliki said Sunday that air defenses intercepted and destroyed a drone launched by Yemen's Houthis toward the Riyadh region, reported by the Saudi Press Agency, Al Jazeera and the Associated Press. The statement gave no intended target, damage or casualties, and neither confirmed nor denied the Houthis' claimed strikes on Jeddah port and the East-West oil pipeline. It is Saudi Arabia's first official comment on the current escalation.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Interception",
+          "value": "Coalition spokesman Maj. Gen. Turki al-Maliki said air defenses intercepted and destroyed a Houthi drone launched toward the Riyadh region on Sunday"
+        },
+        {
+          "label": "Scope of statement",
+          "value": "No intended target, damage or casualties were disclosed; the statement neither confirmed nor denied the Houthis' claimed strikes on Jeddah port and pumping station No. 9 on the East-West oil pipeline"
+        },
+        {
+          "label": "Market backdrop",
+          "value": "Brent last settled at $84.77 a barrel on December 11; oil futures do not reopen until Sunday evening ET"
+        }
+      ],
+      "key_finding": "Saudi Arabia has now commented, but only on the drone interception: the claimed damage to Jeddah port and the East-West pipeline remains unconfirmed by Riyadh.",
+      "sources": [
+        {
+          "title": "Fana News (QNA), Coalition Forces Intercept Drone Launched Towards Riyadh, December 13, 2026",
+          "url": "https://www.fananews.com/language/en/coalition-forces-intercept-drone-launched-towards-riyadh/"
+        },
+        {
+          "title": "The Pakistan Times, Saudi Coalition Intercepts Houthi Drone Targeting Riyadh, December 13, 2026",
+          "url": "https://thepakistantimes.com.pk/saudi-coalition-intercepts-houthi-drone-targeting-riyadh/"
+        },
+        {
+          "title": "Kilambi News, Houthi drone downed near Riyadh as Taiz fighting enters fourth day, December 13, 2026",
+          "url": "https://news.kilambi.com/stories/2026-12-13-houthi-drone-downed-riyadh-taiz-fourth-day/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261213-0756-houthis-claim-saudi-oil-targets"
+    },
+    {
+      "id": "scout-20261213-0956-captain-leon-tanker-projectile-hormuz",
+      "observed_at": "2026-12-13T09:56:20-05:00",
+      "title": "India names MT Captain Leon as tanker struck by projectile off Khasab; all 19 crew safe",
+      "summary": "India's Shipping Minister Sarbananda Sonowal said the Marshall Islands-flagged oil and chemical tanker MT Captain Leon was struck on its port side by an unknown projectile on December 11, about 15 nautical miles northeast of Khasab, Oman, while transiting outbound through the Strait of Hormuz, matching UKMTO warning 240-26. All 19 Indian crew members are safe with no injuries. No attacker has been named, and the extent of damage has not been made public.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Vessel and crew",
+          "value": "MT Captain Leon, Marshall Islands-flagged oil and chemical tanker; all 19 Indian crew members safe and accounted for, with no injuries, per Shipping Minister Sarbananda Sonowal"
+        },
+        {
+          "label": "Incident",
+          "value": "Struck on the port side by an unknown projectile at about 15:35 UTC on December 11, about 15 nautical miles northeast of Khasab, Oman, per UKMTO warning 240-26"
+        },
+        {
+          "label": "Unresolved",
+          "value": "No group has claimed the attack; the extent of damage to the vessel and whether she is moving under her own power have not been made public"
+        }
+      ],
+      "key_finding": "Unlike the unverified mine claims, this strike is documented by UKMTO and a named government minister: a real tanker was hit off Khasab on December 11, and its crew is safe.",
+      "sources": [
+        {
+          "title": "AYS, Tanker Captain Leon with 19 Indian crew hit by unknown projectile in Strait of Hormuz, December 13, 2026",
+          "url": "https://aysnews.com/article/captain-leon-tanker-hit-projectile-strait-of-hormuz-indian-crew"
+        },
+        {
+          "title": "Kilambi News, Tanker hit in Hormuz, all 19 Indian crew safe, December 13, 2026",
+          "url": "https://news.kilambi.com/stories/2026-12-13-captain-leon-tanker-hit-hormuz-crew-safe/"
+        },
+        {
+          "title": "The Newswire, All 19 Indian Crew Safe After Tanker Attack in Strait of Hormuz, December 13, 2026",
+          "url": "https://thenewswire.in/all-19-indian-crew-safe-after-tanker-attack-strait-hormuz/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261213-0856-iran-three-tankers-mines-hormuz",
       "observed_at": "2026-12-13T08:56:12-05:00",
@@ -40,52 +124,6 @@
         {
           "title": "Kilambi News, Iran's Guards say three tankers hit mines in Hormuz, December 13, 2026",
           "url": "https://news.kilambi.com/stories/2026-12-13-iran-guards-three-tankers-mines-hormuz/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261213-0756-houthis-claim-saudi-oil-targets",
-      "observed_at": "2026-12-13T07:56:57-05:00",
-      "title": "Houthis claim five attacks on Saudi targets, including Jeddah port and the East-West oil pipeline",
-      "summary": "Yemen's Houthis said Saturday they carried out five operations against Saudi targets, including Jeddah port and pumping station No. 9 on the East-West oil pipeline, which carries crude to Yanbu bypassing Hormuz. Spokesman Yahya Saree claimed fires and damage, reported by Reuters and Anadolu. Saudi Arabia had not commented, the damage could not be independently verified, and no disruption to pipeline flows or port operations was confirmed. Oil markets are closed until Sunday evening.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "unverified",
-      "observations": [
-        {
-          "label": "Claim",
-          "value": "Houthi military spokesman Yahya Saree said the group carried out five operations against Saudi targets, reported by Reuters on Saturday and by Anadolu early Sunday"
-        },
-        {
-          "label": "Targets named",
-          "value": "Jeddah port; pumping station No. 9 on the East-West oil pipeline; a Gasco gas facility and the King Abdullah Financial District in Riyadh; a Border Guard headquarters on Ramin Island"
-        },
-        {
-          "label": "Verification status",
-          "value": "No Saudi comment; the claimed fires and damage, and any disruption to pipeline flows or Jeddah port operations, were not independently confirmed"
-        },
-        {
-          "label": "Market backdrop",
-          "value": "Brent last settled at $84.77 a barrel on December 11; oil futures do not reopen until Sunday evening ET"
-        }
-      ],
-      "key_finding": "The claim is confirmed as a statement, not as damage: the Hormuz-bypass pipeline was named as a target, but no flow or port disruption is confirmed before markets reopen.",
-      "sources": [
-        {
-          "title": "Reuters, Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline, December 12, 2026",
-          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-claim-attacks-jeddah-port-saudi-oil-pipeline-2026-12-12/"
-        },
-        {
-          "title": "AYS, Houthis claim attacks on Jeddah port, Saudi East-West oil pipeline and Riyadh financial district, December 13, 2026",
-          "url": "https://aysnews.com/article/houthis-claim-attacks-jeddah-port-saudi-east-west-pipeline-riyadh"
-        },
-        {
-          "title": "OverWise, Market regime scorecard, December 13, 2026",
-          "url": "https://overwi.se/daily/regime-2026-12-13.html"
         }
       ],
       "status": "new",
@@ -177,48 +215,8 @@
           "url": "https://www.morningstar.com/news/dow-jones/202612116609/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes"
         }
       ]
-    },
-    {
-      "id": "scout-20261212-0732-house-vote-stalls-chip-export-curbs",
-      "observed_at": "2026-12-12T07:32:31-05:00",
-      "status": "new",
-      "supersedes": null,
-      "title": "House vote stalls defense bill carrying curbs on AI chip exports to China",
-      "summary": "The House on Friday rejected the rule governing the fiscal 2027 defense bill, 197-224, blocking floor debate and stalling three export-control measures folded into it. The package would have barred export licenses for Nvidia Blackwell-class hardware to China for at least 18 months, capped lower-tier chip shipments at half of U.S. delivery volumes and quadrupled violation penalties. The delay leaves today's licensing rules in place while lawmakers regroup.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "Semiconductors and AI"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Vote",
-          "value": "House rejected H.Res. 1691 by 197-224 on December 11, halting consideration of H.R. 11244, the fiscal 2027 defense bill"
-        },
-        {
-          "label": "Stalled measures",
-          "value": "AI Overwatch Act, MATCH Act and Chip Security Act: an 18-month Blackwell license ban for China, 50% volume caps on lower-tier chips, and penalties rising to $1.2 million per violation"
-        },
-        {
-          "label": "Status",
-          "value": "Curbs not enacted; existing export licensing rules remain in force pending a new floor path"
-        }
-      ],
-      "key_finding": "Statutory Blackwell export curbs are stalled, not passed: the current licensing regime holds while Congress regroups.",
-      "sources": [
-        {
-          "title": "East Asia Brief, House vote stalls defense bill curbs on Nvidia AI exports to China, December 12, 2026",
-          "url": "https://eastasiabrief.com/trade-policy/house-vote-stalls-defense-bill-curbs-nvidia-ai-exports-2256"
-        },
-        {
-          "title": "Distill Intelligence, Semiconductors & AI Chips Weekly Briefing, December 11, 2026",
-          "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
-        }
-      ]
     }
   ],
-  "last_checked_at": "2026-12-13T08:56:12-05:00",
+  "last_checked_at": "2026-12-13T09:56:20-05:00",
   "last_check_status": "new_findings"
 }
