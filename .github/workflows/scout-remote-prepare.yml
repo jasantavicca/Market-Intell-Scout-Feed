@@ -1,0 +1,47 @@
+name: Scout remote preparation
+on:
+  workflow_dispatch:
+    inputs:
+      sweep:
+        description: Exact research sweep JSON
+        required: true
+        type: string
+      base:
+        description: Exact main commit SHA
+        required: true
+        type: string
+  push:
+    branches: [scout-v1-test-remote-validation]
+    paths: ['.github/workflows/scout-remote-prepare.yml']
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4c074916e6f7229336973dc7fd160b5006dd1b04
+          persist-credentials: false
+      - name: Test hosted source connectivity
+        run: |
+          curl --fail --silent --show-error --max-time 20 https://api.github.com/zen
+          python3 -m unittest discover -s tests -v
+      - name: Prepare exact candidate
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          SWEEP: ${{ inputs.sweep }}
+          BASE: ${{ inputs.base }}
+        run: |
+          [[ "$BASE" =~ ^[0-9a-f]{40}$ ]]
+          printf '%s' "$SWEEP" > sweep.json
+          curl --fail --silent --show-error --max-time 20 "https://raw.githubusercontent.com/jasantavicca/Market-Intell-Scout-Feed/$BASE/scout-latest.json" > current-feed.json
+          python3 scout/slot.py prepare sweep.json current-feed.json --base "$BASE" --revision 4c074916e6f7229336973dc7fd160b5006dd1b04 > intended.json
+          cat intended.json
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: scout-prepared
+          path: intended.json
+          if-no-files-found: error
