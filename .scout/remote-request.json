@@ -1,20 +1,65 @@
 {
   "base": "baa4e721d53c0d766aa975d4c0bbbc11a2630345",
   "sweep": {
-    "slot": "2026-12-13T13:30:00-05:00",
+    "slot": "2026-12-13T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-13T13:33:37-05:00",
-    "completed_at": "2026-12-13T13:34:16-05:00",
+    "started_at": "2026-12-13T14:52:20-05:00",
+    "completed_at": "2026-12-13T14:53:35-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP Friday chip rebound and IBD Micron earnings outlook.",
-      "software_networking": "Reviewed Ciena December 10 SEC release and Oracle earnings outlook.",
-      "power_grid": "Reviewed ERCOT December 10 release and Sunday Texas Public Radio coverage.",
-      "healthcare": "Reviewed PDUFA calendar and ASH readout calendar; no new results verified.",
-      "international": "Reviewed AP global market recap and Japan Tankan calendar.",
-      "oil_shipping": "Rechecked Reuters tanker claim, MARAD and UKMTO advisories, Saudi pipeline claims, freight, Friday oil prices, EIA, API, CFTC, rig counts, IEA, OPEC, DOE and OFAC; no verified incremental disruption.",
-      "macro_markets": "Reviewed AP Friday indexes and yields, IBD weekly outlook and macro calendars."
+      "semiconductors_ai": "Reviewed Friday's semiconductor rebound and Nvidia export scrutiny against Reuters and AP, and checked the coming Micron earnings catalyst.",
+      "software_networking": "Reviewed Synopsys and Ciena earnings and guidance, Friday software versus networking divergence, and Oracle's scheduled Monday earnings.",
+      "power_grid": "Reviewed Texas large-load and interconnection reporting and the Nscale construction pause in BNY's Asia recap and MarketWatch's Texas grid coverage.",
+      "healthcare": "Checked Lilly's Foundayo diabetes approval, Vanda's imsidolimab complete response letter, and the reported Friday after-hours Vanda move.",
+      "international": "Reviewed Asian cash-market selling and European weakness, yen intervention watch, and the ADR-market recap ahead of Monday reopening.",
+      "oil_shipping": "Reviewed MARAD and UKMTO/JMIC advisories, Hormuz and Red Sea claims, the Saudi pipeline and Jeddah reports, tanker transit and insurance reporting, weekly EIA/SPR and recent OFAC activity, and Friday oil settlements and XLE/XOP relative weakness. Checked the inventory, positioning, rig-count and producer-report cycle against the API/EIA release schedule, CFTC, Baker Hughes and IEA/OPEC background. Conflicting transit reports did not establish an incremental physical disruption during this sweep.",
+      "macro_markets": "Reviewed Friday equity breadth and sector divergence, Treasury yields and volatility, the Fed outlook and upcoming US data, and Sunday futures reopening timing."
     },
-    "items": []
+    "items": [
+      {
+        "id": "scout-20261213-1453-vanda-quimilza-fda-delay",
+        "observed_at": "2026-12-13T14:53:35-05:00",
+        "title": "Vanda fell about 8% after hours after FDA sought manufacturing fixes for Quimilza",
+        "summary": "Vanda said the FDA issued a complete response letter for Quimilza, its investigational treatment for generalized pustular psoriasis, citing deficiencies at a third-party facility and requesting further vial-seal validation. The company said the letter identified no clinical efficacy or safety deficiencies. VNDA fell about 8% in Friday after-hours trading after closing at $5.82.",
+        "tickers": [
+          "VNDA"
+        ],
+        "sectors": [
+          "Healthcare and biotech"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Market reaction",
+            "value": "December 11 after hours: approximately −8% versus the $5.82 regular-session close. Next regular-session reaction pending."
+          },
+          {
+            "label": "Fundamental impact",
+            "value": "Approval timing is delayed. The cited issues concern manufacturing, according to Vanda."
+          },
+          {
+            "label": "What to watch",
+            "value": "Corrective work at the supplier, FDA acceptance of a resubmission, any new review timeline, and Monday regular-session pricing."
+          }
+        ],
+        "key_finding": "The manufacturing delay pushes out a potential new product launch. The timetable depends on remediation and FDA review.",
+        "sources": [
+          {
+            "title": "Vanda Pharmaceuticals via PR Newswire and Stock Titan, December 11",
+            "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-9p4qdy1zdiyt.html"
+          },
+          {
+            "title": "RTTNews via Nasdaq, December 11",
+            "url": "https://www.nasdaq.com/articles/vanda-receives-fda-complete-response-letter-quimilza-application-stock-drops-after-hours"
+          },
+          {
+            "title": "Wall Street Observer, December 11",
+            "url": "https://wallstreetobserver.com/articles/vanda-quimilza-complete-response-letter"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      }
+    ]
   }
 }
