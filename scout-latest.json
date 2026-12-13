@@ -1,8 +1,61 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T16:30:27-05:00",
-  "as_of_et": "December 13, 2026 at 04:30 PM UTC-05:00",
+  "generated_at": "2026-12-13T18:34:47-05:00",
+  "as_of_et": "December 13, 2026 at 06:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261213-1834-bp-socar-us-gas",
+      "observed_at": "2026-12-13T18:34:47-05:00",
+      "title": "BP brings SOCAR into a US natural gas development",
+      "summary": "BP announced a definitive agreement for Azerbaijan's state oil company SOCAR to take a non-operated interest in a north Louisiana gas development. BP's bpx unit will operate the wells and expects drilling to finish in 2027. A separate framework covers possible additional interests and development across roughly 12,000 East Texas acres. Financial terms were undisclosed. BP's US shares had fallen 5.54% Friday before the announcement.",
+      "tickers": [
+        "BP"
+      ],
+      "sectors": [
+        "Energy",
+        "Natural gas"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Market backdrop",
+          "value": "BP's US shares closed at $41.78, down 5.54%, at 4 PM ET Friday. The Sunday announcement came after that close."
+        },
+        {
+          "label": "Definitive deal",
+          "value": "SOCAR takes a non-operated interest in a north Louisiana gas development. bpx retains operatorship and expects drilling to finish in 2027."
+        },
+        {
+          "label": "What to watch",
+          "value": "Monday price reaction, any disclosure of capital or production commitments, and whether the separate framework turns into a signed deal."
+        }
+      ],
+      "key_finding": "This is SOCAR's first investment in BP's US onshore business. It brings in a partner while BP keeps operational control. The financial impact remains unclear without deal terms.",
+      "sources": [
+        {
+          "title": "BP announcement, December 13",
+          "url": "https://www.bp.com/press-and-publications/press-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development"
+        },
+        {
+          "title": "Reuters via MarketScreener, December 13",
+          "url": "https://uk.marketscreener.com/news/bp-s-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-ce7850d9da8cff21"
+        },
+        {
+          "title": "Reuters via COOL FM, December 13",
+          "url": "https://wqxc.com/2026/12/13/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets/"
+        },
+        {
+          "title": "Stock Analysis, BP historical prices",
+          "url": "https://stockanalysis.com/stocks/bp/history/"
+        },
+        {
+          "title": "Investing.com, BP ADR historical prices",
+          "url": "https://www.investing.com/equities/bp-plc-historical-data"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261213-1630-ercot-large-load-audit",
       "observed_at": "2026-12-13T16:30:27-05:00",
@@ -171,50 +224,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261213-0856-iran-three-tankers-mines-hormuz"
-    },
-    {
-      "id": "scout-20261213-0956-saudi-coalition-intercepts-houthi-drone-riyadh",
-      "observed_at": "2026-12-13T09:56:20-05:00",
-      "title": "Saudi coalition says it intercepted a Houthi drone launched toward Riyadh",
-      "summary": "Saudi-led coalition spokesman Maj. Gen. Turki al-Maliki said Sunday that air defenses intercepted and destroyed a drone launched by Yemen's Houthis toward the Riyadh region, reported by the Saudi Press Agency, Al Jazeera and the Associated Press. The statement gave no intended target, damage or casualties, and neither confirmed nor denied the Houthis' claimed strikes on Jeddah port and the East-West oil pipeline. It is Saudi Arabia's first official comment on the current escalation.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Interception",
-          "value": "Coalition spokesman Maj. Gen. Turki al-Maliki said air defenses intercepted and destroyed a Houthi drone launched toward the Riyadh region on Sunday"
-        },
-        {
-          "label": "Scope of statement",
-          "value": "No intended target, damage or casualties were disclosed; the statement neither confirmed nor denied the Houthis' claimed strikes on Jeddah port and pumping station No. 9 on the East-West oil pipeline"
-        },
-        {
-          "label": "Market backdrop",
-          "value": "Brent last settled at $84.77 a barrel on December 11; oil futures do not reopen until Sunday evening ET"
-        }
-      ],
-      "key_finding": "Saudi Arabia has now commented, but only on the drone interception: the claimed damage to Jeddah port and the East-West pipeline remains unconfirmed by Riyadh.",
-      "sources": [
-        {
-          "title": "Fana News (QNA), Coalition Forces Intercept Drone Launched Towards Riyadh, December 13, 2026",
-          "url": "https://www.fananews.com/language/en/coalition-forces-intercept-drone-launched-towards-riyadh/"
-        },
-        {
-          "title": "The Pakistan Times, Saudi Coalition Intercepts Houthi Drone Targeting Riyadh, December 13, 2026",
-          "url": "https://thepakistantimes.com.pk/saudi-coalition-intercepts-houthi-drone-targeting-riyadh/"
-        },
-        {
-          "title": "Kilambi News, Houthi drone downed near Riyadh as Taiz fighting enters fourth day, December 13, 2026",
-          "url": "https://news.kilambi.com/stories/2026-12-13-houthi-drone-downed-riyadh-taiz-fourth-day/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261213-0756-houthis-claim-saudi-oil-targets"
     }
   ],
-  "last_checked_at": "2026-12-13T16:30:27-05:00",
+  "last_checked_at": "2026-12-13T18:34:47-05:00",
   "last_check_status": "new_findings"
 }
