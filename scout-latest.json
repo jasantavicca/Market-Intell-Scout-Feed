@@ -1,8 +1,46 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T15:30:19-05:00",
-  "as_of_et": "December 13, 2026 at 03:30 PM UTC-05:00",
+  "generated_at": "2026-12-13T16:30:27-05:00",
+  "as_of_et": "December 13, 2026 at 04:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261213-1630-ercot-large-load-audit",
+      "observed_at": "2026-12-13T16:30:27-05:00",
+      "title": "Texas grid audit clears 155.6 GW of proposed large loads for further study",
+      "summary": "ERCOT said December 10 that 234 of 252 Batch Zero large-load proposals, representing 155.6 GW of 166.8 GW of requested capacity, met eligibility criteria to proceed. Texas Public Radio highlighted the audit December 13. The regulator discusses the reports December 17, and ERCOT plans to resume the study in January. Eligibility is not a power-delivery commitment or proof of future realized demand.",
+      "tickers": [],
+      "sectors": [
+        "Data-center power, utilities and grid"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Audit",
+          "value": "234 of 252 facilities eligible; 155,555 MW of 166,798 MW proposed peak load; 18 facilities disqualified from Batch Zero."
+        },
+        {
+          "label": "Market context",
+          "value": "No Sunday equity trading; this is an infrastructure pipeline indicator, not a new stock-price move."
+        },
+        {
+          "label": "Next indicators",
+          "value": "December 17 PUCT meeting, January study restart, actual interconnection agreements, financing and equipment orders."
+        }
+      ],
+      "key_finding": "The audit establishes a sizable qualified project pipeline, but construction, financing and grid-capacity constraints will determine actual demand for generation and electrical equipment.",
+      "sources": [
+        {
+          "title": "ERCOT primary release, December 10",
+          "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data"
+        },
+        {
+          "title": "Texas Public Radio / Houston Public Media, December 13",
+          "url": "https://www.tpr.org/environment/2026-12-13/texas-power-use-could-triple-by-2032-due-to-data-centers-ercot-audit-finds"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261213-1530-wti-managed-money-net-short",
       "observed_at": "2026-12-13T15:30:19-05:00",
@@ -175,50 +213,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261213-0756-houthis-claim-saudi-oil-targets"
-    },
-    {
-      "id": "scout-20261213-0956-captain-leon-tanker-projectile-hormuz",
-      "observed_at": "2026-12-13T09:56:20-05:00",
-      "title": "India names MT Captain Leon as tanker struck by projectile off Khasab; all 19 crew safe",
-      "summary": "India's Shipping Minister Sarbananda Sonowal said the Marshall Islands-flagged oil and chemical tanker MT Captain Leon was struck on its port side by an unknown projectile on December 11, about 15 nautical miles northeast of Khasab, Oman, while transiting outbound through the Strait of Hormuz, matching UKMTO warning 240-26. All 19 Indian crew members are safe with no injuries. No attacker has been named, and the extent of damage has not been made public.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Vessel and crew",
-          "value": "MT Captain Leon, Marshall Islands-flagged oil and chemical tanker; all 19 Indian crew members safe and accounted for, with no injuries, per Shipping Minister Sarbananda Sonowal"
-        },
-        {
-          "label": "Incident",
-          "value": "Struck on the port side by an unknown projectile at about 15:35 UTC on December 11, about 15 nautical miles northeast of Khasab, Oman, per UKMTO warning 240-26"
-        },
-        {
-          "label": "Unresolved",
-          "value": "No group has claimed the attack; the extent of damage to the vessel and whether she is moving under her own power have not been made public"
-        }
-      ],
-      "key_finding": "Unlike the unverified mine claims, this strike is documented by UKMTO and a named government minister: a real tanker was hit off Khasab on December 11, and its crew is safe.",
-      "sources": [
-        {
-          "title": "AYS, Tanker Captain Leon with 19 Indian crew hit by unknown projectile in Strait of Hormuz, December 13, 2026",
-          "url": "https://aysnews.com/article/captain-leon-tanker-hit-projectile-strait-of-hormuz-indian-crew"
-        },
-        {
-          "title": "Kilambi News, Tanker hit in Hormuz, all 19 Indian crew safe, December 13, 2026",
-          "url": "https://news.kilambi.com/stories/2026-12-13-captain-leon-tanker-hit-hormuz-crew-safe/"
-        },
-        {
-          "title": "The Newswire, All 19 Indian Crew Safe After Tanker Attack in Strait of Hormuz, December 13, 2026",
-          "url": "https://thenewswire.in/all-19-indian-crew-safe-after-tanker-attack-strait-hormuz/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-13T15:30:19-05:00",
+  "last_checked_at": "2026-12-13T16:30:27-05:00",
   "last_check_status": "new_findings"
 }

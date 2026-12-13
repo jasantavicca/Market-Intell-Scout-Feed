@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-13T16:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "5d450bf08597464abe0d5fb3a9476a96",
+  "started_at": "2026-12-13T16:30:01-05:00",
+  "completed_at": "2026-12-13T16:30:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "cf0ad2120673a6157311508afc0a546c7940d0b0",
+  "feed_blob_sha": "3728d320b10a74b24c846d377a7231bcbef2d844",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261213-1630-ercot-large-load-audit",
+      "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+      "final_url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
