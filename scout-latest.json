@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T07:56:57-05:00",
-  "as_of_et": "December 13, 2026 at 7:56 AM EST",
+  "generated_at": "2026-12-13T08:56:12-05:00",
+  "as_of_et": "December 13, 2026 at 8:56 AM EST",
   "items": [
+    {
+      "id": "scout-20261213-0856-iran-three-tankers-mines-hormuz",
+      "observed_at": "2026-12-13T08:56:12-05:00",
+      "title": "Iran says three tankers hit mines and caught fire in Hormuz despite U.S. air escort",
+      "summary": "Iran's Revolutionary Guards navy said Sunday that three tankers struck naval mines and caught fire in the Strait of Hormuz since Saturday night, despite U.S. air escort, reported by Reuters and the Associated Press. The Guards named no ships, flags or owners. U.S. Central Command had not commented, UKMTO had no matching alert, and no shipowner confirmed a loss, so the claim is unverified. Oil futures reopen Sunday evening.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping"
+      ],
+      "evidence_grade": "unverified",
+      "observations": [
+        {
+          "label": "Claim",
+          "value": "Iran's Revolutionary Guards navy said three tankers struck naval mines and caught fire since Saturday night, one in the eastern strait and two north of Ghannam Island off Oman's Musandam Peninsula"
+        },
+        {
+          "label": "Verification status",
+          "value": "No vessel names, flags or owners given; U.S. Central Command had not commented, UKMTO had no matching alert, and no shipowner, insurer or flag state confirmed a loss"
+        },
+        {
+          "label": "Market backdrop",
+          "value": "Brent last settled at $84.77 a barrel on December 11; oil futures do not reopen until Sunday evening ET, so markets have not yet traded on the claim"
+        }
+      ],
+      "key_finding": "Only the statement is confirmed, not the damage: three unnamed tankers are claimed hit despite U.S. escort, with no independent confirmation before futures reopen.",
+      "sources": [
+        {
+          "title": "Accordmere, Iran says three tankers hit mines despite US air escort, December 13, 2026",
+          "url": "https://accordmere.uk/article-iran-says-three-tankers-hit-mines-hormuz-despite-us-air-escort-13-december-2026.html"
+        },
+        {
+          "title": "AYS, Iran says three tankers hit mines and caught fire in Strait of Hormuz despite US air escort, December 13, 2026",
+          "url": "https://aysnews.com/article/iran-irgc-three-tankers-hit-mines-strait-of-hormuz-us-escort"
+        },
+        {
+          "title": "Kilambi News, Iran's Guards say three tankers hit mines in Hormuz, December 13, 2026",
+          "url": "https://news.kilambi.com/stories/2026-12-13-iran-guards-three-tankers-mines-hormuz/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261213-0756-houthis-claim-saudi-oil-targets",
       "observed_at": "2026-12-13T07:56:57-05:00",
@@ -175,46 +217,8 @@
           "url": "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
         }
       ]
-    },
-    {
-      "id": "scout-20261212-0730-iran-hormuz-israel-port-bar-2027",
-      "observed_at": "2026-12-12T07:30:31-05:00",
-      "status": "new",
-      "supersedes": null,
-      "title": "Iran says ships that call in Israel will be barred from Hormuz from 2027",
-      "summary": "Iran's Persian Gulf Strait Authority says any ship that calls at an Israeli port from January 1, 2027 will be barred from the Strait of Hormuz for 24 months, maritime trade outlets report. Earlier Iranian bans followed a ship's ownership, charterer or destination; this one follows its port history, forcing lines that serve both Israel and the Gulf to choose between them. The rule was reported as Brent settled at $84.77 a barrel on Friday, down 6%.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "New rule",
-          "value": "Ships calling at an Israeli port from January 1, 2027 face a 24-month Hormuz bar, per SAFETY4SEA and The Defense Post reports"
-        },
-        {
-          "label": "What changed",
-          "value": "Enforcement follows a ship's port history rather than its ownership, charterer or destination"
-        },
-        {
-          "label": "Price backdrop",
-          "value": "Brent settled at $84.77 on December 11, down 6.0% to its lowest since August, even as transit rules tightened"
-        }
-      ],
-      "key_finding": "Route access, not price, is becoming the binding constraint: Hormuz rules are tightening while crude falls on de-escalation hopes.",
-      "sources": [
-        {
-          "title": "Geopolitiqs, Oil hits a four-month low as Iran bars ships that call in Israel from Hormuz, December 12, 2026",
-          "url": "https://geopolitiqs.com/tn/2026-12-12/oil-hits-a-four-month-low-as-iran-bars-ships-that-call-in-israel-from-hormuz"
-        },
-        {
-          "title": "SCHUMM Defense, Daily Maritime Intelligence Report, December 12, 2026",
-          "url": "https://schummdefense.com/news/maritime/daily-maritime-intelligence-report-2026-12-12/"
-        }
-      ]
     }
   ],
-  "last_checked_at": "2026-12-13T07:56:57-05:00",
+  "last_checked_at": "2026-12-13T08:56:12-05:00",
   "last_check_status": "new_findings"
 }
