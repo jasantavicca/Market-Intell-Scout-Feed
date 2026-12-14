@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-14T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "9754e36a122540fa856167545b316715",
+  "started_at": "2026-12-14T15:52:29-05:00",
+  "completed_at": "2026-12-14T15:53:30-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "8cee00f2c992191f467a9a56ef6daa5399fbf22c",
+  "feed_blob_sha": "728330bf1cfb04b4b1f6607f48ae03248bb99c5a",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261214-1553-hormuz-inbound-crude-settlement",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?rev=27897e10b9ce43a3897a9cc9fcbf3c4a",
+      "final_url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?rev=27897e10b9ce43a3897a9cc9fcbf3c4a",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261214-1553-incyte-damora-myelofibrosis",
+      "url": "https://www.investors.com/news/technology/incyte-stock-damora-therapeutics-myelofibrosis-jakafi-cliff/",
+      "final_url": "https://www.investors.com/news/technology/incyte-stock-damora-therapeutics-myelofibrosis-jakafi-cliff/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

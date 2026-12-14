@@ -1,8 +1,104 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-14T13:55:54-05:00",
-  "as_of_et": "December 14, 2026 at 01:55 PM UTC-05:00",
+  "generated_at": "2026-12-14T15:53:30-05:00",
+  "as_of_et": "December 14, 2026 at 03:53 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261214-1553-hormuz-inbound-crude-settlement",
+      "observed_at": "2026-12-14T15:53:30-05:00",
+      "title": "UKMTO reports inbound tanker incident as Brent settles flat",
+      "summary": "UKMTO issued a late report on a December 13 incident involving an inbound tanker. No crew injuries or environmental impact were reported. Brent settled at $84.78, up one cent, and WTI rose 0.4% to $77.52, according to Dow Jones. The latest vessel report raises shipping risk while leaving any incremental loss of crude shipments unquantified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and shipping",
+        "Energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Maritime warning",
+          "value": "UKMTO 242-26 describes an inbound transit on December 13. Its separate warning 241-26 described a fire during an outbound transit."
+        },
+        {
+          "label": "Price response",
+          "value": "The morning Brent rebound faded by settlement. XLE was down about 0.6% at 2:48 p.m. ET in the Darvas snapshot."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch verified voyages and loadings, including Saudi Red Sea exports, plus tanker freight and insurance quotes."
+        }
+      ],
+      "key_finding": "Vessel reports raise shipping risk. A sustained disruption would require evidence from transit or loading data.",
+      "sources": [
+        {
+          "title": "UKMTO Warning 242-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?rev=27897e10b9ce43a3897a9cc9fcbf3c4a"
+        },
+        {
+          "title": "Dow Jones via The Wall Street Journal, crude futures settlements",
+          "url": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10"
+        },
+        {
+          "title": "Arab News, Saudi East-West pipeline and export routing",
+          "url": "https://www.arabnews.com/middle-east/how-saudi-arabias-red-sea-pipeline-kept-oil-flowing-through-the-hormuz-crisis-3016421"
+        },
+        {
+          "title": "Darvas XLE quote",
+          "url": "https://darvas.app/etf/xle"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261214-1355-hormuz-tanker-fire"
+    },
+    {
+      "id": "scout-20261214-1553-incyte-damora-myelofibrosis",
+      "observed_at": "2026-12-14T15:53:30-05:00",
+      "title": "Incyte and Damora rally as investors reassess myelofibrosis pipelines",
+      "summary": "Investor’s Business Daily reported that Incyte rose nearly 7% and Damora gained more than 18% at midday. Incyte’s next-generation myelofibrosis candidates could help offset future pressure on Jakafi revenue. Vista Partners separately reported a nearly 7% move in Incyte.",
+      "tickers": [
+        "INCY",
+        "DMRA"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Midday quotes",
+          "value": "Investor’s Business Daily reported Incyte at $124.30 and Damora at $30.84."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch trial milestones, clinical differentiation and the timing of competition for Jakafi."
+        }
+      ],
+      "key_finding": "The repricing suggests renewed interest in the pipeline. Clinical results and launch timing determine how much revenue the new candidates could replace.",
+      "sources": [
+        {
+          "title": "Investor’s Business Daily, Incyte and Damora market reaction",
+          "url": "https://www.investors.com/news/technology/incyte-stock-damora-therapeutics-myelofibrosis-jakafi-cliff/"
+        },
+        {
+          "title": "Vista Partners, biotech intraday moves",
+          "url": "https://vistapglobal.com/biotech-stocks-to-watch-monday-december-14-2026-orka-incy-brve-eprx/"
+        },
+        {
+          "title": "Incyte investor relations, ASH 2026 hematology program",
+          "url": "https://investor.incyte.com/node/27296/pdf"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261214-1355-hormuz-tanker-fire",
       "observed_at": "2026-12-14T13:55:54-05:00",
@@ -155,104 +251,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261214-1355-boeing-engine-test",
-      "observed_at": "2026-12-14T13:55:54-05:00",
-      "title": "Boeing falls after proposed 777X engine fix fails testing",
-      "summary": "Boeing shares fell more than 5% in early trading, according to Reuters, after GE Aerospace said it was changing its approach to a durability issue on the GE9X engine. The Wall Street Journal reported that Boeing is continuing certification flights under existing inspection protocols. The failed fix adds risk to the planned 2027 entry into service.",
-      "tickers": [
-        "BA",
-        "GE"
-      ],
-      "sectors": [
-        "Industrials",
-        "Aerospace"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday move",
-          "value": "Reuters reported Boeing down more than 5% and GE Aerospace down 1.7% in early trading."
-        },
-        {
-          "label": "Program status",
-          "value": "The 777X relies exclusively on the GE9X. Boeing has not announced a revised entry-into-service date."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch for redesign validation, any certification changes, and an updated delivery schedule."
-        }
-      ],
-      "key_finding": "A further delay could shift deliveries and cash receipts. The timing risk depends on how quickly GE can validate the revised fix.",
-      "sources": [
-        {
-          "title": "Reuters via Investing.com, December 14 Boeing market report",
-          "url": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572"
-        },
-        {
-          "title": "The Wall Street Journal, December 14 777X engine testing",
-          "url": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a"
-        },
-        {
-          "title": "Proactive Investors, December 14 Boeing engine test and share move",
-          "url": "https://www.proactiveinvestors.com/companies/news/1103504/boeing-shares-down-as-777x-engine-seal-fix-fails-testing-1103504.html"
-        },
-        {
-          "title": "Reuters via MarketScreener, December 14 Boeing market update",
-          "url": "https://www.marketscreener.com/news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-ce7850dedb8bf52c"
-        },
-        {
-          "title": "Reuters via Fidelity, December 13 GE Aerospace statement",
-          "url": "https://www.fidelity.com/news/article/company-news/202612132241RTRSNEWSCOMBINED_L6N47P04A_1"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261214-1153-equities-rebound-chips-lead",
-      "observed_at": "2026-12-14T11:54:20-05:00",
-      "title": "Equities rebound at the Monday open, chipmakers lead after last week's selloff",
-      "summary": "U.S. equities opened higher Monday after last week's roughly 3.2 percent S&P 500 decline. By 9:45 AM the S&P 500 was up about 0.8 percent near 7,122 and the Nasdaq-100 up about 1.4 percent, led by chipmakers, while the VIX volatility gauge eased to 22.6. Treasury yields held a historically flat curve, the two-year near 4.77 percent and the ten-year near 4.89 percent, with January rate-hike pricing near 80 percent. Intraday figures are single-source.",
-      "tickers": [
-        "SPY",
-        "QQQ"
-      ],
-      "sectors": [
-        "Macro Markets",
-        "Semiconductors"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Session snapshot",
-          "value": "At 9:45 AM ET the S&P 500 traded near 7,122, up about 0.8 percent, and the Nasdaq-100 near 26,679, up about 1.4 percent, with chipmakers leading; figures are intraday and single-source."
-        },
-        {
-          "label": "Curve",
-          "value": "Two-year Treasury yield about 4.77 percent and ten-year about 4.89 percent, the flattest spread in two years after the December 9 rate increase; futures pricing put January hike odds near 80 percent."
-        },
-        {
-          "label": "What to watch",
-          "value": "Oracle earnings today test AI spending returns; November producer prices arrive Tuesday; the European Central Bank and Bank of England decide Thursday and the Bank of Japan Friday."
-        }
-      ],
-      "key_finding": "Monday's open is a partial repair led by chips, not a reset: equities bounced while the flat curve and high January hike odds keep the financing question behind last week's selloff intact.",
-      "sources": [
-        {
-          "title": "Culled, Monday Bids Chips While the Curve Stays Flat, December 14",
-          "url": "https://culled.org/articles/monday-chips-bid-flat-curve-dec-14/"
-        },
-        {
-          "title": "Barchart, U.S. Stock Futures Gain at Start of Event-Packed Week, December 14",
-          "url": "https://www.barchart.com/story/news/9270472/u-s-stock-futures-gain-at-start-of-event-packed-week"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-14T13:55:54-05:00",
+  "last_checked_at": "2026-12-14T15:53:30-05:00",
   "last_check_status": "new_findings"
 }
