@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-13T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "883aa32c31524ea09f6d156a5a9ec1f1",
+  "started_at": "2026-12-13T20:56:00-05:00",
+  "completed_at": "2026-12-13T20:56:43-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "9c44fa2f56b314f13d060b7e54a24a60b6522bd3",
+  "feed_blob_sha": "17c6245a52a72ba17d3c403b112f96d048d59ebb",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261213-2056-aden-tanker-red-sea-traffic",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf?rev=7ce69eabbe834a80b93c6f9a19db175a",
+      "final_url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf?rev=7ce69eabbe834a80b93c6f9a19db175a",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261213-2056-japan-tankan-manufacturers",
+      "url": "https://www.klsescreener.com/v2/news/view/1842341/japan-business-mood-improves-boj-tankan-shows",
+      "final_url": "https://www.klsescreener.com/v2/news/view/1842341/japan-business-mood-improves-boj-tankan-shows",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
