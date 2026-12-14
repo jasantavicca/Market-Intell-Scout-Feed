@@ -1,223 +1,132 @@
 {
-  "base": "68369237c662a4ce4c8bf7c027a6070ff914aa1f",
+  "base": "8cee00f2c992191f467a9a56ef6daa5399fbf22c",
   "sweep": {
-    "slot": "2026-12-14T13:30:00-05:00",
+    "slot": "2026-12-14T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-14T13:54:03-05:00",
-    "completed_at": "2026-12-14T13:55:54-05:00",
+    "started_at": "2026-12-14T14:30:04-05:00",
+    "completed_at": "2026-12-14T14:30:26-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP and Benzinga intraday reporting for Broadcom, Micron and Nvidia, and Reuters for the upcoming export-control hearing and AI earnings.",
-      "software_networking": "Checked Oracle's official earnings schedule and Benzinga and Motley Fool coverage of Oracle, Snowflake, Datadog and AI-networking names in the midday rotation.",
-      "power_grid": "Checked utility sector relative performance in Nasdaq and Benzinga and reviewed Dec. 14 ERCOT large-load project and customer-commitment reporting.",
-      "healthcare": "Checked Oruka SEC results and midday trading, the BMY/JNJ stroke trial update and share reaction, and independent reporting on the proposed AstraZeneca/Rhythm deal.",
-      "international": "Checked Reuters on European stocks and the dollar/euro, WSJ on SoftBank and the quiet-to-mixed European session, and the week's central-bank catalysts.",
-      "oil_shipping": "Checked UKMTO/JMIC and MARAD Hormuz and Red Sea notices, transit counts and congestion, tanker and freight reporting, competing Saudi pipeline and shipping claims, Brent/WTI and XLE/XOP, OFAC actions, DOE SPR draw and commercial stocks, API/EIA release timing and slower CFTC, Baker Hughes, IEA and OPEC signals. No verified Saudi pipeline outage was identified.",
-      "macro_markets": "Checked AP, Benzinga, WSJ and market breadth snapshots for session reversal, financials and tech, yields, VIX, producer prices and retail sales."
+      "semiconductors_ai": "Reviewed AP afternoon Broadcom and Micron gains, Nasdaq and Reuters AI financing and Oracle/Micron catalysts.",
+      "software_networking": "Reviewed Oracle, Snowflake, DigitalOcean, Microsoft and Meta moves and Reuters and WSJ Anthropic lockup coverage.",
+      "power_grid": "Reviewed Texas Tribune December 14 and Texas Register proposed transmission cost rules, ERCOT December 10 notice and December 17 meeting.",
+      "healthcare": "Reviewed AP BMY afternoon loss, Oruka SEC filing and Legend Biotech December 14 filing; prior findings already covered.",
+      "international": "Reviewed Reuters dollar and central bank decisions, AP Japan and South Korea gains and Chinese EV moves.",
+      "oil_shipping": "Reviewed UKMTO warning 242-26, Anadolu, Seatrade, JMIC December 13 transit context, MARAD advisories, Brent/WTI, XLE/XOP context, tanker freight and Saudi pipeline/refinery claims, OFAC December 8, EIA December 9, API/EIA calendar, CFTC December 8, Baker Hughes December 11 and IEA December 11. No fresh OPEC figures or verified incremental flow loss.",
+      "macro_markets": "Reviewed AP afternoon S&P -0.3%, Dow -0.4%, Nasdaq -0.2%, ten-year 4.85%, WSJ breadth and sector readings, PPI and retail sales calendar."
     },
     "items": [
       {
-        "id": "scout-20261214-1355-hormuz-tanker-fire",
-        "observed_at": "2026-12-14T13:55:54-05:00",
-        "title": "UKMTO reports tanker fire in Hormuz as crude rebounds",
-        "summary": "UKMTO reported that a tanker caught fire after a projectile strike during an outbound Hormuz transit. No casualties were reported. This vessel incident is separate from disputed claims of five mine strikes and does not establish a reduction in shipments. Brent was up 0.8% at $85.48 at 9:17 a.m. ET, per Reuters.",
+        "id": "scout-20261214-1430-ukmto-inbound-tanker",
+        "observed_at": "2026-12-14T14:30:26-05:00",
+        "title": "UKMTO issues separate late report of tanker security incident in Hormuz",
+        "summary": "UKMTO warning 242-26, published December 14, describes a maritime security incident involving a tanker on December 13. The agency reports no crew injuries or environmental impact. The incident mechanism and damage are unspecified. This distinct advisory does not establish lost oil shipments.",
         "tickers": [
           "XLE",
           "XOP"
         ],
         "sectors": [
-          "Oil and shipping",
-          "Energy"
+          "Oil and shipping"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Physical evidence",
-            "value": "UKMTO published a vessel master's report of a strike and onboard fire. The cause of the projectile and the environmental impact were undetermined."
+            "label": "New evidence",
+            "value": "UKMTO warning 242-26; Anadolu relays the same agency report."
           },
           {
-            "label": "Market response",
-            "value": "Reuters showed Brent up 0.8% at 9:17 a.m. ET. Benzinga reported XLE down 0.6% at midday, so crude strength had limited follow-through in energy equities."
-          },
-          {
-            "label": "Next check",
-            "value": "Look for UKMTO follow-ups, changes in verified transits and loadings, and evidence of actual Saudi export or pipeline interruptions."
+            "label": "Next indicators",
+            "value": "Verified transit and loading volumes, vessel status, insurance and freight."
           }
         ],
-        "key_finding": "The vessel report increases shipping-risk evidence. Quantifying any supply loss requires verified transit or loading data.",
+        "key_finding": "The advisory adds maritime risk evidence without establishing additional lost supply.",
         "sources": [
           {
-            "title": "UKMTO Warning 241-26, December 14",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e"
+            "title": "UKMTO warning 242-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?rev=27897e10b9ce43a3897a9cc9fcbf3c4a"
           },
           {
-            "title": "Seatrade Maritime, December 14 Hormuz incident review",
-            "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
-          },
-          {
-            "title": "Reuters via Business Recorder, December 14 oil market update",
-            "url": "https://www.brecorder.com/news/40251986/nato-to-give-path-for-ukraine-to-join-but-no-timetable-white-house"
-          },
-          {
-            "title": "Benzinga, December 14 midday markets",
-            "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261214-0857-oil-rebounds-houthi-concerns"
-      },
-      {
-        "id": "scout-20261214-1355-midday-rebound-fades",
-        "observed_at": "2026-12-14T13:55:54-05:00",
-        "title": "U.S. stocks surrender early gains as banks and technology weaken",
-        "summary": "The S&P 500 fell about 0.7% by 12:45 p.m. ET after gaining as much as 0.9% in the morning, according to AP. Benzinga also recorded broad declines at 12:30 p.m. ET, with SPY down 0.8%, QQQ down 0.9% and financials and technology among the weaker sectors. Oracle reports after the close.",
-        "tickers": [
-          "SPY",
-          "QQQ",
-          "DIA",
-          "XLF",
-          "ORCL"
-        ],
-        "sectors": [
-          "Macro and markets",
-          "Semiconductors and AI",
-          "Software"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Intraday reversal",
-            "value": "AP reported the Dow down 0.7% and Nasdaq Composite down 0.6% at 12:45 p.m. ET, with JPMorgan down about 3%."
-          },
-          {
-            "label": "Sector participation",
-            "value": "At midday Benzinga had XLF down 1.0% and XLK down 1.1%, with utilities and real estate the only positive sectors."
-          },
-          {
-            "label": "Next check",
-            "value": "Watch closing breadth and Oracle's capital expenditure, financing and cash flow disclosures after the bell."
-          }
-        ],
-        "key_finding": "The opening recovery lost participation by midday. Oracle's results are the next test of investors' concerns about the cost of the AI build-out.",
-        "sources": [
-          {
-            "title": "Associated Press, December 14 market update",
-            "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
-          },
-          {
-            "title": "Benzinga, December 14 midday markets",
-            "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
-          },
-          {
-            "title": "Oracle investor relations, December 14 earnings timing",
-            "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261214-1153-equities-rebound-chips-lead"
-      },
-      {
-        "id": "scout-20261214-1355-oruka-psoriasis-results",
-        "observed_at": "2026-12-14T13:55:54-05:00",
-        "title": "Oruka rises on psoriasis treatment durability data",
-        "summary": "Oruka Therapeutics gained 18.5% to $111.50 in Benzinga's midday snapshot after reporting 52-week Phase 2a psoriasis results. Among patients with complete skin clearance at week 28 who received no additional active dose, 89% retained complete clearance at week 52. The company now expects to begin Phase 3 in Q1 2027.",
-        "tickers": [
-          "ORKA"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Biotechnology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Trial result",
-            "value": "The no-additional-dose subgroup had 28 participants and included only patients with complete clearance at week 28."
-          },
-          {
-            "label": "Intraday move",
-            "value": "Benzinga reported ORKA up 18.5% at midday on December 14."
-          },
-          {
-            "label": "Next check",
-            "value": "Look for Phase 3 enrollment, prespecified durability endpoints and safety in a larger population."
-          }
-        ],
-        "key_finding": "The result supports testing a longer dosing interval. The small, selected maintenance subgroup limits what can be inferred ahead of Phase 3.",
-        "sources": [
-          {
-            "title": "Oruka Therapeutics SEC filing exhibit, December 14",
-            "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea031535101ex99-1.htm"
-          },
-          {
-            "title": "Benzinga, December 14 midday markets",
-            "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
-          },
-          {
-            "title": "Proactive Investors, December 14 Oruka results and market reaction",
-            "url": "https://www.proactiveinvestors.com/companies/news/1103507/oruka-therapeutics-climbs-20-psoriasis-trial-results-1103507.html"
-          },
-          {
-            "title": "Oruka via GlobeNewswire and Yahoo Finance, December 14 trial results",
-            "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-positive-week-120000319.html"
-          },
-          {
-            "title": "Investing.com, December 14 Oruka results",
-            "url": "https://uk.investing.com/news/stock-market-news/why-is-oruka-therapeutics-stock-surging-today-93CH-5035297"
+            "title": "Anadolu",
+            "url": "https://www.anadoluajansi.gov.tr/en/middle-east/british-maritime-agency-reports-incident-involving-tanker-in-strait-of-hormuz/4158265"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261214-1355-boeing-engine-test",
-        "observed_at": "2026-12-14T13:55:54-05:00",
-        "title": "Boeing falls after proposed 777X engine fix fails testing",
-        "summary": "Boeing shares fell more than 5% in early trading, according to Reuters, after GE Aerospace said it was changing its approach to a durability issue on the GE9X engine. The Wall Street Journal reported that Boeing is continuing certification flights under existing inspection protocols. The failed fix adds risk to the planned 2027 entry into service.",
-        "tickers": [
-          "BA",
-          "GE"
-        ],
+        "id": "scout-20261214-1430-texas-transmission-costs",
+        "observed_at": "2026-12-14T14:30:26-05:00",
+        "title": "Texas weighs shifting grid costs toward large electricity users",
+        "summary": "Texas regulators are expected to vote December 17 on a transmission-cost proposal moving from four seasonal peak measurements to twelve monthly peaks and imposing minimum billing demand for large users. The Texas Tribune reported the pending vote December 14. Final tariffs and project-level impacts remain uncertain.",
+        "tickers": [],
         "sectors": [
-          "Industrials",
-          "Aerospace"
+          "Data-center power, utilities and grid"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Intraday move",
-            "value": "Reuters reported Boeing down more than 5% and GE Aerospace down 1.7% in early trading."
+            "label": "Proposal",
+            "value": "Monthly coincident peaks and minimum billing demand."
           },
           {
-            "label": "Program status",
-            "value": "The 777X relies exclusively on the GE9X. Boeing has not announced a revised entry-into-service date."
-          },
-          {
-            "label": "Next check",
-            "value": "Watch for redesign validation, any certification changes, and an updated delivery schedule."
+            "label": "Next indicators",
+            "value": "December 17 PUCT vote and final tariff terms."
           }
         ],
-        "key_finding": "A further delay could shift deliveries and cash receipts. The timing risk depends on how quickly GE can validate the revised fix.",
+        "key_finding": "Grid cost allocation is a variable in AI infrastructure economics; no final rule is established.",
         "sources": [
           {
-            "title": "Reuters via Investing.com, December 14 Boeing market report",
-            "url": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572"
+            "title": "Texas Register proposed rules",
+            "url": "https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/html/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html"
           },
           {
-            "title": "The Wall Street Journal, December 14 777X engine testing",
-            "url": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a"
+            "title": "Texas Tribune December 14",
+            "url": "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261214-1430-anthropic-lockup",
+        "observed_at": "2026-12-14T14:30:26-05:00",
+        "title": "Anthropic rises before first major post-IPO lockup expiration",
+        "summary": "Reuters reported Anthropic shares up 3.2% to $125.68 in early Monday trading as brokerage coverage began. Reports put shares becoming eligible for sale December 15 at roughly 299–303 million. Expiration does not require holders to sell.",
+        "tickers": [
+          "ANT"
+        ],
+        "sectors": [
+          "Software",
+          "AI"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Early trading",
+            "value": "Reuters reported +3.2% to $125.68."
           },
           {
-            "title": "Proactive Investors, December 14 Boeing engine test and share move",
-            "url": "https://www.proactiveinvestors.com/companies/news/1103504/boeing-shares-down-as-777x-engine-seal-fix-fails-testing-1103504.html"
+            "label": "Supply event",
+            "value": "Reuters cites up to 303 million shares; WSJ cites 299 million."
           },
           {
-            "title": "Reuters via MarketScreener, December 14 Boeing market update",
-            "url": "https://www.marketscreener.com/news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-ce7850dedb8bf52c"
+            "label": "Next indicators",
+            "value": "December 15 volume and actual insider sale disclosures."
+          }
+        ],
+        "key_finding": "The lockup is a potential liquidity catalyst, not evidence of actual selling.",
+        "sources": [
+          {
+            "title": "Reuters via KTWB",
+            "url": "https://ktwb.com/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo/"
           },
           {
-            "title": "Reuters via Fidelity, December 13 GE Aerospace statement",
-            "url": "https://www.fidelity.com/news/article/company-news/202612132241RTRSNEWSCOMBINED_L6N47P04A_1"
+            "title": "WSJ",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/how-will-lockups-influence-anthropic-stock--ziuen3thtZYhHx65shnk"
+          },
+          {
+            "title": "AP",
+            "url": "https://apnews.com/article/12f8d875dd55c856d37575647ac9437c"
           }
         ],
         "status": "new",
