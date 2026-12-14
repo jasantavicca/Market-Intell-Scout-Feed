@@ -1,132 +1,112 @@
 {
   "base": "8cee00f2c992191f467a9a56ef6daa5399fbf22c",
   "sweep": {
-    "slot": "2026-12-14T14:30:00-05:00",
+    "slot": "2026-12-14T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-14T14:30:04-05:00",
-    "completed_at": "2026-12-14T14:30:26-05:00",
+    "started_at": "2026-12-14T15:52:29-05:00",
+    "completed_at": "2026-12-14T15:53:30-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP afternoon Broadcom and Micron gains, Nasdaq and Reuters AI financing and Oracle/Micron catalysts.",
-      "software_networking": "Reviewed Oracle, Snowflake, DigitalOcean, Microsoft and Meta moves and Reuters and WSJ Anthropic lockup coverage.",
-      "power_grid": "Reviewed Texas Tribune December 14 and Texas Register proposed transmission cost rules, ERCOT December 10 notice and December 17 meeting.",
-      "healthcare": "Reviewed AP BMY afternoon loss, Oruka SEC filing and Legend Biotech December 14 filing; prior findings already covered.",
-      "international": "Reviewed Reuters dollar and central bank decisions, AP Japan and South Korea gains and Chinese EV moves.",
-      "oil_shipping": "Reviewed UKMTO warning 242-26, Anadolu, Seatrade, JMIC December 13 transit context, MARAD advisories, Brent/WTI, XLE/XOP context, tanker freight and Saudi pipeline/refinery claims, OFAC December 8, EIA December 9, API/EIA calendar, CFTC December 8, Baker Hughes December 11 and IEA December 11. No fresh OPEC figures or verified incremental flow loss.",
-      "macro_markets": "Reviewed AP afternoon S&P -0.3%, Dow -0.4%, Nasdaq -0.2%, ten-year 4.85%, WSJ breadth and sector readings, PPI and retail sales calendar."
+      "semiconductors_ai": "Checked the Nvidia and Broadcom tape, Marvell's early gain and the subsequent technology-sector reversal. MarketWatch reported the S&P technology sector down 1.2% in early afternoon.",
+      "software_networking": "Reviewed Oracle's after-close earnings timing and financing watch points. Compared Arista's 12:45 p.m. ET quote and Marvell's early move against broader technology weakness.",
+      "power_grid": "Reviewed utility relative strength in the Nasdaq/Motley Fool and Benzinga intraday sector snapshots and checked Oracle's data-center capacity and spending as the next demand signal.",
+      "healthcare": "Checked Oruka's SEC filing and midday biotech movers including Braveheart, Bristol Myers and the independent Incyte/Damora reports. Prior Oruka item already covered the Phase 2a update.",
+      "international": "Checked BNY StreetAccount's Nikkei, Hang Seng and Shanghai recap and Reuters via Euronext for European equities and euro weakness ahead of central-bank decisions.",
+      "oil_shipping": "Checked UKMTO, JMIC and active MARAD Hormuz and Red Sea advisories, Saudi Red Sea pipeline routing, tanker and freight reports, latest Treasury OFAC and DOE SPR material, Brent and WTI settlement, XLE and XOP relative strength, December 9 EIA stocks and API/EIA, CFTC, Baker Hughes, IEA and OPEC release schedules. No incremental loading loss quantified.",
+      "macro_markets": "Checked late-session AP and MarketWatch snapshots against midday breadth, 10-year yields and VIX, ahead of Oracle results and upcoming PPI and central-bank decisions."
     },
     "items": [
       {
-        "id": "scout-20261214-1430-ukmto-inbound-tanker",
-        "observed_at": "2026-12-14T14:30:26-05:00",
-        "title": "UKMTO issues separate late report of tanker security incident in Hormuz",
-        "summary": "UKMTO warning 242-26, published December 14, describes a maritime security incident involving a tanker on December 13. The agency reports no crew injuries or environmental impact. The incident mechanism and damage are unspecified. This distinct advisory does not establish lost oil shipments.",
+        "id": "scout-20261214-1553-hormuz-inbound-crude-settlement",
+        "observed_at": "2026-12-14T15:53:30-05:00",
+        "title": "UKMTO reports inbound tanker incident as Brent settles flat",
+        "summary": "UKMTO issued a late report on a December 13 incident involving an inbound tanker. No crew injuries or environmental impact were reported. Brent settled at $84.78, up one cent, and WTI rose 0.4% to $77.52, according to Dow Jones. The latest vessel report raises shipping risk while leaving any incremental loss of crude shipments unquantified.",
         "tickers": [
           "XLE",
           "XOP"
         ],
         "sectors": [
-          "Oil and shipping"
+          "Oil and shipping",
+          "Energy"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "New evidence",
-            "value": "UKMTO warning 242-26; Anadolu relays the same agency report."
+            "label": "Maritime warning",
+            "value": "UKMTO 242-26 describes an inbound transit on December 13. Its separate warning 241-26 described a fire during an outbound transit."
           },
           {
-            "label": "Next indicators",
-            "value": "Verified transit and loading volumes, vessel status, insurance and freight."
+            "label": "Price response",
+            "value": "The morning Brent rebound faded by settlement. XLE was down about 0.6% at 2:48 p.m. ET in the Darvas snapshot."
+          },
+          {
+            "label": "Next check",
+            "value": "Watch verified voyages and loadings, including Saudi Red Sea exports, plus tanker freight and insurance quotes."
           }
         ],
-        "key_finding": "The advisory adds maritime risk evidence without establishing additional lost supply.",
+        "key_finding": "Vessel reports raise shipping risk. A sustained disruption would require evidence from transit or loading data.",
         "sources": [
           {
-            "title": "UKMTO warning 242-26",
+            "title": "UKMTO Warning 242-26",
             "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?rev=27897e10b9ce43a3897a9cc9fcbf3c4a"
           },
           {
-            "title": "Anadolu",
-            "url": "https://www.anadoluajansi.gov.tr/en/middle-east/british-maritime-agency-reports-incident-involving-tanker-in-strait-of-hormuz/4158265"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261214-1430-texas-transmission-costs",
-        "observed_at": "2026-12-14T14:30:26-05:00",
-        "title": "Texas weighs shifting grid costs toward large electricity users",
-        "summary": "Texas regulators are expected to vote December 17 on a transmission-cost proposal moving from four seasonal peak measurements to twelve monthly peaks and imposing minimum billing demand for large users. The Texas Tribune reported the pending vote December 14. Final tariffs and project-level impacts remain uncertain.",
-        "tickers": [],
-        "sectors": [
-          "Data-center power, utilities and grid"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Proposal",
-            "value": "Monthly coincident peaks and minimum billing demand."
+            "title": "Dow Jones via The Wall Street Journal, crude futures settlements",
+            "url": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10"
           },
           {
-            "label": "Next indicators",
-            "value": "December 17 PUCT vote and final tariff terms."
-          }
-        ],
-        "key_finding": "Grid cost allocation is a variable in AI infrastructure economics; no final rule is established.",
-        "sources": [
-          {
-            "title": "Texas Register proposed rules",
-            "url": "https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/html/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html"
+            "title": "Arab News, Saudi East-West pipeline and export routing",
+            "url": "https://www.arabnews.com/middle-east/how-saudi-arabias-red-sea-pipeline-kept-oil-flowing-through-the-hormuz-crisis-3016421"
           },
           {
-            "title": "Texas Tribune December 14",
-            "url": "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/"
+            "title": "Darvas XLE quote",
+            "url": "https://darvas.app/etf/xle"
+          },
+          {
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261214-1355-hormuz-tanker-fire"
       },
       {
-        "id": "scout-20261214-1430-anthropic-lockup",
-        "observed_at": "2026-12-14T14:30:26-05:00",
-        "title": "Anthropic rises before first major post-IPO lockup expiration",
-        "summary": "Reuters reported Anthropic shares up 3.2% to $125.68 in early Monday trading as brokerage coverage began. Reports put shares becoming eligible for sale December 15 at roughly 299–303 million. Expiration does not require holders to sell.",
+        "id": "scout-20261214-1553-incyte-damora-myelofibrosis",
+        "observed_at": "2026-12-14T15:53:30-05:00",
+        "title": "Incyte and Damora rally as investors reassess myelofibrosis pipelines",
+        "summary": "Investor’s Business Daily reported that Incyte rose nearly 7% and Damora gained more than 18% at midday. Incyte’s next-generation myelofibrosis candidates could help offset future pressure on Jakafi revenue. Vista Partners separately reported a nearly 7% move in Incyte.",
         "tickers": [
-          "ANT"
+          "INCY",
+          "DMRA"
         ],
         "sectors": [
-          "Software",
-          "AI"
+          "Healthcare",
+          "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Early trading",
-            "value": "Reuters reported +3.2% to $125.68."
+            "label": "Midday quotes",
+            "value": "Investor’s Business Daily reported Incyte at $124.30 and Damora at $30.84."
           },
           {
-            "label": "Supply event",
-            "value": "Reuters cites up to 303 million shares; WSJ cites 299 million."
-          },
-          {
-            "label": "Next indicators",
-            "value": "December 15 volume and actual insider sale disclosures."
+            "label": "Next check",
+            "value": "Watch trial milestones, clinical differentiation and the timing of competition for Jakafi."
           }
         ],
-        "key_finding": "The lockup is a potential liquidity catalyst, not evidence of actual selling.",
+        "key_finding": "The repricing suggests renewed interest in the pipeline. Clinical results and launch timing determine how much revenue the new candidates could replace.",
         "sources": [
           {
-            "title": "Reuters via KTWB",
-            "url": "https://ktwb.com/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo/"
+            "title": "Investor’s Business Daily, Incyte and Damora market reaction",
+            "url": "https://www.investors.com/news/technology/incyte-stock-damora-therapeutics-myelofibrosis-jakafi-cliff/"
           },
           {
-            "title": "WSJ",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/how-will-lockups-influence-anthropic-stock--ziuen3thtZYhHx65shnk"
+            "title": "Vista Partners, biotech intraday moves",
+            "url": "https://vistapglobal.com/biotech-stocks-to-watch-monday-december-14-2026-orka-incy-brve-eprx/"
           },
           {
-            "title": "AP",
-            "url": "https://apnews.com/article/12f8d875dd55c856d37575647ac9437c"
+            "title": "Incyte investor relations, ASH 2026 hematology program",
+            "url": "https://investor.incyte.com/node/27296/pdf"
           }
         ],
         "status": "new",
