@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-14T08:57:05-05:00",
-  "as_of_et": "December 14, 2026 at 08:57 AM UTC-05:00",
+  "generated_at": "2026-12-14T11:54:20-05:00",
+  "as_of_et": "December 14, 2026 at 11:54 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261214-1153-equities-rebound-chips-lead",
+      "observed_at": "2026-12-14T11:54:20-05:00",
+      "title": "Equities rebound at the Monday open, chipmakers lead after last week's selloff",
+      "summary": "U.S. equities opened higher Monday after last week's roughly 3.2 percent S&P 500 decline. By 9:45 AM the S&P 500 was up about 0.8 percent near 7,122 and the Nasdaq-100 up about 1.4 percent, led by chipmakers, while the VIX volatility gauge eased to 22.6. Treasury yields held a historically flat curve, the two-year near 4.77 percent and the ten-year near 4.89 percent, with January rate-hike pricing near 80 percent. Intraday figures are single-source.",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "sectors": [
+        "Macro Markets",
+        "Semiconductors"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Session snapshot",
+          "value": "At 9:45 AM ET the S&P 500 traded near 7,122, up about 0.8 percent, and the Nasdaq-100 near 26,679, up about 1.4 percent, with chipmakers leading; figures are intraday and single-source."
+        },
+        {
+          "label": "Curve",
+          "value": "Two-year Treasury yield about 4.77 percent and ten-year about 4.89 percent, the flattest spread in two years after the December 9 rate increase; futures pricing put January hike odds near 80 percent."
+        },
+        {
+          "label": "What to watch",
+          "value": "Oracle earnings today test AI spending returns; November producer prices arrive Tuesday; the European Central Bank and Bank of England decide Thursday and the Bank of Japan Friday."
+        }
+      ],
+      "key_finding": "Monday's open is a partial repair led by chips, not a reset: equities bounced while the flat curve and high January hike odds keep the financing question behind last week's selloff intact.",
+      "sources": [
+        {
+          "title": "Culled, Monday Bids Chips While the Curve Stays Flat, December 14",
+          "url": "https://culled.org/articles/monday-chips-bid-flat-curve-dec-14/"
+        },
+        {
+          "title": "Barchart, U.S. Stock Futures Gain at Start of Event-Packed Week, December 14",
+          "url": "https://www.barchart.com/story/news/9270472/u-s-stock-futures-gain-at-start-of-event-packed-week"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261214-0857-bmy-jnj-milvexian-stroke-miss",
       "observed_at": "2026-12-14T08:57:05-05:00",
@@ -186,46 +228,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261213-2056-aden-tanker-red-sea-traffic",
-      "observed_at": "2026-12-13T20:56:43-05:00",
-      "title": "Maritime advisory names tanker attacked in Gulf of Aden and reports slower Bab el-Mandeb traffic",
-      "summary": "The Joint Maritime Information Center identified FOS Mercury as the tanker involved in a December 11 Gulf of Aden attack and reported the vessel and crew safe. Its December 13 advisory put tracked Bab el-Mandeb traffic at about 24 transits a day for December 10–12, versus about 27 for December 6–9. The waterway remained open. The counts measure vessel movements, with no estimate of lost oil supply.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Gulf of Aden",
-          "value": "JMIC named FOS Mercury in its December 13 update. UKMTO warning 239-26 documented the incident using the company security officer's report."
-        },
-        {
-          "label": "Transit count",
-          "value": "About 24 commercial transits a day at Bab el-Mandeb on December 10–12 versus about 27 on December 6–9, per JMIC citing S&P tracking."
-        },
-        {
-          "label": "What to watch",
-          "value": "Subsequent transit counts, insurer reports, and any verified changes to Saudi export loadings."
-        }
-      ],
-      "key_finding": "A documented shipping incident and fewer tracked transits are incremental risk signals. The advisory reports an open waterway and no confirmed Jeddah port attack.",
-      "sources": [
-        {
-          "title": "Joint Maritime Information Center update 122, December 13",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf?rev=7ce69eabbe834a80b93c6f9a19db175a"
-        },
-        {
-          "title": "UKMTO warning 239-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261112-ukmto_-warning-239-26-1.pdf?rev=d923c492c19b4c369269de024b30fa6e"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-14T08:57:05-05:00",
+  "last_checked_at": "2026-12-14T11:54:20-05:00",
   "last_check_status": "new_findings"
 }

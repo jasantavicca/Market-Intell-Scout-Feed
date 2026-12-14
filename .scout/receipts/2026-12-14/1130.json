@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "slot": "2026-12-14T11:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "3b8d8c757b4b4578a219fb7c18e3f51b",
+  "started_at": "2026-12-14T11:53:30-05:00",
+  "completed_at": "2026-12-14T11:54:20-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-14-01",
+  "feed_blob_sha": "a36ae49f5a6efe09901833a84fd0d4f8b52430bc",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261214-1153-equities-rebound-chips-lead",
+      "url": "https://culled.org/articles/monday-chips-bid-flat-curve-dec-14/",
+      "final_url": "https://culled.org/articles/monday-chips-bid-flat-curve-dec-14/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261214-1153-equities-rebound-chips-lead",
+      "url": "https://www.barchart.com/story/news/9270472/u-s-stock-futures-gain-at-start-of-event-packed-week",
+      "final_url": "https://www.barchart.com/story/news/9270472/u-s-stock-futures-gain-at-start-of-event-packed-week",
+      "http_status": 202,
+      "prior_failures": []
+    }
+  ]
+}
