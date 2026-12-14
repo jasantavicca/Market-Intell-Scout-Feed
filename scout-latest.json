@@ -1,8 +1,192 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T20:56:43-05:00",
-  "as_of_et": "December 13, 2026 at 08:56 PM UTC-05:00",
+  "generated_at": "2026-12-14T08:57:05-05:00",
+  "as_of_et": "December 14, 2026 at 08:57 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261214-0857-bmy-jnj-milvexian-stroke-miss",
+      "observed_at": "2026-12-14T08:57:05-05:00",
+      "title": "Bristol Myers and J&J stroke drug milvexian misses Phase 3 endpoint",
+      "summary": "Bristol Myers Squibb and Johnson & Johnson said Monday the Phase 3 LIBREXIA Stroke trial of milvexian did not meet its primary endpoint of reducing recurrent stroke after ischemic stroke or high-risk TIA. The drug showed only a numerical reduction versus placebo, with no increase in major bleeding. Bristol Myers shares fell more than 7% in premarket trading; J&J fell more than 1%. These are premarket figures.",
+      "tickers": [
+        "BMY",
+        "JNJ"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Trial result",
+          "value": "Milvexian 25 mg twice daily plus antiplatelet therapy did not establish superiority over placebo on time to first ischemic stroke; adverse event rates were similar to placebo."
+        },
+        {
+          "label": "Premarket move",
+          "value": "Bristol Myers fell 7.6% to $55.35 and J&J slipped 1.4% to $255 in early trading Monday, per WSJ. Premarket figures."
+        },
+        {
+          "label": "What to watch",
+          "value": "Detailed results at a future medical congress, and LIBREXIA AF topline results expected in Q1 2027, which continue."
+        }
+      ],
+      "key_finding": "A late-stage stroke-prevention program missed its main goal while its safety profile held; the separate atrial-fibrillation study continues toward Q1 2027 results.",
+      "sources": [
+        {
+          "title": "Bristol Myers Squibb via Business Wire, Update on Phase 3 LIBREXIA Stroke Trial, December 14",
+          "url": "https://www.businesswire.com/news/home/20261213297901/en/Update-on-Phase-3-LIBREXIA-Stroke-Trial"
+        },
+        {
+          "title": "Johnson & Johnson, Update on LIBREXIA Stroke Trial, December 14",
+          "url": "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial"
+        },
+        {
+          "title": "WSJ, Bristol Myers, J&J Shares Down After Blood Thinner Fails in Late-Stage Stroke Study, December 14",
+          "url": "https://www.wsj.com/health/pharma/bristol-myers-j-j-shares-down-after-blood-thinner-fails-in-late-stage-stroke-study-567473cc"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261214-0857-oil-rebounds-houthi-concerns",
+      "observed_at": "2026-12-14T08:57:05-05:00",
+      "title": "Oil rebounds from four-month lows on Houthi attack concerns",
+      "summary": "Oil rose Monday from four-month lows hit Friday, as concern about further Houthi attacks on Saudi Arabia outweighed hopes that political developments might ease the Iran war. Brent gained 0.84% to $85.48 a barrel and WTI rose 0.78% to $77.80 in morning trade, per Reuters. The Houthis said they carried out five operations against Saudi targets on Saturday; Saudi Arabia had not commented on the claims.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping",
+        "Energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Morning prices",
+          "value": "Brent +0.84% to $85.48 a barrel at 0733 GMT; WTI +0.78% to $77.80, session high $78.14, per Reuters. Both benchmarks lost more than 7% last week."
+        },
+        {
+          "label": "Claimed attacks",
+          "value": "Houthi spokesperson said five operations targeted Saudi sites including Jeddah port and an East-West pipeline pumping station, after Friday evacuation warnings for Riyadh and Jeddah. No immediate Saudi comment, per Reuters."
+        },
+        {
+          "label": "What to watch",
+          "value": "Saudi confirmation or denial, further attacks, and whether prices hold the rebound after Friday's drop to the lowest since August."
+        }
+      ],
+      "key_finding": "Oil's rebound is a risk-premium move on claimed, not yet Saudi-confirmed, attacks on energy infrastructure, set against a market that fell sharply last week.",
+      "sources": [
+        {
+          "title": "Reuters via Euronext Live, Oil rebounds from 4-month lows on fear of more Houthi attacks, December 14",
+          "url": "https://live.euronext.com/en/financial-news/oil-rebounds-4-month-lows-fear-more-houthi-attacks"
+        },
+        {
+          "title": "WSJ, Oil Rebounds After Friday's Losses Amid Surplus Prospects, Gulf Risks, December 14",
+          "url": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10"
+        },
+        {
+          "title": "Reuters via Angel One, Crude Oil Prices Rebound from 4-Month Lows Amid Fears of Further Houthi Attacks, December 14",
+          "url": "https://www.angelone.in/news/commodities/crude-oil-prices-rebound-from-4-month-lows-amid-fears-of-further-houthi-attacks-december-14-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261214-0857-premarket-futures-mixed-chips-steady",
+      "observed_at": "2026-12-14T08:57:05-05:00",
+      "title": "Premarket futures mixed as chips steady after last week's selloff",
+      "summary": "U.S. stock futures were mixed in premarket trading Monday at the start of the year's last full trading week, as chip and AI shares steadied after last week's rout. At 7:13 a.m. ET, Dow futures rose 0.22%, S&P 500 futures gained 0.19% and Nasdaq 100 futures added 0.04%, per Reuters. Marvell rose 2% and Micron 1.2% premarket, while Broadcom was flat. These are premarket figures.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "MRVL",
+        "MU"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Semiconductors and AI"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket futures at 7:13 a.m. ET",
+          "value": "Dow E-minis +109 points, or 0.22%; S&P 500 E-minis +13.25 points, or 0.19%; Nasdaq 100 E-minis +10 points, or 0.04% (Reuters via Kitco). Premarket figures."
+        },
+        {
+          "label": "Chips premarket",
+          "value": "Marvell +2% and Micron +1.2%, Broadcom flat, Nvidia little changed, per Reuters. Oracle reports after Monday's close and Micron later this week."
+        },
+        {
+          "label": "Week ahead",
+          "value": "November producer prices Tuesday, retail sales Wednesday, and Oracle earnings after Monday's close are the next checks, per Reuters and Investopedia."
+        }
+      ],
+      "key_finding": "Futures pointed to a steady, not strong, open after a weekly slide driven by AI financing worries; Oracle's after-close results are Monday's main test.",
+      "sources": [
+        {
+          "title": "Reuters, US stock futures muted as AI stocks steady after selloff, December 14",
+          "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+        },
+        {
+          "title": "Reuters via Kitco, US stock futures rise as AI shares claw back some losses, December 14",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-14/us-stock-futures-rise-ai-shares-claw-back-some-losses"
+        },
+        {
+          "title": "Investopedia, Stock Market Today: Dow, S&P 500 Futures Tick Higher, December 14",
+          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261214-0857-astrazeneca-rhythm-deal-reported",
+      "observed_at": "2026-12-14T08:57:05-05:00",
+      "title": "AstraZeneca reported nearing Rhythm deal that could top $10.5 billion",
+      "summary": "AstraZeneca is reported to be nearing a deal to buy Rhythm Pharmaceuticals that could value the obesity drugmaker at more than $10.5 billion, according to the Wall Street Journal and the Financial Times. The Journal put the expected price at about $130 a share plus a contingent value right. Neither company has confirmed the talks, and the reports say a deal could still fall apart.",
+      "tickers": [
+        "AZN",
+        "RYTM"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Pharmaceuticals"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported terms",
+          "value": "About $130 a share in cash plus a contingent value right, valuing Rhythm at more than $10.5 billion if milestones are hit, per WSJ. The FT put the deal at roughly $10 billion, sweetened from an October offer."
+        },
+        {
+          "label": "Market backdrop",
+          "value": "Rhythm closed Friday at $125.67 and gained 2.1% in premarket trading Monday, per Reuters. Premarket figure."
+        },
+        {
+          "label": "Status",
+          "value": "AstraZeneca declined to comment and Rhythm did not respond, per Reuters via the FT report. No agreement has been announced."
+        }
+      ],
+      "key_finding": "This is a reported, unconfirmed takeover near $130 a share; the signed terms, if a deal is announced this week, are the confirmation to watch.",
+      "sources": [
+        {
+          "title": "WSJ, AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion, December 14",
+          "url": "https://www.wsj.com/health/pharma/astrazeneca-nears-rhythm-deal-that-could-top-10-5-billion-29877e77"
+        },
+        {
+          "title": "Financial Times via Reuters / The Hindu BusinessLine, AstraZeneca nears deal to buy Rhythm for $10 billion, December 13",
+          "url": "https://www.thehindubusinessline.com/companies/astrazeneca-nears-deal-to-buy-obesity-drugmakerrhythm-for-10-billion-ft-reports/article71810143.ece"
+        },
+        {
+          "title": "Barron's, AstraZeneca's Latest Drug Deal Could Advance Push Into This High Growth Market, December 14",
+          "url": "https://www.barrons.com/articles/astrazeneca-nearing-deal-rhythm-obesity-market-wsj-a0735fd9"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261213-2056-aden-tanker-red-sea-traffic",
       "observed_at": "2026-12-13T20:56:43-05:00",
@@ -40,192 +224,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261213-2056-japan-tankan-manufacturers",
-      "observed_at": "2026-12-13T20:56:43-05:00",
-      "title": "Japan large-manufacturer sentiment rises to +27 ahead of BOJ decision",
-      "summary": "The Bank of Japan's December Tankan showed the large-manufacturer sentiment index rising three points to +27 from +24 in September, according to Reuters and AP. The stronger survey points to resilient business sentiment heading into the BOJ's December 18 decision, while the yen and Japanese equities are the next market checks.",
-      "tickers": [],
-      "sectors": [
-        "International markets",
-        "Japan"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Survey",
-          "value": "+27 in December versus +24 in September, released at 6:50 PM ET Sunday."
-        },
-        {
-          "label": "Market relevance",
-          "value": "The improvement is a business sentiment signal ahead of the BOJ decision. It does not establish a sustained yen or stock move."
-        },
-        {
-          "label": "What to watch",
-          "value": "Yen, Japanese government bond yields and the December 18 policy announcement."
-        }
-      ],
-      "key_finding": "A three-point improvement in the central bank survey adds evidence of resilient Japanese manufacturing sentiment ahead of the policy meeting.",
-      "sources": [
-        {
-          "title": "Reuters via KLSE Screener, December 14 in Asia",
-          "url": "https://www.klsescreener.com/v2/news/view/1842341/japan-business-mood-improves-boj-tankan-shows"
-        },
-        {
-          "title": "Associated Press, December 14 in Asia",
-          "url": "https://apnews.com/article/ddedf14ec7b6e43e12ea4d7ddd220b57"
-        },
-        {
-          "title": "Reuters via WMBD",
-          "url": "https://wmbdradio.com/2026/12/13/japan-business-mood-improves-boj-tankan-shows/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261213-1957-sunday-futures-rise",
-      "observed_at": "2026-12-13T19:57:34-05:00",
-      "title": "U.S. stock futures rise at Sunday reopen after weekly slide",
-      "summary": "U.S. stock futures rose at the Sunday reopen after last week's steep slide. At 7 p.m. ET, S&P 500 futures were up about 0.3%, Nasdaq 100 futures up about 0.1% to 0.3%, and Dow futures up about 0.4%, according to CME and CNBC figures reported by multiple outlets. Oil futures were little changed, with WTI near $77.25. These are early Sunday figures and can change overnight.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA"
-      ],
-      "sectors": [
-        "Macro and markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Sunday futures at 7 p.m. ET",
-          "value": "S&P 500 futures +0.3% to 7,091.75; Nasdaq 100 futures +0.1% to 26,351.50; Dow futures +0.4% to 49,208, versus Friday settlement (CME via Cedar). Barron's just after 6 p.m. showed +0.4%, +0.3% and +0.3% respectively."
-        },
-        {
-          "label": "Oil at reopen",
-          "value": "Front-month WTI +0.1% at $77.25 and Brent +0.2% at $84.92 in early trade (WSJ)."
-        },
-        {
-          "label": "Week ahead",
-          "value": "Oracle earnings Monday, November producer prices Tuesday, retail sales Wednesday, and Micron and Nike earnings Thursday."
-        }
-      ],
-      "key_finding": "Futures pointed to a modest rebound after the Dow fell 3.5% and the S&P 500 fell 3.2% last week. Sunday-evening moves are thin and preliminary, not a confirmed turn.",
-      "sources": [
-        {
-          "title": "Barron's, Stock Futures Are Rising Ahead of Oracle, Micron Earnings, December 13",
-          "url": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214"
-        },
-        {
-          "title": "Cedar Global Markets, S&P 500 Futures Rise at the Sunday Open, December 13",
-          "url": "https://cedarglobalmarkets.com/2026/12/13/sp-500-futures-sunday-open-monday/"
-        },
-        {
-          "title": "WSJ, Oil Futures Edge Higher on Likely Technical Recovery, December 13",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261213-1957-centcom-denies-hormuz-mines",
-      "observed_at": "2026-12-13T19:57:34-05:00",
-      "title": "CENTCOM calls Iran's five-tanker Hormuz mine claim false",
-      "summary": "U.S. Central Command rejected Iran's claim that five tankers hit naval mines in the Strait of Hormuz on Sunday, calling it false. CENTCOM said no ships have ever hit sea mines in the internationally recognized traffic lanes and that primary routes were cleared earlier this year and remain clear. Iran's Guards stood by the claim. No vessel, owner or insurer has publicly confirmed a damaged ship, so the incident remains disputed.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "unverified",
-      "observations": [
-        {
-          "label": "CENTCOM position",
-          "value": "No ships have ever hit sea mines in the internationally recognized traffic lanes; all primary transit routes were cleared by U.S. forces earlier this year and remain clear."
-        },
-        {
-          "label": "Iranian position",
-          "value": "The Guards said five tankers hit mines and caught fire since early Sunday, on routes Iran calls unauthorized, and stood by that account after the denial."
-        },
-        {
-          "label": "Market backdrop",
-          "value": "Brent last settled at $84.77 Friday; early Sunday oil futures were little changed, WTI near $77.25 and Brent near $84.92."
-        }
-      ],
-      "key_finding": "The two sides give directly contradictory accounts and neither is independently confirmed. This updates the earlier five-tanker claim: it is now disputed by CENTCOM, with no confirmed physical-flow loss established.",
-      "sources": [
-        {
-          "title": "Naval Daily, CENTCOM Rejects Guards' Claim That Five Tankers Hit Hormuz Mines on Sunday, December 13",
-          "url": "https://navaldaily.com/centcom-rejects-guards-claim-that-five-tankers-hit-hormuz-mines-on-sunday/"
-        },
-        {
-          "title": "AYS News, CENTCOM denies Iran's claim that five tankers hit mines in the Strait of Hormuz, December 13",
-          "url": "https://aysnews.com/article/centcom-denies-irgc-claim-five-tankers-hit-mines-strait-of-hormuz"
-        },
-        {
-          "title": "The Sudan Times, US rejects Iran's claims of five tanker mine strikes in Hormuz, December 13",
-          "url": "https://thesudantimes.com/international/us-rejects-irans-claims-of-five-tanker-mine-strikes-in-hormuz/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261213-1158-iran-five-tankers"
-    },
-    {
-      "id": "scout-20261213-1834-bp-socar-us-gas",
-      "observed_at": "2026-12-13T18:34:47-05:00",
-      "title": "BP brings SOCAR into a US natural gas development",
-      "summary": "BP announced a definitive agreement for Azerbaijan's state oil company SOCAR to take a non-operated interest in a north Louisiana gas development. BP's bpx unit will operate the wells and expects drilling to finish in 2027. A separate framework covers possible additional interests and development across roughly 12,000 East Texas acres. Financial terms were undisclosed. BP's US shares had fallen 5.54% Friday before the announcement.",
-      "tickers": [
-        "BP"
-      ],
-      "sectors": [
-        "Energy",
-        "Natural gas"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Market backdrop",
-          "value": "BP's US shares closed at $41.78, down 5.54%, at 4 PM ET Friday. The Sunday announcement came after that close."
-        },
-        {
-          "label": "Definitive deal",
-          "value": "SOCAR takes a non-operated interest in a north Louisiana gas development. bpx retains operatorship and expects drilling to finish in 2027."
-        },
-        {
-          "label": "What to watch",
-          "value": "Monday price reaction, any disclosure of capital or production commitments, and whether the separate framework turns into a signed deal."
-        }
-      ],
-      "key_finding": "This is SOCAR's first investment in BP's US onshore business. It brings in a partner while BP keeps operational control. The financial impact remains unclear without deal terms.",
-      "sources": [
-        {
-          "title": "BP announcement, December 13",
-          "url": "https://www.bp.com/press-and-publications/press-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development"
-        },
-        {
-          "title": "Reuters via MarketScreener, December 13",
-          "url": "https://uk.marketscreener.com/news/bp-s-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-ce7850d9da8cff21"
-        },
-        {
-          "title": "Reuters via COOL FM, December 13",
-          "url": "https://wqxc.com/2026/12/13/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets/"
-        },
-        {
-          "title": "Stock Analysis, BP historical prices",
-          "url": "https://stockanalysis.com/stocks/bp/history/"
-        },
-        {
-          "title": "Investing.com, BP ADR historical prices",
-          "url": "https://www.investing.com/equities/bp-plc-historical-data"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-13T20:56:43-05:00",
+  "last_checked_at": "2026-12-14T08:57:05-05:00",
   "last_check_status": "new_findings"
 }
