@@ -1,8 +1,111 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-14T15:53:30-05:00",
-  "as_of_et": "December 14, 2026 at 03:53 PM UTC-05:00",
+  "generated_at": "2026-12-14T16:56:18-05:00",
+  "as_of_et": "December 14, 2026 at 04:56 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261214-1656-oracle-q2-beat",
+      "observed_at": "2026-12-14T16:56:18-05:00",
+      "title": "Oracle beats on revenue and earnings as cloud revenue jumps 80%",
+      "summary": "Oracle reported fiscal second-quarter revenue up 38% to $22.1 billion and non-GAAP earnings of $2.04 per share, above consensus cited by MarketWatch and LSEG. Cloud revenue rose 80% to $14.3 billion, with cloud infrastructure up 146% to $10.0 billion. Remaining performance obligations were $638 billion, up from a year earlier but below the prior quarter. The stock rose in after-hours trading.",
+      "tickers": [
+        "ORCL"
+      ],
+      "sectors": [
+        "Software and networking",
+        "Semiconductors and AI"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Results",
+          "value": "Revenue $22.1 billion, up 38%; non-GAAP EPS $2.04; cloud revenue $14.3 billion, up 80%, with cloud infrastructure up 146% to $10.0 billion."
+        },
+        {
+          "label": "Backlog and cash",
+          "value": "Remaining performance obligations $638 billion, up $115 billion year over year but below $664 billion at the prior quarter end; operating cash flow $6.4 billion."
+        },
+        {
+          "label": "Market reaction",
+          "value": "Shares rose in after-hours trading after closing the regular session near $98.60."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch the earnings call for capital spending, financing and free cash flow guidance."
+        }
+      ],
+      "key_finding": "Oracle beat revenue and earnings expectations on strong cloud infrastructure growth. The lower sequential backlog and heavy capital spending remain the open questions.",
+      "sources": [
+        {
+          "title": "Oracle investor relations, Q2 FY27 results December 14",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "title": "MarketWatch, Oracle shares jump after earnings beat",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981"
+        },
+        {
+          "title": "PR Newswire via Newsfilter, Oracle Q2 FY27 results",
+          "url": "https://newsfilter.io/articles/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-43b0d8f788ad5de380caa15b6fa00ff4"
+        },
+        {
+          "title": "Cranes Financial News, Oracle earnings what happened",
+          "url": "https://cranesfinancialnews.com/2026/12/oracle-earnings-q2-fy27-december-2026/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261214-1656-market-close-below-7000",
+      "observed_at": "2026-12-14T16:56:18-05:00",
+      "title": "S&P 500 closes below 7,000 as early rally fades into the close",
+      "summary": "U.S. stocks closed lower after surrendering morning gains. The S&P 500 fell 1.15% to 6,984.58, the Nasdaq Composite fell 1.18% to 23,308.75, and the Dow fell 1.01% to 48,499.55. Technology, communication services and banks were among the weaker groups, while utilities held up better. Oracle reported earnings after the close.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLK",
+        "XLF"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Semiconductors and AI",
+        "Software and networking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Closing levels",
+          "value": "S&P 500 6,984.58, down 1.15%; Nasdaq Composite 23,308.75, down 1.18%; Dow 48,499.55, down 1.01%; Russell 2000 down 0.97%."
+        },
+        {
+          "label": "Session pattern",
+          "value": "An early gain of nearly 1% reversed, extending the midday fade in banks and technology."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch after-hours reaction to Oracle results and Tuesday's producer price data."
+        }
+      ],
+      "key_finding": "The close confirmed the midday reversal, with the S&P 500 losing the 7,000 level. Breadth and sector participation stayed weak into the bell.",
+      "sources": [
+        {
+          "title": "Associated Press via Herald Review, how major indexes fared December 14",
+          "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-monday-12-14-2026-22580983.php"
+        },
+        {
+          "title": "Portfolio Terminal, stock market close December 14 2026",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
+        },
+        {
+          "title": "Longbridge, Dow closes down 494 points December 14",
+          "url": "https://longbridge.com/en/news/308716119"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261214-1355-midday-rebound-fades"
+    },
     {
       "id": "scout-20261214-1553-hormuz-inbound-crude-settlement",
       "observed_at": "2026-12-14T15:53:30-05:00",
@@ -100,106 +203,6 @@
       "supersedes": null
     },
     {
-      "id": "scout-20261214-1355-hormuz-tanker-fire",
-      "observed_at": "2026-12-14T13:55:54-05:00",
-      "title": "UKMTO reports tanker fire in Hormuz as crude rebounds",
-      "summary": "UKMTO reported that a tanker caught fire after a projectile strike during an outbound Hormuz transit. No casualties were reported. This vessel incident is separate from disputed claims of five mine strikes and does not establish a reduction in shipments. Brent was up 0.8% at $85.48 at 9:17 a.m. ET, per Reuters.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and shipping",
-        "Energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Physical evidence",
-          "value": "UKMTO published a vessel master's report of a strike and onboard fire. The cause of the projectile and the environmental impact were undetermined."
-        },
-        {
-          "label": "Market response",
-          "value": "Reuters showed Brent up 0.8% at 9:17 a.m. ET. Benzinga reported XLE down 0.6% at midday, so crude strength had limited follow-through in energy equities."
-        },
-        {
-          "label": "Next check",
-          "value": "Look for UKMTO follow-ups, changes in verified transits and loadings, and evidence of actual Saudi export or pipeline interruptions."
-        }
-      ],
-      "key_finding": "The vessel report increases shipping-risk evidence. Quantifying any supply loss requires verified transit or loading data.",
-      "sources": [
-        {
-          "title": "UKMTO Warning 241-26, December 14",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e"
-        },
-        {
-          "title": "Seatrade Maritime, December 14 Hormuz incident review",
-          "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
-        },
-        {
-          "title": "Reuters via Business Recorder, December 14 oil market update",
-          "url": "https://www.brecorder.com/news/40251986/nato-to-give-path-for-ukraine-to-join-but-no-timetable-white-house"
-        },
-        {
-          "title": "Benzinga, December 14 midday markets",
-          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261214-0857-oil-rebounds-houthi-concerns"
-    },
-    {
-      "id": "scout-20261214-1355-midday-rebound-fades",
-      "observed_at": "2026-12-14T13:55:54-05:00",
-      "title": "U.S. stocks surrender early gains as banks and technology weaken",
-      "summary": "The S&P 500 fell about 0.7% by 12:45 p.m. ET after gaining as much as 0.9% in the morning, according to AP. Benzinga also recorded broad declines at 12:30 p.m. ET, with SPY down 0.8%, QQQ down 0.9% and financials and technology among the weaker sectors. Oracle reports after the close.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "XLF",
-        "ORCL"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Semiconductors and AI",
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday reversal",
-          "value": "AP reported the Dow down 0.7% and Nasdaq Composite down 0.6% at 12:45 p.m. ET, with JPMorgan down about 3%."
-        },
-        {
-          "label": "Sector participation",
-          "value": "At midday Benzinga had XLF down 1.0% and XLK down 1.1%, with utilities and real estate the only positive sectors."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch closing breadth and Oracle's capital expenditure, financing and cash flow disclosures after the bell."
-        }
-      ],
-      "key_finding": "The opening recovery lost participation by midday. Oracle's results are the next test of investors' concerns about the cost of the AI build-out.",
-      "sources": [
-        {
-          "title": "Associated Press, December 14 market update",
-          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
-        },
-        {
-          "title": "Benzinga, December 14 midday markets",
-          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
-        },
-        {
-          "title": "Oracle investor relations, December 14 earnings timing",
-          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261214-1153-equities-rebound-chips-lead"
-    },
-    {
       "id": "scout-20261214-1355-oruka-psoriasis-results",
       "observed_at": "2026-12-14T13:55:54-05:00",
       "title": "Oruka rises on psoriasis treatment durability data",
@@ -253,6 +256,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-14T15:53:30-05:00",
+  "last_checked_at": "2026-12-14T16:56:18-05:00",
   "last_check_status": "new_findings"
 }
