@@ -1,8 +1,215 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-14T11:54:20-05:00",
-  "as_of_et": "December 14, 2026 at 11:54 AM UTC-05:00",
+  "generated_at": "2026-12-14T13:55:54-05:00",
+  "as_of_et": "December 14, 2026 at 01:55 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261214-1355-hormuz-tanker-fire",
+      "observed_at": "2026-12-14T13:55:54-05:00",
+      "title": "UKMTO reports tanker fire in Hormuz as crude rebounds",
+      "summary": "UKMTO reported that a tanker caught fire after a projectile strike during an outbound Hormuz transit. No casualties were reported. This vessel incident is separate from disputed claims of five mine strikes and does not establish a reduction in shipments. Brent was up 0.8% at $85.48 at 9:17 a.m. ET, per Reuters.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and shipping",
+        "Energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Physical evidence",
+          "value": "UKMTO published a vessel master's report of a strike and onboard fire. The cause of the projectile and the environmental impact were undetermined."
+        },
+        {
+          "label": "Market response",
+          "value": "Reuters showed Brent up 0.8% at 9:17 a.m. ET. Benzinga reported XLE down 0.6% at midday, so crude strength had limited follow-through in energy equities."
+        },
+        {
+          "label": "Next check",
+          "value": "Look for UKMTO follow-ups, changes in verified transits and loadings, and evidence of actual Saudi export or pipeline interruptions."
+        }
+      ],
+      "key_finding": "The vessel report increases shipping-risk evidence. Quantifying any supply loss requires verified transit or loading data.",
+      "sources": [
+        {
+          "title": "UKMTO Warning 241-26, December 14",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e"
+        },
+        {
+          "title": "Seatrade Maritime, December 14 Hormuz incident review",
+          "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+        },
+        {
+          "title": "Reuters via Business Recorder, December 14 oil market update",
+          "url": "https://www.brecorder.com/news/40251986/nato-to-give-path-for-ukraine-to-join-but-no-timetable-white-house"
+        },
+        {
+          "title": "Benzinga, December 14 midday markets",
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261214-0857-oil-rebounds-houthi-concerns"
+    },
+    {
+      "id": "scout-20261214-1355-midday-rebound-fades",
+      "observed_at": "2026-12-14T13:55:54-05:00",
+      "title": "U.S. stocks surrender early gains as banks and technology weaken",
+      "summary": "The S&P 500 fell about 0.7% by 12:45 p.m. ET after gaining as much as 0.9% in the morning, according to AP. Benzinga also recorded broad declines at 12:30 p.m. ET, with SPY down 0.8%, QQQ down 0.9% and financials and technology among the weaker sectors. Oracle reports after the close.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "XLF",
+        "ORCL"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Semiconductors and AI",
+        "Software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday reversal",
+          "value": "AP reported the Dow down 0.7% and Nasdaq Composite down 0.6% at 12:45 p.m. ET, with JPMorgan down about 3%."
+        },
+        {
+          "label": "Sector participation",
+          "value": "At midday Benzinga had XLF down 1.0% and XLK down 1.1%, with utilities and real estate the only positive sectors."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch closing breadth and Oracle's capital expenditure, financing and cash flow disclosures after the bell."
+        }
+      ],
+      "key_finding": "The opening recovery lost participation by midday. Oracle's results are the next test of investors' concerns about the cost of the AI build-out.",
+      "sources": [
+        {
+          "title": "Associated Press, December 14 market update",
+          "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c"
+        },
+        {
+          "title": "Benzinga, December 14 midday markets",
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
+        },
+        {
+          "title": "Oracle investor relations, December 14 earnings timing",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261214-1153-equities-rebound-chips-lead"
+    },
+    {
+      "id": "scout-20261214-1355-oruka-psoriasis-results",
+      "observed_at": "2026-12-14T13:55:54-05:00",
+      "title": "Oruka rises on psoriasis treatment durability data",
+      "summary": "Oruka Therapeutics gained 18.5% to $111.50 in Benzinga's midday snapshot after reporting 52-week Phase 2a psoriasis results. Among patients with complete skin clearance at week 28 who received no additional active dose, 89% retained complete clearance at week 52. The company now expects to begin Phase 3 in Q1 2027.",
+      "tickers": [
+        "ORKA"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Trial result",
+          "value": "The no-additional-dose subgroup had 28 participants and included only patients with complete clearance at week 28."
+        },
+        {
+          "label": "Intraday move",
+          "value": "Benzinga reported ORKA up 18.5% at midday on December 14."
+        },
+        {
+          "label": "Next check",
+          "value": "Look for Phase 3 enrollment, prespecified durability endpoints and safety in a larger population."
+        }
+      ],
+      "key_finding": "The result supports testing a longer dosing interval. The small, selected maintenance subgroup limits what can be inferred ahead of Phase 3.",
+      "sources": [
+        {
+          "title": "Oruka Therapeutics SEC filing exhibit, December 14",
+          "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea031535101ex99-1.htm"
+        },
+        {
+          "title": "Benzinga, December 14 midday markets",
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
+        },
+        {
+          "title": "Proactive Investors, December 14 Oruka results and market reaction",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103507/oruka-therapeutics-climbs-20-psoriasis-trial-results-1103507.html"
+        },
+        {
+          "title": "Oruka via GlobeNewswire and Yahoo Finance, December 14 trial results",
+          "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-positive-week-120000319.html"
+        },
+        {
+          "title": "Investing.com, December 14 Oruka results",
+          "url": "https://uk.investing.com/news/stock-market-news/why-is-oruka-therapeutics-stock-surging-today-93CH-5035297"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261214-1355-boeing-engine-test",
+      "observed_at": "2026-12-14T13:55:54-05:00",
+      "title": "Boeing falls after proposed 777X engine fix fails testing",
+      "summary": "Boeing shares fell more than 5% in early trading, according to Reuters, after GE Aerospace said it was changing its approach to a durability issue on the GE9X engine. The Wall Street Journal reported that Boeing is continuing certification flights under existing inspection protocols. The failed fix adds risk to the planned 2027 entry into service.",
+      "tickers": [
+        "BA",
+        "GE"
+      ],
+      "sectors": [
+        "Industrials",
+        "Aerospace"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "Reuters reported Boeing down more than 5% and GE Aerospace down 1.7% in early trading."
+        },
+        {
+          "label": "Program status",
+          "value": "The 777X relies exclusively on the GE9X. Boeing has not announced a revised entry-into-service date."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch for redesign validation, any certification changes, and an updated delivery schedule."
+        }
+      ],
+      "key_finding": "A further delay could shift deliveries and cash receipts. The timing risk depends on how quickly GE can validate the revised fix.",
+      "sources": [
+        {
+          "title": "Reuters via Investing.com, December 14 Boeing market report",
+          "url": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572"
+        },
+        {
+          "title": "The Wall Street Journal, December 14 777X engine testing",
+          "url": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a"
+        },
+        {
+          "title": "Proactive Investors, December 14 Boeing engine test and share move",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103504/boeing-shares-down-as-777x-engine-seal-fix-fails-testing-1103504.html"
+        },
+        {
+          "title": "Reuters via MarketScreener, December 14 Boeing market update",
+          "url": "https://www.marketscreener.com/news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-ce7850dedb8bf52c"
+        },
+        {
+          "title": "Reuters via Fidelity, December 13 GE Aerospace statement",
+          "url": "https://www.fidelity.com/news/article/company-news/202612132241RTRSNEWSCOMBINED_L6N47P04A_1"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261214-1153-equities-rebound-chips-lead",
       "observed_at": "2026-12-14T11:54:20-05:00",
@@ -44,192 +251,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261214-0857-bmy-jnj-milvexian-stroke-miss",
-      "observed_at": "2026-12-14T08:57:05-05:00",
-      "title": "Bristol Myers and J&J stroke drug milvexian misses Phase 3 endpoint",
-      "summary": "Bristol Myers Squibb and Johnson & Johnson said Monday the Phase 3 LIBREXIA Stroke trial of milvexian did not meet its primary endpoint of reducing recurrent stroke after ischemic stroke or high-risk TIA. The drug showed only a numerical reduction versus placebo, with no increase in major bleeding. Bristol Myers shares fell more than 7% in premarket trading; J&J fell more than 1%. These are premarket figures.",
-      "tickers": [
-        "BMY",
-        "JNJ"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Pharmaceuticals"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Trial result",
-          "value": "Milvexian 25 mg twice daily plus antiplatelet therapy did not establish superiority over placebo on time to first ischemic stroke; adverse event rates were similar to placebo."
-        },
-        {
-          "label": "Premarket move",
-          "value": "Bristol Myers fell 7.6% to $55.35 and J&J slipped 1.4% to $255 in early trading Monday, per WSJ. Premarket figures."
-        },
-        {
-          "label": "What to watch",
-          "value": "Detailed results at a future medical congress, and LIBREXIA AF topline results expected in Q1 2027, which continue."
-        }
-      ],
-      "key_finding": "A late-stage stroke-prevention program missed its main goal while its safety profile held; the separate atrial-fibrillation study continues toward Q1 2027 results.",
-      "sources": [
-        {
-          "title": "Bristol Myers Squibb via Business Wire, Update on Phase 3 LIBREXIA Stroke Trial, December 14",
-          "url": "https://www.businesswire.com/news/home/20261213297901/en/Update-on-Phase-3-LIBREXIA-Stroke-Trial"
-        },
-        {
-          "title": "Johnson & Johnson, Update on LIBREXIA Stroke Trial, December 14",
-          "url": "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial"
-        },
-        {
-          "title": "WSJ, Bristol Myers, J&J Shares Down After Blood Thinner Fails in Late-Stage Stroke Study, December 14",
-          "url": "https://www.wsj.com/health/pharma/bristol-myers-j-j-shares-down-after-blood-thinner-fails-in-late-stage-stroke-study-567473cc"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261214-0857-oil-rebounds-houthi-concerns",
-      "observed_at": "2026-12-14T08:57:05-05:00",
-      "title": "Oil rebounds from four-month lows on Houthi attack concerns",
-      "summary": "Oil rose Monday from four-month lows hit Friday, as concern about further Houthi attacks on Saudi Arabia outweighed hopes that political developments might ease the Iran war. Brent gained 0.84% to $85.48 a barrel and WTI rose 0.78% to $77.80 in morning trade, per Reuters. The Houthis said they carried out five operations against Saudi targets on Saturday; Saudi Arabia had not commented on the claims.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping",
-        "Energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Morning prices",
-          "value": "Brent +0.84% to $85.48 a barrel at 0733 GMT; WTI +0.78% to $77.80, session high $78.14, per Reuters. Both benchmarks lost more than 7% last week."
-        },
-        {
-          "label": "Claimed attacks",
-          "value": "Houthi spokesperson said five operations targeted Saudi sites including Jeddah port and an East-West pipeline pumping station, after Friday evacuation warnings for Riyadh and Jeddah. No immediate Saudi comment, per Reuters."
-        },
-        {
-          "label": "What to watch",
-          "value": "Saudi confirmation or denial, further attacks, and whether prices hold the rebound after Friday's drop to the lowest since August."
-        }
-      ],
-      "key_finding": "Oil's rebound is a risk-premium move on claimed, not yet Saudi-confirmed, attacks on energy infrastructure, set against a market that fell sharply last week.",
-      "sources": [
-        {
-          "title": "Reuters via Euronext Live, Oil rebounds from 4-month lows on fear of more Houthi attacks, December 14",
-          "url": "https://live.euronext.com/en/financial-news/oil-rebounds-4-month-lows-fear-more-houthi-attacks"
-        },
-        {
-          "title": "WSJ, Oil Rebounds After Friday's Losses Amid Surplus Prospects, Gulf Risks, December 14",
-          "url": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10"
-        },
-        {
-          "title": "Reuters via Angel One, Crude Oil Prices Rebound from 4-Month Lows Amid Fears of Further Houthi Attacks, December 14",
-          "url": "https://www.angelone.in/news/commodities/crude-oil-prices-rebound-from-4-month-lows-amid-fears-of-further-houthi-attacks-december-14-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261214-0857-premarket-futures-mixed-chips-steady",
-      "observed_at": "2026-12-14T08:57:05-05:00",
-      "title": "Premarket futures mixed as chips steady after last week's selloff",
-      "summary": "U.S. stock futures were mixed in premarket trading Monday at the start of the year's last full trading week, as chip and AI shares steadied after last week's rout. At 7:13 a.m. ET, Dow futures rose 0.22%, S&P 500 futures gained 0.19% and Nasdaq 100 futures added 0.04%, per Reuters. Marvell rose 2% and Micron 1.2% premarket, while Broadcom was flat. These are premarket figures.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "MRVL",
-        "MU"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Semiconductors and AI"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket futures at 7:13 a.m. ET",
-          "value": "Dow E-minis +109 points, or 0.22%; S&P 500 E-minis +13.25 points, or 0.19%; Nasdaq 100 E-minis +10 points, or 0.04% (Reuters via Kitco). Premarket figures."
-        },
-        {
-          "label": "Chips premarket",
-          "value": "Marvell +2% and Micron +1.2%, Broadcom flat, Nvidia little changed, per Reuters. Oracle reports after Monday's close and Micron later this week."
-        },
-        {
-          "label": "Week ahead",
-          "value": "November producer prices Tuesday, retail sales Wednesday, and Oracle earnings after Monday's close are the next checks, per Reuters and Investopedia."
-        }
-      ],
-      "key_finding": "Futures pointed to a steady, not strong, open after a weekly slide driven by AI financing worries; Oracle's after-close results are Monday's main test.",
-      "sources": [
-        {
-          "title": "Reuters, US stock futures muted as AI stocks steady after selloff, December 14",
-          "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
-        },
-        {
-          "title": "Reuters via Kitco, US stock futures rise as AI shares claw back some losses, December 14",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-14/us-stock-futures-rise-ai-shares-claw-back-some-losses"
-        },
-        {
-          "title": "Investopedia, Stock Market Today: Dow, S&P 500 Futures Tick Higher, December 14",
-          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261214-0857-astrazeneca-rhythm-deal-reported",
-      "observed_at": "2026-12-14T08:57:05-05:00",
-      "title": "AstraZeneca reported nearing Rhythm deal that could top $10.5 billion",
-      "summary": "AstraZeneca is reported to be nearing a deal to buy Rhythm Pharmaceuticals that could value the obesity drugmaker at more than $10.5 billion, according to the Wall Street Journal and the Financial Times. The Journal put the expected price at about $130 a share plus a contingent value right. Neither company has confirmed the talks, and the reports say a deal could still fall apart.",
-      "tickers": [
-        "AZN",
-        "RYTM"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Pharmaceuticals"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Reported terms",
-          "value": "About $130 a share in cash plus a contingent value right, valuing Rhythm at more than $10.5 billion if milestones are hit, per WSJ. The FT put the deal at roughly $10 billion, sweetened from an October offer."
-        },
-        {
-          "label": "Market backdrop",
-          "value": "Rhythm closed Friday at $125.67 and gained 2.1% in premarket trading Monday, per Reuters. Premarket figure."
-        },
-        {
-          "label": "Status",
-          "value": "AstraZeneca declined to comment and Rhythm did not respond, per Reuters via the FT report. No agreement has been announced."
-        }
-      ],
-      "key_finding": "This is a reported, unconfirmed takeover near $130 a share; the signed terms, if a deal is announced this week, are the confirmation to watch.",
-      "sources": [
-        {
-          "title": "WSJ, AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion, December 14",
-          "url": "https://www.wsj.com/health/pharma/astrazeneca-nears-rhythm-deal-that-could-top-10-5-billion-29877e77"
-        },
-        {
-          "title": "Financial Times via Reuters / The Hindu BusinessLine, AstraZeneca nears deal to buy Rhythm for $10 billion, December 13",
-          "url": "https://www.thehindubusinessline.com/companies/astrazeneca-nears-deal-to-buy-obesity-drugmakerrhythm-for-10-billion-ft-reports/article71810143.ece"
-        },
-        {
-          "title": "Barron's, AstraZeneca's Latest Drug Deal Could Advance Push Into This High Growth Market, December 14",
-          "url": "https://www.barrons.com/articles/astrazeneca-nearing-deal-rhythm-obesity-market-wsj-a0735fd9"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-14T11:54:20-05:00",
+  "last_checked_at": "2026-12-14T13:55:54-05:00",
   "last_check_status": "new_findings"
 }
