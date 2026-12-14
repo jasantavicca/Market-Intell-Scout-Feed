@@ -1,97 +1,65 @@
 {
-  "base": "9c44fa2f56b314f13d060b7e54a24a60b6522bd3",
+  "base": "aa9098d19651da017d3da44a603a31587bd01ed1",
   "sweep": {
-    "slot": "2026-12-13T20:30:00-05:00",
+    "slot": "2026-12-14T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-13T20:56:00-05:00",
-    "completed_at": "2026-12-13T20:56:43-05:00",
+    "started_at": "2026-12-14T07:32:40-05:00",
+    "completed_at": "2026-12-14T07:33:20-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Nvidia and the Friday semiconductor rebound, Sunday Nasdaq futures coverage and Micron's Thursday earnings catalyst.",
-      "software_networking": "Reviewed Oracle's Monday release timing, its AI capital-spending exposure, and Friday's Synopsys/Ciena earnings context for design software and networking.",
-      "power_grid": "Reviewed ERCOT's official large-load eligibility audit and reporting on the Nscale construction pause. The ERCOT finding is already in the feed.",
-      "healthcare": "Reviewed the Sunday ASH calendar, including ADC Therapeutics' LOTIS-7 presentation, and recent Lilly and Vanda FDA developments. Vanda already appeared in the feed.",
-      "international": "Reviewed the December Tankan release against Reuters and AP, the Bank of Japan's policy timetable and early reports of Asian trading; held out quotes with uncertain timing.",
-      "oil_shipping": "Reviewed updated JMIC and UKMTO reports, MARAD advisories, the CENTCOM rebuttal, tanker transit and risk coverage, Saudi pipeline and port claims, Friday XLE/XOP closes and early Sunday WTI/Brent. Checked EIA/SPR, OFAC and the API/CFTC/Baker Hughes/IEA/OPEC release cycle.",
-      "macro_markets": "Reviewed the Sunday US equity-futures rebound alongside Friday breadth, Treasury yields and VIX, and the week-ahead US data and monetary-policy calendar."
+      "semiconductors_ai": "Reviewed Reuters 06:11 ET premarket NVDA flat, AMD -1%, INTC -0.8%, MU -0.4%, Micron earnings and export-control hearing. No new major verified chip dislocation.",
+      "software_networking": "Reviewed Reuters and MarketWatch premarket reversal and Oracle after-close earnings, financing and cash flow risks; no independently verified networking-specific mover.",
+      "power_grid": "Reviewed ERCOT December 10 notice with December 14 notification deadline and December 17 PUCT meeting; searched for new power/grid commitments; no additional verified project award.",
+      "healthcare": "Reviewed Nurix December 13 Phase 1 release and December 14 ASH clinical calendar, including ADCT presentations; no current verified price reaction.",
+      "international": "Reviewed AP and Reuters Asian/European sessions, Japan Tankan and central bank decisions. Nikkei +1.9% per AP; prior Tankan already published.",
+      "oil_shipping": "Reviewed MARAD active advisories, UKMTO report relayed by Reuters/Anadolu and Gulf Business, previous JMIC report context in existing feed, Brent/WTI Monday Reuters and WSJ/MarketWatch, December 11 XOP -5.75% and XLE -4.81% reported, December 11 freight snapshots differing by methodology, Saudi infrastructure claims not verified, OFAC December 8, EIA December 9 crude/SPR stocks, API December 8 +2.231m, CFTC December 8, Baker Hughes December 11 608 rigs, IEA December 11 and OPEC December 14 release calendar; fresh OPEC report figures not yet corroborated. No aggregate new physical-flow loss quantified.",
+      "macro_markets": "Reviewed Reuters 06:11 ET equity futures divergence, MarketWatch early reversal, AP world markets, early premarket rates and volatility snapshots and PPI/retail sales calendar; no US cash-session breadth yet."
     },
     "items": [
       {
-        "id": "scout-20261213-2056-aden-tanker-red-sea-traffic",
-        "observed_at": "2026-12-13T20:56:43-05:00",
-        "title": "Maritime advisory names tanker attacked in Gulf of Aden and reports slower Bab el-Mandeb traffic",
-        "summary": "The Joint Maritime Information Center identified FOS Mercury as the tanker involved in a December 11 Gulf of Aden attack and reported the vessel and crew safe. Its December 13 advisory put tracked Bab el-Mandeb traffic at about 24 transits a day for December 10–12, versus about 27 for December 6–9. The waterway remained open. The counts measure vessel movements, with no estimate of lost oil supply.",
-        "tickers": [],
+        "id": "scout-20261214-0733-hormuz-tanker-fire",
+        "observed_at": "2026-12-14T07:33:20-05:00",
+        "title": "New tanker fire reported near Hormuz as oil rebounds from four-month lows",
+        "summary": "UKMTO reported a new tanker incident off Oman on December 14 involving a fire aboard the vessel. Reuters and Anadolu relayed the report, and Gulf Business cited a separate maritime security alert. Reuters reported Brent at $85.39 (+0.7%) and WTI at $77.82 (+0.8%) at 3:30 AM ET. The vessel incident is distinct from Sunday's disputed mine claims; aggregate oil-flow losses have not been established.",
+        "tickers": [
+          "XLE",
+          "XOP"
+        ],
         "sectors": [
           "Oil and shipping"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Gulf of Aden",
-            "value": "JMIC named FOS Mercury in its December 13 update. UKMTO warning 239-26 documented the incident using the company security officer's report."
-          },
-          {
-            "label": "Transit count",
-            "value": "About 24 commercial transits a day at Bab el-Mandeb on December 10–12 versus about 27 on December 6–9, per JMIC citing S&P tracking."
-          },
-          {
-            "label": "What to watch",
-            "value": "Subsequent transit counts, insurer reports, and any verified changes to Saudi export loadings."
-          }
-        ],
-        "key_finding": "A documented shipping incident and fewer tracked transits are incremental risk signals. The advisory reports an open waterway and no confirmed Jeddah port attack.",
-        "sources": [
-          {
-            "title": "Joint Maritime Information Center update 122, December 13",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf?rev=7ce69eabbe834a80b93c6f9a19db175a"
-          },
-          {
-            "title": "UKMTO warning 239-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261112-ukmto_-warning-239-26-1.pdf?rev=d923c492c19b4c369269de024b30fa6e"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261213-2056-japan-tankan-manufacturers",
-        "observed_at": "2026-12-13T20:56:43-05:00",
-        "title": "Japan large-manufacturer sentiment rises to +27 ahead of BOJ decision",
-        "summary": "The Bank of Japan's December Tankan showed the large-manufacturer sentiment index rising three points to +27 from +24 in September, according to Reuters and AP. The stronger survey points to resilient business sentiment heading into the BOJ's December 18 decision, while the yen and Japanese equities are the next market checks.",
-        "tickers": [],
-        "sectors": [
-          "International markets",
-          "Japan"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Survey",
-            "value": "+27 in December versus +24 in September, released at 6:50 PM ET Sunday."
+            "label": "Maritime risk",
+            "value": "UKMTO reports a tanker fire; identity, environmental impact and current operating condition unresolved."
           },
           {
-            "label": "Market relevance",
-            "value": "The improvement is a business sentiment signal ahead of the BOJ decision. It does not establish a sustained yen or stock move."
+            "label": "Market confirmation",
+            "value": "Reuters 03:30 ET Brent +0.7%, WTI +0.8%; MarketWatch separately reported both up about 1.3% in early Monday trading. Intraday readings, not settlements."
           },
           {
-            "label": "What to watch",
-            "value": "Yen, Japanese government bond yields and the December 18 policy announcement."
+            "label": "Next indicators",
+            "value": "Vessel status, independent transit and export counts, insurance and freight changes, regular-session energy equity relative strength; rising inventories and prospective surplus may limit rebound."
           }
         ],
-        "key_finding": "A three-point improvement in the central bank survey adds evidence of resilient Japanese manufacturing sentiment ahead of the policy meeting.",
+        "key_finding": "A new documented maritime incident and a partial crude rebound reinforce shipping-risk sensitivity, but do not quantify incremental physical supply loss or validate disputed mine claims.",
         "sources": [
           {
-            "title": "Reuters via KLSE Screener, December 14 in Asia",
-            "url": "https://www.klsescreener.com/v2/news/view/1842341/japan-business-mood-improves-boj-tankan-shows"
+            "title": "Gulf Business, December 14",
+            "url": "https://gulfbusiness.com/en/2026/oman/tanker-struck-off-oman-strait-of-hormuz-shipping-fears/"
           },
           {
-            "title": "Associated Press, December 14 in Asia",
-            "url": "https://apnews.com/article/ddedf14ec7b6e43e12ea4d7ddd220b57"
+            "title": "Reuters via Times of Israel, December 14",
+            "url": "https://www.timesofisrael.com/liveblog_entry/unidentified-projectile-said-to-hit-tanker-near-oman/"
           },
           {
-            "title": "Reuters via WMBD",
-            "url": "https://wmbdradio.com/2026/12/13/japan-business-mood-improves-boj-tankan-shows/"
+            "title": "Reuters oil market update, December 14",
+            "url": "https://www.lse.co.uk/news/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east-nwk2gc7k4x07kzh.html"
+          },
+          {
+            "title": "MarketWatch early oil market update, December 14",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap/card/oil-prices-rise-after-counter-claims-of-tankers-hit-PmjfkvLGQRINy8Nr94XP"
           }
         ],
         "status": "new",
