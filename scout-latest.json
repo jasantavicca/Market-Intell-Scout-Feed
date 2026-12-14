@@ -1,8 +1,96 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-13T18:34:47-05:00",
-  "as_of_et": "December 13, 2026 at 06:34 PM UTC-05:00",
+  "generated_at": "2026-12-13T19:57:34-05:00",
+  "as_of_et": "December 13, 2026 at 07:57 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261213-1957-sunday-futures-rise",
+      "observed_at": "2026-12-13T19:57:34-05:00",
+      "title": "U.S. stock futures rise at Sunday reopen after weekly slide",
+      "summary": "U.S. stock futures rose at the Sunday reopen after last week's steep slide. At 7 p.m. ET, S&P 500 futures were up about 0.3%, Nasdaq 100 futures up about 0.1% to 0.3%, and Dow futures up about 0.4%, according to CME and CNBC figures reported by multiple outlets. Oil futures were little changed, with WTI near $77.25. These are early Sunday figures and can change overnight.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA"
+      ],
+      "sectors": [
+        "Macro and markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Sunday futures at 7 p.m. ET",
+          "value": "S&P 500 futures +0.3% to 7,091.75; Nasdaq 100 futures +0.1% to 26,351.50; Dow futures +0.4% to 49,208, versus Friday settlement (CME via Cedar). Barron's just after 6 p.m. showed +0.4%, +0.3% and +0.3% respectively."
+        },
+        {
+          "label": "Oil at reopen",
+          "value": "Front-month WTI +0.1% at $77.25 and Brent +0.2% at $84.92 in early trade (WSJ)."
+        },
+        {
+          "label": "Week ahead",
+          "value": "Oracle earnings Monday, November producer prices Tuesday, retail sales Wednesday, and Micron and Nike earnings Thursday."
+        }
+      ],
+      "key_finding": "Futures pointed to a modest rebound after the Dow fell 3.5% and the S&P 500 fell 3.2% last week. Sunday-evening moves are thin and preliminary, not a confirmed turn.",
+      "sources": [
+        {
+          "title": "Barron's, Stock Futures Are Rising Ahead of Oracle, Micron Earnings, December 13",
+          "url": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214"
+        },
+        {
+          "title": "Cedar Global Markets, S&P 500 Futures Rise at the Sunday Open, December 13",
+          "url": "https://cedarglobalmarkets.com/2026/12/13/sp-500-futures-sunday-open-monday/"
+        },
+        {
+          "title": "WSJ, Oil Futures Edge Higher on Likely Technical Recovery, December 13",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-edge-higher-on-likely-technical-recovery-a4a2f82e"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261213-1957-centcom-denies-hormuz-mines",
+      "observed_at": "2026-12-13T19:57:34-05:00",
+      "title": "CENTCOM calls Iran's five-tanker Hormuz mine claim false",
+      "summary": "U.S. Central Command rejected Iran's claim that five tankers hit naval mines in the Strait of Hormuz on Sunday, calling it false. CENTCOM said no ships have ever hit sea mines in the internationally recognized traffic lanes and that primary routes were cleared earlier this year and remain clear. Iran's Guards stood by the claim. No vessel, owner or insurer has publicly confirmed a damaged ship, so the incident remains disputed.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping"
+      ],
+      "evidence_grade": "unverified",
+      "observations": [
+        {
+          "label": "CENTCOM position",
+          "value": "No ships have ever hit sea mines in the internationally recognized traffic lanes; all primary transit routes were cleared by U.S. forces earlier this year and remain clear."
+        },
+        {
+          "label": "Iranian position",
+          "value": "The Guards said five tankers hit mines and caught fire since early Sunday, on routes Iran calls unauthorized, and stood by that account after the denial."
+        },
+        {
+          "label": "Market backdrop",
+          "value": "Brent last settled at $84.77 Friday; early Sunday oil futures were little changed, WTI near $77.25 and Brent near $84.92."
+        }
+      ],
+      "key_finding": "The two sides give directly contradictory accounts and neither is independently confirmed. This updates the earlier five-tanker claim: it is now disputed by CENTCOM, with no confirmed physical-flow loss established.",
+      "sources": [
+        {
+          "title": "Naval Daily, CENTCOM Rejects Guards' Claim That Five Tankers Hit Hormuz Mines on Sunday, December 13",
+          "url": "https://navaldaily.com/centcom-rejects-guards-claim-that-five-tankers-hit-hormuz-mines-on-sunday/"
+        },
+        {
+          "title": "AYS News, CENTCOM denies Iran's claim that five tankers hit mines in the Strait of Hormuz, December 13",
+          "url": "https://aysnews.com/article/centcom-denies-irgc-claim-five-tankers-hit-mines-strait-of-hormuz"
+        },
+        {
+          "title": "The Sudan Times, US rejects Iran's claims of five tanker mine strikes in Hormuz, December 13",
+          "url": "https://thesudantimes.com/international/us-rejects-irans-claims-of-five-tanker-mine-strikes-in-hormuz/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261213-1158-iran-five-tankers"
+    },
     {
       "id": "scout-20261213-1834-bp-socar-us-gas",
       "observed_at": "2026-12-13T18:34:47-05:00",
@@ -142,90 +230,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261213-1453-vanda-quimilza-fda-delay",
-      "observed_at": "2026-12-13T14:53:35-05:00",
-      "title": "Vanda fell about 8% after hours after FDA sought manufacturing fixes for Quimilza",
-      "summary": "Vanda said the FDA issued a complete response letter for Quimilza, its investigational treatment for generalized pustular psoriasis, citing deficiencies at a third-party facility and requesting further vial-seal validation. The company said the letter identified no clinical efficacy or safety deficiencies. VNDA fell about 8% in Friday after-hours trading after closing at $5.82.",
-      "tickers": [
-        "VNDA"
-      ],
-      "sectors": [
-        "Healthcare and biotech"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Market reaction",
-          "value": "December 11 after hours: approximately −8% versus the $5.82 regular-session close. Next regular-session reaction pending."
-        },
-        {
-          "label": "Fundamental impact",
-          "value": "Approval timing is delayed. The cited issues concern manufacturing, according to Vanda."
-        },
-        {
-          "label": "What to watch",
-          "value": "Corrective work at the supplier, FDA acceptance of a resubmission, any new review timeline, and Monday regular-session pricing."
-        }
-      ],
-      "key_finding": "The manufacturing delay pushes out a potential new product launch. The timetable depends on remediation and FDA review.",
-      "sources": [
-        {
-          "title": "Vanda Pharmaceuticals via PR Newswire and Stock Titan, December 11",
-          "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-9p4qdy1zdiyt.html"
-        },
-        {
-          "title": "RTTNews via Nasdaq, December 11",
-          "url": "https://www.nasdaq.com/articles/vanda-receives-fda-complete-response-letter-quimilza-application-stock-drops-after-hours"
-        },
-        {
-          "title": "Wall Street Observer, December 11",
-          "url": "https://wallstreetobserver.com/articles/vanda-quimilza-complete-response-letter"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261213-1158-iran-five-tankers",
-      "observed_at": "2026-12-13T11:58:02-05:00",
-      "title": "Iran raises claimed Hormuz mine strikes from three to five tankers",
-      "summary": "Reuters and Anadolu report a second Iranian Revolutionary Guards statement raising the claimed total to five. Reuters could not independently verify the incidents. No new confirmed physical-flow loss is established by the claim. Brent last settled at $84.77 Friday; futures reopen Sunday evening.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "unverified",
-      "observations": [
-        {
-          "label": "Claim",
-          "value": "Five alleged tanker mine incidents, up from three in the earlier statement."
-        },
-        {
-          "label": "Market backdrop",
-          "value": "Brent $84.77 at Friday settlement; no Sunday futures reaction yet."
-        },
-        {
-          "label": "Next indicators",
-          "value": "UKMTO confirmation, vessel identities, insurer reports and actual export flows."
-        }
-      ],
-      "key_finding": "Escalation in reported shipping risk, not verified tanker losses or additional physical supply disruption.",
-      "sources": [
-        {
-          "title": "Reuters via Investing.com, December 13",
-          "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
-        },
-        {
-          "title": "Anadolu, December 13",
-          "url": "https://haberintelifi.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261213-0856-iran-three-tankers-mines-hormuz"
     }
   ],
-  "last_checked_at": "2026-12-13T18:34:47-05:00",
+  "last_checked_at": "2026-12-13T19:57:34-05:00",
   "last_check_status": "new_findings"
 }
