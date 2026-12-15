@@ -1,8 +1,56 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-14T16:56:18-05:00",
-  "as_of_et": "December 14, 2026 at 04:56 PM UTC-05:00",
+  "generated_at": "2026-12-14T18:03:03-05:00",
+  "as_of_et": "December 14, 2026 at 06:03 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261214-1803-sportsmans-warehouse-buyout",
+      "observed_at": "2026-12-14T18:03:03-05:00",
+      "title": "Sportsman's Warehouse agrees to $3.05 cash buyout by Bass Pro parent",
+      "summary": "Sportsman's Warehouse said it entered a definitive agreement for Great American Outdoors Group, parent of Bass Pro Shops and Cabela's, to acquire it for $3.05 per share in cash through a tender offer. The price is about 118% above the December 11 close. The board approved the deal unanimously, there is no financing condition, and closing is expected in early 2027. Shares rose about 96% in after-hours trading to $2.73, below the offer price.",
+      "tickers": [
+        "SPWH"
+      ],
+      "sectors": [
+        "Consumer and retail"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Deal terms",
+          "value": "Great American Outdoors Group will launch a cash tender offer for all outstanding shares at $3.05 per share, followed by a merger; Sportsman's Warehouse would become a division of the buyer."
+        },
+        {
+          "label": "Premium and conditions",
+          "value": "The price is about 118% above the December 11 closing price; the board approved unanimously, the deal has no financing condition, and closing is expected in early 2027."
+        },
+        {
+          "label": "Market reaction",
+          "value": "Shares traded at $2.73 in after-hours trading at 5:36 p.m. ET, up about 96% from the December 14 close of $1.39 and below the $3.05 offer price."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch for the tender offer to launch within ten business days and for the offer documents and board recommendation filing."
+        }
+      ],
+      "key_finding": "A definitive cash buyout at a large premium was announced after the close. The after-hours price below the offer leaves closing conditions and the tender outcome as the open questions.",
+      "sources": [
+        {
+          "title": "Sportsman's Warehouse via GlobeNewswire, December 14 deal announcement",
+          "url": "https://www.morningstar.com/news/globe-newswire/9895843/sportsmans-warehouse-to-unite-with-great-american-outdoors-group-to-better-serve-sportsmen-and-women"
+        },
+        {
+          "title": "TradingView News, Sportsman's Warehouse to be acquired for $3.05 per share",
+          "url": "https://www.tradingview.com/news/tradingview:d36d517c9eb2e:0-sportsman-s-warehouse-to-be-acquired-by-great-outdoors-group-for-3-05-per-share/"
+        },
+        {
+          "title": "Unusual Whales, Sportsman's Warehouse 8-K merger agreement summary",
+          "url": "https://unusual-whales.ghost.io/unusual_blog/post/sportsmans-warehouse-8-k-merger-agreement-great-american-outdoors-group-2026-12-14/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261214-1656-oracle-q2-beat",
       "observed_at": "2026-12-14T16:56:18-05:00",
@@ -201,61 +249,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261214-1355-oruka-psoriasis-results",
-      "observed_at": "2026-12-14T13:55:54-05:00",
-      "title": "Oruka rises on psoriasis treatment durability data",
-      "summary": "Oruka Therapeutics gained 18.5% to $111.50 in Benzinga's midday snapshot after reporting 52-week Phase 2a psoriasis results. Among patients with complete skin clearance at week 28 who received no additional active dose, 89% retained complete clearance at week 52. The company now expects to begin Phase 3 in Q1 2027.",
-      "tickers": [
-        "ORKA"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Trial result",
-          "value": "The no-additional-dose subgroup had 28 participants and included only patients with complete clearance at week 28."
-        },
-        {
-          "label": "Intraday move",
-          "value": "Benzinga reported ORKA up 18.5% at midday on December 14."
-        },
-        {
-          "label": "Next check",
-          "value": "Look for Phase 3 enrollment, prespecified durability endpoints and safety in a larger population."
-        }
-      ],
-      "key_finding": "The result supports testing a longer dosing interval. The small, selected maintenance subgroup limits what can be inferred ahead of Phase 3.",
-      "sources": [
-        {
-          "title": "Oruka Therapeutics SEC filing exhibit, December 14",
-          "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea031535101ex99-1.htm"
-        },
-        {
-          "title": "Benzinga, December 14 midday markets",
-          "url": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks"
-        },
-        {
-          "title": "Proactive Investors, December 14 Oruka results and market reaction",
-          "url": "https://www.proactiveinvestors.com/companies/news/1103507/oruka-therapeutics-climbs-20-psoriasis-trial-results-1103507.html"
-        },
-        {
-          "title": "Oruka via GlobeNewswire and Yahoo Finance, December 14 trial results",
-          "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-positive-week-120000319.html"
-        },
-        {
-          "title": "Investing.com, December 14 Oruka results",
-          "url": "https://uk.investing.com/news/stock-market-news/why-is-oruka-therapeutics-stock-surging-today-93CH-5035297"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-14T16:56:18-05:00",
+  "last_checked_at": "2026-12-14T18:03:03-05:00",
   "last_check_status": "new_findings"
 }
