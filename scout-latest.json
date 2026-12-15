@@ -1,8 +1,201 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-15T08:59:30-05:00",
-  "as_of_et": "December 15, 2026 at 08:59 AM EST",
+  "generated_at": "2026-12-15T12:37:28-05:00",
+  "as_of_et": "December 15, 2026 at 12:37 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261215-1237-crude-falls-amid-hormuz-attacks",
+      "observed_at": "2026-12-15T12:37:28-05:00",
+      "title": "Crude falls about 2% as renewed Hormuz attacks pressure shipping",
+      "summary": "Brent fell 2.0% to $83.11 and WTI fell 1.7% to $76.17 in midmorning U.S. trading, according to The Wall Street Journal. UKMTO verified a tanker strike on Monday and said the vessel continued its voyage. Reuters also reported lower crude and cited expectations of a global surplus. The verified incident raises transit risk, while the magnitude of any change in aggregate export flows remains uncertain.",
+      "tickers": [
+        "BZ=F",
+        "CL=F"
+      ],
+      "sectors": [
+        "Oil and shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday futures",
+          "value": "WSJ, published 11:06 a.m. ET: Brent $83.11 (−2.0%); WTI $76.17 (−1.7%)."
+        },
+        {
+          "label": "Shipping risk",
+          "value": "UKMTO verified a projectile strike on a transiting tanker at 12:07 p.m. ET Monday. AP reported a second attack minutes apart, citing UKMTO."
+        },
+        {
+          "label": "Freight",
+          "value": "Breakwave reported easing freight rates despite the latest risk to offshore cargo transfers near Fujairah."
+        },
+        {
+          "label": "Next checks",
+          "value": "Watch verified transits, lading and offshore transfers, route-specific freight, and API and EIA inventory reports. A sustained drop in loaded sailings would strengthen the case for a physical supply shock."
+        }
+      ],
+      "key_finding": "Tanker strikes are a verified shipping risk. At the midmorning check, crude prices still reflected concern about surplus supply.",
+      "sources": [
+        {
+          "title": "UKMTO attack warning 244-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_244-26.pdf"
+        },
+        {
+          "title": "Reuters via Euronext, crude prices and supply outlook",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-edge-lower-surplus-concerns-even-saudi-arabia-cuts-output"
+        },
+        {
+          "title": "WSJ, midmorning crude prices",
+          "url": "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d"
+        },
+        {
+          "title": "Associated Press, Monday tanker strikes",
+          "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
+        },
+        {
+          "title": "Breakwave, December 15 tanker report",
+          "url": "https://www.breakwaveadvisors.com/insights/12152026wetrepor776hhgt"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-1237-oracle-cloud-earnings",
+      "observed_at": "2026-12-15T12:37:28-05:00",
+      "title": "Oracle jumps nearly 10% after cloud growth and $42 billion in contracts",
+      "summary": "Oracle gained 9.8% in the 11:31 a.m. ET market snapshot after reporting fiscal second-quarter cloud revenue of $14.3 billion, up 80% year over year. It booked $42 billion in quarterly cloud infrastructure contracts with Google, Meta, and other customers and said it completed a gigawatt-scale Abilene data center ahead of schedule. Financing and cash conversion remain important as the company builds capacity.",
+      "tickers": [
+        "ORCL"
+      ],
+      "sectors": [
+        "Cloud software",
+        "AI infrastructure",
+        "Data-center power"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "ORCL +9.82% at 11:31 a.m. ET, per The Motley Fool."
+        },
+        {
+          "label": "Fundamentals",
+          "value": "Cloud infrastructure revenue rose 146% to $10 billion. The $42 billion figure covers signed cloud infrastructure contracts during the quarter."
+        },
+        {
+          "label": "Next checks",
+          "value": "Track capital spending, funding terms, and the pace at which contracts translate into revenue and cash."
+        }
+      ],
+      "key_finding": "Oracle’s results show strong contracted demand and rapid cloud revenue growth. Cash conversion depends on funding and timely capacity deployment.",
+      "sources": [
+        {
+          "title": "Oracle, fiscal Q2 2027 results",
+          "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+        },
+        {
+          "title": "The Motley Fool, December 15 midday prices",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+        },
+        {
+          "title": "Reuters via Fidelity, intraday Oracle and chip moves",
+          "url": "https://www.fidelity.com/news/article/us-markets/202612150620RTRSNEWSCOMBINED_KCN3XK1GP-OUSBS_1"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-1237-cloudflare-ai-cpu-contract",
+      "observed_at": "2026-12-15T12:37:28-05:00",
+      "title": "Cloudflare climbs 9.5% on seven-year AI compute agreement",
+      "summary": "Cloudflare rose 9.5% at 11:31 a.m. ET after announcing a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI company. About $7.9 billion covers dedicated CPU compute and more than $750 million covers cloud services. Cloudflare expects roughly $2.3 billion in incremental capital spending tied to the compute agreement.",
+      "tickers": [
+        "NET"
+      ],
+      "sectors": [
+        "Networking",
+        "Cloud software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "NET +9.46% at 11:31 a.m. ET, per The Motley Fool."
+        },
+        {
+          "label": "Deal structure",
+          "value": "The seven-year agreement expands Cloudflare's role in dedicated compute. The customer remains undisclosed."
+        },
+        {
+          "label": "Next checks",
+          "value": "Watch infrastructure deployment, customer concentration, and whether cash receipts keep pace with capital spending."
+        }
+      ],
+      "key_finding": "The deal expands demand for Cloudflare's compute services and introduces material spending and execution exposure to one undisclosed customer.",
+      "sources": [
+        {
+          "title": "Cloudflare, agreement announcement",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+        },
+        {
+          "title": "SEC, Cloudflare Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+        },
+        {
+          "title": "The Motley Fool, December 15 midday prices",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-1237-absci-interim-trial-selloff",
+      "observed_at": "2026-12-15T12:37:28-05:00",
+      "title": "Absci drops 34% after interim hair-loss trial data",
+      "summary": "Absci fell 34.3% at 11:31 a.m. ET following interim Phase 1/2a results for its investigational ABS-201 hair-loss treatment. The company reported a placebo-adjusted improvement in hair counts in the 300 mg cohort. Full 26-week proof-of-concept data are expected in the second quarter of 2027.",
+      "tickers": [
+        "ABSI"
+      ],
+      "sectors": [
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "ABSI −34.34% at 11:31 a.m. ET, per The Motley Fool."
+        },
+        {
+          "label": "Development stage",
+          "value": "Interim Phase 1/2a findings, with the 300 mg cohort highlighted in the release."
+        },
+        {
+          "label": "Next checks",
+          "value": "Review full cohort results, durability, and safety when the 26-week data are released."
+        }
+      ],
+      "key_finding": "Shares fell sharply following interim data. The full readout is the next chance to assess whether the effect holds across cohorts.",
+      "sources": [
+        {
+          "title": "SEC, Absci interim trial release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm"
+        },
+        {
+          "title": "GlobeNewswire, Absci interim trial release",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html"
+        },
+        {
+          "title": "The Motley Fool, December 15 midday prices",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261215-0859-ppi-falls-core-firm",
       "observed_at": "2026-12-15T08:59:30-05:00",
@@ -57,208 +250,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261215-0859-empire-state-jumps-prices-paid",
-      "observed_at": "2026-12-15T08:59:30-05:00",
-      "title": "Empire State manufacturing jumps to 15.9 as hiring and prices paid rise",
-      "summary": "The New York Fed's Empire State index rose to 15.9 in December from 7.8 in November, above forecasts near 10. New orders rose to 9.0 and shipments to 12.1. The employment index rose to 25.0, which reports called a survey record, while prices paid jumped to 58.0 and prices received rose to 35.5. The future business conditions index held near steady at 28.4.",
-      "tickers": [],
-      "sectors": [
-        "Macro and markets",
-        "Manufacturing"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Headline index",
-          "value": "General business conditions rose to 15.9 in December from 7.8 in November, above forecasts of about 10.0."
-        },
-        {
-          "label": "Orders and shipments",
-          "value": "New orders rose to 9.0 from 3.0 and shipments rose to 12.1 from 8.8."
-        },
-        {
-          "label": "Employment",
-          "value": "The number of employees index rose to 25.0 from 18.1, described in reports as a survey record."
-        },
-        {
-          "label": "Prices",
-          "value": "Prices paid rose to 58.0 from 45.9 and prices received rose to 35.5 from 27.2, which one report said was the highest for prices received since June 2022."
-        },
-        {
-          "label": "Next check",
-          "value": "The Philadelphia Fed manufacturing survey is due later this week; watch whether its orders and prices readings confirm the New York strength."
-        }
-      ],
-      "key_finding": "New York factory activity strengthened more than expected in December, with firmer orders and record hiring, but a sharp rise in prices paid adds to the morning's firm underlying inflation picture.",
-      "sources": [
-        {
-          "title": "investingLive, US Empire Manufacturing index for December 15.90 vs estimate of 10.0",
-          "url": "https://investinglive.com/news/us-empire-manufacturing-index-for-december-15-90-vs-estimate-of-10-0/"
-        },
-        {
-          "title": "TradingView via Seeking Alpha, Empire State Manufacturing Index jumps past consensus in December",
-          "url": "https://www.tradingview.com/news/seekingalpha:67bf0857b094b:0-empire-state-manufacturing-index-jumps-past-consensus-in-december/"
-        },
-        {
-          "title": "Helious, NY Empire State Manufacturing Index: 15.9",
-          "url": "https://helious.io/news/rel-ev-02f4c3fb7f0e539c/ny-empire-state-manufacturing-index-15-9"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261215-0759-nvidia-halts-china-chip-shipments",
-      "observed_at": "2026-12-15T07:59:48-05:00",
-      "title": "Nvidia reportedly halts China shipments of export-compliant AI chips",
-      "summary": "Reuters reported that Nvidia told Chinese customers it is suspending shipments of several AI chips that comply with United States export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December small shipments of the new RTX Pro 5500. The sources did not say why shipments were paused or how long the halt will last. Nvidia has not publicly confirmed the report.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "Semiconductors and AI",
-        "International"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Products covered",
-          "value": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to two people familiar with the matter cited by Reuters."
-        },
-        {
-          "label": "RTX Pro 5500",
-          "value": "Planned December small-scale shipments of the newly developed RTX Pro 5500 were cancelled; commercial deliveries had been expected to begin in the first quarter of 2027."
-        },
-        {
-          "label": "China revenue at stake",
-          "value": "Revenue from customers headquartered in China and Hong Kong rose to $11.05 billion in the quarter ended October 25, 2026, from $2.97 billion a year earlier, according to Reuters, citing Nvidia results."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch for a Nvidia statement and the December 17 Senate Banking Committee testimony by the Commerce Secretary on Nvidia and export controls on advanced AI chips to China."
-        }
-      ],
-      "key_finding": "A single-source Reuters report says Nvidia paused even export-compliant China shipments and cancelled the RTX Pro 5500 launch shipments. The reason and duration are unresolved, and Nvidia has not publicly confirmed it.",
-      "sources": [
-        {
-          "title": "Reuters via WTBX, Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-          "url": "https://wtbx.com/2026/12/14/exclusive-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/"
-        },
-        {
-          "title": "Reuters via The Business Standard, Nvidia halts China shipments of AI chips that comply with US export rules",
-          "url": "https://www.tbsnews.net/worldbiz/usa/nvidia-halts-china-shipments-ai-chips-comply-us-export-rules-sources-1633766"
-        },
-        {
-          "title": "ETF.com, stock futures rise after AI selloff as Nvidia reportedly pauses some China chip shipments",
-          "url": "https://etf.net/news/stock-futures-rise-after-ai-selloff-2026-12-15"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261215-0759-astrazeneca-to-buy-rhythm",
-      "observed_at": "2026-12-15T07:59:48-05:00",
-      "title": "AstraZeneca agrees to buy Rhythm Pharmaceuticals for up to $11.2 billion",
-      "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals for $128.00 per share in upfront cash, about $10.1 billion, plus a contingent value right worth up to $14.00 per share, about $1.1 billion, on a regulatory milestone. Rhythm's Imcivree treats rare melanocortin-4 receptor pathway diseases that cause severe obesity. The deal is expected to close in the first half of 2027, subject to Rhythm shareholder and regulatory approvals.",
-      "tickers": [
-        "AZN",
-        "RYTM"
-      ],
-      "sectors": [
-        "Healthcare"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Deal terms",
-          "value": "AstraZeneca will pay $128.00 per share in upfront cash, an equity value of about $10.1 billion, plus one non-tradeable contingent value right per share worth up to $14.00 more, about $1.1 billion in total."
-        },
-        {
-          "label": "Premium",
-          "value": "The upfront price is a 48% premium to Rhythm’s closing price of $86.44 on November 3, 2026, the last full trading day before the first media report of a potential acquisition."
-        },
-        {
-          "label": "What Rhythm sells",
-          "value": "Imcivree (setmelanotide) treats rare genetic and hypothalamic forms of obesity linked to the MC4R pathway."
-        },
-        {
-          "label": "Next check",
-          "value": "Closing is expected in the first half of 2027, subject to Rhythm shareholder approval and regulatory approvals; watch Rhythm’s premarket reaction when trading opens."
-        }
-      ],
-      "key_finding": "A definitive $10.1 billion cash deal, plus up to $1.1 billion contingent, was announced at 2:00 a.m. ET. It is the largest new corporate deal in this sweep and remains subject to shareholder and regulatory approval.",
-      "sources": [
-        {
-          "title": "Rhythm and AstraZeneca via GlobeNewswire on Stockwatch, AstraZeneca to acquire Rhythm Pharmaceuticals, December 15",
-          "url": "https://www.stockwatch.com/News/Item/U-z9896119-U!AZN-20261214/U/AZN"
-        },
-        {
-          "title": "The Daily Context, AstraZeneca to buy Rhythm for up to $11.2bn in cash",
-          "url": "https://www.thedailycontext.com/article/astrazeneca-buys-rhythm-pharmaceuticals-11-2-billion-imcivree-setmelanotide-rare-obesity-december-2026"
-        },
-        {
-          "title": "BioFrontier Daily, December 15 2026",
-          "url": "https://biofrontierdaily.com/2026/12/15.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261215-0759-asia-stocks-fall-chipmakers-lead",
-      "observed_at": "2026-12-15T07:59:48-05:00",
-      "title": "Asian stocks fall to three-week low as chipmakers lead the selloff",
-      "summary": "Asian stocks fell Tuesday as AI investment concerns carried over from Wall Street. South Korea's Kospi fell as much as about 4% intraday, below 5,000, before closing down 2.36% at 5,010.04, with SK Hynix and Samsung Electronics lower. Japan's Nikkei 225 closed down 0.83% at 58,198.21, Taiwan's market fell 2.50%, and Hong Kong's Hang Seng fell about 1%. Oracle's results did not ease AI spending concerns in the region.",
-      "tickers": [
-        "EWY",
-        "EWJ",
-        "EWT"
-      ],
-      "sectors": [
-        "International",
-        "Semiconductors and AI"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Closing levels",
-          "value": "Kospi closed down 2.36% at 5,010.04 after falling about 4.2% to near 4,915 intraday; Nikkei 225 closed down 0.83% at 58,198.21; Taiwan fell 2.50%; Hang Seng fell about 1% to near 22,103."
-        },
-        {
-          "label": "Leaders of the decline",
-          "value": "Memory chipmakers led: SK Hynix fell about 3% to 5.6% across reports during the session and Samsung Electronics fell about 2.2% to 3%."
-        },
-        {
-          "label": "Regional gauge",
-          "value": "The MSCI Asia-Pacific index excluding Japan fell about 1.9% to 2% to its lowest level since November 25, according to reports citing Reuters."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch whether the Asian chip selloff carries into the U.S. open after the 8:30 a.m. ET producer price report."
-        }
-      ],
-      "key_finding": "Asia extended the AI-led selloff overnight, with Korea’s chip-heavy Kospi the weakest major market. The intraday break below 5,000 partly recovered into the close, but the regional gauge still hit a three-week low.",
-      "sources": [
-        {
-          "title": "MonoScoops, Asia stocks hit three-week low as Kospi slumps and Oracle fails to ease AI worries",
-          "url": "https://www.monoscoops.com/story/asia-stocks-kospi-oracle-ai-chip-selloff-990fc21f/"
-        },
-        {
-          "title": "investingLive, Asia-Pacific market news: KOSPI sinks 4% below 5,000",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
-        },
-        {
-          "title": "MLQ, Kospi falls 2.4% and Nikkei 0.8% as AI worries and weak China data hit Asia",
-          "url": "https://mlq.ai/news/kospi-falls-24-and-nikkei-08-as-ai-worries-and-weak-china-data-hit-asia/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-15T08:59:30-05:00",
+  "last_checked_at": "2026-12-15T12:37:28-05:00",
   "last_check_status": "new_findings"
 }

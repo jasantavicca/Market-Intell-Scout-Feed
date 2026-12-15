@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "slot": "2026-12-15T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "608a34ef7a494bc6937c7bb916db7dbd",
+  "started_at": "2026-12-15T12:35:17-05:00",
+  "completed_at": "2026-12-15T12:37:28-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "9a62fa1639dddb9c9acfe022ee29d65bf58dbe51",
+  "feed_blob_sha": "6e60df2d2e83b7ef790415c247354ad45d4f0ab9",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261215-1237-crude-falls-amid-hormuz-attacks",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_244-26.pdf",
+      "final_url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_244-26.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261215-1237-oracle-cloud-earnings",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "final_url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261215-1237-cloudflare-ai-cpu-contract",
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "final_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261215-1237-absci-interim-trial-selloff",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/",
+      "final_url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
