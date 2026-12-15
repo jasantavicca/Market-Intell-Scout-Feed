@@ -1,8 +1,111 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-15T12:37:28-05:00",
-  "as_of_et": "December 15, 2026 at 12:37 PM UTC-05:00",
+  "generated_at": "2026-12-15T15:04:37-05:00",
+  "as_of_et": "December 15, 2026 at 03:04 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261215-1504-relay-zovegalisib-phase-two",
+      "observed_at": "2026-12-15T15:04:37-05:00",
+      "title": "Relay Therapeutics jumps after updated vascular-anomaly trial data",
+      "summary": "Relay Therapeutics rose 17.1% in Investing.com’s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
+      "tickers": [
+        "RLAY"
+      ],
+      "sectors": [
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Stock move",
+          "value": "RLAY +17.06% in Investing.com’s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
+        },
+        {
+          "label": "Next checks",
+          "value": "Watch the registrational cohort for response durability and safety, and follow FDA feedback on the proposed filing."
+        }
+      ],
+      "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug’s prospects.",
+      "sources": [
+        {
+          "title": "Relay Therapeutics, updated interim data",
+          "url": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-announces-updated-interim-clinical-data/"
+        },
+        {
+          "title": "SEC, Relay Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-20261214.htm"
+        },
+        {
+          "title": "Investing.com, intraday movers",
+          "url": "https://www.investing.com/news/stock-market-news/shopify-cloudflare-among-market-cap-stock-movers-on-tuesday-93CH-5087851"
+        },
+        {
+          "title": "Benzinga, premarket move and regulatory path",
+          "url": "https://www.benzinga.com/news/fda/26/12/64154006/relay-therapeutics-outlines-accelerated-fda-approval-path-for-zovegalisib-in-rare-vascular-conditions"
+        },
+        {
+          "title": "MarketScreener, Relay results release",
+          "url": "https://www.marketscreener.com/news/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-d-ce7850dedd80f624"
+        },
+        {
+          "title": "Nasdaq, Relay results release",
+          "url": "https://www.nasdaq.com/articles/relay-therapeutics-announces-updated-interim-clinical-data-zovegalisib-patients-pik3ca"
+        },
+        {
+          "title": "Stock Analysis, Relay study update transcript",
+          "url": "https://stockanalysis.com/stocks/rlay/transcripts/827241-study-update/"
+        },
+        {
+          "title": "Stock Titan, Relay filing and trial results",
+          "url": "https://www.stocktitan.net/sec-filings/RLAY/8-k-relay-therapeutics-inc-reports-material-event-475f9a2ddc30.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-1504-qatar-lng-ras-laffan-activity",
+      "observed_at": "2026-12-15T15:04:37-05:00",
+      "title": "Satellite data point to broader LNG activity at Qatar’s Ras Laffan",
+      "summary": "Bloomberg’s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
+      "tickers": [],
+      "sectors": [
+        "LNG",
+        "Oil and shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Production signal",
+          "value": "Bloomberg observed thermal activity at 11 operable units. Two other trains were severely damaged earlier in the year."
+        },
+        {
+          "label": "Shipping context",
+          "value": "MARAD continues to list its Gulf and Strait of Hormuz attack advisory as active."
+        },
+        {
+          "label": "Next checks",
+          "value": "Watch cargo departures, sustained vessel transit and QatarEnergy production disclosures to assess how much export supply has returned."
+        }
+      ],
+      "key_finding": "Activity at more trains is an early supply-recovery signal. Sustained loadings and transits will show how much LNG actually reaches buyers.",
+      "sources": [
+        {
+          "title": "Bloomberg via gCaptain, satellite and shipping analysis",
+          "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/"
+        },
+        {
+          "title": "The Port Journal, syndicated Bloomberg satellite analysis",
+          "url": "https://www.theportjournal.com/article/qatar-appears-to-resume-nearly-all-operable-lng-production-units"
+        },
+        {
+          "title": "U.S. Maritime Administration, active shipping advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261215-1237-crude-falls-amid-hormuz-attacks",
       "observed_at": "2026-12-15T12:37:28-05:00",
@@ -151,107 +254,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261215-1237-absci-interim-trial-selloff",
-      "observed_at": "2026-12-15T12:37:28-05:00",
-      "title": "Absci drops 34% after interim hair-loss trial data",
-      "summary": "Absci fell 34.3% at 11:31 a.m. ET following interim Phase 1/2a results for its investigational ABS-201 hair-loss treatment. The company reported a placebo-adjusted improvement in hair counts in the 300 mg cohort. Full 26-week proof-of-concept data are expected in the second quarter of 2027.",
-      "tickers": [
-        "ABSI"
-      ],
-      "sectors": [
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday move",
-          "value": "ABSI −34.34% at 11:31 a.m. ET, per The Motley Fool."
-        },
-        {
-          "label": "Development stage",
-          "value": "Interim Phase 1/2a findings, with the 300 mg cohort highlighted in the release."
-        },
-        {
-          "label": "Next checks",
-          "value": "Review full cohort results, durability, and safety when the 26-week data are released."
-        }
-      ],
-      "key_finding": "Shares fell sharply following interim data. The full readout is the next chance to assess whether the effect holds across cohorts.",
-      "sources": [
-        {
-          "title": "SEC, Absci interim trial release",
-          "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm"
-        },
-        {
-          "title": "GlobeNewswire, Absci interim trial release",
-          "url": "https://www.globenewswire.com/fr/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html"
-        },
-        {
-          "title": "The Motley Fool, December 15 midday prices",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261215-0859-ppi-falls-core-firm",
-      "observed_at": "2026-12-15T08:59:30-05:00",
-      "title": "Producer prices fall 0.1% in November as gasoline plunges, core stays firm",
-      "summary": "The Bureau of Labor Statistics said producer prices for final demand fell 0.1% in November, less than the 0.2% decline forecast, after October was revised to a 0.1% rise. The annual rate eased to 5.7% from 6.3%. Goods prices fell 1.4% as energy dropped 6.8% and gasoline 15.6%, while services rose 0.5% and prices excluding food, energy and trade rose 0.4% for a second month.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Oil and energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Headline",
-          "value": "Final demand producer prices fell 0.1% in November versus a 0.2% decline expected; the 12-month rate eased to 5.7% from October's revised 6.3%."
-        },
-        {
-          "label": "Core pressure",
-          "value": "Prices excluding food and energy rose 0.4% on the month, above a 0.2% forecast, and prices excluding food, energy and trade also rose 0.4%, up 4.9% over the year."
-        },
-        {
-          "label": "What drove the fall",
-          "value": "Final demand goods fell 1.4%; energy fell 6.8% and gasoline fell 15.6%, accounting for more than 80% of the goods decline, while services rose 0.5%."
-        },
-        {
-          "label": "Market reaction",
-          "value": "Stock futures were little changed after the release in early reports, with S&P 500 futures up about 0.5% and Nasdaq-100 futures up about 0.7%; all figures are premarket."
-        },
-        {
-          "label": "Next check",
-          "value": "November personal consumption expenditures prices are due December 23; the firm core reading keeps the focus on whether underlying inflation is easing."
-        }
-      ],
-      "key_finding": "Headline wholesale inflation cooled on a gasoline-led goods drop, but core producer prices rose 0.4% for a second month, so the report does not show broad underlying relief.",
-      "sources": [
-        {
-          "title": "investingLive, US November PPI 5.7% vs 5.9% expected",
-          "url": "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/"
-        },
-        {
-          "title": "DollarLore, November 2026 PPI Report: Producer Prices Fall 0.1%",
-          "url": "https://dollarlore.com/guides/november-2026-ppi-report"
-        },
-        {
-          "title": "FXStreet, US Producer Price Index rises 5.7% YoY in November vs. 5.9% expected",
-          "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-15T12:37:28-05:00",
+  "last_checked_at": "2026-12-15T15:04:37-05:00",
   "last_check_status": "new_findings"
 }

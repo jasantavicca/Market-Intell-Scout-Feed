@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slot": "2026-12-15T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "40a8c46fc2e44a1d9e060fa079b76f9f",
+  "started_at": "2026-12-15T15:03:29-05:00",
+  "completed_at": "2026-12-15T15:04:37-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "6a66dcba790cd955d06382f93ab16321e3463ffa",
+  "feed_blob_sha": "787c24924d6cf4f609b65afc28762c81e127f02c",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261215-1504-relay-zovegalisib-phase-two",
+      "url": "https://stockanalysis.com/stocks/rlay/transcripts/827241-study-update/",
+      "final_url": "https://stockanalysis.com/stocks/rlay/transcripts/827241-study-update/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261215-1504-qatar-lng-ras-laffan-activity",
+      "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/",
+      "final_url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
