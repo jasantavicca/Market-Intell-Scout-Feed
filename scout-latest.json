@@ -1,8 +1,69 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-15T15:52:47-05:00",
-  "as_of_et": "December 15, 2026 at 03:52 PM UTC-05:00",
+  "generated_at": "2026-12-15T16:56:14-05:00",
+  "as_of_et": "December 15, 2026 at 04:56 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261215-1656-dow-erases-2026-gain-close",
+      "observed_at": "2026-12-15T16:56:14-05:00",
+      "title": "Dow erases its 2026 gain as stocks close sharply lower",
+      "summary": "Stocks closed sharply lower on Tuesday. The Dow fell 786.04 points, or 1.62 percent, to 47,713.51, closing negative for 2026 for the first time since April. The S&P 500 fell 1.30 percent to 6,893.46 and the Nasdaq Composite fell 0.87 percent to 23,106.43. Oracle closed up 9.9 percent and Cloudflare up 10.3 percent, but Nvidia fell to its lowest close since May 2025. WTI crude settled near 76 dollars, a four-month low.",
+      "tickers": [
+        "DIA",
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "ORCL",
+        "NET"
+      ],
+      "sectors": [
+        "Macro Markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Closing levels",
+          "value": "Dow 47,713.51, down 786.04 points or 1.62 percent; S&P 500 6,893.46, down 1.30 percent; Nasdaq Composite 23,106.43, down 0.87 percent; Russell 2000 2,585.55, down 1.34 percent."
+        },
+        {
+          "label": "Year-to-date turn",
+          "value": "The Dow closed lower for 2026 for the first time since April 10, per WSJ; the Nasdaq Composite also ended negative for the year, while the S&P 500 stayed slightly positive."
+        },
+        {
+          "label": "Standouts against the slide",
+          "value": "Oracle closed at $108.32, up 9.86 percent, and Cloudflare at $343.54, up 10.27 percent, while Nvidia fell about 3.6 percent to $119.22, its lowest close since May 2025."
+        },
+        {
+          "label": "Oil settlement",
+          "value": "WTI settled at $76.08, down 1.9 percent, and Brent at $83.17, down 1.9 percent, both at their lowest closes since early August."
+        },
+        {
+          "label": "What to watch",
+          "value": "November retail sales Wednesday at 8:30 AM ET and Micron earnings Thursday; whether the Dow holds above Tuesday's close after turning negative for the year."
+        }
+      ],
+      "key_finding": "The afternoon slide became a broad closing loss: the Dow gave up its 2026 gain despite double-digit gains in Oracle and Cloudflare, so index-level weakness, not single-name AI strength, set the close.",
+      "sources": [
+        {
+          "title": "WSJ, Dow and Nasdaq lose 2026 gains amid tech, inflation fears",
+          "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8"
+        },
+        {
+          "title": "Associated Press via The Herald Review, how major US stock indexes fared Tuesday 12/15/2026",
+          "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-tuesday-22582799.php"
+        },
+        {
+          "title": "Portfolio Terminal, stock market close December 15, 2026",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-15-2026"
+        },
+        {
+          "title": "The Boom Bust, end-of-day briefing Tuesday December 15, 2026",
+          "url": "https://www.theboombust.com/post/end-of-day-briefing-tuesday-december-15-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261215-1552-breadth-weak-dip-buying",
       "observed_at": "2026-12-15T15:52:47-05:00",
@@ -38,7 +99,7 @@
       "key_finding": "The afternoon stopped the bleeding without repairing breadth: big money is defending the index level while the average stock keeps making new lows, so the close relative to Monday's level decides whether this is a defended low or a breakdown.",
       "sources": [
         {
-          "title": "Confluence Trading Tools, AI Analyst Power Hour Briefing \u2014 Dec 15",
+          "title": "Confluence Trading Tools, AI Analyst Power Hour Briefing — Dec 15",
           "url": "https://confluencetradingtools.substack.com/p/ctt-ai-analyst-power-hour-briefing-9fe"
         },
         {
@@ -53,7 +114,7 @@
       "id": "scout-20261215-1504-relay-zovegalisib-phase-two",
       "observed_at": "2026-12-15T15:04:37-05:00",
       "title": "Relay Therapeutics jumps after updated vascular-anomaly trial data",
-      "summary": "Relay Therapeutics rose 17.1% in Investing.com\u2019s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
+      "summary": "Relay Therapeutics rose 17.1% in Investing.com’s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
       "tickers": [
         "RLAY"
       ],
@@ -64,14 +125,14 @@
       "observations": [
         {
           "label": "Stock move",
-          "value": "RLAY +17.06% in Investing.com\u2019s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
+          "value": "RLAY +17.06% in Investing.com’s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
         },
         {
           "label": "Next checks",
           "value": "Watch the registrational cohort for response durability and safety, and follow FDA feedback on the proposed filing."
         }
       ],
-      "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug\u2019s prospects.",
+      "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug’s prospects.",
       "sources": [
         {
           "title": "Relay Therapeutics, updated interim data",
@@ -112,8 +173,8 @@
     {
       "id": "scout-20261215-1504-qatar-lng-ras-laffan-activity",
       "observed_at": "2026-12-15T15:04:37-05:00",
-      "title": "Satellite data point to broader LNG activity at Qatar\u2019s Ras Laffan",
-      "summary": "Bloomberg\u2019s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
+      "title": "Satellite data point to broader LNG activity at Qatar’s Ras Laffan",
+      "summary": "Bloomberg’s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
       "tickers": [],
       "sectors": [
         "LNG",
@@ -168,7 +229,7 @@
       "observations": [
         {
           "label": "Intraday futures",
-          "value": "WSJ, published 11:06 a.m. ET: Brent $83.11 (\u22122.0%); WTI $76.17 (\u22121.7%)."
+          "value": "WSJ, published 11:06 a.m. ET: Brent $83.11 (−2.0%); WTI $76.17 (−1.7%)."
         },
         {
           "label": "Shipping risk",
@@ -208,54 +269,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261215-1237-oracle-cloud-earnings",
-      "observed_at": "2026-12-15T12:37:28-05:00",
-      "title": "Oracle jumps nearly 10% after cloud growth and $42 billion in contracts",
-      "summary": "Oracle gained 9.8% in the 11:31 a.m. ET market snapshot after reporting fiscal second-quarter cloud revenue of $14.3 billion, up 80% year over year. It booked $42 billion in quarterly cloud infrastructure contracts with Google, Meta, and other customers and said it completed a gigawatt-scale Abilene data center ahead of schedule. Financing and cash conversion remain important as the company builds capacity.",
-      "tickers": [
-        "ORCL"
-      ],
-      "sectors": [
-        "Cloud software",
-        "AI infrastructure",
-        "Data-center power"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday move",
-          "value": "ORCL +9.82% at 11:31 a.m. ET, per The Motley Fool."
-        },
-        {
-          "label": "Fundamentals",
-          "value": "Cloud infrastructure revenue rose 146% to $10 billion. The $42 billion figure covers signed cloud infrastructure contracts during the quarter."
-        },
-        {
-          "label": "Next checks",
-          "value": "Track capital spending, funding terms, and the pace at which contracts translate into revenue and cash."
-        }
-      ],
-      "key_finding": "Oracle\u2019s results show strong contracted demand and rapid cloud revenue growth. Cash conversion depends on funding and timely capacity deployment.",
-      "sources": [
-        {
-          "title": "Oracle, fiscal Q2 2027 results",
-          "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
-        },
-        {
-          "title": "The Motley Fool, December 15 midday prices",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
-        },
-        {
-          "title": "Reuters via Fidelity, intraday Oracle and chip moves",
-          "url": "https://www.fidelity.com/news/article/us-markets/202612150620RTRSNEWSCOMBINED_KCN3XK1GP-OUSBS_1"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-15T15:52:47-05:00",
+  "last_checked_at": "2026-12-15T16:56:14-05:00",
   "last_check_status": "new_findings"
 }
