@@ -1,8 +1,51 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-15T16:56:14-05:00",
-  "as_of_et": "December 15, 2026 at 04:56 PM UTC-05:00",
+  "generated_at": "2026-12-15T17:55:16-05:00",
+  "as_of_et": "December 15, 2026 at 05:55 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261215-1754-industrial-earnings-beats-after-hours",
+      "observed_at": "2026-12-15T17:55:16-05:00",
+      "title": "Industrial earnings sweep after the bell: Worthington, Nordson and HEICO all beat",
+      "summary": "Three industrial names beat expectations after Tuesday's close. Worthington Enterprises jumped about 12 percent after hours on fiscal second-quarter sales of $381.1 million, up 16 percent. Nordson posted record fourth-quarter sales of $848.1 million and guided fiscal 2027 above consensus. HEICO set records with $1.46 billion in sales and $1.77 a share against $1.65 expected, yet slipped about 3 percent after hours on valuation. After-hours figures are as reported.",
+      "tickers": [
+        "WOR",
+        "NDSN",
+        "HEI"
+      ],
+      "sectors": [
+        "Industrials",
+        "Aerospace & Defense"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Worthington",
+          "value": "Fiscal Q2 sales $381.1 million versus about $356 million expected, up 16 percent year over year; shares rose roughly 12 percent after hours."
+        },
+        {
+          "label": "Nordson",
+          "value": "Record Q4 sales of $848.1 million, adjusted EPS $3.52 versus $3.46 expected; fiscal 2027 guidance of $3.245\u20133.365 billion revenue and $12.85\u201313.55 adjusted EPS, both above consensus."
+        },
+        {
+          "label": "HEICO",
+          "value": "Record sales of $1.46 billion and EPS of $1.77 versus $1.65 expected, net income up 33 percent; shares fell about 2\u20134 percent after hours despite the beat, with Barron's citing 'peak aftermarket' worries."
+        },
+        {
+          "label": "What to watch",
+          "value": "HEICO's Wednesday 9 AM call on the aftermarket; whether industrial beats broaden into Wednesday's tape against the rate backdrop."
+        }
+      ],
+      "key_finding": "Real-economy earnings are still delivering \u2014 record sales and raised guidance from industrial suppliers \u2014 even as the index tape sells off on rates; the split between operating results and valuations is the story.",
+      "sources": [
+        {
+          "title": "EarningsQuant, Tuesday AMC industrial scorecard: Worthington surges, Nordson guides high, HEICO slips, December 15",
+          "url": "https://earningsquant.com/news/industrial-earnings-divergence-worthington-surges-heico-dips-nordson-guides-high-dec-15/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261215-1656-dow-erases-2026-gain-close",
       "observed_at": "2026-12-15T16:56:14-05:00",
@@ -99,7 +142,7 @@
       "key_finding": "The afternoon stopped the bleeding without repairing breadth: big money is defending the index level while the average stock keeps making new lows, so the close relative to Monday's level decides whether this is a defended low or a breakdown.",
       "sources": [
         {
-          "title": "Confluence Trading Tools, AI Analyst Power Hour Briefing — Dec 15",
+          "title": "Confluence Trading Tools, AI Analyst Power Hour Briefing \u2014 Dec 15",
           "url": "https://confluencetradingtools.substack.com/p/ctt-ai-analyst-power-hour-briefing-9fe"
         },
         {
@@ -114,7 +157,7 @@
       "id": "scout-20261215-1504-relay-zovegalisib-phase-two",
       "observed_at": "2026-12-15T15:04:37-05:00",
       "title": "Relay Therapeutics jumps after updated vascular-anomaly trial data",
-      "summary": "Relay Therapeutics rose 17.1% in Investing.com’s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
+      "summary": "Relay Therapeutics rose 17.1% in Investing.com\u2019s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
       "tickers": [
         "RLAY"
       ],
@@ -125,14 +168,14 @@
       "observations": [
         {
           "label": "Stock move",
-          "value": "RLAY +17.06% in Investing.com’s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
+          "value": "RLAY +17.06% in Investing.com\u2019s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
         },
         {
           "label": "Next checks",
           "value": "Watch the registrational cohort for response durability and safety, and follow FDA feedback on the proposed filing."
         }
       ],
-      "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug’s prospects.",
+      "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug\u2019s prospects.",
       "sources": [
         {
           "title": "Relay Therapeutics, updated interim data",
@@ -173,8 +216,8 @@
     {
       "id": "scout-20261215-1504-qatar-lng-ras-laffan-activity",
       "observed_at": "2026-12-15T15:04:37-05:00",
-      "title": "Satellite data point to broader LNG activity at Qatar’s Ras Laffan",
-      "summary": "Bloomberg’s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
+      "title": "Satellite data point to broader LNG activity at Qatar\u2019s Ras Laffan",
+      "summary": "Bloomberg\u2019s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
       "tickers": [],
       "sectors": [
         "LNG",
@@ -212,65 +255,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261215-1237-crude-falls-amid-hormuz-attacks",
-      "observed_at": "2026-12-15T12:37:28-05:00",
-      "title": "Crude falls about 2% as renewed Hormuz attacks pressure shipping",
-      "summary": "Brent fell 2.0% to $83.11 and WTI fell 1.7% to $76.17 in midmorning U.S. trading, according to The Wall Street Journal. UKMTO verified a tanker strike on Monday and said the vessel continued its voyage. Reuters also reported lower crude and cited expectations of a global surplus. The verified incident raises transit risk, while the magnitude of any change in aggregate export flows remains uncertain.",
-      "tickers": [
-        "BZ=F",
-        "CL=F"
-      ],
-      "sectors": [
-        "Oil and shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday futures",
-          "value": "WSJ, published 11:06 a.m. ET: Brent $83.11 (−2.0%); WTI $76.17 (−1.7%)."
-        },
-        {
-          "label": "Shipping risk",
-          "value": "UKMTO verified a projectile strike on a transiting tanker at 12:07 p.m. ET Monday. AP reported a second attack minutes apart, citing UKMTO."
-        },
-        {
-          "label": "Freight",
-          "value": "Breakwave reported easing freight rates despite the latest risk to offshore cargo transfers near Fujairah."
-        },
-        {
-          "label": "Next checks",
-          "value": "Watch verified transits, lading and offshore transfers, route-specific freight, and API and EIA inventory reports. A sustained drop in loaded sailings would strengthen the case for a physical supply shock."
-        }
-      ],
-      "key_finding": "Tanker strikes are a verified shipping risk. At the midmorning check, crude prices still reflected concern about surplus supply.",
-      "sources": [
-        {
-          "title": "UKMTO attack warning 244-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_244-26.pdf"
-        },
-        {
-          "title": "Reuters via Euronext, crude prices and supply outlook",
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-edge-lower-surplus-concerns-even-saudi-arabia-cuts-output"
-        },
-        {
-          "title": "WSJ, midmorning crude prices",
-          "url": "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d"
-        },
-        {
-          "title": "Associated Press, Monday tanker strikes",
-          "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
-        },
-        {
-          "title": "Breakwave, December 15 tanker report",
-          "url": "https://www.breakwaveadvisors.com/insights/12152026wetrepor776hhgt"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-15T16:56:14-05:00",
+  "last_checked_at": "2026-12-15T17:55:16-05:00",
   "last_check_status": "new_findings"
 }

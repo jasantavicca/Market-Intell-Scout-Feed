@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "slot": "2026-12-15T17:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "06a42bef7c2a4bd88e825ccd1f258f26",
+  "started_at": "2026-12-15T17:54:41-05:00",
+  "completed_at": "2026-12-15T17:55:16-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-15-02",
+  "feed_blob_sha": "acef8ca9149628f38ef2fb6eb993a4cc402caf29",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261215-1754-industrial-earnings-beats-after-hours",
+      "url": "https://earningsquant.com/news/industrial-earnings-divergence-worthington-surges-heico-dips-nordson-guides-high-dec-15/",
+      "final_url": "https://earningsquant.com/news/industrial-earnings-divergence-worthington-surges-heico-dips-nordson-guides-high-dec-15/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
