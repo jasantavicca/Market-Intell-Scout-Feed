@@ -1,215 +1,209 @@
 {
-  "base": "a90a60f707bfe17ac203c0e3d4a381d37ec439d0",
+  "base": "9a62fa1639dddb9c9acfe022ee29d65bf58dbe51",
   "sweep": {
-    "slot": "2026-12-15T07:30:00-05:00",
+    "slot": "2026-12-15T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-15T07:31:15-05:00",
-    "completed_at": "2026-12-15T07:31:57-05:00",
+    "started_at": "2026-12-15T12:35:17-05:00",
+    "completed_at": "2026-12-15T12:37:28-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and AP Asian tech selloff and Nvidia shipment reports, FT report via Reuters on extended customer payment terms, and Navitas SEC exhibit and X-FAB release.",
-      "software_networking": "Reviewed Oracle official results and financing arrangements, Reuters and Yahoo Finance premarket reaction, and Anthropic lockup context. No separate new networking catalyst verified.",
-      "power_grid": "Reviewed ERCOT December 10 large-load audit, Oracle Abilene facility and Navitas/X-FAB power semiconductor capacity announcement.",
-      "healthcare": "Reviewed AstraZeneca definitive Rhythm acquisition announcement, Rhythm SEC 8-K, Reuters transaction details, and AP prior BMY close.",
-      "international": "Reviewed Reuters and AP Asia/Europe equities, dollar and central bank decisions, China activity data.",
-      "oil_shipping": "Reviewed MARAD active Hormuz/Red Sea advisories, UKMTO alerts page (dynamic list unavailable), AP tanker follow-up, Kpler December 14 transit monitor and AIS estimates (not complete flows), freight and Saudi pipeline/refinery searches (no new verified freight quote or pipeline outage), OFAC December 14 license, EIA SPR December 9 and API/EIA schedule, CFTC December 8, Baker Hughes December 11, IEA December 11 and OPEC December report via Reuters/Saudi Gazette. Compared Brent/WTI and December 14 XLE/XOP closes.",
-      "macro_markets": "Reviewed Reuters, Yahoo Finance and AP futures and overnight markets, prior closing breadth, rates and VIX snapshot, and pending November PPI."
+      "semiconductors_ai": "Checked early U.S. gains in Micron, Broadcom and AMD; compared with the already-covered Nvidia China export story and Asian chip weakness. Oracle results and Abilene capacity provide new infrastructure evidence.",
+      "software_networking": "Checked Oracle and Cloudflare announcements and intraday moves, Arista and optical networking early moves, and Microsoft and the broader cloud group.",
+      "power_grid": "Reviewed the utilities basket and members CEG and VST, Oracle's Abilene completion and the separately reported Nscale West Virginia construction pause pending financing. Early utilities breadth does not establish a sustained rotation.",
+      "healthcare": "Reviewed Absci interim data and intraday move, Pfizer's 2027 guidance below consensus, and the already-covered AstraZeneca/Rhythm acquisition.",
+      "international": "Reviewed Reuters coverage of the Asia-Pacific ex-Japan three-week low, Korean and Taiwanese chip weakness, and European technology and bank weakness. Checked the Taiwan chip/ADR read-through against the selective U.S. chip rebound.",
+      "oil_shipping": "Checked UKMTO Hormuz strike warnings and active MARAD Gulf and Red Sea advisories, AP reporting on Houthi activity and Iranian reopening comments, Breakwave tanker freight and Fujairah transfer risks, Saudi output and pipeline context, OFAC notices and SPR stocks, Reuters/WSJ Brent and WTI, available XLE/XOP equity quotes with differing timestamps, latest EIA inventories and upcoming API/EIA releases, and Baker Hughes, CFTC, IEA and OPEC updates. Reviewed refinery and infrastructure reports without establishing a fresh refinery outage. No firm same-time XLE/XOP confirmation.",
+      "macro_markets": "Checked the already-covered PPI release, the midday Nasdaq/S&P/Dow divergence, reported breadth, 10-year Treasury yield and VIX. The U.S. tech rebound was selective against weaker broad indexes and negative breadth."
     },
     "items": [
       {
-        "id": "scout-20261215-0731-saudi-output-oil",
-        "observed_at": "2026-12-15T07:31:57-05:00",
-        "title": "Crude slips despite reported Saudi production cut",
-        "summary": "Reuters reported Brent at $84.17 (down 0.72%) and WTI at $77.22 (down 0.39%) at 4:10 a.m. ET. OPEC figures reported by Saudi Gazette distinguish Saudi self-reported November production of 9.3 million b/d, down from 10.563 million, from supplies to market of 9.534 million b/d, up 3.6%. Shipping risk remains elevated, but the production cut does not establish an equivalent export loss.",
+        "id": "scout-20261215-1237-crude-falls-amid-hormuz-attacks",
+        "observed_at": "2026-12-15T12:37:28-05:00",
+        "title": "Crude falls about 2% as renewed Hormuz attacks pressure shipping",
+        "summary": "Brent fell 2.0% to $83.11 and WTI fell 1.7% to $76.17 in midmorning U.S. trading, according to The Wall Street Journal. UKMTO verified a tanker strike on Monday and said the vessel continued its voyage. Reuters also reported lower crude and cited expectations of a global surplus. The verified incident raises transit risk, while the magnitude of any change in aggregate export flows remains uncertain.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "BZ=F",
+          "CL=F"
         ],
         "sectors": [
-          "Oil and shipping",
-          "Energy"
+          "Oil and shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Market response",
-            "value": "XLE closed Monday down 0.92% and XOP down about 0.99%; crude remained weak Tuesday morning."
+            "label": "Intraday futures",
+            "value": "WSJ, published 11:06 a.m. ET: Brent $83.11 (−2.0%); WTI $76.17 (−1.7%)."
           },
           {
-            "label": "Physical evidence",
-            "value": "Saudi direct-reported output declined, whereas reported supplies to market increased. Kpler cautions AIS transit counts are incomplete."
+            "label": "Shipping risk",
+            "value": "UKMTO verified a projectile strike on a transiting tanker at 12:07 p.m. ET Monday. AP reported a second attack minutes apart, citing UKMTO."
           },
           {
-            "label": "Next indicators",
-            "value": "API December 15, EIA December 16, independently verified loading volumes and freight."
+            "label": "Freight",
+            "value": "Breakwave reported easing freight rates despite the latest risk to offshore cargo transfers near Fujairah."
+          },
+          {
+            "label": "Next checks",
+            "value": "Watch verified transits, lading and offshore transfers, route-specific freight, and API and EIA inventory reports. A sustained drop in loaded sailings would strengthen the case for a physical supply shock."
           }
         ],
-        "key_finding": "Surplus expectations are outweighing shipping risk; production and marketed supply must be distinguished.",
+        "key_finding": "Tanker strikes are a verified shipping risk. At the midmorning check, crude prices still reflected concern about surplus supply.",
         "sources": [
           {
-            "title": "Reuters December 15",
+            "title": "UKMTO attack warning 244-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_244-26.pdf"
+          },
+          {
+            "title": "Reuters via Euronext, crude prices and supply outlook",
             "url": "https://live.euronext.com/en/financial-news/oil-prices-edge-lower-surplus-concerns-even-saudi-arabia-cuts-output"
           },
           {
-            "title": "Saudi Gazette OPEC report December 14",
-            "url": "https://saudigazette.com.sa/article/666951/saudi-arabia/saudi-oil-supplies-rise-to-9534-million-barrels-per-day-in-november-opec"
+            "title": "WSJ, midmorning crude prices",
+            "url": "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d"
           },
           {
-            "title": "IEA December report",
-            "url": "https://www.iea.org/reports/oil-market-report-december-2026?language=de"
+            "title": "Associated Press, Monday tanker strikes",
+            "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60"
           },
           {
-            "title": "Kpler transit monitor",
-            "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13483/weekly-chokepoints-risk-and-transit-monitor-december-14"
-          },
-          {
-            "title": "XLE December close",
-            "url": "https://stockanalysis.com/etf/xle/history/"
-          },
-          {
-            "title": "XOP December close",
-            "url": "https://stockanalysis.com/etf/xop/history/"
+            "title": "Breakwave, December 15 tanker report",
+            "url": "https://www.breakwaveadvisors.com/insights/12152026wetrepor776hhgt"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261214-1553-hormuz-inbound-crude-settlement"
+        "status": "new",
+        "supersedes": null
       },
       {
-        "id": "scout-20261215-0731-rhythm-definitive-deal",
-        "observed_at": "2026-12-15T07:31:57-05:00",
-        "title": "AstraZeneca agrees to acquire Rhythm for up to $11.2 billion",
-        "summary": "AstraZeneca announced a definitive acquisition of Rhythm Pharmaceuticals on December 15 for $128 per share in cash plus up to $14 in contingent value rights. Upfront consideration is approximately $10.1 billion. The transaction expands its rare obesity business and is expected to close in the first half of 2027, subject to conditions.",
+        "id": "scout-20261215-1237-oracle-cloud-earnings",
+        "observed_at": "2026-12-15T12:37:28-05:00",
+        "title": "Oracle jumps nearly 10% after cloud growth and $42 billion in contracts",
+        "summary": "Oracle gained 9.8% in the 11:31 a.m. ET market snapshot after reporting fiscal second-quarter cloud revenue of $14.3 billion, up 80% year over year. It booked $42 billion in quarterly cloud infrastructure contracts with Google, Meta, and other customers and said it completed a gigawatt-scale Abilene data center ahead of schedule. Financing and cash conversion remain important as the company builds capacity.",
         "tickers": [
-          "AZN",
-          "RYTM"
+          "ORCL"
         ],
         "sectors": [
-          "Healthcare",
+          "Cloud software",
+          "AI infrastructure",
+          "Data-center power"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Intraday move",
+            "value": "ORCL +9.82% at 11:31 a.m. ET, per The Motley Fool."
+          },
+          {
+            "label": "Fundamentals",
+            "value": "Cloud infrastructure revenue rose 146% to $10 billion. The $42 billion figure covers signed cloud infrastructure contracts during the quarter."
+          },
+          {
+            "label": "Next checks",
+            "value": "Track capital spending, funding terms, and the pace at which contracts translate into revenue and cash."
+          }
+        ],
+        "key_finding": "Oracle’s results show strong contracted demand and rapid cloud revenue growth. Cash conversion depends on funding and timely capacity deployment.",
+        "sources": [
+          {
+            "title": "Oracle, fiscal Q2 2027 results",
+            "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+          },
+          {
+            "title": "The Motley Fool, December 15 midday prices",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+          },
+          {
+            "title": "Reuters via Fidelity, intraday Oracle and chip moves",
+            "url": "https://www.fidelity.com/news/article/us-markets/202612150620RTRSNEWSCOMBINED_KCN3XK1GP-OUSBS_1"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261215-1237-cloudflare-ai-cpu-contract",
+        "observed_at": "2026-12-15T12:37:28-05:00",
+        "title": "Cloudflare climbs 9.5% on seven-year AI compute agreement",
+        "summary": "Cloudflare rose 9.5% at 11:31 a.m. ET after announcing a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI company. About $7.9 billion covers dedicated CPU compute and more than $750 million covers cloud services. Cloudflare expects roughly $2.3 billion in incremental capital spending tied to the compute agreement.",
+        "tickers": [
+          "NET"
+        ],
+        "sectors": [
+          "Networking",
+          "Cloud software",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Intraday move",
+            "value": "NET +9.46% at 11:31 a.m. ET, per The Motley Fool."
+          },
+          {
+            "label": "Deal structure",
+            "value": "The seven-year agreement expands Cloudflare's role in dedicated compute. The customer remains undisclosed."
+          },
+          {
+            "label": "Next checks",
+            "value": "Watch infrastructure deployment, customer concentration, and whether cash receipts keep pace with capital spending."
+          }
+        ],
+        "key_finding": "The deal expands demand for Cloudflare's compute services and introduces material spending and execution exposure to one undisclosed customer.",
+        "sources": [
+          {
+            "title": "Cloudflare, agreement announcement",
+            "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+          },
+          {
+            "title": "SEC, Cloudflare Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+          },
+          {
+            "title": "The Motley Fool, December 15 midday prices",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261215-1237-absci-interim-trial-selloff",
+        "observed_at": "2026-12-15T12:37:28-05:00",
+        "title": "Absci drops 34% after interim hair-loss trial data",
+        "summary": "Absci fell 34.3% at 11:31 a.m. ET following interim Phase 1/2a results for its investigational ABS-201 hair-loss treatment. The company reported a placebo-adjusted improvement in hair counts in the 300 mg cohort. Full 26-week proof-of-concept data are expected in the second quarter of 2027.",
+        "tickers": [
+          "ABSI"
+        ],
+        "sectors": [
           "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Deal terms",
-            "value": "$128 cash plus up to $14 contingent; the contingent payment is not guaranteed."
+            "label": "Intraday move",
+            "value": "ABSI −34.34% at 11:31 a.m. ET, per The Motley Fool."
           },
           {
-            "label": "Next indicators",
-            "value": "8:15 a.m. ET investor webcast, financing and closing conditions; no verified premarket quote in this sweep."
+            "label": "Development stage",
+            "value": "Interim Phase 1/2a findings, with the 300 mg cohort highlighted in the release."
+          },
+          {
+            "label": "Next checks",
+            "value": "Review full cohort results, durability, and safety when the 26-week data are released."
           }
         ],
-        "key_finding": "The signed agreement replaces prior takeover speculation and highlights continued investment in rare obesity.",
+        "key_finding": "Shares fell sharply following interim data. The full readout is the next chance to assess whether the effect holds across cohorts.",
         "sources": [
           {
-            "title": "AstraZeneca release",
-            "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
+            "title": "SEC, Absci interim trial release",
+            "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm"
           },
           {
-            "title": "Rhythm SEC 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm"
+            "title": "GlobeNewswire, Absci interim trial release",
+            "url": "https://www.globenewswire.com/fr/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html"
           },
           {
-            "title": "Reuters December 15",
-            "url": "https://live.euronext.com/en/financial-news/astrazeneca-buy-obesity-drugmaker-rhythm-112-billion-deal"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261215-0731-navitas-xfab",
-        "observed_at": "2026-12-15T07:31:57-05:00",
-        "title": "Navitas and X-FAB plan up to $100 million Navitas co-investment in Texas SiC capacity",
-        "summary": "Navitas and X-FAB announced expansion of their silicon-carbide manufacturing partnership late December 14 ET. Navitas plans to invest up to $100 million alongside X-FAB to scale domestic capacity by 2030 for AI infrastructure and high-power markets. The proposed framework would increase X-FAB total SiC capacity to 14,000 wafer starts per month when completed.",
-        "tickers": [
-          "NVTS",
-          "XFAB"
-        ],
-        "sectors": [
-          "Semiconductors and AI",
-          "Data-center power"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Manufacturing plan",
-            "value": "Expansion at X-FAB Lubbock, Texas facility; joint company announcement and SEC exhibit originate from the same announcement."
-          },
-          {
-            "label": "Next indicators",
-            "value": "11:30 a.m. ET management call, capital commitments and customer qualification. No verified price move."
-          }
-        ],
-        "key_finding": "The announcement provides a concrete capacity investment signal in grid-to-chip power delivery, with execution and utilization risk.",
-        "sources": [
-          {
-            "title": "X-FAB announcement",
-            "url": "https://www.xfab.com/news/details/article/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-us-domestic-sic-manufacturing"
-          },
-          {
-            "title": "Navitas SEC exhibit",
-            "url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_ex99-1.htm"
-          },
-          {
-            "title": "GlobeNewswire full release",
-            "url": "https://www.globenewswire.com/news-release/2026/12/15/3421289/0/en/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-u-s-domestic-sic-manufacturing-for-the-next-gen-ai-infrastructure-market.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261215-0731-nvidia-financing-asia",
-        "observed_at": "2026-12-15T07:31:57-05:00",
-        "title": "AI financing and China exposure remain in focus as Asian tech slides",
-        "summary": "Reuters reported Asian equities outside Japan down 1.9%, with South Korea down 2.4% and Taiwan down 2.5% in its early update; AP separately reported similar moves. The FT reported Nvidia extended Amazon payment terms to nearly one year and Meta to 90 days; Reuters could not independently verify those specific contracts. U.S. futures nevertheless rose following Oracle earnings.",
-        "tickers": [
-          "NVDA",
-          "AMZN",
-          "META",
-          "ORCL"
-        ],
-        "sectors": [
-          "Semiconductors and AI",
-          "International",
-          "Software"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Reported financing terms",
-            "value": "Specific FT deal details remain single-source; Nvidia filings describe extended payment terms for some investment-grade customers, per Reuters."
-          },
-          {
-            "label": "Premarket context",
-            "value": "Reuters reported ORCL up 1.8% around 6:24 a.m. ET; Oracle reported $42 billion new cloud contracts and expects to defer $110 billion in upfront outlays."
-          },
-          {
-            "label": "Next indicators",
-            "value": "Cash collections, actual contract terms, China export developments and regular-session breadth."
-          }
-        ],
-        "key_finding": "Strong AI demand and the financing burden coexist; extended terms can shift cash conversion risk without necessarily reducing reported revenue.",
-        "sources": [
-          {
-            "title": "Reuters on FT report",
-            "url": "https://live.euronext.com/en/financial-news/nvidia-offers-amazon-year-pay-ai-chips-ft-reports"
-          },
-          {
-            "title": "Reuters Asia markets",
-            "url": "https://www.fidelity.com/news/article/international/202612150207RTRSNEWSCOMBINED_L2N47Q05D_1"
-          },
-          {
-            "title": "AP global markets",
-            "url": "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381"
-          },
-          {
-            "title": "Oracle release",
-            "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
-          },
-          {
-            "title": "Reuters premarket",
-            "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+            "title": "The Motley Fool, December 15 midday prices",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
           }
         ],
         "status": "new",
