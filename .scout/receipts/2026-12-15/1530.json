@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "slot": "2026-12-15T15:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "acda92de1ca6415caf015880d66b73fa",
+  "started_at": "2026-12-15T15:52:26-05:00",
+  "completed_at": "2026-12-15T15:52:47-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-15-02",
+  "feed_blob_sha": "0c8618d269dfa17d47feeb3c9766839a123c99e5",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261215-1552-breadth-weak-dip-buying",
+      "url": "https://confluencetradingtools.substack.com/p/ctt-ai-analyst-power-hour-briefing-9fe",
+      "final_url": "https://confluencetradingtools.substack.com/p/ctt-ai-analyst-power-hour-briefing-9fe",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261215-1552-breadth-weak-dip-buying",
+      "url": "https://edgeconsultancykw.com/us-market-wrap-15-december-2026/",
+      "final_url": "https://edgeconsultancykw.com/us-market-wrap-15-december-2026/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

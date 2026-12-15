@@ -1,13 +1,59 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-15T15:04:37-05:00",
-  "as_of_et": "December 15, 2026 at 03:04 PM UTC-05:00",
+  "generated_at": "2026-12-15T15:52:47-05:00",
+  "as_of_et": "December 15, 2026 at 03:52 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261215-1552-breadth-weak-dip-buying",
+      "observed_at": "2026-12-15T15:52:47-05:00",
+      "title": "Breadth stays weak into the afternoon while large orders buy the dip",
+      "summary": "Tuesday's decline stayed broad into the afternoon: roughly two stocks fell for every one rising, and new lows outnumbered new highs about seven to one. The S&P 500 proxy held near 693.6, about 0.5 percent below Monday's close, with the Dow the weakest major index, while the Nasdaq-100 stayed slightly green on Oracle, AMD and Cloudflare strength. Large orders bought a net $2.7 billion of the index dip, more than double midday. Intraday figures are single-source.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA"
+      ],
+      "sectors": [
+        "Macro Markets"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Breadth",
+          "value": "About 3,824 stocks up against 7,392 down, with 780 new lows versus 113 new highs in the afternoon tally; the Dow fell about 1.1 percent while the Nasdaq-100 held slightly positive."
+        },
+        {
+          "label": "Dip buying",
+          "value": "Large-order flow bought a net $2.7 billion of SPY and $810 million of QQQ since midday, up from $1.1 billion and a net sale at midday; volatility eased to about 24.5 from 25.2."
+        },
+        {
+          "label": "Street target cut",
+          "value": "JPMorgan cut its 2027 S&P 500 target to 7,700 from 8,200, the lowest on Wall Street, per the same briefing; single-source."
+        },
+        {
+          "label": "What to watch",
+          "value": "Whether SPY closes back above Monday's 697.43; November retail sales Wednesday 8:30 AM and Micron's report Thursday decide the next leg."
+        }
+      ],
+      "key_finding": "The afternoon stopped the bleeding without repairing breadth: big money is defending the index level while the average stock keeps making new lows, so the close relative to Monday's level decides whether this is a defended low or a breakdown.",
+      "sources": [
+        {
+          "title": "Confluence Trading Tools, AI Analyst Power Hour Briefing \u2014 Dec 15",
+          "url": "https://confluencetradingtools.substack.com/p/ctt-ai-analyst-power-hour-briefing-9fe"
+        },
+        {
+          "title": "The Edge, US Market Wrap 15 December: Midday, Dow's Decline Deepens as the Nasdaq 100 Edges Higher",
+          "url": "https://edgeconsultancykw.com/us-market-wrap-15-december-2026/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261215-1504-relay-zovegalisib-phase-two",
       "observed_at": "2026-12-15T15:04:37-05:00",
       "title": "Relay Therapeutics jumps after updated vascular-anomaly trial data",
-      "summary": "Relay Therapeutics rose 17.1% in Investing.com’s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
+      "summary": "Relay Therapeutics rose 17.1% in Investing.com\u2019s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
       "tickers": [
         "RLAY"
       ],
@@ -18,14 +64,14 @@
       "observations": [
         {
           "label": "Stock move",
-          "value": "RLAY +17.06% in Investing.com’s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
+          "value": "RLAY +17.06% in Investing.com\u2019s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
         },
         {
           "label": "Next checks",
           "value": "Watch the registrational cohort for response durability and safety, and follow FDA feedback on the proposed filing."
         }
       ],
-      "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug’s prospects.",
+      "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug\u2019s prospects.",
       "sources": [
         {
           "title": "Relay Therapeutics, updated interim data",
@@ -66,8 +112,8 @@
     {
       "id": "scout-20261215-1504-qatar-lng-ras-laffan-activity",
       "observed_at": "2026-12-15T15:04:37-05:00",
-      "title": "Satellite data point to broader LNG activity at Qatar’s Ras Laffan",
-      "summary": "Bloomberg’s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
+      "title": "Satellite data point to broader LNG activity at Qatar\u2019s Ras Laffan",
+      "summary": "Bloomberg\u2019s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
       "tickers": [],
       "sectors": [
         "LNG",
@@ -122,7 +168,7 @@
       "observations": [
         {
           "label": "Intraday futures",
-          "value": "WSJ, published 11:06 a.m. ET: Brent $83.11 (−2.0%); WTI $76.17 (−1.7%)."
+          "value": "WSJ, published 11:06 a.m. ET: Brent $83.11 (\u22122.0%); WTI $76.17 (\u22121.7%)."
         },
         {
           "label": "Shipping risk",
@@ -191,7 +237,7 @@
           "value": "Track capital spending, funding terms, and the pace at which contracts translate into revenue and cash."
         }
       ],
-      "key_finding": "Oracle’s results show strong contracted demand and rapid cloud revenue growth. Cash conversion depends on funding and timely capacity deployment.",
+      "key_finding": "Oracle\u2019s results show strong contracted demand and rapid cloud revenue growth. Cash conversion depends on funding and timely capacity deployment.",
       "sources": [
         {
           "title": "Oracle, fiscal Q2 2027 results",
@@ -208,54 +254,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261215-1237-cloudflare-ai-cpu-contract",
-      "observed_at": "2026-12-15T12:37:28-05:00",
-      "title": "Cloudflare climbs 9.5% on seven-year AI compute agreement",
-      "summary": "Cloudflare rose 9.5% at 11:31 a.m. ET after announcing a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI company. About $7.9 billion covers dedicated CPU compute and more than $750 million covers cloud services. Cloudflare expects roughly $2.3 billion in incremental capital spending tied to the compute agreement.",
-      "tickers": [
-        "NET"
-      ],
-      "sectors": [
-        "Networking",
-        "Cloud software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday move",
-          "value": "NET +9.46% at 11:31 a.m. ET, per The Motley Fool."
-        },
-        {
-          "label": "Deal structure",
-          "value": "The seven-year agreement expands Cloudflare's role in dedicated compute. The customer remains undisclosed."
-        },
-        {
-          "label": "Next checks",
-          "value": "Watch infrastructure deployment, customer concentration, and whether cash receipts keep pace with capital spending."
-        }
-      ],
-      "key_finding": "The deal expands demand for Cloudflare's compute services and introduces material spending and execution exposure to one undisclosed customer.",
-      "sources": [
-        {
-          "title": "Cloudflare, agreement announcement",
-          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
-        },
-        {
-          "title": "SEC, Cloudflare Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
-        },
-        {
-          "title": "The Motley Fool, December 15 midday prices",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-15T15:04:37-05:00",
+  "last_checked_at": "2026-12-15T15:52:47-05:00",
   "last_check_status": "new_findings"
 }
