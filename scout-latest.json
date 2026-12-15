@@ -1,16 +1,217 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-14T21:04:14-05:00",
-  "as_of_et": "December 14, 2026 at 09:04 PM UTC-05:00",
+  "generated_at": "2026-12-15T07:59:48-05:00",
+  "as_of_et": "December 15, 2026 at 07:59 AM EST",
   "items": [
     {
-      "id": "scout-20261214-2104-futures-up-tuesday-tests",
-      "observed_at": "2026-12-14T21:04:14-05:00",
-      "title": "Futures edge up Monday night ahead of PPI and Anthropic unlock",
-      "summary": "U.S. stock futures edged higher Monday night after Monday's sell-off. S&P 500 futures were up about 0.3% and Nasdaq-100 futures about 0.4% at about 7:50 p.m. ET. Tuesday brings November producer prices at 8:30 a.m. ET, the first release of up to 303 million locked-up Anthropic shares, and Senate testimony from a Federal Reserve official.",
+      "id": "scout-20261215-0759-nvidia-halts-china-chip-shipments",
+      "observed_at": "2026-12-15T07:59:48-05:00",
+      "title": "Nvidia reportedly halts China shipments of export-compliant AI chips",
+      "summary": "Reuters reported that Nvidia told Chinese customers it is suspending shipments of several AI chips that comply with United States export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December small shipments of the new RTX Pro 5500. The sources did not say why shipments were paused or how long the halt will last. Nvidia has not publicly confirmed the report.",
+      "tickers": [
+        "NVDA"
+      ],
+      "sectors": [
+        "Semiconductors and AI",
+        "International"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Products covered",
+          "value": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to two people familiar with the matter cited by Reuters."
+        },
+        {
+          "label": "RTX Pro 5500",
+          "value": "Planned December small-scale shipments of the newly developed RTX Pro 5500 were cancelled; commercial deliveries had been expected to begin in the first quarter of 2027."
+        },
+        {
+          "label": "China revenue at stake",
+          "value": "Revenue from customers headquartered in China and Hong Kong rose to $11.05 billion in the quarter ended October 25, 2026, from $2.97 billion a year earlier, according to Reuters, citing Nvidia results."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch for a Nvidia statement and the December 17 Senate Banking Committee testimony by the Commerce Secretary on Nvidia and export controls on advanced AI chips to China."
+        }
+      ],
+      "key_finding": "A single-source Reuters report says Nvidia paused even export-compliant China shipments and cancelled the RTX Pro 5500 launch shipments. The reason and duration are unresolved, and Nvidia has not publicly confirmed it.",
+      "sources": [
+        {
+          "title": "Reuters via WTBX, Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+          "url": "https://wtbx.com/2026/12/14/exclusive-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/"
+        },
+        {
+          "title": "Reuters via The Business Standard, Nvidia halts China shipments of AI chips that comply with US export rules",
+          "url": "https://www.tbsnews.net/worldbiz/usa/nvidia-halts-china-shipments-ai-chips-comply-us-export-rules-sources-1633766"
+        },
+        {
+          "title": "ETF.com, stock futures rise after AI selloff as Nvidia reportedly pauses some China chip shipments",
+          "url": "https://etf.net/news/stock-futures-rise-after-ai-selloff-2026-12-15"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-0759-astrazeneca-to-buy-rhythm",
+      "observed_at": "2026-12-15T07:59:48-05:00",
+      "title": "AstraZeneca agrees to buy Rhythm Pharmaceuticals for up to $11.2 billion",
+      "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals for $128.00 per share in upfront cash, about $10.1 billion, plus a contingent value right worth up to $14.00 per share, about $1.1 billion, on a regulatory milestone. Rhythm's Imcivree treats rare melanocortin-4 receptor pathway diseases that cause severe obesity. The deal is expected to close in the first half of 2027, subject to Rhythm shareholder and regulatory approvals.",
+      "tickers": [
+        "AZN",
+        "RYTM"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Deal terms",
+          "value": "AstraZeneca will pay $128.00 per share in upfront cash, an equity value of about $10.1 billion, plus one non-tradeable contingent value right per share worth up to $14.00 more, about $1.1 billion in total."
+        },
+        {
+          "label": "Premium",
+          "value": "The upfront price is a 48% premium to Rhythm’s closing price of $86.44 on November 3, 2026, the last full trading day before the first media report of a potential acquisition."
+        },
+        {
+          "label": "What Rhythm sells",
+          "value": "Imcivree (setmelanotide) treats rare genetic and hypothalamic forms of obesity linked to the MC4R pathway."
+        },
+        {
+          "label": "Next check",
+          "value": "Closing is expected in the first half of 2027, subject to Rhythm shareholder approval and regulatory approvals; watch Rhythm’s premarket reaction when trading opens."
+        }
+      ],
+      "key_finding": "A definitive $10.1 billion cash deal, plus up to $1.1 billion contingent, was announced at 2:00 a.m. ET. It is the largest new corporate deal in this sweep and remains subject to shareholder and regulatory approval.",
+      "sources": [
+        {
+          "title": "Rhythm and AstraZeneca via GlobeNewswire on Stockwatch, AstraZeneca to acquire Rhythm Pharmaceuticals, December 15",
+          "url": "https://www.stockwatch.com/News/Item/U-z9896119-U!AZN-20261214/U/AZN"
+        },
+        {
+          "title": "The Daily Context, AstraZeneca to buy Rhythm for up to $11.2bn in cash",
+          "url": "https://www.thedailycontext.com/article/astrazeneca-buys-rhythm-pharmaceuticals-11-2-billion-imcivree-setmelanotide-rare-obesity-december-2026"
+        },
+        {
+          "title": "BioFrontier Daily, December 15 2026",
+          "url": "https://biofrontierdaily.com/2026/12/15.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-0759-asia-stocks-fall-chipmakers-lead",
+      "observed_at": "2026-12-15T07:59:48-05:00",
+      "title": "Asian stocks fall to three-week low as chipmakers lead the selloff",
+      "summary": "Asian stocks fell Tuesday as AI investment concerns carried over from Wall Street. South Korea's Kospi fell as much as about 4% intraday, below 5,000, before closing down 2.36% at 5,010.04, with SK Hynix and Samsung Electronics lower. Japan's Nikkei 225 closed down 0.83% at 58,198.21, Taiwan's market fell 2.50%, and Hong Kong's Hang Seng fell about 1%. Oracle's results did not ease AI spending concerns in the region.",
+      "tickers": [
+        "EWY",
+        "EWJ",
+        "EWT"
+      ],
+      "sectors": [
+        "International",
+        "Semiconductors and AI"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Closing levels",
+          "value": "Kospi closed down 2.36% at 5,010.04 after falling about 4.2% to near 4,915 intraday; Nikkei 225 closed down 0.83% at 58,198.21; Taiwan fell 2.50%; Hang Seng fell about 1% to near 22,103."
+        },
+        {
+          "label": "Leaders of the decline",
+          "value": "Memory chipmakers led: SK Hynix fell about 3% to 5.6% across reports during the session and Samsung Electronics fell about 2.2% to 3%."
+        },
+        {
+          "label": "Regional gauge",
+          "value": "The MSCI Asia-Pacific index excluding Japan fell about 1.9% to 2% to its lowest level since November 25, according to reports citing Reuters."
+        },
+        {
+          "label": "Next check",
+          "value": "Watch whether the Asian chip selloff carries into the U.S. open after the 8:30 a.m. ET producer price report."
+        }
+      ],
+      "key_finding": "Asia extended the AI-led selloff overnight, with Korea’s chip-heavy Kospi the weakest major market. The intraday break below 5,000 partly recovered into the close, but the regional gauge still hit a three-week low.",
+      "sources": [
+        {
+          "title": "MonoScoops, Asia stocks hit three-week low as Kospi slumps and Oracle fails to ease AI worries",
+          "url": "https://www.monoscoops.com/story/asia-stocks-kospi-oracle-ai-chip-selloff-990fc21f/"
+        },
+        {
+          "title": "investingLive, Asia-Pacific market news: KOSPI sinks 4% below 5,000",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
+        },
+        {
+          "title": "MLQ, Kospi falls 2.4% and Nikkei 0.8% as AI worries and weak China data hit Asia",
+          "url": "https://mlq.ai/news/kospi-falls-24-and-nikkei-08-as-ai-worries-and-weak-china-data-hit-asia/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-0759-china-november-data-misses",
+      "observed_at": "2026-12-15T07:59:48-05:00",
+      "title": "China's November output, retail sales and investment all miss forecasts",
+      "summary": "China's November data missed forecasts across the board. Industrial output rose 4.6% from a year earlier, below a 5.0% forecast and October's 4.8%. Retail sales rose 0.5%, below forecasts near 0.7% to 0.8%, with auto sales down 20.5%. Fixed-asset investment fell 8.9% in January to November, with real estate investment down 22.1%, while high-tech manufacturing output rose 18.3%.",
+      "tickers": [
+        "FXI",
+        "KWEB"
+      ],
+      "sectors": [
+        "International",
+        "Macro and markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Industrial output",
+          "value": "Up 4.6% year on year in November, a second straight monthly deceleration, below the 5.0% market forecast and October’s 4.8%; total vehicle output fell 12.7%."
+        },
+        {
+          "label": "Retail sales",
+          "value": "Up 0.5% year on year, below forecasts of 0.7% to 0.8%; auto sales fell 20.5% and gold and jewellery sales fell 11.1%, while sales excluding autos rose 2.8%."
+        },
+        {
+          "label": "Investment",
+          "value": "Fixed-asset investment fell 8.9% year on year in January to November, widening from an 8.1% drop in January to October; real estate investment fell 22.1%, infrastructure 6.0% and manufacturing 3.7%."
+        },
+        {
+          "label": "Bright spot",
+          "value": "High-tech manufacturing output rose 18.3% and equipment manufacturing rose 10.2%, showing the slowdown was led by domestic demand rather than export-oriented technology lines."
+        }
+      ],
+      "key_finding": "The National Bureau of Statistics release missed on output, consumption and investment at once. High-tech manufacturing stayed strong, so the weakness is concentrated in domestic demand, autos and property.",
+      "sources": [
+        {
+          "title": "ING Think, Chinese data comes in soft amid auto sector weakness",
+          "url": "https://think.ing.com/articles/china-november-data/"
+        },
+        {
+          "title": "Narrowit, China November data: output +4.6%, retail sales +0.5%",
+          "url": "https://www.narrowit.com/news/china-november-industrial-output-4-6-percent-retail-sales-0-5-percent-2026-12-15"
+        },
+        {
+          "title": "Reuters via TradingView CNBC TV18, China November data, December 15",
+          "url": "https://www.tradingview.com/news/cnbctv:ccd4faab8094b:0/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-0759-futures-bounce-ppi-ahead",
+      "observed_at": "2026-12-15T07:59:48-05:00",
+      "title": "Premarket: futures extend bounce ahead of 8:30 a.m. PPI report",
+      "summary": "Premarket: U.S. stock futures extended their overnight bounce ahead of November producer prices at 8:30 a.m. ET. S&P 500 futures were up about 0.5%, Nasdaq-100 futures about 0.5% to 0.6%, and Dow futures about 0.4% in early reports. Headline producer prices are forecast to fall 0.2% on the month after October's 0.3% rise, with core prices forecast up 0.2%. Oracle was up about 1.5% premarket.",
       "tickers": [
         "SPY",
         "QQQ",
+        "DIA",
+        "ORCL",
         "ANT"
       ],
       "sectors": [
@@ -20,242 +221,37 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Futures at about 7:50 p.m. ET",
-          "value": "S&P 500 futures near 7,078, up about 0.3%; Nasdaq-100 futures near 26,361, up about 0.4%; Dow futures up about 0.2%."
+          "label": "Premarket futures",
+          "value": "S&P 500 futures up about 0.54%, Nasdaq-100 futures up about 0.63% and Dow futures up about 0.41% in one early table; other early reports put the gains near 0.4% to 0.5%. All figures are premarket."
         },
         {
-          "label": "Producer prices",
-          "value": "November PPI is due Tuesday at 8:30 a.m. ET. October PPI rose 0.3% on the month and 6.5% from a year earlier."
+          "label": "Producer prices due 8:30 a.m. ET",
+          "value": "Headline PPI forecast is a 0.2% monthly fall after October’s 0.3% rise; core PPI is forecast up 0.2% after 0.3%; October PPI was up 6.5% from a year earlier."
         },
         {
-          "label": "Anthropic unlock",
-          "value": "Up to 303 million Anthropic shares become eligible for sale Tuesday in the first partial lockup release since its November IPO. Shares closed Monday at $123.21, up 1.29%."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch the PPI print against expectations for no monthly change, early Anthropic trading volume, and the Fed testimony."
-        }
-      ],
-      "key_finding": "Futures stabilized modestly Monday night, but Tuesday's inflation data and the Anthropic share supply are the first real tests of whether the stabilization holds.",
-      "sources": [
-        {
-          "title": "First Feed News, futures edge up after Oracle beat, day ahead December 15",
-          "url": "https://firstfeednews.com/2026/12/14/day-ahead-market-preview-dec-15-2026/"
-        },
-        {
-          "title": "CNBC via WOL, stock market today live updates December 14",
-          "url": "https://www.wol.com/2026/12/14/stock-market-today-live-updates/"
-        },
-        {
-          "title": "Investor's Business Daily, Dow Jones futures December 14",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261214-2104-oracle-afterhours-fade-fully-funded",
-      "observed_at": "2026-12-14T21:04:14-05:00",
-      "title": "Oracle after-hours gain fades as call details funding and cash burn",
-      "summary": "Oracle said on its earnings call that its investment cycle through fiscal 2030 is fully funded after $20 billion of stock and debt issuance in the quarter. Free cash flow was negative $24.4 billion, with about $5 billion more negative expected in the second half. Shares, up as much as about 7% after the report, were up about 1.4% near $99.95 by about 8 p.m. ET.",
-      "tickers": [
-        "ORCL"
-      ],
-      "sectors": [
-        "Software and networking",
-        "Semiconductors and AI"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Funding claim",
-          "value": "Management said the fiscal 2027-2030 investment cycle is fully funded following $20 billion in stock and debt issuance during the quarter, excluding refinancing."
-        },
-        {
-          "label": "Cash flow",
-          "value": "Free cash flow was negative $24.4 billion in the quarter; the company projected about $5 billion of negative free cash flow in the second half."
-        },
-        {
-          "label": "After-hours price",
-          "value": "Shares rose as much as about 7% after the report, then faded to about $99.95, up about 1.4%, by about 8 p.m. ET."
-        },
-        {
-          "label": "Backlog note",
-          "value": "Management said remaining performance obligations were affected by a new Commerce Department rule on chip shipments to China."
+          "label": "Single names premarket",
+          "value": "Oracle was up about 1.5% premarket near $100.10 after gaining more than 3% earlier; up to 303 million Anthropic shares became eligible for sale Tuesday in its first lockup release."
         },
         {
           "label": "Next check",
-          "value": "Watch Tuesday's regular-session reaction and whether the funding claim holds against capital spending of $90 billion to $95 billion planned for fiscal 2027."
+          "value": "The 8:30 a.m. ET PPI print against the core forecast is the test: a core reading at or above 0.3% would support the case for a January rate hike that markets already price as likely."
         }
       ],
-      "key_finding": "The demand beat held, but the call shifted focus to funding and cash burn. The faded after-hours gain shows investors had not settled the financing question by Monday night.",
+      "key_finding": "Premarket futures held a modest bounce into the inflation report, stronger than Monday night’s roughly 0.3% to 0.4% gains. The 8:30 a.m. core PPI reading, not the bounce itself, is the event that can confirm or reverse it.",
       "sources": [
         {
-          "title": "Cranes Financial News, Oracle earnings what happened December 14",
-          "url": "https://cranesfinancialnews.com/2026/12/oracle-earnings-q2-fy27-december-2026/"
+          "title": "Alertsify, Market Briefing Dec 15: S&P 500 futures bounce after a selloff",
+          "url": "https://alertsify.com/blog/daily-briefing-2026-12-15"
         },
         {
-          "title": "First Feed News, day ahead for Tuesday December 15 2026",
-          "url": "https://firstfeednews.com/2026/12/14/day-ahead-market-preview-dec-15-2026/"
+          "title": "ETF.com, stock futures rise after AI selloff as Nvidia reportedly pauses some China chip shipments and PPI looms",
+          "url": "https://etf.net/news/stock-futures-rise-after-ai-selloff-2026-12-15"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261214-1656-oracle-q2-beat"
-    },
-    {
-      "id": "scout-20261214-1803-sportsmans-warehouse-buyout",
-      "observed_at": "2026-12-14T18:03:03-05:00",
-      "title": "Sportsman's Warehouse agrees to $3.05 cash buyout by Bass Pro parent",
-      "summary": "Sportsman's Warehouse said it entered a definitive agreement for Great American Outdoors Group, parent of Bass Pro Shops and Cabela's, to acquire it for $3.05 per share in cash through a tender offer. The price is about 118% above the December 11 close. The board approved the deal unanimously, there is no financing condition, and closing is expected in early 2027. Shares rose about 96% in after-hours trading to $2.73, below the offer price.",
-      "tickers": [
-        "SPWH"
-      ],
-      "sectors": [
-        "Consumer and retail"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Deal terms",
-          "value": "Great American Outdoors Group will launch a cash tender offer for all outstanding shares at $3.05 per share, followed by a merger; Sportsman's Warehouse would become a division of the buyer."
-        },
-        {
-          "label": "Premium and conditions",
-          "value": "The price is about 118% above the December 11 closing price; the board approved unanimously, the deal has no financing condition, and closing is expected in early 2027."
-        },
-        {
-          "label": "Market reaction",
-          "value": "Shares traded at $2.73 in after-hours trading at 5:36 p.m. ET, up about 96% from the December 14 close of $1.39 and below the $3.05 offer price."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch for the tender offer to launch within ten business days and for the offer documents and board recommendation filing."
-        }
-      ],
-      "key_finding": "A definitive cash buyout at a large premium was announced after the close. The after-hours price below the offer leaves closing conditions and the tender outcome as the open questions.",
-      "sources": [
-        {
-          "title": "Sportsman's Warehouse via GlobeNewswire, December 14 deal announcement",
-          "url": "https://www.morningstar.com/news/globe-newswire/9895843/sportsmans-warehouse-to-unite-with-great-american-outdoors-group-to-better-serve-sportsmen-and-women"
-        },
-        {
-          "title": "TradingView News, Sportsman's Warehouse to be acquired for $3.05 per share",
-          "url": "https://www.tradingview.com/news/tradingview:d36d517c9eb2e:0-sportsman-s-warehouse-to-be-acquired-by-great-outdoors-group-for-3-05-per-share/"
-        },
-        {
-          "title": "Unusual Whales, Sportsman's Warehouse 8-K merger agreement summary",
-          "url": "https://unusual-whales.ghost.io/unusual_blog/post/sportsmans-warehouse-8-k-merger-agreement-great-american-outdoors-group-2026-12-14/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261214-1656-market-close-below-7000",
-      "observed_at": "2026-12-14T16:56:18-05:00",
-      "title": "S&P 500 closes below 7,000 as early rally fades into the close",
-      "summary": "U.S. stocks closed lower after surrendering morning gains. The S&P 500 fell 1.15% to 6,984.58, the Nasdaq Composite fell 1.18% to 23,308.75, and the Dow fell 1.01% to 48,499.55. Technology, communication services and banks were among the weaker groups, while utilities held up better. Oracle reported earnings after the close.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "XLK",
-        "XLF"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Semiconductors and AI",
-        "Software and networking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Closing levels",
-          "value": "S&P 500 6,984.58, down 1.15%; Nasdaq Composite 23,308.75, down 1.18%; Dow 48,499.55, down 1.01%; Russell 2000 down 0.97%."
-        },
-        {
-          "label": "Session pattern",
-          "value": "An early gain of nearly 1% reversed, extending the midday fade in banks and technology."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch after-hours reaction to Oracle results and Tuesday's producer price data."
-        }
-      ],
-      "key_finding": "The close confirmed the midday reversal, with the S&P 500 losing the 7,000 level. Breadth and sector participation stayed weak into the bell.",
-      "sources": [
-        {
-          "title": "Associated Press via Herald Review, how major indexes fared December 14",
-          "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-monday-12-14-2026-22580983.php"
-        },
-        {
-          "title": "Portfolio Terminal, stock market close December 14 2026",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
-        },
-        {
-          "title": "Longbridge, Dow closes down 494 points December 14",
-          "url": "https://longbridge.com/en/news/308716119"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261214-1355-midday-rebound-fades"
-    },
-    {
-      "id": "scout-20261214-1553-hormuz-inbound-crude-settlement",
-      "observed_at": "2026-12-14T15:53:30-05:00",
-      "title": "UKMTO reports inbound tanker incident as Brent settles flat",
-      "summary": "UKMTO issued a late report on a December 13 incident involving an inbound tanker. No crew injuries or environmental impact were reported. Brent settled at $84.78, up one cent, and WTI rose 0.4% to $77.52, according to Dow Jones. The latest vessel report raises shipping risk while leaving any incremental loss of crude shipments unquantified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and shipping",
-        "Energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Maritime warning",
-          "value": "UKMTO 242-26 describes an inbound transit on December 13. Its separate warning 241-26 described a fire during an outbound transit."
-        },
-        {
-          "label": "Price response",
-          "value": "The morning Brent rebound faded by settlement. XLE was down about 0.6% at 2:48 p.m. ET in the Darvas snapshot."
-        },
-        {
-          "label": "Next check",
-          "value": "Watch verified voyages and loadings, including Saudi Red Sea exports, plus tanker freight and insurance quotes."
-        }
-      ],
-      "key_finding": "Vessel reports raise shipping risk. A sustained disruption would require evidence from transit or loading data.",
-      "sources": [
-        {
-          "title": "UKMTO Warning 242-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?rev=27897e10b9ce43a3897a9cc9fcbf3c4a"
-        },
-        {
-          "title": "Dow Jones via The Wall Street Journal, crude futures settlements",
-          "url": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10"
-        },
-        {
-          "title": "Arab News, Saudi East-West pipeline and export routing",
-          "url": "https://www.arabnews.com/middle-east/how-saudi-arabias-red-sea-pipeline-kept-oil-flowing-through-the-hormuz-crisis-3016421"
-        },
-        {
-          "title": "Darvas XLE quote",
-          "url": "https://darvas.app/etf/xle"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261214-1355-hormuz-tanker-fire"
+      "supersedes": "scout-20261214-2104-futures-up-tuesday-tests"
     }
   ],
-  "last_checked_at": "2026-12-14T21:04:14-05:00",
+  "last_checked_at": "2026-12-15T07:59:48-05:00",
   "last_check_status": "new_findings"
 }
