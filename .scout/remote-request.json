@@ -1,26 +1,26 @@
 {
-  "base": "8cee00f2c992191f467a9a56ef6daa5399fbf22c",
+  "base": "a90a60f707bfe17ac203c0e3d4a381d37ec439d0",
   "sweep": {
-    "slot": "2026-12-14T15:30:00-05:00",
+    "slot": "2026-12-15T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-14T15:52:29-05:00",
-    "completed_at": "2026-12-14T15:53:30-05:00",
+    "started_at": "2026-12-15T07:31:15-05:00",
+    "completed_at": "2026-12-15T07:31:57-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked the Nvidia and Broadcom tape, Marvell's early gain and the subsequent technology-sector reversal. MarketWatch reported the S&P technology sector down 1.2% in early afternoon.",
-      "software_networking": "Reviewed Oracle's after-close earnings timing and financing watch points. Compared Arista's 12:45 p.m. ET quote and Marvell's early move against broader technology weakness.",
-      "power_grid": "Reviewed utility relative strength in the Nasdaq/Motley Fool and Benzinga intraday sector snapshots and checked Oracle's data-center capacity and spending as the next demand signal.",
-      "healthcare": "Checked Oruka's SEC filing and midday biotech movers including Braveheart, Bristol Myers and the independent Incyte/Damora reports. Prior Oruka item already covered the Phase 2a update.",
-      "international": "Checked BNY StreetAccount's Nikkei, Hang Seng and Shanghai recap and Reuters via Euronext for European equities and euro weakness ahead of central-bank decisions.",
-      "oil_shipping": "Checked UKMTO, JMIC and active MARAD Hormuz and Red Sea advisories, Saudi Red Sea pipeline routing, tanker and freight reports, latest Treasury OFAC and DOE SPR material, Brent and WTI settlement, XLE and XOP relative strength, December 9 EIA stocks and API/EIA, CFTC, Baker Hughes, IEA and OPEC release schedules. No incremental loading loss quantified.",
-      "macro_markets": "Checked late-session AP and MarketWatch snapshots against midday breadth, 10-year yields and VIX, ahead of Oracle results and upcoming PPI and central-bank decisions."
+      "semiconductors_ai": "Reviewed Reuters and AP Asian tech selloff and Nvidia shipment reports, FT report via Reuters on extended customer payment terms, and Navitas SEC exhibit and X-FAB release.",
+      "software_networking": "Reviewed Oracle official results and financing arrangements, Reuters and Yahoo Finance premarket reaction, and Anthropic lockup context. No separate new networking catalyst verified.",
+      "power_grid": "Reviewed ERCOT December 10 large-load audit, Oracle Abilene facility and Navitas/X-FAB power semiconductor capacity announcement.",
+      "healthcare": "Reviewed AstraZeneca definitive Rhythm acquisition announcement, Rhythm SEC 8-K, Reuters transaction details, and AP prior BMY close.",
+      "international": "Reviewed Reuters and AP Asia/Europe equities, dollar and central bank decisions, China activity data.",
+      "oil_shipping": "Reviewed MARAD active Hormuz/Red Sea advisories, UKMTO alerts page (dynamic list unavailable), AP tanker follow-up, Kpler December 14 transit monitor and AIS estimates (not complete flows), freight and Saudi pipeline/refinery searches (no new verified freight quote or pipeline outage), OFAC December 14 license, EIA SPR December 9 and API/EIA schedule, CFTC December 8, Baker Hughes December 11, IEA December 11 and OPEC December report via Reuters/Saudi Gazette. Compared Brent/WTI and December 14 XLE/XOP closes.",
+      "macro_markets": "Reviewed Reuters, Yahoo Finance and AP futures and overnight markets, prior closing breadth, rates and VIX snapshot, and pending November PPI."
     },
     "items": [
       {
-        "id": "scout-20261214-1553-hormuz-inbound-crude-settlement",
-        "observed_at": "2026-12-14T15:53:30-05:00",
-        "title": "UKMTO reports inbound tanker incident as Brent settles flat",
-        "summary": "UKMTO issued a late report on a December 13 incident involving an inbound tanker. No crew injuries or environmental impact were reported. Brent settled at $84.78, up one cent, and WTI rose 0.4% to $77.52, according to Dow Jones. The latest vessel report raises shipping risk while leaving any incremental loss of crude shipments unquantified.",
+        "id": "scout-20261215-0731-saudi-output-oil",
+        "observed_at": "2026-12-15T07:31:57-05:00",
+        "title": "Crude slips despite reported Saudi production cut",
+        "summary": "Reuters reported Brent at $84.17 (down 0.72%) and WTI at $77.22 (down 0.39%) at 4:10 a.m. ET. OPEC figures reported by Saudi Gazette distinguish Saudi self-reported November production of 9.3 million b/d, down from 10.563 million, from supplies to market of 9.534 million b/d, up 3.6%. Shipping risk remains elevated, but the production cut does not establish an equivalent export loss.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,52 +32,56 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Maritime warning",
-            "value": "UKMTO 242-26 describes an inbound transit on December 13. Its separate warning 241-26 described a fire during an outbound transit."
+            "label": "Market response",
+            "value": "XLE closed Monday down 0.92% and XOP down about 0.99%; crude remained weak Tuesday morning."
           },
           {
-            "label": "Price response",
-            "value": "The morning Brent rebound faded by settlement. XLE was down about 0.6% at 2:48 p.m. ET in the Darvas snapshot."
+            "label": "Physical evidence",
+            "value": "Saudi direct-reported output declined, whereas reported supplies to market increased. Kpler cautions AIS transit counts are incomplete."
           },
           {
-            "label": "Next check",
-            "value": "Watch verified voyages and loadings, including Saudi Red Sea exports, plus tanker freight and insurance quotes."
+            "label": "Next indicators",
+            "value": "API December 15, EIA December 16, independently verified loading volumes and freight."
           }
         ],
-        "key_finding": "Vessel reports raise shipping risk. A sustained disruption would require evidence from transit or loading data.",
+        "key_finding": "Surplus expectations are outweighing shipping risk; production and marketed supply must be distinguished.",
         "sources": [
           {
-            "title": "UKMTO Warning 242-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_attack_242-26.pdf?rev=27897e10b9ce43a3897a9cc9fcbf3c4a"
+            "title": "Reuters December 15",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-edge-lower-surplus-concerns-even-saudi-arabia-cuts-output"
           },
           {
-            "title": "Dow Jones via The Wall Street Journal, crude futures settlements",
-            "url": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10"
+            "title": "Saudi Gazette OPEC report December 14",
+            "url": "https://saudigazette.com.sa/article/666951/saudi-arabia/saudi-oil-supplies-rise-to-9534-million-barrels-per-day-in-november-opec"
           },
           {
-            "title": "Arab News, Saudi East-West pipeline and export routing",
-            "url": "https://www.arabnews.com/middle-east/how-saudi-arabias-red-sea-pipeline-kept-oil-flowing-through-the-hormuz-crisis-3016421"
+            "title": "IEA December report",
+            "url": "https://www.iea.org/reports/oil-market-report-december-2026?language=de"
           },
           {
-            "title": "Darvas XLE quote",
-            "url": "https://darvas.app/etf/xle"
+            "title": "Kpler transit monitor",
+            "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13483/weekly-chokepoints-risk-and-transit-monitor-december-14"
           },
           {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "XLE December close",
+            "url": "https://stockanalysis.com/etf/xle/history/"
+          },
+          {
+            "title": "XOP December close",
+            "url": "https://stockanalysis.com/etf/xop/history/"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261214-1355-hormuz-tanker-fire"
+        "supersedes": "scout-20261214-1553-hormuz-inbound-crude-settlement"
       },
       {
-        "id": "scout-20261214-1553-incyte-damora-myelofibrosis",
-        "observed_at": "2026-12-14T15:53:30-05:00",
-        "title": "Incyte and Damora rally as investors reassess myelofibrosis pipelines",
-        "summary": "Investor’s Business Daily reported that Incyte rose nearly 7% and Damora gained more than 18% at midday. Incyte’s next-generation myelofibrosis candidates could help offset future pressure on Jakafi revenue. Vista Partners separately reported a nearly 7% move in Incyte.",
+        "id": "scout-20261215-0731-rhythm-definitive-deal",
+        "observed_at": "2026-12-15T07:31:57-05:00",
+        "title": "AstraZeneca agrees to acquire Rhythm for up to $11.2 billion",
+        "summary": "AstraZeneca announced a definitive acquisition of Rhythm Pharmaceuticals on December 15 for $128 per share in cash plus up to $14 in contingent value rights. Upfront consideration is approximately $10.1 billion. The transaction expands its rare obesity business and is expected to close in the first half of 2027, subject to conditions.",
         "tickers": [
-          "INCY",
-          "DMRA"
+          "AZN",
+          "RYTM"
         ],
         "sectors": [
           "Healthcare",
@@ -86,27 +90,126 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Midday quotes",
-            "value": "Investor’s Business Daily reported Incyte at $124.30 and Damora at $30.84."
+            "label": "Deal terms",
+            "value": "$128 cash plus up to $14 contingent; the contingent payment is not guaranteed."
           },
           {
-            "label": "Next check",
-            "value": "Watch trial milestones, clinical differentiation and the timing of competition for Jakafi."
+            "label": "Next indicators",
+            "value": "8:15 a.m. ET investor webcast, financing and closing conditions; no verified premarket quote in this sweep."
           }
         ],
-        "key_finding": "The repricing suggests renewed interest in the pipeline. Clinical results and launch timing determine how much revenue the new candidates could replace.",
+        "key_finding": "The signed agreement replaces prior takeover speculation and highlights continued investment in rare obesity.",
         "sources": [
           {
-            "title": "Investor’s Business Daily, Incyte and Damora market reaction",
-            "url": "https://www.investors.com/news/technology/incyte-stock-damora-therapeutics-myelofibrosis-jakafi-cliff/"
+            "title": "AstraZeneca release",
+            "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
           },
           {
-            "title": "Vista Partners, biotech intraday moves",
-            "url": "https://vistapglobal.com/biotech-stocks-to-watch-monday-december-14-2026-orka-incy-brve-eprx/"
+            "title": "Rhythm SEC 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm"
           },
           {
-            "title": "Incyte investor relations, ASH 2026 hematology program",
-            "url": "https://investor.incyte.com/node/27296/pdf"
+            "title": "Reuters December 15",
+            "url": "https://live.euronext.com/en/financial-news/astrazeneca-buy-obesity-drugmaker-rhythm-112-billion-deal"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261215-0731-navitas-xfab",
+        "observed_at": "2026-12-15T07:31:57-05:00",
+        "title": "Navitas and X-FAB plan up to $100 million Navitas co-investment in Texas SiC capacity",
+        "summary": "Navitas and X-FAB announced expansion of their silicon-carbide manufacturing partnership late December 14 ET. Navitas plans to invest up to $100 million alongside X-FAB to scale domestic capacity by 2030 for AI infrastructure and high-power markets. The proposed framework would increase X-FAB total SiC capacity to 14,000 wafer starts per month when completed.",
+        "tickers": [
+          "NVTS",
+          "XFAB"
+        ],
+        "sectors": [
+          "Semiconductors and AI",
+          "Data-center power"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Manufacturing plan",
+            "value": "Expansion at X-FAB Lubbock, Texas facility; joint company announcement and SEC exhibit originate from the same announcement."
+          },
+          {
+            "label": "Next indicators",
+            "value": "11:30 a.m. ET management call, capital commitments and customer qualification. No verified price move."
+          }
+        ],
+        "key_finding": "The announcement provides a concrete capacity investment signal in grid-to-chip power delivery, with execution and utilization risk.",
+        "sources": [
+          {
+            "title": "X-FAB announcement",
+            "url": "https://www.xfab.com/news/details/article/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-us-domestic-sic-manufacturing"
+          },
+          {
+            "title": "Navitas SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_ex99-1.htm"
+          },
+          {
+            "title": "GlobeNewswire full release",
+            "url": "https://www.globenewswire.com/news-release/2026/12/15/3421289/0/en/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-u-s-domestic-sic-manufacturing-for-the-next-gen-ai-infrastructure-market.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261215-0731-nvidia-financing-asia",
+        "observed_at": "2026-12-15T07:31:57-05:00",
+        "title": "AI financing and China exposure remain in focus as Asian tech slides",
+        "summary": "Reuters reported Asian equities outside Japan down 1.9%, with South Korea down 2.4% and Taiwan down 2.5% in its early update; AP separately reported similar moves. The FT reported Nvidia extended Amazon payment terms to nearly one year and Meta to 90 days; Reuters could not independently verify those specific contracts. U.S. futures nevertheless rose following Oracle earnings.",
+        "tickers": [
+          "NVDA",
+          "AMZN",
+          "META",
+          "ORCL"
+        ],
+        "sectors": [
+          "Semiconductors and AI",
+          "International",
+          "Software"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Reported financing terms",
+            "value": "Specific FT deal details remain single-source; Nvidia filings describe extended payment terms for some investment-grade customers, per Reuters."
+          },
+          {
+            "label": "Premarket context",
+            "value": "Reuters reported ORCL up 1.8% around 6:24 a.m. ET; Oracle reported $42 billion new cloud contracts and expects to defer $110 billion in upfront outlays."
+          },
+          {
+            "label": "Next indicators",
+            "value": "Cash collections, actual contract terms, China export developments and regular-session breadth."
+          }
+        ],
+        "key_finding": "Strong AI demand and the financing burden coexist; extended terms can shift cash conversion risk without necessarily reducing reported revenue.",
+        "sources": [
+          {
+            "title": "Reuters on FT report",
+            "url": "https://live.euronext.com/en/financial-news/nvidia-offers-amazon-year-pay-ai-chips-ft-reports"
+          },
+          {
+            "title": "Reuters Asia markets",
+            "url": "https://www.fidelity.com/news/article/international/202612150207RTRSNEWSCOMBINED_L2N47Q05D_1"
+          },
+          {
+            "title": "AP global markets",
+            "url": "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381"
+          },
+          {
+            "title": "Oracle release",
+            "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+          },
+          {
+            "title": "Reuters premarket",
+            "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
           }
         ],
         "status": "new",
