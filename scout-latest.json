@@ -1,8 +1,114 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-15T07:59:48-05:00",
-  "as_of_et": "December 15, 2026 at 07:59 AM EST",
+  "generated_at": "2026-12-15T08:59:30-05:00",
+  "as_of_et": "December 15, 2026 at 08:59 AM EST",
   "items": [
+    {
+      "id": "scout-20261215-0859-ppi-falls-core-firm",
+      "observed_at": "2026-12-15T08:59:30-05:00",
+      "title": "Producer prices fall 0.1% in November as gasoline plunges, core stays firm",
+      "summary": "The Bureau of Labor Statistics said producer prices for final demand fell 0.1% in November, less than the 0.2% decline forecast, after October was revised to a 0.1% rise. The annual rate eased to 5.7% from 6.3%. Goods prices fell 1.4% as energy dropped 6.8% and gasoline 15.6%, while services rose 0.5% and prices excluding food, energy and trade rose 0.4% for a second month.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Oil and energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Headline",
+          "value": "Final demand producer prices fell 0.1% in November versus a 0.2% decline expected; the 12-month rate eased to 5.7% from October's revised 6.3%."
+        },
+        {
+          "label": "Core pressure",
+          "value": "Prices excluding food and energy rose 0.4% on the month, above a 0.2% forecast, and prices excluding food, energy and trade also rose 0.4%, up 4.9% over the year."
+        },
+        {
+          "label": "What drove the fall",
+          "value": "Final demand goods fell 1.4%; energy fell 6.8% and gasoline fell 15.6%, accounting for more than 80% of the goods decline, while services rose 0.5%."
+        },
+        {
+          "label": "Market reaction",
+          "value": "Stock futures were little changed after the release in early reports, with S&P 500 futures up about 0.5% and Nasdaq-100 futures up about 0.7%; all figures are premarket."
+        },
+        {
+          "label": "Next check",
+          "value": "November personal consumption expenditures prices are due December 23; the firm core reading keeps the focus on whether underlying inflation is easing."
+        }
+      ],
+      "key_finding": "Headline wholesale inflation cooled on a gasoline-led goods drop, but core producer prices rose 0.4% for a second month, so the report does not show broad underlying relief.",
+      "sources": [
+        {
+          "title": "investingLive, US November PPI 5.7% vs 5.9% expected",
+          "url": "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/"
+        },
+        {
+          "title": "DollarLore, November 2026 PPI Report: Producer Prices Fall 0.1%",
+          "url": "https://dollarlore.com/guides/november-2026-ppi-report"
+        },
+        {
+          "title": "FXStreet, US Producer Price Index rises 5.7% YoY in November vs. 5.9% expected",
+          "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261215-0859-empire-state-jumps-prices-paid",
+      "observed_at": "2026-12-15T08:59:30-05:00",
+      "title": "Empire State manufacturing jumps to 15.9 as hiring and prices paid rise",
+      "summary": "The New York Fed's Empire State index rose to 15.9 in December from 7.8 in November, above forecasts near 10. New orders rose to 9.0 and shipments to 12.1. The employment index rose to 25.0, which reports called a survey record, while prices paid jumped to 58.0 and prices received rose to 35.5. The future business conditions index held near steady at 28.4.",
+      "tickers": [],
+      "sectors": [
+        "Macro and markets",
+        "Manufacturing"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Headline index",
+          "value": "General business conditions rose to 15.9 in December from 7.8 in November, above forecasts of about 10.0."
+        },
+        {
+          "label": "Orders and shipments",
+          "value": "New orders rose to 9.0 from 3.0 and shipments rose to 12.1 from 8.8."
+        },
+        {
+          "label": "Employment",
+          "value": "The number of employees index rose to 25.0 from 18.1, described in reports as a survey record."
+        },
+        {
+          "label": "Prices",
+          "value": "Prices paid rose to 58.0 from 45.9 and prices received rose to 35.5 from 27.2, which one report said was the highest for prices received since June 2022."
+        },
+        {
+          "label": "Next check",
+          "value": "The Philadelphia Fed manufacturing survey is due later this week; watch whether its orders and prices readings confirm the New York strength."
+        }
+      ],
+      "key_finding": "New York factory activity strengthened more than expected in December, with firmer orders and record hiring, but a sharp rise in prices paid adds to the morning's firm underlying inflation picture.",
+      "sources": [
+        {
+          "title": "investingLive, US Empire Manufacturing index for December 15.90 vs estimate of 10.0",
+          "url": "https://investinglive.com/news/us-empire-manufacturing-index-for-december-15-90-vs-estimate-of-10-0/"
+        },
+        {
+          "title": "TradingView via Seeking Alpha, Empire State Manufacturing Index jumps past consensus in December",
+          "url": "https://www.tradingview.com/news/seekingalpha:67bf0857b094b:0-empire-state-manufacturing-index-jumps-past-consensus-in-december/"
+        },
+        {
+          "title": "Helious, NY Empire State Manufacturing Index: 15.9",
+          "url": "https://helious.io/news/rel-ev-02f4c3fb7f0e539c/ny-empire-state-manufacturing-index-15-9"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261215-0759-nvidia-halts-china-chip-shipments",
       "observed_at": "2026-12-15T07:59:48-05:00",
@@ -151,107 +257,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261215-0759-china-november-data-misses",
-      "observed_at": "2026-12-15T07:59:48-05:00",
-      "title": "China's November output, retail sales and investment all miss forecasts",
-      "summary": "China's November data missed forecasts across the board. Industrial output rose 4.6% from a year earlier, below a 5.0% forecast and October's 4.8%. Retail sales rose 0.5%, below forecasts near 0.7% to 0.8%, with auto sales down 20.5%. Fixed-asset investment fell 8.9% in January to November, with real estate investment down 22.1%, while high-tech manufacturing output rose 18.3%.",
-      "tickers": [
-        "FXI",
-        "KWEB"
-      ],
-      "sectors": [
-        "International",
-        "Macro and markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Industrial output",
-          "value": "Up 4.6% year on year in November, a second straight monthly deceleration, below the 5.0% market forecast and October’s 4.8%; total vehicle output fell 12.7%."
-        },
-        {
-          "label": "Retail sales",
-          "value": "Up 0.5% year on year, below forecasts of 0.7% to 0.8%; auto sales fell 20.5% and gold and jewellery sales fell 11.1%, while sales excluding autos rose 2.8%."
-        },
-        {
-          "label": "Investment",
-          "value": "Fixed-asset investment fell 8.9% year on year in January to November, widening from an 8.1% drop in January to October; real estate investment fell 22.1%, infrastructure 6.0% and manufacturing 3.7%."
-        },
-        {
-          "label": "Bright spot",
-          "value": "High-tech manufacturing output rose 18.3% and equipment manufacturing rose 10.2%, showing the slowdown was led by domestic demand rather than export-oriented technology lines."
-        }
-      ],
-      "key_finding": "The National Bureau of Statistics release missed on output, consumption and investment at once. High-tech manufacturing stayed strong, so the weakness is concentrated in domestic demand, autos and property.",
-      "sources": [
-        {
-          "title": "ING Think, Chinese data comes in soft amid auto sector weakness",
-          "url": "https://think.ing.com/articles/china-november-data/"
-        },
-        {
-          "title": "Narrowit, China November data: output +4.6%, retail sales +0.5%",
-          "url": "https://www.narrowit.com/news/china-november-industrial-output-4-6-percent-retail-sales-0-5-percent-2026-12-15"
-        },
-        {
-          "title": "Reuters via TradingView CNBC TV18, China November data, December 15",
-          "url": "https://www.tradingview.com/news/cnbctv:ccd4faab8094b:0/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261215-0759-futures-bounce-ppi-ahead",
-      "observed_at": "2026-12-15T07:59:48-05:00",
-      "title": "Premarket: futures extend bounce ahead of 8:30 a.m. PPI report",
-      "summary": "Premarket: U.S. stock futures extended their overnight bounce ahead of November producer prices at 8:30 a.m. ET. S&P 500 futures were up about 0.5%, Nasdaq-100 futures about 0.5% to 0.6%, and Dow futures about 0.4% in early reports. Headline producer prices are forecast to fall 0.2% on the month after October's 0.3% rise, with core prices forecast up 0.2%. Oracle was up about 1.5% premarket.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "ORCL",
-        "ANT"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Semiconductors and AI"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket futures",
-          "value": "S&P 500 futures up about 0.54%, Nasdaq-100 futures up about 0.63% and Dow futures up about 0.41% in one early table; other early reports put the gains near 0.4% to 0.5%. All figures are premarket."
-        },
-        {
-          "label": "Producer prices due 8:30 a.m. ET",
-          "value": "Headline PPI forecast is a 0.2% monthly fall after October’s 0.3% rise; core PPI is forecast up 0.2% after 0.3%; October PPI was up 6.5% from a year earlier."
-        },
-        {
-          "label": "Single names premarket",
-          "value": "Oracle was up about 1.5% premarket near $100.10 after gaining more than 3% earlier; up to 303 million Anthropic shares became eligible for sale Tuesday in its first lockup release."
-        },
-        {
-          "label": "Next check",
-          "value": "The 8:30 a.m. ET PPI print against the core forecast is the test: a core reading at or above 0.3% would support the case for a January rate hike that markets already price as likely."
-        }
-      ],
-      "key_finding": "Premarket futures held a modest bounce into the inflation report, stronger than Monday night’s roughly 0.3% to 0.4% gains. The 8:30 a.m. core PPI reading, not the bounce itself, is the event that can confirm or reverse it.",
-      "sources": [
-        {
-          "title": "Alertsify, Market Briefing Dec 15: S&P 500 futures bounce after a selloff",
-          "url": "https://alertsify.com/blog/daily-briefing-2026-12-15"
-        },
-        {
-          "title": "ETF.com, stock futures rise after AI selloff as Nvidia reportedly pauses some China chip shipments and PPI looms",
-          "url": "https://etf.net/news/stock-futures-rise-after-ai-selloff-2026-12-15"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261214-2104-futures-up-tuesday-tests"
     }
   ],
-  "last_checked_at": "2026-12-15T07:59:48-05:00",
+  "last_checked_at": "2026-12-15T08:59:30-05:00",
   "last_check_status": "new_findings"
 }
