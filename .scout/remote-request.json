@@ -1,26 +1,79 @@
 {
-  "base": "3767ff0181ba259a9866655b53968ea27d100bbb",
+  "base": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
   "sweep": {
-    "slot": "2026-12-16T15:30:00-05:00",
+    "slot": "2026-12-16T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-16T15:54:04-05:00",
-    "completed_at": "2026-12-16T15:55:42-05:00",
+    "started_at": "2026-12-16T16:36:29-05:00",
+    "completed_at": "2026-12-16T16:37:55-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters afternoon sector update and AP index snapshot showed the chip rebound broadened beyond Micron, whose Apple deal was already in the feed.",
-      "software_networking": "Reviewed the AppLovin–Criteo terms and STMicroelectronics–AWS optical supply announcement and broad market performance. The two deal catalysts were already in the feed.",
-      "power_grid": "Reviewed GE Vernova's dividend doubling and board transition, IBD coverage of GEV and Bloom Energy gains, and Nasdaq midday coverage of Vertiv.",
-      "healthcare": "Compared Alkermes's SEC-filed alixorexton Phase 2 data with independent RTTNews reporting and reviewed the latest Xenon move against the existing feed.",
-      "international": "Reviewed Reuters coverage of Asia's selloff and the European three-week low, Eurozone flash PMI and the upcoming ECB decision, with STMicroelectronics ADR context.",
-      "oil_shipping": "Reviewed Gulf tanker incidents, UKMTO/MARAD notices for Hormuz and Red Sea approaches, tracker and freight reporting, EIA stock/refinery/SPR figures and API, OFAC and DOE headlines, available XLE and XOP indications, and slower IEA/OPEC, CFTC and rig-count context. Stale or unquantified flow, freight and ETF comparisons were excluded from findings.",
-      "macro_markets": "Compared Reuters and AP intraday index reporting, TheStreet exchange breadth, VIX and Treasury observations, and the already-published flash PMI slowdown."
+      "semiconductors_ai": "Checked regular-session chip-led gains and Micron’s earnings schedule, and compared with the previously published Apple agreement and Jabil developments.",
+      "software_networking": "Reviewed closing tech commentary and after-hours software calendar, AppLovin/Criteo and STMicro/AWS deal context, and the previously published AppLovin catalyst.",
+      "power_grid": "Checked GE Vernova, Vertiv and Bloom Energy coverage and capital returns, with existing AI infrastructure and data-center demand commentary.",
+      "healthcare": "Checked Alkermes Phase 2 sponsor and afternoon market coverage, Xenon’s previously published pivotal catalyst and other healthcare movers.",
+      "international": "Checked Reuters European closing declines and flash PMI ahead of the ECB, Asian market coverage and STMicro ADR-related reporting.",
+      "oil_shipping": "Checked Reuters and WSJ settlements, UKMTO/MARAD Hormuz and Red Sea notices, Gulf of Aden and Basra tanker reports, reported freight and physical flows, XLE/XOP quotes, EIA/API stocks and refinery runs, OFAC/SPR developments and available IEA/OPEC, CFTC and rig-count background. Did not infer a confirmed export-volume interruption or same-time ETF relative strength.",
+      "macro_markets": "Cross-checked AP, WSJ and MarketWatch closes, late-session breadth, rates and volatility context, and the already-covered U.S. flash PMI."
     },
     "items": [
       {
-        "id": "scout-20261216-1530-gulf-tanker-risk-crude-rebound",
-        "observed_at": "2026-12-16T15:55:42-05:00",
-        "title": "Brent and WTI rebound more than 3% amid Gulf tanker incidents and U.S. crude draw",
-        "summary": "Reuters reported Brent up 3.7% to $86.23 and WTI up 3.1% to $78.46 at 12:55 p.m. ET after reports of tanker incidents near Basra and a surprise U.S. crude draw. UKMTO separately verified a tanker attack off Djibouti. The incidents raise shipping risk, though the size of any new export-volume loss remains unverified.",
+        "id": "scout-20261216-1630-chip-led-us-close",
+        "observed_at": "2026-12-16T16:37:55-05:00",
+        "title": "Nasdaq closes up 1.5% as chip gains lift U.S. stocks",
+        "summary": "The Nasdaq Composite rose 1.5% and the S&P 500 gained 1.2% at Wednesday’s close, with Micron, Nvidia and other AI-related names helping lead the rebound. The Dow rose 0.4% and the Russell 2000 gained 0.8%. Micron reports Thursday, offering a fresh read on memory pricing, demand and margins.",
+        "tickers": [
+          "QQQ",
+          "SPY",
+          "MU",
+          "NVDA"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure",
+          "Macro and markets"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Regular-session close",
+            "value": "Nasdaq Composite 23,448.50 (+1.5%); S&P 500 6,974.08 (+1.2%); Dow 47,916.42 (+0.4%); Russell 2000 2,606.77 (+0.8%), rounded per AP."
+          },
+          {
+            "label": "Breadth context",
+            "value": "A 3:20 p.m. ET snapshot showed 2,727 advances against 2,442 declines across three U.S. exchanges. The Nasdaq led at the close."
+          },
+          {
+            "label": "Next checks",
+            "value": "Micron’s December 17 results and whether the broader market participates in any follow-through."
+          }
+        ],
+        "key_finding": "The rebound held through the close and extended beyond tech, while the Nasdaq led the major indexes.",
+        "sources": [
+          {
+            "title": "AP, U.S. index closes",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073"
+          },
+          {
+            "title": "MarketWatch, closing market coverage",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stock-market-selloff-chip-stocks"
+          },
+          {
+            "title": "The Wall Street Journal, U.S. stock close",
+            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2"
+          },
+          {
+            "title": "Micron, December 17 earnings announcement",
+            "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261216-1630-crude-settles-higher",
+        "observed_at": "2026-12-16T16:37:55-05:00",
+        "title": "Brent settles up 3.6% and WTI up about 3% after tanker incidents and U.S. crude draw",
+        "summary": "Brent settled at $86.18 a barrel, up 3.6%, and WTI settled at $78.34, up about 3%. The rally followed reports of tanker incidents near Basra, a separate verified Gulf of Aden attack and a 2.1 million-barrel U.S. commercial crude draw. The settlements confirm the price move. A sustained Gulf export loss remains unquantified.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,31 +85,87 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Physical risk",
-            "value": "Iraqi port and security officials reported two tankers hit near Basra. UKMTO verified a separate Gulf of Aden attack. A new sustained loss of export volume remains unquantified."
+            "label": "Settlement",
+            "value": "Brent $86.18, up $3.01; WTI $78.34, up $2.26. Reuters and The Wall Street Journal reported the same settlement prices."
           },
           {
-            "label": "U.S. inventories",
-            "value": "EIA reported commercial crude down 2.1 million barrels and gasoline stocks up 3.1 million for the week ended December 11."
+            "label": "Market and physical flows",
+            "value": "The Gulf incidents and U.S. crude draw supported prices. U.S. gasoline stocks rose 3.1 million barrels, and the evidence does not establish a sustained loss of export volume."
           },
           {
             "label": "Next checks",
-            "value": "Track loaded tanker departures, war-risk premiums and freight, crude futures and sustained export changes. The IEA still projects a 2027 surplus."
+            "value": "Monitor loaded tanker departures, war-risk costs and freight, product stocks and whether crude holds the gains."
           }
         ],
-        "key_finding": "A surprise U.S. crude draw and documented shipping incidents supported the intraday rally. Cargo departures and export volumes will show whether supply is being lost.",
+        "key_finding": "Both crude benchmarks carried their intraday gains into settlement. Export volumes will show whether the tanker incidents materially interrupt supply.",
         "sources": [
           {
-            "title": "Reuters oil market report via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/oil-climbs-over-3-surprise-us-crude-draw-middle-east-tanker-attacks"
+            "title": "Reuters via MarketScreener, crude settlement",
+            "url": "https://uk.marketscreener.com/news/oil-prices-edge-higher-on-us-inventory-draw-ce7850dfdc8dfe21"
           },
           {
-            "title": "UKMTO warning 250-26",
+            "title": "The Wall Street Journal, closing crude futures",
+            "url": "https://www.wsj.com/business/energy-oil/oil-rebounds-after-tuesdays-losses-amid-gulf-shipping-threats-da659859"
+          },
+          {
+            "title": "Newsquawk, WTI and Brent settlement",
+            "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-226-higher-at-usd-7834bbl-brent-g7-settles-usd-301-higher-at-usd-8618bbl"
+          },
+          {
+            "title": "UKMTO, Gulf of Aden warning 250-26",
             "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf?rev=2747ea4b9f3c4dffb044d600c3658fb9"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261216-1530-gulf-tanker-risk-crude-rebound"
+      },
+      {
+        "id": "scout-20261216-1630-alkermes-hypersomnia-afternoon",
+        "observed_at": "2026-12-16T16:37:55-05:00",
+        "title": "Alkermes rises about 24% intraday after Phase 2 hypersomnia results",
+        "summary": "Alkermes was up about 24% in a 2:06 p.m. ET RTTNews report after the company said its investigational alixorexton met primary and secondary endpoints in a Phase 2 idiopathic hypersomnia study. The reported 24 mg split-dose group improved by 5.3 points versus placebo on the Epworth Sleepiness Scale at eight weeks. Phase 3 and longer-term safety remain the next tests.",
+        "tickers": [
+          "ALKS"
+        ],
+        "sectors": [
+          "Biotechnology"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Intraday move",
+            "value": "About +24% in RTTNews’s 2:06 p.m. ET report via Nasdaq."
           },
           {
-            "title": "Wall Street Journal, U.S. crude oil stockpiles",
-            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c"
+            "label": "Trial evidence",
+            "value": "Company-reported Phase 2 topline data showed a 5.3-point placebo-adjusted benefit at week eight in the 24 mg split-dose group."
+          },
+          {
+            "label": "Next checks",
+            "value": "Phase 3 design and timing, and whether the full dataset supports the efficacy and safety profile."
+          }
+        ],
+        "key_finding": "The update supports further development for hypersomnia. Later-stage evidence will determine whether the reported effect holds up.",
+        "sources": [
+          {
+            "title": "Nasdaq via RTTNews, afternoon biotech moves",
+            "url": "https://www.nasdaq.com/articles/healthcare-stocks-advance-clinical-updates-alks-24-xene-21-aray-20"
+          },
+          {
+            "title": "Nasdaq, Alkermes release",
+            "url": "https://www.nasdaq.com/articles/alkermes-announces-positive-topline-results-vibrance-3-phase-2-study-alixorexton-patients"
+          },
+          {
+            "title": "Alkermes release via Yahoo Finance",
+            "url": "https://finance.yahoo.com/healthcare/articles/alkermes-announces-positive-topline-results-120000546.html"
+          },
+          {
+            "title": "GuruFocus, intraday market reaction",
+            "url": "https://www.gurufocus.com/news/9259935/alkermes-stocks-surge-233-after-sleep-drug-succeeds-in-midstage-hypersomnia-study"
+          },
+          {
+            "title": "SEC-filed Phase 2 release",
+            "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm"
           }
         ],
         "status": "new",
