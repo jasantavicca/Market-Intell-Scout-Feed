@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 4c074916e6f7229336973dc7fd160b5006dd1b04
+          ref: d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d
           persist-credentials: false
       - name: Test hosted source connectivity
         run: |
@@ -48,7 +48,7 @@ jobs:
           PY
           BASE=$(cat base.txt)
           curl --fail --silent --show-error --max-time 20 "https://raw.githubusercontent.com/jasantavicca/Market-Intell-Scout-Feed/$BASE/scout-latest.json" > current-feed.json
-          python3 scout/slot.py prepare sweep.json current-feed.json --base "$BASE" --revision 4c074916e6f7229336973dc7fd160b5006dd1b04 > intended.json
+          python3 scout/slot.py prepare sweep.json current-feed.json --base "$BASE" --revision "$(git rev-parse HEAD)" > intended.json
           cat intended.json
       - name: Prepare exact candidate
         if: github.event_name == 'workflow_dispatch'
@@ -59,7 +59,7 @@ jobs:
           [[ "$BASE" =~ ^[0-9a-f]{40}$ ]]
           printf '%s' "$SWEEP" > sweep.json
           curl --fail --silent --show-error --max-time 20 "https://raw.githubusercontent.com/jasantavicca/Market-Intell-Scout-Feed/$BASE/scout-latest.json" > current-feed.json
-          python3 scout/slot.py prepare sweep.json current-feed.json --base "$BASE" --revision 4c074916e6f7229336973dc7fd160b5006dd1b04 > intended.json
+          python3 scout/slot.py prepare sweep.json current-feed.json --base "$BASE" --revision "$(git rev-parse HEAD)" > intended.json
           cat intended.json
       - uses: actions/upload-artifact@v4
         if: hashFiles('intended.json') != ''
