@@ -1,86 +1,82 @@
 {
-  "base": "c4c9e8e925d462e5201aa24d74a982a03cd540d8",
+  "base": "f5c81fd66cd5d65b996738504ed6825bdef8f901",
   "sweep": {
-    "slot": "2026-12-16T11:30:00-05:00",
+    "slot": "2026-12-16T12:30:00-05:00",
     "operator": "chatgpt",
+    "started_at": "2026-12-16T12:31:17-05:00",
+    "completed_at": "2026-12-16T12:31:50-05:00",
     "incident": null,
-    "started_at": "2026-12-16T11:32:36-05:00",
-    "completed_at": "2026-12-16T11:34:55-05:00",
     "coverage": {
-      "semiconductors_ai": "Reviewed U.S. chip rebound across Nvidia, AMD, Broadcom and Micron against yesterday's losses, Micron earnings timing, and the previously published China export and Jabil developments.",
-      "software_networking": "Reviewed Cloudflare and broader cybersecurity strength, Oracle and cloud infrastructure context, and the lack of an independently corroborated incremental networking catalyst for the feed.",
-      "power_grid": "Checked GE Vernova's dividend and capital-return release against market quotes and reported data-center demand context, plus Vistra and Constellation coverage.",
-      "healthcare": "Checked Alkermes corporate release and market response, Neuronetics FDA-clearance reporting, and current biotech news.",
-      "international": "Reviewed Reuters on the European three-week low and euro-area flash PMI, Asian closes and global AI exposure, including U.S.-listed chip names.",
-      "oil_shipping": "Reviewed reported EIA and API stocks, Brent and WTI, available XLE/XOP quotes, UKMTO and MARAD Hormuz and Red Sea advisories, tanker freight and Fujairah transfer reporting, refinery utilization, crude imports and Gulf and Saudi flow context, SPR/OFAC releases and December EIA, IEA, OPEC, Baker Hughes and CFTC context. Quotes for XLE/XOP were not sufficiently synchronized for a relative-strength claim.",
-      "macro_markets": "Reviewed December U.S. flash PMI, the published retail release, breadth, major indexes, 10-year yields and volatility. The stock snapshots show selective AI leadership and a later pullback."
+      "semiconductors_ai": "Checked Apple/Micron primary release and Reuters 10:42–10:54 ET coverage, WiseView 10 ET chip breadth and Jabil already in feed.",
+      "software_networking": "Checked ST AWS optical contract and Reuters Almae capacity/warrant reporting, Digitimes Marvell Ethernet report and MarketWatch IBM midday move. Selected ST optical catalyst.",
+      "power_grid": "Checked WMTMT 9:40 ET utilities breadth (22/30 fell, XLU -0.17%) and prior published GE Vernova dividend catalyst. No new broad grid rotation established.",
+      "healthcare": "Checked Xenon SEC exhibit, Nasdaq/Fintel and Nexqual 10:41 ET quote; UnitedHealth SEC guidance and Reuters/Barron's turnaround context; prior ALKS item and PRAX premarket data.",
+      "international": "Checked Reuters global equity and dollar report, eurozone activity weakness and STM European catalyst. Global risk appetite remains mixed.",
+      "oil_shipping": "Checked MARAD active Gulf/Red Sea advisories and UKMTO notices; Reuters Basra incident, DTN 9:24 ET WTI/Brent rebound, Breakwave Dec 15 freight and Saudi bypass pipeline context; WSJ EIA crude/product/SPR/refinery/export data and Investing EIA release, prior published EIA item. Checked OFAC Dec 16 list actions, IEA Dec 11 report including Hormuz flows and OPEC+ output/refinery estimates, Baker Hughes 608 rigs and CFTC 41.9K Dec 11. XLE -0.11% at 11:51 ET, XOP +0.93% at 9:06 premarket; not comparable times. No new verified aggregate physical flow loss or matched post-release oil quote established.",
+      "macro_markets": "Checked MarketWatch 12:10 ET Dow +0.3%, S&P/Nasdaq +0.6%; StoneX morning yields/VIX; Corticorp prior-day breadth, not current; prior PMI and retail sales already covered."
     },
     "items": [
       {
-        "id": "scout-20261216-1134-eia-crude-draw-products-build",
-        "observed_at": "2026-12-16T11:34:55-05:00",
-        "title": "EIA reports 2.1 million-barrel U.S. crude draw as gasoline stocks rise",
-        "summary": "U.S. commercial crude inventories fell by about 2.1 million barrels to 422.5 million in the week ended December 11, confirming the direction of the earlier API estimate. Gasoline and distillate stocks rose. Brent and WTI had already bounced from four-month lows before the government report, leaving the post-release price response and sustained Gulf shipment volumes as the next tests.",
+        "id": "scout-20261216-1231-micron-apple-memory-agreement",
+        "observed_at": "2026-12-16T12:31:50-05:00",
+        "title": "Micron gains after $8.5 billion Apple domestic memory agreement",
+        "summary": "Apple and Micron announced approximately $8.5 billion in direct financial commitments for memory used in Apple cellular modems. Production at Micron’s Virginia facility is expected to begin in 2028 and continue beyond 2030. Reuters reported Micron up 6.3% in its 10:42–10:54 a.m. ET market update.",
         "tickers": [
-          "BZ=F",
-          "CL=F"
+          "MU",
+          "AAPL"
         ],
         "sectors": [
-          "Oil and energy",
-          "Oil shipping"
+          "Semiconductors",
+          "Consumer electronics"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Official inventory update",
-            "value": "The 10:30 a.m. ET EIA release showed commercial crude down about 2.1 million barrels, gasoline up 3.1 million and distillates up roughly 0.6 million."
+            "label": "Capacity",
+            "value": "Micron plans more than $1 billion in additional Manassas capacity investment, per the joint announcement."
           },
           {
-            "label": "Supply context",
-            "value": "U.S. crude imports fell by 944,000 barrels a day from the prior week. Bloomberg reported that Gulf flows had been recovering despite attacks near Fujairah."
-          },
-          {
-            "label": "Earlier market snapshot",
-            "value": "In its 9:36 a.m. ET dispatch, The Wall Street Journal quoted WTI at $78.08 (+2.6%) and Brent at $85.47 (+2.8%), before the EIA release."
+            "label": "Market move",
+            "value": "WiseView quoted MU +5.87% at 10 a.m. ET; Reuters subsequently reported +6.3%. Intraday, not closing prices."
           },
           {
             "label": "Next checks",
-            "value": "Watch whether crude retains the early gains, whether product stocks continue to rise, and whether loaded Gulf shipments and route-specific freight confirm any new disruption."
+            "value": "2028 production ramp, purchase timing, capital intensity and memory margins."
           }
         ],
-        "key_finding": "The official U.S. crude draw corroborated the earlier API direction. Rising product stocks and reported resilient Gulf flows leave wider supply tightness uncertain.",
+        "key_finding": "The agreement provides evidence of long-duration demand for domestic low-power memory, separate from the AI server cycle; it does not imply immediate recognition of the full commitment as revenue.",
         "sources": [
           {
-            "title": "StreetInsider, EIA inventory release",
-            "url": "https://www.streetinsider.com/Commodities/Crude%2BInventory%2BFell%2B2.1%2BMillion%2BBarrels%2BLast%2BWeek%2B-%2BEIA/27483352.html"
+            "title": "Apple joint announcement",
+            "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
           },
           {
-            "title": "EIA weekly petroleum report",
-            "url": "https://www.eia.gov/petroleum/supply/weekly/"
+            "title": "Reuters market update",
+            "url": "https://ca.investing.com/news/economy-news/sp-500-nasdaq-climb-as-rebound-in-chips-leads-tech-higher-5017103"
           },
           {
-            "title": "Sigmanomics, December 16 EIA crude release",
-            "url": "https://sigmanomics.com/us/eia-crude-oil-stocks-change"
+            "title": "Reuters agreement report",
+            "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
           },
           {
-            "title": "WSJ, early crude futures",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8"
+            "title": "Micron investor relations",
+            "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
           },
           {
-            "title": "Bloomberg via Energy Connects, Gulf flows",
-            "url": "https://www.energyconnects.com/news/oil/2026/december/oil-holds-near-four-month-low-as-hormuz-flows-remain-resilient/"
+            "title": "WiseView 10 a.m. chip snapshot",
+            "url": "https://wiseview.ai/news/semiconductors-stocks-today-2026-12-16"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261216-1134-alkermes-hypersomnia-phase-two",
-        "observed_at": "2026-12-16T11:34:55-05:00",
-        "title": "Alkermes gains 19% on Phase 2 hypersomnia readout",
-        "summary": "Alkermes rose 19.1% to $63.59 in RTTNews’s 10:32 a.m. ET report after announcing that alixorexton met primary and secondary endpoints in its Phase 2 idiopathic hypersomnia study. The company reported improvements in daytime sleepiness and symptom severity versus placebo at eight weeks. The findings are top-line results, with Phase 3 and longer-term evidence still ahead.",
+        "id": "scout-20261216-1231-xenon-depression-pivotal-data",
+        "observed_at": "2026-12-16T12:31:50-05:00",
+        "title": "Xenon advances after positive pivotal depression trial",
+        "summary": "Xenon reported that azetukalner met the primary endpoint in its Phase 3 X-NOVA2 major depressive disorder study, with a 3.94-point greater reduction in HAMD-17 score versus placebo at six weeks. Nexqual reported XENE up 26.68% at 10:41 a.m. ET. The sponsor plans FDA discussions in Q1 2027.",
         "tickers": [
-          "ALKS"
+          "XENE"
         ],
         "sectors": [
           "Biotechnology"
@@ -88,142 +84,82 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Intraday move",
-            "value": "ALKS +19.10% to $63.59, in RTTNews’s 10:32 a.m. ET report."
+            "label": "Trial results",
+            "value": "Sponsor also reported improvement on anhedonia and generally consistent tolerability; full data and further regulatory work remain relevant."
           },
           {
-            "label": "Catalyst",
-            "value": "Vibrance-3 enrolled 141 adults with idiopathic hypersomnia. The company reported nominal statistical significance on reported efficacy endpoints."
+            "label": "Market move",
+            "value": "Nexqual 10:41 a.m. ET: $53.63, +26.68%; single-source intraday quote."
           },
           {
             "label": "Next checks",
-            "value": "Look for the full data, durability and safety findings, and the Phase 3 design and timeline."
+            "value": "FDA feedback, other pivotal studies, full safety data and commercialization path."
           }
         ],
-        "key_finding": "The Phase 2 readout supports further development in idiopathic hypersomnia. Phase 3 will test how consistently the benefit and tolerability hold up.",
+        "key_finding": "Positive pivotal evidence supports continued psychiatric development but does not establish regulatory approval.",
         "sources": [
           {
-            "title": "Alkermes, Vibrance-3 topline results",
-            "url": "https://investor.alkermes.com/news-releases/news-release-details/alkermes-announces-positive-topline-results-vibrance-3-phase-2"
+            "title": "SEC company release",
+            "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm"
           },
           {
-            "title": "RTTNews, December 16 price report",
-            "url": "https://www.rttnews.com/3723783/alkermes-stock-gains-19-on-positive-topline-data-from-idiopathic-hypersomnia-study.aspx"
+            "title": "Fintel coverage via Nasdaq",
+            "url": "https://www.nasdaq.com/articles/xenon-announces-positive-topline-data-phase-3-x-nova2-trial-azetukalner-major-depressive"
           },
           {
-            "title": "Investor’s Business Daily, Alkermes trial and market reaction",
-            "url": "https://www.investors.com/news/technology/alkermes-stock-idiopathic-hypersomnia-treatment/"
+            "title": "Nexqual intraday movers",
+            "url": "https://nexqual.com/discover/movers"
+          },
+          {
+            "title": "Sponsor release via Yahoo",
+            "url": "https://finance.yahoo.com/healthcare/articles/xenon-announces-positive-topline-data-120000555.html"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261216-1134-us-factory-output-contracts",
-        "observed_at": "2026-12-16T11:34:55-05:00",
-        "title": "U.S. flash PMI slows as factory output contracts",
-        "summary": "S&P Global’s flash U.S. composite PMI declined to 51.3 in December from 53.7 in November, signaling slower private-sector growth. Its factory output gauge slipped to 49.2 from 53.1, the first contraction since May 2025, even as the headline manufacturing PMI stayed above 50. Input costs rose faster while businesses reported weaker growth in new orders.",
+        "id": "scout-20261216-1231-stm-aws-optical-contract",
+        "observed_at": "2026-12-16T12:31:50-05:00",
+        "title": "STMicroelectronics expands AWS optical interconnect supply agreement",
+        "summary": "STMicroelectronics announced another multiyear, multibillion-dollar AWS commercial agreement, this time centered on optical interconnect laser supply. Reuters reported additional warrants and a separate acquisition of Almae laser technology and manufacturing capacity. A dated 8:30 a.m. ET premarket snapshot reported STM up 8.67%.",
         "tickers": [
-          "SPY",
-          "IWM"
+          "STM",
+          "AMZN"
         ],
         "sectors": [
-          "Macro and markets",
-          "Industrials"
+          "Semiconductors",
+          "Networking",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Release time",
-            "value": "December flash surveys were released at 9:45 a.m. ET."
+            "label": "Capacity",
+            "value": "Reuters reported planned investment exceeding $250 million at the Tours facility."
           },
           {
-            "label": "Growth details",
-            "value": "Composite 51.3 versus 53.7, manufacturing PMI 52.2 versus 53.8, factory output 49.2 versus 53.1, and services PMI 51.7 versus 53.8."
-          },
-          {
-            "label": "Market context",
-            "value": "AP’s 10:15 a.m. ET snapshot showed the Nasdaq up 0.9% with the Dow slightly lower. The same report put the 10-year Treasury yield at 4.87%, up from 4.84% late Tuesday."
+            "label": "Economics",
+            "value": "New warrants could increase Amazon’s potential ownership; Reuters reported combined potential holdings of 4.3%."
           },
           {
             "label": "Next checks",
-            "value": "Compare final December PMIs and subsequent orders and production releases with the preliminary signal."
+            "value": "Production ramp, contracted volume, margins and customer concentration."
           }
         ],
-        "key_finding": "The early December survey showed factory production contracting as broad growth slowed and input pressure persisted.",
+        "key_finding": "A named hyperscaler supply agreement supports optical interconnect demand; the timing and profitability of capacity deployment remain uncertain.",
         "sources": [
           {
-            "title": "Stock Analysis, December flash PMI report",
-            "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+            "title": "STMicroelectronics release",
+            "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
           },
           {
-            "title": "Kitco, December flash PMI report",
-            "url": "https://www.kitco.com/news/article/2026-12-16/spot-gold-trades-3646oz-us-flash-sp-global-composite-pmi-falls-513-december"
+            "title": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086"
           },
           {
-            "title": "Newsquawk, December flash composite PMI",
-            "url": "https://www.newsquawk.com/headlines/us-sp-global-composite-pmi-flash-dec-513-prev-537"
-          },
-          {
-            "title": "Trading Economics, December manufacturing PMI",
-            "url": "https://tradingeconomics.com/united-states/manufacturing-pmi/news/610291"
-          },
-          {
-            "title": "Reuters, December U.S. flash PMI",
-            "url": "https://www.investing.com/news/economy-news/us-business-activity-slows-sharply-as-factory-output-contracts-survey-shows-5090427"
-          },
-          {
-            "title": "Dow Jones via MarketScreener, flash PMI coverage",
-            "url": "https://www.marketscreener.com/news/u-s-business-activity-expands-at-slower-pace-in-december-ce7850dcdb8bf620"
-          },
-          {
-            "title": "Associated Press, early stock and Treasury moves",
-            "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261216-1134-ge-vernova-doubles-dividend",
-        "observed_at": "2026-12-16T11:34:55-05:00",
-        "title": "GE Vernova rises after doubling its quarterly dividend",
-        "summary": "GE Vernova gained 5.4% to $744.00 in the 10:20 a.m. ET Stock Analysis snapshot after the board doubled its quarterly dividend from $0.50 to $1.00. The company cited cash generation and pointed to its October increase in the existing buyback authorization to $20 billion. Backlog conversion and sustained free cash flow remain the tests for the power-equipment outlook.",
-        "tickers": [
-          "GEV"
-        ],
-        "sectors": [
-          "Power generation",
-          "Grid equipment"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Intraday move",
-            "value": "GEV +5.36% to $744.00 at 10:20 a.m. ET, per Stock Analysis."
-          },
-          {
-            "label": "Dividend",
-            "value": "The board declared $1.00 per share, payable February 9, 2027, to holders of record January 12. The $20 billion repurchase authorization dates to October."
-          },
-          {
-            "label": "Next checks",
-            "value": "Monitor order conversion, cash flow from the power and electrification segments, and customer timing for data-center-related projects."
-          }
-        ],
-        "key_finding": "The payout increase is a company-specific signal about capital return and management’s expectations for cash generation.",
-        "sources": [
-          {
-            "title": "GE Vernova, dividend announcement",
-            "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board"
-          },
-          {
-            "title": "Stock Analysis, GE Vernova intraday quote",
-            "url": "https://stockanalysis.com/stocks/gev/"
-          },
-          {
-            "title": "Barron’s, GE Vernova dividend and market context",
-            "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-buyback-ai-9a71275f"
+            "title": "Prebell 8:30 a.m. snapshot",
+            "url": "https://prebell.laldinsoft.com/day/2026-12-16"
           }
         ],
         "status": "new",
