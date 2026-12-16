@@ -1,28 +1,86 @@
 {
-  "base": "6a66dcba790cd955d06382f93ab16321e3463ffa",
+  "base": "3673332f8d341d050ed0aa6dce12b149abb12045",
   "sweep": {
-    "slot": "2026-12-15T14:30:00-05:00",
+    "slot": "2026-12-16T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-15T15:03:29-05:00",
-    "completed_at": "2026-12-15T15:04:37-05:00",
     "incident": null,
+    "started_at": "2026-12-16T11:32:36-05:00",
+    "completed_at": "2026-12-16T11:34:55-05:00",
     "coverage": {
-      "semiconductors_ai": "Compared Nvidia weakness with selectively firmer Broadcom, Micron, Marvell and optical names in the Barron's 1:01 PM ET update. Oracle and AI financing concerns remained in focus.",
-      "software_networking": "Checked updated Oracle and Cloudflare moves in Barron's, and Shopify, IBM and Unity in Investing.com's intraday mover list. The Oracle and Cloudflare catalysts are already in the feed.",
-      "power_grid": "Checked Quantisnow's 1:15 PM ET utilities snapshot. Constellation rose 4.8%, NRG 4.3%, and Vistra 2.8%, while many regulated utilities fell. Reviewed the existing Oracle Abilene capacity catalyst.",
-      "healthcare": "Reviewed Relay's SEC filing, sponsor results and two intraday or premarket price snapshots, and checked Pfizer, Grail and Absci coverage. Relay's trial and regulatory announcement qualified separately.",
-      "international": "Reviewed Reuters reporting on the three-week Asian equity low, Korean and Taiwanese chip weakness and the soft European open led by tech and banks. Compared those moves with the mixed U.S. chip session and Arm's intraday gain.",
-      "oil_shipping": "Checked active MARAD Persian Gulf and Red Sea advisories, UKMTO tanker incident reporting, Breakwave freight and Fujairah transfers, and Bloomberg's Ras Laffan satellite and cargo tracking. Reuters and MarketWatch showed Brent and WTI near four-month lows; the energy sector lagged, with no reliable matched-time XLE/XOP spread located. Reviewed EIA and SPR stocks, API and EIA release timing, OFAC recent actions, Baker Hughes rig count, CFTC reporting timing, IEA surplus revisions and OPEC/Saudi output and pipeline reporting.",
-      "macro_markets": "Checked mixed PPI, Treasury yields, VIX and breadth in dated intraday snapshots. MarketWatch reported the Dow down about 1.3% and the S&P 500 down about 0.7% at midday, while Nasdaq held up better. Reviewed the later erosion of index gains without treating intraday levels as closes."
+      "semiconductors_ai": "Reviewed U.S. chip rebound across Nvidia, AMD, Broadcom and Micron against yesterday's losses, Micron earnings timing, and the previously published China export and Jabil developments.",
+      "software_networking": "Reviewed Cloudflare and broader cybersecurity strength, Oracle and cloud infrastructure context, and the lack of an independently corroborated incremental networking catalyst for the feed.",
+      "power_grid": "Checked GE Vernova's dividend and capital-return release against market quotes and reported data-center demand context, plus Vistra and Constellation coverage.",
+      "healthcare": "Checked Alkermes corporate release and market response, Neuronetics FDA-clearance reporting, and current biotech news.",
+      "international": "Reviewed Reuters on the European three-week low and euro-area flash PMI, Asian closes and global AI exposure, including U.S.-listed chip names.",
+      "oil_shipping": "Reviewed reported EIA and API stocks, Brent and WTI, available XLE/XOP quotes, UKMTO and MARAD Hormuz and Red Sea advisories, tanker freight and Fujairah transfer reporting, refinery utilization, crude imports and Gulf and Saudi flow context, SPR/OFAC releases and December EIA, IEA, OPEC, Baker Hughes and CFTC context. Quotes for XLE/XOP were not sufficiently synchronized for a relative-strength claim.",
+      "macro_markets": "Reviewed December U.S. flash PMI, the published retail release, breadth, major indexes, 10-year yields and volatility. The stock snapshots show selective AI leadership and a later pullback."
     },
     "items": [
       {
-        "id": "scout-20261215-1504-relay-zovegalisib-phase-two",
-        "observed_at": "2026-12-15T15:04:37-05:00",
-        "title": "Relay Therapeutics jumps after updated vascular-anomaly trial data",
-        "summary": "Relay Therapeutics rose 17.1% in Investing.com’s 10:35 a.m. ET snapshot after reporting updated interim Phase 2 zovegalisib data. Relay reported a 75% volumetric response rate in its 32-patient dose-randomization group. The company said an FDA meeting identified a potential accelerated approval pathway and expects topline registrational data by the end of 2027.",
+        "id": "scout-20261216-1134-eia-crude-draw-products-build",
+        "observed_at": "2026-12-16T11:34:55-05:00",
+        "title": "EIA reports 2.1 million-barrel U.S. crude draw as gasoline stocks rise",
+        "summary": "U.S. commercial crude inventories fell by about 2.1 million barrels to 422.5 million in the week ended December 11, confirming the direction of the earlier API estimate. Gasoline and distillate stocks rose. Brent and WTI had already bounced from four-month lows before the government report, leaving the post-release price response and sustained Gulf shipment volumes as the next tests.",
         "tickers": [
-          "RLAY"
+          "BZ=F",
+          "CL=F"
+        ],
+        "sectors": [
+          "Oil and energy",
+          "Oil shipping"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Official inventory update",
+            "value": "The 10:30 a.m. ET EIA release showed commercial crude down about 2.1 million barrels, gasoline up 3.1 million and distillates up roughly 0.6 million."
+          },
+          {
+            "label": "Supply context",
+            "value": "U.S. crude imports fell by 944,000 barrels a day from the prior week. Bloomberg reported that Gulf flows had been recovering despite attacks near Fujairah."
+          },
+          {
+            "label": "Earlier market snapshot",
+            "value": "In its 9:36 a.m. ET dispatch, The Wall Street Journal quoted WTI at $78.08 (+2.6%) and Brent at $85.47 (+2.8%), before the EIA release."
+          },
+          {
+            "label": "Next checks",
+            "value": "Watch whether crude retains the early gains, whether product stocks continue to rise, and whether loaded Gulf shipments and route-specific freight confirm any new disruption."
+          }
+        ],
+        "key_finding": "The official U.S. crude draw corroborated the earlier API direction. Rising product stocks and reported resilient Gulf flows leave wider supply tightness uncertain.",
+        "sources": [
+          {
+            "title": "StreetInsider, EIA inventory release",
+            "url": "https://www.streetinsider.com/Commodities/Crude%2BInventory%2BFell%2B2.1%2BMillion%2BBarrels%2BLast%2BWeek%2B-%2BEIA/27483352.html"
+          },
+          {
+            "title": "EIA weekly petroleum report",
+            "url": "https://www.eia.gov/petroleum/supply/weekly/"
+          },
+          {
+            "title": "Sigmanomics, December 16 EIA crude release",
+            "url": "https://sigmanomics.com/us/eia-crude-oil-stocks-change"
+          },
+          {
+            "title": "WSJ, early crude futures",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8"
+          },
+          {
+            "title": "Bloomberg via Energy Connects, Gulf flows",
+            "url": "https://www.energyconnects.com/news/oil/2026/december/oil-holds-near-four-month-low-as-hormuz-flows-remain-resilient/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261216-1134-alkermes-hypersomnia-phase-two",
+        "observed_at": "2026-12-16T11:34:55-05:00",
+        "title": "Alkermes gains 19% on Phase 2 hypersomnia readout",
+        "summary": "Alkermes rose 19.1% to $63.59 in RTTNews’s 10:32 a.m. ET report after announcing that alixorexton met primary and secondary endpoints in its Phase 2 idiopathic hypersomnia study. The company reported improvements in daytime sleepiness and symptom severity versus placebo at eight weeks. The findings are top-line results, with Phase 3 and longer-term evidence still ahead.",
+        "tickers": [
+          "ALKS"
         ],
         "sectors": [
           "Biotechnology"
@@ -30,90 +88,126 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Stock move",
-            "value": "RLAY +17.06% in Investing.com’s 10:35 a.m. ET report, following a 7.76% premarket gain reported by Benzinga."
+            "label": "Intraday move",
+            "value": "ALKS +19.10% to $63.59, in RTTNews’s 10:32 a.m. ET report."
+          },
+          {
+            "label": "Catalyst",
+            "value": "Vibrance-3 enrolled 141 adults with idiopathic hypersomnia. The company reported nominal statistical significance on reported efficacy endpoints."
           },
           {
             "label": "Next checks",
-            "value": "Watch the registrational cohort for response durability and safety, and follow FDA feedback on the proposed filing."
+            "value": "Look for the full data, durability and safety findings, and the Phase 3 design and timeline."
           }
         ],
-        "key_finding": "The interim response data and potential accelerated pathway are meaningful milestones. The registrational readout and regulatory review still determine the drug’s prospects.",
+        "key_finding": "The Phase 2 readout supports further development in idiopathic hypersomnia. Phase 3 will test how consistently the benefit and tolerability hold up.",
         "sources": [
           {
-            "title": "Relay Therapeutics, updated interim data",
-            "url": "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-announces-updated-interim-clinical-data/"
+            "title": "Alkermes, Vibrance-3 topline results",
+            "url": "https://investor.alkermes.com/news-releases/news-release-details/alkermes-announces-positive-topline-results-vibrance-3-phase-2"
           },
           {
-            "title": "SEC, Relay Form 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-20261214.htm"
+            "title": "RTTNews, December 16 price report",
+            "url": "https://www.rttnews.com/3723783/alkermes-stock-gains-19-on-positive-topline-data-from-idiopathic-hypersomnia-study.aspx"
           },
           {
-            "title": "Investing.com, intraday movers",
-            "url": "https://www.investing.com/news/stock-market-news/shopify-cloudflare-among-market-cap-stock-movers-on-tuesday-93CH-5087851"
-          },
-          {
-            "title": "Benzinga, premarket move and regulatory path",
-            "url": "https://www.benzinga.com/news/fda/26/12/64154006/relay-therapeutics-outlines-accelerated-fda-approval-path-for-zovegalisib-in-rare-vascular-conditions"
-          },
-          {
-            "title": "MarketScreener, Relay results release",
-            "url": "https://www.marketscreener.com/news/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-d-ce7850dedd80f624"
-          },
-          {
-            "title": "Nasdaq, Relay results release",
-            "url": "https://www.nasdaq.com/articles/relay-therapeutics-announces-updated-interim-clinical-data-zovegalisib-patients-pik3ca"
-          },
-          {
-            "title": "Stock Analysis, Relay study update transcript",
-            "url": "https://stockanalysis.com/stocks/rlay/transcripts/827241-study-update/"
-          },
-          {
-            "title": "Stock Titan, Relay filing and trial results",
-            "url": "https://www.stocktitan.net/sec-filings/RLAY/8-k-relay-therapeutics-inc-reports-material-event-475f9a2ddc30.html"
+            "title": "Investor’s Business Daily, Alkermes trial and market reaction",
+            "url": "https://www.investors.com/news/technology/alkermes-stock-idiopathic-hypersomnia-treatment/"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261215-1504-qatar-lng-ras-laffan-activity",
-        "observed_at": "2026-12-15T15:04:37-05:00",
-        "title": "Satellite data point to broader LNG activity at Qatar’s Ras Laffan",
-        "summary": "Bloomberg’s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
-        "tickers": [],
-        "sectors": [
-          "LNG",
-          "Oil and shipping"
+        "id": "scout-20261216-1134-us-factory-output-contracts",
+        "observed_at": "2026-12-16T11:34:55-05:00",
+        "title": "U.S. flash PMI slows as factory output contracts",
+        "summary": "S&P Global’s flash U.S. composite PMI declined to 51.3 in December from 53.7 in November, signaling slower private-sector growth. Its factory output gauge slipped to 49.2 from 53.1, the first contraction since May 2025, even as the headline manufacturing PMI stayed above 50. Input costs rose faster while businesses reported weaker growth in new orders.",
+        "tickers": [
+          "SPY",
+          "IWM"
         ],
-        "evidence_grade": "single-source",
+        "sectors": [
+          "Macro and markets",
+          "Industrials"
+        ],
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Production signal",
-            "value": "Bloomberg observed thermal activity at 11 operable units. Two other trains were severely damaged earlier in the year."
+            "label": "Release time",
+            "value": "December flash surveys were released at 9:45 a.m. ET."
           },
           {
-            "label": "Shipping context",
-            "value": "MARAD continues to list its Gulf and Strait of Hormuz attack advisory as active."
+            "label": "Growth details",
+            "value": "Composite 51.3 versus 53.7, manufacturing PMI 52.2 versus 53.8, factory output 49.2 versus 53.1, and services PMI 51.7 versus 53.8."
+          },
+          {
+            "label": "Market context",
+            "value": "AP’s 10:15 a.m. ET snapshot showed the Nasdaq up 0.9% with the Dow slightly lower. The same report put the 10-year Treasury yield at 4.87%, up from 4.84% late Tuesday."
           },
           {
             "label": "Next checks",
-            "value": "Watch cargo departures, sustained vessel transit and QatarEnergy production disclosures to assess how much export supply has returned."
+            "value": "Compare final December PMIs and subsequent orders and production releases with the preliminary signal."
           }
         ],
-        "key_finding": "Activity at more trains is an early supply-recovery signal. Sustained loadings and transits will show how much LNG actually reaches buyers.",
+        "key_finding": "The early December survey showed factory production contracting as broad growth slowed and input pressure persisted.",
         "sources": [
           {
-            "title": "Bloomberg via gCaptain, satellite and shipping analysis",
-            "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/"
+            "title": "Reuters, December U.S. flash PMI",
+            "url": "https://www.investing.com/news/economy-news/us-business-activity-slows-sharply-as-factory-output-contracts-survey-shows-5090427"
           },
           {
-            "title": "The Port Journal, syndicated Bloomberg satellite analysis",
-            "url": "https://www.theportjournal.com/article/qatar-appears-to-resume-nearly-all-operable-lng-production-units"
+            "title": "Dow Jones via MarketScreener, flash PMI coverage",
+            "url": "https://www.marketscreener.com/news/u-s-business-activity-expands-at-slower-pace-in-december-ce7850dcdb8bf620"
           },
           {
-            "title": "U.S. Maritime Administration, active shipping advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "Associated Press, early stock and Treasury moves",
+            "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261216-1134-ge-vernova-doubles-dividend",
+        "observed_at": "2026-12-16T11:34:55-05:00",
+        "title": "GE Vernova rises after doubling its quarterly dividend",
+        "summary": "GE Vernova gained 5.4% to $744.00 in the 10:20 a.m. ET Stock Analysis snapshot after the board doubled its quarterly dividend from $0.50 to $1.00. The company cited cash generation and pointed to its October increase in the existing buyback authorization to $20 billion. Backlog conversion and sustained free cash flow remain the tests for the power-equipment outlook.",
+        "tickers": [
+          "GEV"
+        ],
+        "sectors": [
+          "Power generation",
+          "Grid equipment"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Intraday move",
+            "value": "GEV +5.36% to $744.00 at 10:20 a.m. ET, per Stock Analysis."
+          },
+          {
+            "label": "Dividend",
+            "value": "The board declared $1.00 per share, payable February 9, 2027, to holders of record January 12. The $20 billion repurchase authorization dates to October."
+          },
+          {
+            "label": "Next checks",
+            "value": "Monitor order conversion, cash flow from the power and electrification segments, and customer timing for data-center-related projects."
+          }
+        ],
+        "key_finding": "The payout increase is a company-specific signal about capital return and management’s expectations for cash generation.",
+        "sources": [
+          {
+            "title": "GE Vernova, dividend announcement",
+            "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board"
+          },
+          {
+            "title": "Stock Analysis, GE Vernova intraday quote",
+            "url": "https://stockanalysis.com/stocks/gev/"
+          },
+          {
+            "title": "Barron’s, GE Vernova dividend and market context",
+            "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-buyback-ai-9a71275f"
           }
         ],
         "status": "new",
