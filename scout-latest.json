@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T07:58:11-05:00",
-  "as_of_et": "December 16, 2026 at 07:58 AM UTC-05:00",
+  "generated_at": "2026-12-16T08:57:43-05:00",
+  "as_of_et": "December 16, 2026 at 08:57 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-0830-retail-sales-flat-core-strong",
+      "observed_at": "2026-12-16T08:57:43-05:00",
+      "title": "November retail sales flat overall, but core spending rose 0.7 percent",
+      "summary": "United States retail sales were unchanged in November at $748.7 billion, matching forecasts, as a 5.3 percent drop in gasoline-station receipts offset gains elsewhere. Sales excluding autos, gasoline, building materials and food services, the core measure closest to consumer spending in gross domestic product, rose 0.7 percent, beating the 0.4 percent forecast. October's headline was revised up to a 0.3 percent gain.",
+      "tickers": [
+        "XRT",
+        "SPY"
+      ],
+      "sectors": [
+        "Macro Markets",
+        "Consumer"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Headline",
+          "value": "Retail sales were $748.7 billion in November, unchanged (0.0 percent) on the month, in line with consensus; October was revised up to +0.3 percent from +0.2 percent, and sales were up 6.2 percent from a year earlier."
+        },
+        {
+          "label": "Core spending",
+          "value": "Core retail sales (excluding autos, gasoline, building materials and food services) rose 0.7 percent, versus a 0.4 percent forecast, after a revised +0.4 percent in October."
+        },
+        {
+          "label": "Gasoline drag",
+          "value": "Gasoline-station receipts fell 5.3 percent as the national average gasoline price fell about 11 percent in November, per Energy Information Administration data cited in reporting of the release."
+        },
+        {
+          "label": "Category gains",
+          "value": "Clothing stores rose 1.8 percent, non-store retailers 0.9 percent and food services 0.8 percent, per Census figures reported after the release."
+        }
+      ],
+      "key_finding": "The flat headline masks resilient underlying spending: cheaper gasoline pulled the total down while core holiday spending beat forecasts, leaving the consumer picture stronger than the headline suggests.",
+      "sources": [
+        {
+          "title": "Reuters, US retail sales unchanged in November as expected",
+          "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
+        },
+        {
+          "title": "Kabuto Wire, US retail sales 0.0% in November",
+          "url": "https://kabutowire.com/en/news/us-retail-sales-2026-11"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-0730-jabil-beat-raise-ai-outlook",
       "observed_at": "2026-12-16T07:58:11-05:00",
@@ -197,50 +243,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-0730-asia-mixed-europe-lower-early",
-      "observed_at": "2026-12-16T07:58:11-05:00",
-      "title": "Asia closes mixed on chip strength; Europe opens lower for a fourth day",
-      "summary": "Asian markets closed mixed on Wednesday. Taiwan's Taiex rose 2.1 percent and South Korea's Kospi 0.6 percent on chip strength, while Japan's Nikkei fell 0.3 percent, Hong Kong's Hang Seng fell about 0.8 percent to its lowest in more than a year, and Australia fell 1.3 percent. Europe opened lower, with the Stoxx 600 down about 0.4 percent for a fourth straight decline. Asian figures are closes; European figures are early trading.",
-      "tickers": [],
-      "sectors": [
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Asia closes",
-          "value": "Nikkei 225 down 0.3 percent to 58,033.11; Kospi up 0.6 percent to 5,039.69 as SK Hynix rose 1.8 percent; Taiex up 2.1 percent; Hang Seng down about 0.8 percent to 21,956.81; Shanghai Composite down 0.2 percent; ASX 200 down 1.3 percent to 8,721.80 (AP figures)."
-        },
-        {
-          "label": "Europe early",
-          "value": "Stoxx Europe 600 down about 0.4 percent, its fourth consecutive decline, led by consumer stocks; Germany's DAX, France's CAC 40 and Britain's FTSE 100 each down roughly 0.6 to 0.8 percent in early trade."
-        },
-        {
-          "label": "Weak European surveys",
-          "value": "Euro zone flash services slowed to 50.9 in December from 51.4, against 51.5 expected, and manufacturing to 52.1 against 52.9 expected — a soft read ahead of Thursday's ECB decision."
-        },
-        {
-          "label": "What to watch",
-          "value": "Whether Europe's slide deepens into the U.S. open, and Thursday's Bank of England and ECB decisions after UK inflation held at 3.6 percent."
-        }
-      ],
-      "key_finding": "The split is the story overseas: chip-heavy Taiwan and Korea recovered on the same semiconductor bid lifting U.S. futures, while Hong Kong hit a one-year low and Europe fell for a fourth day — no broad global risk-on.",
-      "sources": [
-        {
-          "title": "WSJ, U.S. Futures Rebound as Investor Sentiment Remains Mixed",
-          "url": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2"
-        },
-        {
-          "title": "Capitalist Labs, Market Movers for Wednesday, December 16, 2026",
-          "url": "https://capitalistlabs.com/2026/12/16/market-movers-december-16-2026/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T07:58:11-05:00",
+  "last_checked_at": "2026-12-16T08:57:43-05:00",
   "last_check_status": "new_findings"
 }
