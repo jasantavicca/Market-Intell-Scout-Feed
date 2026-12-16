@@ -1,8 +1,55 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T08:57:43-05:00",
-  "as_of_et": "December 16, 2026 at 08:57 AM UTC-05:00",
+  "generated_at": "2026-12-16T09:53:32-05:00",
+  "as_of_et": "December 16, 2026 at 09:53 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-0953-open-bounce-third-attempt",
+      "observed_at": "2026-12-16T09:53:32-05:00",
+      "title": "Third straight morning bounce attempt: chips and Jabil lead the open",
+      "summary": "Stocks opened higher Wednesday, led by chips and a near-19 percent premarket jump in Jabil after its beat-and-raise, with Nasdaq futures up about 1.2 percent before the bell. The caution: the Nasdaq also opened up more than 1 percent on both Monday and Tuesday and finished each day down at least 0.85 percent. Tuesday's close put the S&P 500 at a marginal new low versus November 20. Intraday figures are as reported at the open.",
+      "tickers": [
+        "JBL",
+        "NVDA",
+        "QQQ"
+      ],
+      "sectors": [
+        "Semiconductors & AI",
+        "Macro Markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "The pattern",
+          "value": "Per Bespoke's morning note, early Nasdaq gains above 1 percent faded to losses of at least 0.85 percent on both Monday and Tuesday; Wednesday's open is the third attempt."
+        },
+        {
+          "label": "Leaders",
+          "value": "Jabil traded up about 18.9 percent premarket near $282.50 after raising its outlook; Nvidia rose about 1.6\u20131.8 percent premarket after closing Tuesday at a 52-week low of $119.22."
+        },
+        {
+          "label": "Levels",
+          "value": "The S&P 500 and Dow made marginal new lows versus their November 20 lows on Tuesday's close, round-tripping a bounce of more than 7.5 percent that had briefly reclaimed the 200-day average."
+        },
+        {
+          "label": "What to watch",
+          "value": "Whether the bounce survives the first hour this time; flash PMI at 9:45 AM, then Lennar after the close and Micron Thursday."
+        }
+      ],
+      "key_finding": "The open is a rerun until proven otherwise: two straight days of strong opens sold off into the close, so the midday tape \u2014 not the opening print \u2014 decides whether the chip bounce is real.",
+      "sources": [
+        {
+          "title": "Bespoke Investment Group, Morning Market Note \u2014 12/16/26",
+          "url": "https://bespokeinvest.substack.com/p/quitters-morning-market-note-121626"
+        },
+        {
+          "title": "First Feed News, Market Opening Preview, Dec. 16: Nasdaq Futures Jump as Chip Stocks Rebound",
+          "url": "https://firstfeednews.com/2026/12/16/market-opening-preview-dec-16-2026/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-0830-retail-sales-flat-core-strong",
       "observed_at": "2026-12-16T08:57:43-05:00",
@@ -77,10 +124,10 @@
         },
         {
           "label": "Premarket move",
-          "value": "Shares traded at $264.49 at 7:39 AM, up 11.34 percent from Tuesday's $237.56 close, on about 145,000 shares — thin premarket volume."
+          "value": "Shares traded at $264.49 at 7:39 AM, up 11.34 percent from Tuesday's $237.56 close, on about 145,000 shares \u2014 thin premarket volume."
         }
       ],
-      "key_finding": "A contract manufacturer at the center of the AI hardware build-out beat by a wide margin and raised the full-year bar — hard operating evidence, before the open, that AI hardware demand is still accelerating.",
+      "key_finding": "A contract manufacturer at the center of the AI hardware build-out beat by a wide margin and raised the full-year bar \u2014 hard operating evidence, before the open, that AI hardware demand is still accelerating.",
       "sources": [
         {
           "title": "Wall Street Navigator, Jabil Raises Fiscal 2027 Outlook on AI Demand; Shares Jump Pre-Market",
@@ -123,7 +170,7 @@
         },
         {
           "label": "Rate backdrop",
-          "value": "January hike odds sit near 80 to 83 percent across CME FedWatch reports, and the 10-year yield held near 4.84 percent — the rebound runs into a hawkish rate backdrop."
+          "value": "January hike odds sit near 80 to 83 percent across CME FedWatch reports, and the 10-year yield held near 4.84 percent \u2014 the rebound runs into a hawkish rate backdrop."
         }
       ],
       "key_finding": "The morning bounce is narrow and chip-led, not broad: retail sales at 8:30 AM is the first hard test of whether it survives contact with consumer data and an 80-plus percent priced January hike.",
@@ -172,14 +219,14 @@
         },
         {
           "label": "What was absent",
-          "value": "No mention of tariffs, rare earths, or extending the trade truce that expires January 10 — the dinner produced no announced extension."
+          "value": "No mention of tariffs, rare earths, or extending the trade truce that expires January 10 \u2014 the dinner produced no announced extension."
         },
         {
           "label": "Market read-through",
           "value": "Chip stocks rose in premarket trading on the headline, even though Nvidia's reported halt to some China shipments under current rules remains unresolved."
         }
       ],
-      "key_finding": "The chip line is the dinner's only new substantive claim and it rests entirely on Beijing's account: no U.S. confirmation, no chip categories and no truce extension — treat the premarket chip bounce as headline-driven until Washington speaks.",
+      "key_finding": "The chip line is the dinner's only new substantive claim and it rests entirely on Beijing's account: no U.S. confirmation, no chip categories and no truce extension \u2014 treat the premarket chip bounce as headline-driven until Washington speaks.",
       "sources": [
         {
           "title": "Seoul Economic Daily, Trump Says U.S. to Expand Chip Exports to China, Won't Back Taiwan Leader",
@@ -196,55 +243,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-0730-oil-rebounds-api-draw-eia-ahead",
-      "observed_at": "2026-12-16T07:58:11-05:00",
-      "title": "Oil rebounds from four-month lows after a surprise U.S. crude stock draw",
-      "summary": "Oil rose from four-month lows on Wednesday after industry data showed an unexpected drop in United States crude stocks. Brent was up about 1 percent near $84 a barrel and West Texas Intermediate up about 0.8 percent near $76.68 in early trading, after the American Petroleum Institute reported a 1.43 million barrel draw against an expected build. Official inventory data are due at 10:30 AM. Early figures are premarket indications.",
-      "tickers": [],
-      "sectors": [
-        "Oil & Energy",
-        "Commodities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Early prices",
-          "value": "Brent up 84 cents, or 1.0 percent, at $84.01 a barrel at 04:15 GMT; WTI up 60 cents at $76.68, per Reuters reporting. Other early reads put Brent near $83.85 and WTI near $76.56."
-        },
-        {
-          "label": "The draw",
-          "value": "API reported U.S. crude inventories fell 1.43 million barrels in the week to December 11, against expectations of a build of about 500,000 barrels."
-        },
-        {
-          "label": "Caps on the bounce",
-          "value": "Gains were limited by surplus worries and weaker Chinese demand — China's November refinery throughput fell from a year earlier, per the same reporting."
-        },
-        {
-          "label": "What to watch",
-          "value": "The official EIA inventory report at 10:30 AM ET either confirms the API draw or reverses the morning bounce."
-        }
-      ],
-      "key_finding": "Oil's bounce is an inventory surprise off four-month lows, not a trend change: the surplus story that drove Tuesday's settlement lows is still intact until the official 10:30 AM data say otherwise.",
-      "sources": [
-        {
-          "title": "WiseWallet Insights, Oil rebounds from a four-month low after an unexpected fall in US crude stocks (Reuters)",
-          "url": "https://wisewallet.eu/news/oil-rebounds-from-four-month-low-dec-16-2026-api-crude-draw-brent-84"
-        },
-        {
-          "title": "Traders Union, Oil futures edge higher after surprise U.S. inventory draw",
-          "url": "https://tradersunion.com/news/commodities/show/4722011-oil-futures-inventory-draw/"
-        },
-        {
-          "title": "WSJ, U.S. Futures Rebound as Investor Sentiment Remains Mixed",
-          "url": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T08:57:43-05:00",
+  "last_checked_at": "2026-12-16T09:53:32-05:00",
   "last_check_status": "new_findings"
 }
