@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "slot": "2026-12-16T16:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "90d59c7916fe4c3f9d0b86824ecf1cfd",
+  "started_at": "2026-12-16T16:36:29-05:00",
+  "completed_at": "2026-12-16T16:37:55-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "feed_blob_sha": "a59f2d97c0b9ebd73bc752eb529b23b4b549c795",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261216-1630-chip-led-us-close",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stock-market-selloff-chip-stocks",
+      "final_url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stock-market-selloff-chip-stocks",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261216-1630-crude-settles-higher",
+      "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-226-higher-at-usd-7834bbl-brent-g7-settles-usd-301-higher-at-usd-8618bbl",
+      "final_url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-226-higher-at-usd-7834bbl-brent-g7-settles-usd-301-higher-at-usd-8618bbl",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261216-1630-alkermes-hypersomnia-afternoon",
+      "url": "https://finance.yahoo.com/healthcare/articles/alkermes-announces-positive-topline-results-120000546.html",
+      "final_url": "https://finance.yahoo.com/healthcare/articles/alkermes-announces-positive-topline-results-120000546.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

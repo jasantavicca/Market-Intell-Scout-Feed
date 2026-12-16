@@ -1,8 +1,163 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T15:55:42-05:00",
-  "as_of_et": "December 16, 2026 at 03:55 PM UTC-05:00",
+  "generated_at": "2026-12-16T16:37:55-05:00",
+  "as_of_et": "December 16, 2026 at 04:37 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-1630-chip-led-us-close",
+      "observed_at": "2026-12-16T16:37:55-05:00",
+      "title": "Nasdaq closes up 1.5% as chip gains lift U.S. stocks",
+      "summary": "The Nasdaq Composite rose 1.5% and the S&P 500 gained 1.2% at Wednesday’s close, with Micron, Nvidia and other AI-related names helping lead the rebound. The Dow rose 0.4% and the Russell 2000 gained 0.8%. Micron reports Thursday, offering a fresh read on memory pricing, demand and margins.",
+      "tickers": [
+        "QQQ",
+        "SPY",
+        "MU",
+        "NVDA"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Macro and markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Regular-session close",
+          "value": "Nasdaq Composite 23,448.50 (+1.5%); S&P 500 6,974.08 (+1.2%); Dow 47,916.42 (+0.4%); Russell 2000 2,606.77 (+0.8%), rounded per AP."
+        },
+        {
+          "label": "Breadth context",
+          "value": "A 3:20 p.m. ET snapshot showed 2,727 advances against 2,442 declines across three U.S. exchanges. The Nasdaq led at the close."
+        },
+        {
+          "label": "Next checks",
+          "value": "Micron’s December 17 results and whether the broader market participates in any follow-through."
+        }
+      ],
+      "key_finding": "The rebound held through the close and extended beyond tech, while the Nasdaq led the major indexes.",
+      "sources": [
+        {
+          "title": "AP, U.S. index closes",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073"
+        },
+        {
+          "title": "MarketWatch, closing market coverage",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stock-market-selloff-chip-stocks"
+        },
+        {
+          "title": "The Wall Street Journal, U.S. stock close",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2"
+        },
+        {
+          "title": "Micron, December 17 earnings announcement",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-1630-crude-settles-higher",
+      "observed_at": "2026-12-16T16:37:55-05:00",
+      "title": "Brent settles up 3.6% and WTI up about 3% after tanker incidents and U.S. crude draw",
+      "summary": "Brent settled at $86.18 a barrel, up 3.6%, and WTI settled at $78.34, up about 3%. The rally followed reports of tanker incidents near Basra, a separate verified Gulf of Aden attack and a 2.1 million-barrel U.S. commercial crude draw. The settlements confirm the price move. A sustained Gulf export loss remains unquantified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Settlement",
+          "value": "Brent $86.18, up $3.01; WTI $78.34, up $2.26. Reuters and The Wall Street Journal reported the same settlement prices."
+        },
+        {
+          "label": "Market and physical flows",
+          "value": "The Gulf incidents and U.S. crude draw supported prices. U.S. gasoline stocks rose 3.1 million barrels, and the evidence does not establish a sustained loss of export volume."
+        },
+        {
+          "label": "Next checks",
+          "value": "Monitor loaded tanker departures, war-risk costs and freight, product stocks and whether crude holds the gains."
+        }
+      ],
+      "key_finding": "Both crude benchmarks carried their intraday gains into settlement. Export volumes will show whether the tanker incidents materially interrupt supply.",
+      "sources": [
+        {
+          "title": "Reuters via MarketScreener, crude settlement",
+          "url": "https://uk.marketscreener.com/news/oil-prices-edge-higher-on-us-inventory-draw-ce7850dfdc8dfe21"
+        },
+        {
+          "title": "The Wall Street Journal, closing crude futures",
+          "url": "https://www.wsj.com/business/energy-oil/oil-rebounds-after-tuesdays-losses-amid-gulf-shipping-threats-da659859"
+        },
+        {
+          "title": "Newsquawk, WTI and Brent settlement",
+          "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-226-higher-at-usd-7834bbl-brent-g7-settles-usd-301-higher-at-usd-8618bbl"
+        },
+        {
+          "title": "UKMTO, Gulf of Aden warning 250-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf?rev=2747ea4b9f3c4dffb044d600c3658fb9"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261216-1530-gulf-tanker-risk-crude-rebound"
+    },
+    {
+      "id": "scout-20261216-1630-alkermes-hypersomnia-afternoon",
+      "observed_at": "2026-12-16T16:37:55-05:00",
+      "title": "Alkermes rises about 24% intraday after Phase 2 hypersomnia results",
+      "summary": "Alkermes was up about 24% in a 2:06 p.m. ET RTTNews report after the company said its investigational alixorexton met primary and secondary endpoints in a Phase 2 idiopathic hypersomnia study. The reported 24 mg split-dose group improved by 5.3 points versus placebo on the Epworth Sleepiness Scale at eight weeks. Phase 3 and longer-term safety remain the next tests.",
+      "tickers": [
+        "ALKS"
+      ],
+      "sectors": [
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "About +24% in RTTNews’s 2:06 p.m. ET report via Nasdaq."
+        },
+        {
+          "label": "Trial evidence",
+          "value": "Company-reported Phase 2 topline data showed a 5.3-point placebo-adjusted benefit at week eight in the 24 mg split-dose group."
+        },
+        {
+          "label": "Next checks",
+          "value": "Phase 3 design and timing, and whether the full dataset supports the efficacy and safety profile."
+        }
+      ],
+      "key_finding": "The update supports further development for hypersomnia. Later-stage evidence will determine whether the reported effect holds up.",
+      "sources": [
+        {
+          "title": "Nasdaq via RTTNews, afternoon biotech moves",
+          "url": "https://www.nasdaq.com/articles/healthcare-stocks-advance-clinical-updates-alks-24-xene-21-aray-20"
+        },
+        {
+          "title": "Nasdaq, Alkermes release",
+          "url": "https://www.nasdaq.com/articles/alkermes-announces-positive-topline-results-vibrance-3-phase-2-study-alixorexton-patients"
+        },
+        {
+          "title": "Alkermes release via Yahoo Finance",
+          "url": "https://finance.yahoo.com/healthcare/articles/alkermes-announces-positive-topline-results-120000546.html"
+        },
+        {
+          "title": "GuruFocus, intraday market reaction",
+          "url": "https://www.gurufocus.com/news/9259935/alkermes-stocks-surge-233-after-sleep-drug-succeeds-in-midstage-hypersomnia-study"
+        },
+        {
+          "title": "SEC-filed Phase 2 release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-1530-gulf-tanker-risk-crude-rebound",
       "observed_at": "2026-12-16T15:55:42-05:00",
@@ -92,156 +247,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1427-applovin-criteo-binding-offer",
-      "observed_at": "2026-12-16T14:27:29-05:00",
-      "title": "AppLovin makes binding $1.5 billion cash offer for Criteo",
-      "summary": "AppLovin made a binding offer to acquire Criteo for $27.50 per share in cash, valuing its equity at about $1.5 billion, or about $1.2 billion net of cash and marketable securities. Criteo can accept after French works council consultation and its U.S. redomiciliation. If a definitive agreement follows, closing is expected in mid-2027, subject to approvals.",
-      "tickers": [
-        "APP",
-        "CRTO"
-      ],
-      "sectors": [
-        "Advertising technology",
-        "Software and networking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Terms",
-          "value": "$27.50 per share in cash, funded from cash on hand; about $1.5 billion equity value."
-        },
-        {
-          "label": "Structure",
-          "value": "Binding offer under a put option agreement; acceptance follows works council consultation and U.S. redomiciliation."
-        },
-        {
-          "label": "Next checks",
-          "value": "Put option exercise, definitive agreement, shareholder and regulatory approvals; expected closing mid-2027 if agreed."
-        }
-      ],
-      "key_finding": "The offer is binding on AppLovin but is not yet a signed merger; Criteo's acceptance and approvals remain ahead.",
-      "sources": [
-        {
-          "title": "Business Wire, AppLovin binding offer for Criteo",
-          "url": "https://www.businesswire.com/news/home/20261216900641/en/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-$27.50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business"
-        },
-        {
-          "title": "Reuters, AppLovin offers about $1.5 billion for Criteo",
-          "url": "https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/"
-        },
-        {
-          "title": "Motley Fool, why Criteo stock jumped",
-          "url": "https://www.fool.com/investing/2026/12/16/why-criteo-stock-jumped-today/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1231-micron-apple-memory-agreement",
-      "observed_at": "2026-12-16T12:31:50-05:00",
-      "title": "Micron gains after $8.5 billion Apple domestic memory agreement",
-      "summary": "Apple and Micron announced approximately $8.5 billion in direct financial commitments for memory used in Apple cellular modems. Production at Micron’s Virginia facility is expected to begin in 2028 and continue beyond 2030. Reuters reported Micron up 6.3% in its 10:42–10:54 a.m. ET market update.",
-      "tickers": [
-        "MU",
-        "AAPL"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Consumer electronics"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Capacity",
-          "value": "Micron plans more than $1 billion in additional Manassas capacity investment, per the joint announcement."
-        },
-        {
-          "label": "Market move",
-          "value": "WiseView quoted MU +5.87% at 10 a.m. ET; Reuters subsequently reported +6.3%. Intraday, not closing prices."
-        },
-        {
-          "label": "Next checks",
-          "value": "2028 production ramp, purchase timing, capital intensity and memory margins."
-        }
-      ],
-      "key_finding": "The agreement provides evidence of long-duration demand for domestic low-power memory, separate from the AI server cycle; it does not imply immediate recognition of the full commitment as revenue.",
-      "sources": [
-        {
-          "title": "Apple joint announcement",
-          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-        },
-        {
-          "title": "Reuters market update",
-          "url": "https://ca.investing.com/news/economy-news/sp-500-nasdaq-climb-as-rebound-in-chips-leads-tech-higher-5017103"
-        },
-        {
-          "title": "Reuters agreement report",
-          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
-        },
-        {
-          "title": "Micron investor relations",
-          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
-        },
-        {
-          "title": "WiseView 10 a.m. chip snapshot",
-          "url": "https://wiseview.ai/news/semiconductors-stocks-today-2026-12-16"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1231-xenon-depression-pivotal-data",
-      "observed_at": "2026-12-16T12:31:50-05:00",
-      "title": "Xenon advances after positive pivotal depression trial",
-      "summary": "Xenon reported that azetukalner met the primary endpoint in its Phase 3 X-NOVA2 major depressive disorder study, with a 3.94-point greater reduction in HAMD-17 score versus placebo at six weeks. Nexqual reported XENE up 26.68% at 10:41 a.m. ET. The sponsor plans FDA discussions in Q1 2027.",
-      "tickers": [
-        "XENE"
-      ],
-      "sectors": [
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Trial results",
-          "value": "Sponsor also reported improvement on anhedonia and generally consistent tolerability; full data and further regulatory work remain relevant."
-        },
-        {
-          "label": "Market move",
-          "value": "Nexqual 10:41 a.m. ET: $53.63, +26.68%; single-source intraday quote."
-        },
-        {
-          "label": "Next checks",
-          "value": "FDA feedback, other pivotal studies, full safety data and commercialization path."
-        }
-      ],
-      "key_finding": "Positive pivotal evidence supports continued psychiatric development but does not establish regulatory approval.",
-      "sources": [
-        {
-          "title": "SEC company release",
-          "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm"
-        },
-        {
-          "title": "Fintel coverage via Nasdaq",
-          "url": "https://www.nasdaq.com/articles/xenon-announces-positive-topline-data-phase-3-x-nova2-trial-azetukalner-major-depressive"
-        },
-        {
-          "title": "Nexqual intraday movers",
-          "url": "https://nexqual.com/discover/movers"
-        },
-        {
-          "title": "Sponsor release via Yahoo",
-          "url": "https://finance.yahoo.com/healthcare/articles/xenon-announces-positive-topline-data-120000555.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T15:55:42-05:00",
+  "last_checked_at": "2026-12-16T16:37:55-05:00",
   "last_check_status": "new_findings"
 }
