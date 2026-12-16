@@ -1,8 +1,221 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T11:34:54-05:00",
+  "generated_at": "2026-12-16T11:34:55-05:00",
   "as_of_et": "December 16, 2026 at 11:34 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-1134-eia-crude-draw-products-build",
+      "observed_at": "2026-12-16T11:34:55-05:00",
+      "title": "EIA reports 2.1 million-barrel U.S. crude draw as gasoline stocks rise",
+      "summary": "U.S. commercial crude inventories fell by about 2.1 million barrels to 422.5 million in the week ended December 11, confirming the direction of the earlier API estimate. Gasoline and distillate stocks rose. Brent and WTI had already bounced from four-month lows before the government report, leaving the post-release price response and sustained Gulf shipment volumes as the next tests.",
+      "tickers": [
+        "BZ=F",
+        "CL=F"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Oil shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Official inventory update",
+          "value": "The 10:30 a.m. ET EIA release showed commercial crude down about 2.1 million barrels, gasoline up 3.1 million and distillates up roughly 0.6 million."
+        },
+        {
+          "label": "Supply context",
+          "value": "U.S. crude imports fell by 944,000 barrels a day from the prior week. Bloomberg reported that Gulf flows had been recovering despite attacks near Fujairah."
+        },
+        {
+          "label": "Earlier market snapshot",
+          "value": "In its 9:36 a.m. ET dispatch, The Wall Street Journal quoted WTI at $78.08 (+2.6%) and Brent at $85.47 (+2.8%), before the EIA release."
+        },
+        {
+          "label": "Next checks",
+          "value": "Watch whether crude retains the early gains, whether product stocks continue to rise, and whether loaded Gulf shipments and route-specific freight confirm any new disruption."
+        }
+      ],
+      "key_finding": "The official U.S. crude draw corroborated the earlier API direction. Rising product stocks and reported resilient Gulf flows leave wider supply tightness uncertain.",
+      "sources": [
+        {
+          "title": "StreetInsider, EIA inventory release",
+          "url": "https://www.streetinsider.com/Commodities/Crude%2BInventory%2BFell%2B2.1%2BMillion%2BBarrels%2BLast%2BWeek%2B-%2BEIA/27483352.html"
+        },
+        {
+          "title": "EIA weekly petroleum report",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/"
+        },
+        {
+          "title": "Sigmanomics, December 16 EIA crude release",
+          "url": "https://sigmanomics.com/us/eia-crude-oil-stocks-change"
+        },
+        {
+          "title": "WSJ, early crude futures",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8"
+        },
+        {
+          "title": "Bloomberg via Energy Connects, Gulf flows",
+          "url": "https://www.energyconnects.com/news/oil/2026/december/oil-holds-near-four-month-low-as-hormuz-flows-remain-resilient/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-1134-alkermes-hypersomnia-phase-two",
+      "observed_at": "2026-12-16T11:34:55-05:00",
+      "title": "Alkermes gains 19% on Phase 2 hypersomnia readout",
+      "summary": "Alkermes rose 19.1% to $63.59 in RTTNews’s 10:32 a.m. ET report after announcing that alixorexton met primary and secondary endpoints in its Phase 2 idiopathic hypersomnia study. The company reported improvements in daytime sleepiness and symptom severity versus placebo at eight weeks. The findings are top-line results, with Phase 3 and longer-term evidence still ahead.",
+      "tickers": [
+        "ALKS"
+      ],
+      "sectors": [
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "ALKS +19.10% to $63.59, in RTTNews’s 10:32 a.m. ET report."
+        },
+        {
+          "label": "Catalyst",
+          "value": "Vibrance-3 enrolled 141 adults with idiopathic hypersomnia. The company reported nominal statistical significance on reported efficacy endpoints."
+        },
+        {
+          "label": "Next checks",
+          "value": "Look for the full data, durability and safety findings, and the Phase 3 design and timeline."
+        }
+      ],
+      "key_finding": "The Phase 2 readout supports further development in idiopathic hypersomnia. Phase 3 will test how consistently the benefit and tolerability hold up.",
+      "sources": [
+        {
+          "title": "Alkermes, Vibrance-3 topline results",
+          "url": "https://investor.alkermes.com/news-releases/news-release-details/alkermes-announces-positive-topline-results-vibrance-3-phase-2"
+        },
+        {
+          "title": "RTTNews, December 16 price report",
+          "url": "https://www.rttnews.com/3723783/alkermes-stock-gains-19-on-positive-topline-data-from-idiopathic-hypersomnia-study.aspx"
+        },
+        {
+          "title": "Investor’s Business Daily, Alkermes trial and market reaction",
+          "url": "https://www.investors.com/news/technology/alkermes-stock-idiopathic-hypersomnia-treatment/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-1134-us-factory-output-contracts",
+      "observed_at": "2026-12-16T11:34:55-05:00",
+      "title": "U.S. flash PMI slows as factory output contracts",
+      "summary": "S&P Global’s flash U.S. composite PMI declined to 51.3 in December from 53.7 in November, signaling slower private-sector growth. Its factory output gauge slipped to 49.2 from 53.1, the first contraction since May 2025, even as the headline manufacturing PMI stayed above 50. Input costs rose faster while businesses reported weaker growth in new orders.",
+      "tickers": [
+        "SPY",
+        "IWM"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Industrials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Release time",
+          "value": "December flash surveys were released at 9:45 a.m. ET."
+        },
+        {
+          "label": "Growth details",
+          "value": "Composite 51.3 versus 53.7, manufacturing PMI 52.2 versus 53.8, factory output 49.2 versus 53.1, and services PMI 51.7 versus 53.8."
+        },
+        {
+          "label": "Market context",
+          "value": "AP’s 10:15 a.m. ET snapshot showed the Nasdaq up 0.9% with the Dow slightly lower. The same report put the 10-year Treasury yield at 4.87%, up from 4.84% late Tuesday."
+        },
+        {
+          "label": "Next checks",
+          "value": "Compare final December PMIs and subsequent orders and production releases with the preliminary signal."
+        }
+      ],
+      "key_finding": "The early December survey showed factory production contracting as broad growth slowed and input pressure persisted.",
+      "sources": [
+        {
+          "title": "Stock Analysis, December flash PMI report",
+          "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+        },
+        {
+          "title": "Kitco, December flash PMI report",
+          "url": "https://www.kitco.com/news/article/2026-12-16/spot-gold-trades-3646oz-us-flash-sp-global-composite-pmi-falls-513-december"
+        },
+        {
+          "title": "Newsquawk, December flash composite PMI",
+          "url": "https://www.newsquawk.com/headlines/us-sp-global-composite-pmi-flash-dec-513-prev-537"
+        },
+        {
+          "title": "Trading Economics, December manufacturing PMI",
+          "url": "https://tradingeconomics.com/united-states/manufacturing-pmi/news/610291"
+        },
+        {
+          "title": "Reuters, December U.S. flash PMI",
+          "url": "https://www.investing.com/news/economy-news/us-business-activity-slows-sharply-as-factory-output-contracts-survey-shows-5090427"
+        },
+        {
+          "title": "Dow Jones via MarketScreener, flash PMI coverage",
+          "url": "https://www.marketscreener.com/news/u-s-business-activity-expands-at-slower-pace-in-december-ce7850dcdb8bf620"
+        },
+        {
+          "title": "Associated Press, early stock and Treasury moves",
+          "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-1134-ge-vernova-doubles-dividend",
+      "observed_at": "2026-12-16T11:34:55-05:00",
+      "title": "GE Vernova rises after doubling its quarterly dividend",
+      "summary": "GE Vernova gained 5.4% to $744.00 in the 10:20 a.m. ET Stock Analysis snapshot after the board doubled its quarterly dividend from $0.50 to $1.00. The company cited cash generation and pointed to its October increase in the existing buyback authorization to $20 billion. Backlog conversion and sustained free cash flow remain the tests for the power-equipment outlook.",
+      "tickers": [
+        "GEV"
+      ],
+      "sectors": [
+        "Power generation",
+        "Grid equipment"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "GEV +5.36% to $744.00 at 10:20 a.m. ET, per Stock Analysis."
+        },
+        {
+          "label": "Dividend",
+          "value": "The board declared $1.00 per share, payable February 9, 2027, to holders of record January 12. The $20 billion repurchase authorization dates to October."
+        },
+        {
+          "label": "Next checks",
+          "value": "Monitor order conversion, cash flow from the power and electrification segments, and customer timing for data-center-related projects."
+        }
+      ],
+      "key_finding": "The payout increase is a company-specific signal about capital return and management’s expectations for cash generation.",
+      "sources": [
+        {
+          "title": "GE Vernova, dividend announcement",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board"
+        },
+        {
+          "title": "Stock Analysis, GE Vernova intraday quote",
+          "url": "https://stockanalysis.com/stocks/gev/"
+        },
+        {
+          "title": "Barron’s, GE Vernova dividend and market context",
+          "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-buyback-ai-9a71275f"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-1134-jabil-results-correction",
       "observed_at": "2026-12-16T11:34:54-05:00",
@@ -31,10 +244,10 @@
         },
         {
           "label": "What to watch",
-          "value": "Lennar reports after today's close and Micron on Thursday \u2014 the next reads on housing demand and AI memory pricing."
+          "value": "Lennar reports after today's close and Micron on Thursday — the next reads on housing demand and AI memory pricing."
         }
       ],
-      "key_finding": "A contract manufacturer at the center of the AI hardware build-out is raising its year on real orders \u2014 $27.6 billion of guided AI revenue is the hard number behind the morning's chip strength.",
+      "key_finding": "A contract manufacturer at the center of the AI hardware build-out is raising its year on real orders — $27.6 billion of guided AI revenue is the hard number behind the morning's chip strength.",
       "sources": [
         {
           "title": "Wall Street Navigator, Jabil Raises Fiscal 2027 Outlook on AI Demand; Shares Jump Pre-Market",
@@ -47,202 +260,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261216-0953-open-bounce-third-attempt"
-    },
-    {
-      "id": "scout-20261216-0830-retail-sales-flat-core-strong",
-      "observed_at": "2026-12-16T08:57:43-05:00",
-      "title": "November retail sales flat overall, but core spending rose 0.7 percent",
-      "summary": "United States retail sales were unchanged in November at $748.7 billion, matching forecasts, as a 5.3 percent drop in gasoline-station receipts offset gains elsewhere. Sales excluding autos, gasoline, building materials and food services, the core measure closest to consumer spending in gross domestic product, rose 0.7 percent, beating the 0.4 percent forecast. October's headline was revised up to a 0.3 percent gain.",
-      "tickers": [
-        "XRT",
-        "SPY"
-      ],
-      "sectors": [
-        "Macro Markets",
-        "Consumer"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Headline",
-          "value": "Retail sales were $748.7 billion in November, unchanged (0.0 percent) on the month, in line with consensus; October was revised up to +0.3 percent from +0.2 percent, and sales were up 6.2 percent from a year earlier."
-        },
-        {
-          "label": "Core spending",
-          "value": "Core retail sales (excluding autos, gasoline, building materials and food services) rose 0.7 percent, versus a 0.4 percent forecast, after a revised +0.4 percent in October."
-        },
-        {
-          "label": "Gasoline drag",
-          "value": "Gasoline-station receipts fell 5.3 percent as the national average gasoline price fell about 11 percent in November, per Energy Information Administration data cited in reporting of the release."
-        },
-        {
-          "label": "Category gains",
-          "value": "Clothing stores rose 1.8 percent, non-store retailers 0.9 percent and food services 0.8 percent, per Census figures reported after the release."
-        }
-      ],
-      "key_finding": "The flat headline masks resilient underlying spending: cheaper gasoline pulled the total down while core holiday spending beat forecasts, leaving the consumer picture stronger than the headline suggests.",
-      "sources": [
-        {
-          "title": "Reuters, US retail sales unchanged in November as expected",
-          "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
-        },
-        {
-          "title": "Kabuto Wire, US retail sales 0.0% in November",
-          "url": "https://kabutowire.com/en/news/us-retail-sales-2026-11"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-0730-jabil-beat-raise-ai-outlook",
-      "observed_at": "2026-12-16T07:58:11-05:00",
-      "title": "Jabil beats and raises its fiscal 2027 outlook on AI demand; shares jump premarket",
-      "summary": "Jabil beat expectations before the open on Wednesday. Fiscal first-quarter revenue was $12.5 billion and core earnings were $4.96 a share, against estimates near $4.09 and $11.0 billion. The company raised its fiscal 2027 outlook to $50.4 billion in revenue and $22.25 in core earnings, with artificial-intelligence-related revenue guided to about $27.6 billion. Shares traded about 11 percent higher in premarket trading; premarket figures are early and thin.",
-      "tickers": [
-        "JBL"
-      ],
-      "sectors": [
-        "Electronics Manufacturing",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Results",
-          "value": "Fiscal Q1 revenue $12.5 billion and core EPS $4.96, versus estimates near $4.09 EPS and $11.03 billion revenue; GAAP diluted EPS was $3.88."
-        },
-        {
-          "label": "Raised outlook",
-          "value": "Fiscal 2027 revenue guided to $50.4 billion, core EPS to $22.25, core operating margin 6.5 percent, adjusted free cash flow above $1.8 billion."
-        },
-        {
-          "label": "AI revenue",
-          "value": "AI-related revenue guided to about $27.6 billion for fiscal 2027, up 92 percent, per the company's release as reported from its SEC filing."
-        },
-        {
-          "label": "Premarket move",
-          "value": "Shares traded at $264.49 at 7:39 AM, up 11.34 percent from Tuesday's $237.56 close, on about 145,000 shares \u2014 thin premarket volume."
-        }
-      ],
-      "key_finding": "A contract manufacturer at the center of the AI hardware build-out beat by a wide margin and raised the full-year bar \u2014 hard operating evidence, before the open, that AI hardware demand is still accelerating.",
-      "sources": [
-        {
-          "title": "Wall Street Navigator, Jabil Raises Fiscal 2027 Outlook on AI Demand; Shares Jump Pre-Market",
-          "url": "https://wallstreetnavigator.com/news/jabil-raises-fiscal-2027-outlook-on-ai-demand-shares-jump-pre-market"
-        },
-        {
-          "title": "Kabuto Wire, Jabil (JBL) raises fiscal 2027 revenue outlook to $50.4 billion",
-          "url": "https://kabutowire.com/en/news/jabil-jbl-raises-fiscal-2027-revenue-outlook-to-50-4-billion"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-0730-futures-rebound-retail-sales-830",
-      "observed_at": "2026-12-16T07:58:11-05:00",
-      "title": "Futures rebound, led by chips, ahead of November retail sales at 8:30 AM",
-      "summary": "Stock futures rose in premarket trading after Tuesday's sell-off erased the Dow's gain for 2026. S&P 500 futures were up about 0.6 percent, Nasdaq-100 futures about 1.0 percent and Dow futures slightly higher across early reports, led by chip stocks. November retail sales are due at 8:30 AM, with a flat headline expected after October's 0.2 percent rise. Premarket figures are early indications, not opening prices.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA"
-      ],
-      "sectors": [
-        "Macro Markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket futures",
-          "value": "At about 6:44 AM: S&P 500 futures 6,999.00, up 0.56 percent; Nasdaq-100 futures 26,280.75, up 1.02 percent; Dow futures 48,208.00, up 0.14 percent; Russell 2000 futures up 0.26 percent."
-        },
-        {
-          "label": "Chip leadership",
-          "value": "Micron rose about 3.1 to 3.6 percent premarket, AMD about 2.3 to 2.9 percent and Nvidia about 1 to 1.6 percent across early reports, ahead of Micron's Thursday earnings."
-        },
-        {
-          "label": "The 8:30 AM test",
-          "value": "November retail sales consensus is flat (0.0 percent) after +0.2 percent in October; the control group is forecast up 0.4 percent. Flash PMIs follow at 9:45 AM and oil inventories at 10:30 AM."
-        },
-        {
-          "label": "Rate backdrop",
-          "value": "January hike odds sit near 80 to 83 percent across CME FedWatch reports, and the 10-year yield held near 4.84 percent \u2014 the rebound runs into a hawkish rate backdrop."
-        }
-      ],
-      "key_finding": "The morning bounce is narrow and chip-led, not broad: retail sales at 8:30 AM is the first hard test of whether it survives contact with consumer data and an 80-plus percent priced January hike.",
-      "sources": [
-        {
-          "title": "Capitalist Labs, Market Movers for Wednesday, December 16, 2026: Retail Sales, Futures Rebound and the Trump-Xi Chip Offer",
-          "url": "https://capitalistlabs.com/2026/12/16/market-movers-december-16-2026/"
-        },
-        {
-          "title": "TipRanks, Stock Market Today, Dec. 16: Investors Eye November Retail Sales and Nvidia Updates",
-          "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
-        },
-        {
-          "title": "The Boom Bust, Pre-Market Brief: Wednesday, December 16, 2026",
-          "url": "https://www.theboombust.com/post/pre-market-brief-wednesday-december-16-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-0730-beijing-says-trump-offered-more-chip-exports",
-      "observed_at": "2026-12-16T07:58:11-05:00",
-      "title": "Beijing says Trump offered Xi more U.S. chip exports; Washington has not confirmed",
-      "summary": "China's Xinhua news agency said President Trump told President Xi at Tuesday's Doral dinner that the United States is willing to export more chips to China, and that the two sides agreed to cooperate on semiconductors. The readout named no chip types, volumes or rule changes, and mentioned neither tariffs nor the January 10 truce expiry. Washington had issued no readout and had not confirmed the chip remarks in the reports checked. This is Beijing's account only.",
-      "tickers": [
-        "NVDA",
-        "MU",
-        "AMD",
-        "AVGO"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "International",
-        "Trade"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Beijing's readout",
-          "value": "Xinhua, published December 16, quotes Trump as willing to export more semiconductors to China and says the leaders agreed to cooperate in the sector for mutual benefit; no types, volumes or licence changes were disclosed."
-        },
-        {
-          "label": "U.S. side",
-          "value": "No White House readout and no U.S. confirmation of the chip remarks in the reports checked; U.S. aides said only that the dinner and discussion lasted about two and a half hours."
-        },
-        {
-          "label": "What was absent",
-          "value": "No mention of tariffs, rare earths, or extending the trade truce that expires January 10 \u2014 the dinner produced no announced extension."
-        },
-        {
-          "label": "Market read-through",
-          "value": "Chip stocks rose in premarket trading on the headline, even though Nvidia's reported halt to some China shipments under current rules remains unresolved."
-        }
-      ],
-      "key_finding": "The chip line is the dinner's only new substantive claim and it rests entirely on Beijing's account: no U.S. confirmation, no chip categories and no truce extension \u2014 treat the premarket chip bounce as headline-driven until Washington speaks.",
-      "sources": [
-        {
-          "title": "Seoul Economic Daily, Trump Says U.S. to Expand Chip Exports to China, Won't Back Taiwan Leader",
-          "url": "https://en.sedaily.com/world/2026/12/16/trump-says-us-willing-to-export-more-chips-to-china-1"
-        },
-        {
-          "title": "Morningstar / Dow Jones, China, U.S. Agree to Cooperate on Semiconductors, State Media Says",
-          "url": "https://www.morningstar.com/news/dow-jones/2026121648/china-us-agree-to-cooperate-on-semiconductors-state-media-says"
-        },
-        {
-          "title": "CNBC via Huelv, Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-          "url": "https://huelv.com/newsroom/105396-trump-tells-xi-u-s-is-willing-to-export-more-chips-to-china-xinhua-says"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T11:34:54-05:00",
+  "last_checked_at": "2026-12-16T11:34:55-05:00",
   "last_check_status": "new_findings"
 }

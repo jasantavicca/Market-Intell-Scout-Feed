@@ -1,10 +1,10 @@
 {
   "version": 1,
   "slot": "2026-12-16T11:30:00-05:00",
-  "operator": "claude-fallback",
-  "attempt_id": "6c585687007c421ebea4ffbeacaea375",
-  "started_at": "2026-12-16T11:34:24-05:00",
-  "completed_at": "2026-12-16T11:34:54-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "0e8a4b097e7740f484357e8305e05e5e",
+  "started_at": "2026-12-16T11:32:36-05:00",
+  "completed_at": "2026-12-16T11:34:55-05:00",
   "coverage": [
     "healthcare",
     "international",
@@ -14,22 +14,42 @@
     "semiconductors_ai",
     "software_networking"
   ],
-  "outcome": "repair",
-  "incident": "INC-2026-12-16-01",
-  "feed_blob_sha": "97205069ce13915e3adc1b11761f4b77b910344c",
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "c4c9e8e925d462e5201aa24d74a982a03cd540d8",
+  "feed_blob_sha": "1862b10bee3ab30a5304c6d697f6d569bd20fbeb",
   "feed_status": "new_findings",
   "source_checks": [
     {
-      "item_id": "scout-20261216-1134-jabil-results-correction",
-      "url": "https://wallstreetnavigator.com/news/jabil-raises-fiscal-2027-outlook-on-ai-demand-shares-jump-pre-market",
-      "final_url": "https://wallstreetnavigator.com/news/jabil-raises-fiscal-2027-outlook-on-ai-demand-shares-jump-pre-market",
+      "item_id": "scout-20261216-1134-eia-crude-draw-products-build",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "final_url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261216-1134-alkermes-hypersomnia-phase-two",
+      "url": "https://www.rttnews.com/3723783/alkermes-stock-gains-19-on-positive-topline-data-from-idiopathic-hypersomnia-study.aspx",
+      "final_url": "https://www.rttnews.com/3723783/alkermes-stock-gains-19-on-positive-topline-data-from-idiopathic-hypersomnia-study.aspx",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261216-1134-us-factory-output-contracts",
+      "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+      "final_url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
       "http_status": 200,
       "prior_failures": []
     },
     {
-      "item_id": "scout-20261216-1134-jabil-results-correction",
-      "url": "https://kabutowire.com/en/news/jabil-jbl-raises-fiscal-2027-revenue-outlook-to-50-4-billion",
-      "final_url": "https://kabutowire.com/en/news/jabil-jbl-raises-fiscal-2027-revenue-outlook-to-50-4-billion",
+      "item_id": "scout-20261216-1134-ge-vernova-doubles-dividend",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
+      "final_url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
       "http_status": 200,
       "prior_failures": []
     }
