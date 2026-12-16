@@ -1,8 +1,52 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-15T17:55:16-05:00",
-  "as_of_et": "December 15, 2026 at 05:55 PM UTC-05:00",
+  "generated_at": "2026-12-15T19:28:04-05:00",
+  "as_of_et": "December 15, 2026 at 07:28 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261215-1927-pfizer-soft-2027-outlook",
+      "observed_at": "2026-12-15T19:28:04-05:00",
+      "title": "Pfizer tells investors 2027 will be another tough year",
+      "summary": "Pfizer guided investors to another difficult year in 2027 before conditions improve, per an evening closing wrap of Tuesday's session \u2014 a soft outlook from a defensive bellwether on a day defensives were supposed to shelter. The warning lands with the Dow negative for 2026 and January hike odds near four in five. Tonight brings a Trump\u2013Xi dinner on the G20 sidelines in Florida; Wednesday opens with November retail sales at 8:30 AM. Single-source this evening.",
+      "tickers": [
+        "PFE"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Pfizer outlook",
+          "value": "Management framed 2027 as another tough year before improvement, per Trade and Ticker's closing wrap; no figures were published in the wrap, so treat the detail as directional until the company's own release is checked."
+        },
+        {
+          "label": "Tonight",
+          "value": "President Trump and President Xi are scheduled to dine at the Doral resort on the sidelines of the Miami G20; prediction markets price a high chance of a trade-truce extension, and any tariff headline could move overnight futures."
+        },
+        {
+          "label": "Wednesday's calendar",
+          "value": "November retail sales 8:30 AM (consensus flat), industrial production 9:15 AM, flash PMI 9:45 AM, EIA crude stocks 10:30 AM; WTI crude touched a four-month low near $76 Tuesday."
+        },
+        {
+          "label": "What to watch",
+          "value": "Any readout from the Trump\u2013Xi dinner overnight, then whether retail sales beat the flat consensus \u2014 the first hard consumer read since the hike repricing."
+        }
+      ],
+      "key_finding": "Even the defensives are guiding cautiously into 2027; the evening's risk sits in headlines \u2014 a trade dinner tonight and the consumer print at 8:30 AM decide whether Tuesday's close was capitulation or a waypoint.",
+      "sources": [
+        {
+          "title": "Trade and Ticker, Closing Wrap Dec 15 \u2014 Oracle Soars as Nvidia Hits a New Low, Plus Pfizer's Outlook and HEICO Earnings",
+          "url": "https://tradeandticker.com/podcast/2026-12-15/evening"
+        },
+        {
+          "title": "Trade Club AI, Post-Market Report \u2014 Tuesday, December 15, 2026",
+          "url": "https://tradeclub-ai-reports.mwtradecoaching.com/market-wrap/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261215-1754-industrial-earnings-beats-after-hours",
       "observed_at": "2026-12-15T17:55:16-05:00",
@@ -212,51 +256,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261215-1504-qatar-lng-ras-laffan-activity",
-      "observed_at": "2026-12-15T15:04:37-05:00",
-      "title": "Satellite data point to broader LNG activity at Qatar\u2019s Ras Laffan",
-      "summary": "Bloomberg\u2019s December 15 satellite analysis found heat signatures at 11 of 12 operable Ras Laffan liquefaction trains on December 14. Bloomberg also reported higher shipments, while Hormuz attacks remain a transit risk. Heat signatures indicate activity and provide limited information about utilization.",
-      "tickers": [],
-      "sectors": [
-        "LNG",
-        "Oil and shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Production signal",
-          "value": "Bloomberg observed thermal activity at 11 operable units. Two other trains were severely damaged earlier in the year."
-        },
-        {
-          "label": "Shipping context",
-          "value": "MARAD continues to list its Gulf and Strait of Hormuz attack advisory as active."
-        },
-        {
-          "label": "Next checks",
-          "value": "Watch cargo departures, sustained vessel transit and QatarEnergy production disclosures to assess how much export supply has returned."
-        }
-      ],
-      "key_finding": "Activity at more trains is an early supply-recovery signal. Sustained loadings and transits will show how much LNG actually reaches buyers.",
-      "sources": [
-        {
-          "title": "Bloomberg via gCaptain, satellite and shipping analysis",
-          "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/"
-        },
-        {
-          "title": "The Port Journal, syndicated Bloomberg satellite analysis",
-          "url": "https://www.theportjournal.com/article/qatar-appears-to-resume-nearly-all-operable-lng-production-units"
-        },
-        {
-          "title": "U.S. Maritime Administration, active shipping advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-15T17:55:16-05:00",
+  "last_checked_at": "2026-12-15T19:28:04-05:00",
   "last_check_status": "new_findings"
 }
