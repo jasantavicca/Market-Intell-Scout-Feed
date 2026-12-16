@@ -1,8 +1,157 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T11:34:55-05:00",
-  "as_of_et": "December 16, 2026 at 11:34 AM UTC-05:00",
+  "generated_at": "2026-12-16T12:31:50-05:00",
+  "as_of_et": "December 16, 2026 at 12:31 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-1231-micron-apple-memory-agreement",
+      "observed_at": "2026-12-16T12:31:50-05:00",
+      "title": "Micron gains after $8.5 billion Apple domestic memory agreement",
+      "summary": "Apple and Micron announced approximately $8.5 billion in direct financial commitments for memory used in Apple cellular modems. Production at Micron’s Virginia facility is expected to begin in 2028 and continue beyond 2030. Reuters reported Micron up 6.3% in its 10:42–10:54 a.m. ET market update.",
+      "tickers": [
+        "MU",
+        "AAPL"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Consumer electronics"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Capacity",
+          "value": "Micron plans more than $1 billion in additional Manassas capacity investment, per the joint announcement."
+        },
+        {
+          "label": "Market move",
+          "value": "WiseView quoted MU +5.87% at 10 a.m. ET; Reuters subsequently reported +6.3%. Intraday, not closing prices."
+        },
+        {
+          "label": "Next checks",
+          "value": "2028 production ramp, purchase timing, capital intensity and memory margins."
+        }
+      ],
+      "key_finding": "The agreement provides evidence of long-duration demand for domestic low-power memory, separate from the AI server cycle; it does not imply immediate recognition of the full commitment as revenue.",
+      "sources": [
+        {
+          "title": "Apple joint announcement",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "title": "Reuters market update",
+          "url": "https://ca.investing.com/news/economy-news/sp-500-nasdaq-climb-as-rebound-in-chips-leads-tech-higher-5017103"
+        },
+        {
+          "title": "Reuters agreement report",
+          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+        },
+        {
+          "title": "Micron investor relations",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+        },
+        {
+          "title": "WiseView 10 a.m. chip snapshot",
+          "url": "https://wiseview.ai/news/semiconductors-stocks-today-2026-12-16"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-1231-xenon-depression-pivotal-data",
+      "observed_at": "2026-12-16T12:31:50-05:00",
+      "title": "Xenon advances after positive pivotal depression trial",
+      "summary": "Xenon reported that azetukalner met the primary endpoint in its Phase 3 X-NOVA2 major depressive disorder study, with a 3.94-point greater reduction in HAMD-17 score versus placebo at six weeks. Nexqual reported XENE up 26.68% at 10:41 a.m. ET. The sponsor plans FDA discussions in Q1 2027.",
+      "tickers": [
+        "XENE"
+      ],
+      "sectors": [
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Trial results",
+          "value": "Sponsor also reported improvement on anhedonia and generally consistent tolerability; full data and further regulatory work remain relevant."
+        },
+        {
+          "label": "Market move",
+          "value": "Nexqual 10:41 a.m. ET: $53.63, +26.68%; single-source intraday quote."
+        },
+        {
+          "label": "Next checks",
+          "value": "FDA feedback, other pivotal studies, full safety data and commercialization path."
+        }
+      ],
+      "key_finding": "Positive pivotal evidence supports continued psychiatric development but does not establish regulatory approval.",
+      "sources": [
+        {
+          "title": "SEC company release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm"
+        },
+        {
+          "title": "Fintel coverage via Nasdaq",
+          "url": "https://www.nasdaq.com/articles/xenon-announces-positive-topline-data-phase-3-x-nova2-trial-azetukalner-major-depressive"
+        },
+        {
+          "title": "Nexqual intraday movers",
+          "url": "https://nexqual.com/discover/movers"
+        },
+        {
+          "title": "Sponsor release via Yahoo",
+          "url": "https://finance.yahoo.com/healthcare/articles/xenon-announces-positive-topline-data-120000555.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-1231-stm-aws-optical-contract",
+      "observed_at": "2026-12-16T12:31:50-05:00",
+      "title": "STMicroelectronics expands AWS optical interconnect supply agreement",
+      "summary": "STMicroelectronics announced another multiyear, multibillion-dollar AWS commercial agreement, this time centered on optical interconnect laser supply. Reuters reported additional warrants and a separate acquisition of Almae laser technology and manufacturing capacity. A dated 8:30 a.m. ET premarket snapshot reported STM up 8.67%.",
+      "tickers": [
+        "STM",
+        "AMZN"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Networking",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Capacity",
+          "value": "Reuters reported planned investment exceeding $250 million at the Tours facility."
+        },
+        {
+          "label": "Economics",
+          "value": "New warrants could increase Amazon’s potential ownership; Reuters reported combined potential holdings of 4.3%."
+        },
+        {
+          "label": "Next checks",
+          "value": "Production ramp, contracted volume, margins and customer concentration."
+        }
+      ],
+      "key_finding": "A named hyperscaler supply agreement supports optical interconnect demand; the timing and profitability of capacity deployment remain uncertain.",
+      "sources": [
+        {
+          "title": "STMicroelectronics release",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086"
+        },
+        {
+          "title": "Prebell 8:30 a.m. snapshot",
+          "url": "https://prebell.laldinsoft.com/day/2026-12-16"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-1134-eia-crude-draw-products-build",
       "observed_at": "2026-12-16T11:34:55-05:00",
@@ -104,164 +253,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1134-us-factory-output-contracts",
-      "observed_at": "2026-12-16T11:34:55-05:00",
-      "title": "U.S. flash PMI slows as factory output contracts",
-      "summary": "S&P Global’s flash U.S. composite PMI declined to 51.3 in December from 53.7 in November, signaling slower private-sector growth. Its factory output gauge slipped to 49.2 from 53.1, the first contraction since May 2025, even as the headline manufacturing PMI stayed above 50. Input costs rose faster while businesses reported weaker growth in new orders.",
-      "tickers": [
-        "SPY",
-        "IWM"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Release time",
-          "value": "December flash surveys were released at 9:45 a.m. ET."
-        },
-        {
-          "label": "Growth details",
-          "value": "Composite 51.3 versus 53.7, manufacturing PMI 52.2 versus 53.8, factory output 49.2 versus 53.1, and services PMI 51.7 versus 53.8."
-        },
-        {
-          "label": "Market context",
-          "value": "AP’s 10:15 a.m. ET snapshot showed the Nasdaq up 0.9% with the Dow slightly lower. The same report put the 10-year Treasury yield at 4.87%, up from 4.84% late Tuesday."
-        },
-        {
-          "label": "Next checks",
-          "value": "Compare final December PMIs and subsequent orders and production releases with the preliminary signal."
-        }
-      ],
-      "key_finding": "The early December survey showed factory production contracting as broad growth slowed and input pressure persisted.",
-      "sources": [
-        {
-          "title": "Stock Analysis, December flash PMI report",
-          "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
-        },
-        {
-          "title": "Kitco, December flash PMI report",
-          "url": "https://www.kitco.com/news/article/2026-12-16/spot-gold-trades-3646oz-us-flash-sp-global-composite-pmi-falls-513-december"
-        },
-        {
-          "title": "Newsquawk, December flash composite PMI",
-          "url": "https://www.newsquawk.com/headlines/us-sp-global-composite-pmi-flash-dec-513-prev-537"
-        },
-        {
-          "title": "Trading Economics, December manufacturing PMI",
-          "url": "https://tradingeconomics.com/united-states/manufacturing-pmi/news/610291"
-        },
-        {
-          "title": "Reuters, December U.S. flash PMI",
-          "url": "https://www.investing.com/news/economy-news/us-business-activity-slows-sharply-as-factory-output-contracts-survey-shows-5090427"
-        },
-        {
-          "title": "Dow Jones via MarketScreener, flash PMI coverage",
-          "url": "https://www.marketscreener.com/news/u-s-business-activity-expands-at-slower-pace-in-december-ce7850dcdb8bf620"
-        },
-        {
-          "title": "Associated Press, early stock and Treasury moves",
-          "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1134-ge-vernova-doubles-dividend",
-      "observed_at": "2026-12-16T11:34:55-05:00",
-      "title": "GE Vernova rises after doubling its quarterly dividend",
-      "summary": "GE Vernova gained 5.4% to $744.00 in the 10:20 a.m. ET Stock Analysis snapshot after the board doubled its quarterly dividend from $0.50 to $1.00. The company cited cash generation and pointed to its October increase in the existing buyback authorization to $20 billion. Backlog conversion and sustained free cash flow remain the tests for the power-equipment outlook.",
-      "tickers": [
-        "GEV"
-      ],
-      "sectors": [
-        "Power generation",
-        "Grid equipment"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday move",
-          "value": "GEV +5.36% to $744.00 at 10:20 a.m. ET, per Stock Analysis."
-        },
-        {
-          "label": "Dividend",
-          "value": "The board declared $1.00 per share, payable February 9, 2027, to holders of record January 12. The $20 billion repurchase authorization dates to October."
-        },
-        {
-          "label": "Next checks",
-          "value": "Monitor order conversion, cash flow from the power and electrification segments, and customer timing for data-center-related projects."
-        }
-      ],
-      "key_finding": "The payout increase is a company-specific signal about capital return and management’s expectations for cash generation.",
-      "sources": [
-        {
-          "title": "GE Vernova, dividend announcement",
-          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board"
-        },
-        {
-          "title": "Stock Analysis, GE Vernova intraday quote",
-          "url": "https://stockanalysis.com/stocks/gev/"
-        },
-        {
-          "title": "Barron’s, GE Vernova dividend and market context",
-          "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-buyback-ai-9a71275f"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1134-jabil-results-correction",
-      "observed_at": "2026-12-16T11:34:54-05:00",
-      "title": "Jabil beats and raises its fiscal 2027 outlook on AI demand",
-      "summary": "Jabil reported fiscal first-quarter revenue of $12.5 billion and core earnings of $4.96 a share, well above estimates near $4.09 and $11.0 billion. The electronics manufacturer raised its fiscal 2027 outlook to $50.4 billion in revenue and $22.25 in core earnings, with artificial-intelligence-related revenue guided to about $27.6 billion, up 92 percent. This entry replaces an earlier item that led with intraday market pattern commentary instead of the underlying results.",
-      "tickers": [
-        "JBL"
-      ],
-      "sectors": [
-        "Electronics Manufacturing",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Results",
-          "value": "Fiscal Q1 revenue $12.5 billion and core EPS $4.96, versus estimates near $4.09 EPS and $11.03 billion revenue; GAAP diluted EPS was $3.88."
-        },
-        {
-          "label": "Raised outlook",
-          "value": "Fiscal 2027 revenue guided to $50.4 billion, core EPS to $22.25, core operating margin 6.5 percent, adjusted free cash flow above $1.8 billion."
-        },
-        {
-          "label": "AI revenue",
-          "value": "AI-related revenue guided to about $27.6 billion for fiscal 2027, up 92 percent, per the company's release as reported from its SEC filing."
-        },
-        {
-          "label": "What to watch",
-          "value": "Lennar reports after today's close and Micron on Thursday — the next reads on housing demand and AI memory pricing."
-        }
-      ],
-      "key_finding": "A contract manufacturer at the center of the AI hardware build-out is raising its year on real orders — $27.6 billion of guided AI revenue is the hard number behind the morning's chip strength.",
-      "sources": [
-        {
-          "title": "Wall Street Navigator, Jabil Raises Fiscal 2027 Outlook on AI Demand; Shares Jump Pre-Market",
-          "url": "https://wallstreetnavigator.com/news/jabil-raises-fiscal-2027-outlook-on-ai-demand-shares-jump-pre-market"
-        },
-        {
-          "title": "Kabuto Wire, Jabil (JBL) raises fiscal 2027 revenue outlook to $50.4 billion",
-          "url": "https://kabutowire.com/en/news/jabil-jbl-raises-fiscal-2027-revenue-outlook-to-50-4-billion"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261216-0953-open-bounce-third-attempt"
     }
   ],
-  "last_checked_at": "2026-12-16T11:34:55-05:00",
+  "last_checked_at": "2026-12-16T12:31:50-05:00",
   "last_check_status": "new_findings"
 }

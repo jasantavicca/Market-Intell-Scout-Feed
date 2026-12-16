@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slot": "2026-12-16T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "9c90bfeed912496cb5fa268ed6f41435",
+  "started_at": "2026-12-16T12:31:17-05:00",
+  "completed_at": "2026-12-16T12:31:50-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "f5c81fd66cd5d65b996738504ed6825bdef8f901",
+  "feed_blob_sha": "58e5f8072a9d1ef0a97e8e7e61eff22be2677b4a",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261216-1231-micron-apple-memory-agreement",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "final_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261216-1231-xenon-depression-pivotal-data",
+      "url": "https://nexqual.com/discover/movers",
+      "final_url": "https://nexqual.com/discover/movers",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261216-1231-stm-aws-optical-contract",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "final_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
