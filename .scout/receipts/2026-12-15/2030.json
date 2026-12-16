@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "slot": "2026-12-15T20:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "4f5d5a961d9b4e1b8a5f1dd67b778895",
+  "started_at": "2026-12-15T20:24:16-05:00",
+  "completed_at": "2026-12-15T20:24:29-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "feed_blob_sha": "ca1b28d1c4593d0396c1de2ac5b62a1fbee074d7",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261215-2024-g20-closes-truce-in-limbo",
+      "url": "https://www.engstro.com/articles/g20-doral-summit-trump-xi-trade-truce",
+      "final_url": "https://www.engstro.com/articles/g20-doral-summit-trump-xi-trade-truce",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261215-2024-g20-closes-truce-in-limbo",
+      "url": "https://argus.yeomniverse.com/en/archive/2026-12-16/",
+      "final_url": "https://argus.yeomniverse.com/en/archive/2026-12-16/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
