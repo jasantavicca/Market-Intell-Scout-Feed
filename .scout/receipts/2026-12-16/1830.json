@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "slot": "2026-12-16T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "21e85b9c9a4d463dbdb7f0114b2f9da3",
+  "started_at": "2026-12-16T18:31:34-05:00",
+  "completed_at": "2026-12-16T18:33:05-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "cab2e0f8e98217c3bcee9d720185121a495bf0d6",
+  "feed_blob_sha": "b4689a6a112b010220033c0e97aaedc5f5d6debd",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261216-1830-fervo-cape-geothermal",
+      "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+      "final_url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261216-1830-jabil-ai-manufacturing-guidance",
+      "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
+      "final_url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261216-1830-stm-aws-optical-lasers",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "final_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261216-1830-annexon-geographic-atrophy",
+      "url": "https://www.biopharmcatalyst.com/news/2026/biotech-movers-december-16-2026-annx-44-after-archer-ii-update-alks-27-on-phase-2-win",
+      "final_url": "https://www.biopharmcatalyst.com/news/2026/biotech-movers-december-16-2026-annx-44-after-archer-ii-update-alks-27-on-phase-2-win",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
