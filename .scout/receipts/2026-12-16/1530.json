@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-16T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "b8198eb8e69a45efa621c3188ca2d4aa",
+  "started_at": "2026-12-16T15:54:04-05:00",
+  "completed_at": "2026-12-16T15:55:42-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "4c074916e6f7229336973dc7fd160b5006dd1b04",
+  "base_commit_sha": "3767ff0181ba259a9866655b53968ea27d100bbb",
+  "feed_blob_sha": "f27e3dfb1900d53fbb0879d2dfa5b3bd8ac56f62",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261216-1530-gulf-tanker-risk-crude-rebound",
+      "url": "https://live.euronext.com/en/financial-news/oil-climbs-over-3-surprise-us-crude-draw-middle-east-tanker-attacks",
+      "final_url": "https://live.euronext.com/en/financial-news/oil-climbs-over-3-surprise-us-crude-draw-middle-east-tanker-attacks",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

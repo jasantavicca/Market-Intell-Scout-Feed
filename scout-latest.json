@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T14:27:29-05:00",
-  "as_of_et": "December 16, 2026 at 2:27 PM ET",
+  "generated_at": "2026-12-16T15:55:42-05:00",
+  "as_of_et": "December 16, 2026 at 03:55 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-1530-gulf-tanker-risk-crude-rebound",
+      "observed_at": "2026-12-16T15:55:42-05:00",
+      "title": "Brent and WTI rebound more than 3% amid Gulf tanker incidents and U.S. crude draw",
+      "summary": "Reuters reported Brent up 3.7% to $86.23 and WTI up 3.1% to $78.46 at 12:55 p.m. ET after reports of tanker incidents near Basra and a surprise U.S. crude draw. UKMTO separately verified a tanker attack off Djibouti. The incidents raise shipping risk, though the size of any new export-volume loss remains unverified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Physical risk",
+          "value": "Iraqi port and security officials reported two tankers hit near Basra. UKMTO verified a separate Gulf of Aden attack. A new sustained loss of export volume remains unquantified."
+        },
+        {
+          "label": "U.S. inventories",
+          "value": "EIA reported commercial crude down 2.1 million barrels and gasoline stocks up 3.1 million for the week ended December 11."
+        },
+        {
+          "label": "Next checks",
+          "value": "Track loaded tanker departures, war-risk premiums and freight, crude futures and sustained export changes. The IEA still projects a 2027 surplus."
+        }
+      ],
+      "key_finding": "A surprise U.S. crude draw and documented shipping incidents supported the intraday rally. Cargo departures and export volumes will show whether supply is being lost.",
+      "sources": [
+        {
+          "title": "Reuters oil market report via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-climbs-over-3-surprise-us-crude-draw-middle-east-tanker-attacks"
+        },
+        {
+          "title": "UKMTO warning 250-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf?rev=2747ea4b9f3c4dffb044d600c3658fb9"
+        },
+        {
+          "title": "Wall Street Journal, U.S. crude oil stockpiles",
+          "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-1427-flash-pmi-nine-month-low",
       "observed_at": "2026-12-16T14:27:29-05:00",
@@ -194,55 +240,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1231-stm-aws-optical-contract",
-      "observed_at": "2026-12-16T12:31:50-05:00",
-      "title": "STMicroelectronics expands AWS optical interconnect supply agreement",
-      "summary": "STMicroelectronics announced another multiyear, multibillion-dollar AWS commercial agreement, this time centered on optical interconnect laser supply. Reuters reported additional warrants and a separate acquisition of Almae laser technology and manufacturing capacity. A dated 8:30 a.m. ET premarket snapshot reported STM up 8.67%.",
-      "tickers": [
-        "STM",
-        "AMZN"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Networking",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Capacity",
-          "value": "Reuters reported planned investment exceeding $250 million at the Tours facility."
-        },
-        {
-          "label": "Economics",
-          "value": "New warrants could increase Amazon’s potential ownership; Reuters reported combined potential holdings of 4.3%."
-        },
-        {
-          "label": "Next checks",
-          "value": "Production ramp, contracted volume, margins and customer concentration."
-        }
-      ],
-      "key_finding": "A named hyperscaler supply agreement supports optical interconnect demand; the timing and profitability of capacity deployment remain uncertain.",
-      "sources": [
-        {
-          "title": "STMicroelectronics release",
-          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086"
-        },
-        {
-          "title": "Prebell 8:30 a.m. snapshot",
-          "url": "https://prebell.laldinsoft.com/day/2026-12-16"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T14:27:29-05:00",
+  "last_checked_at": "2026-12-16T15:55:42-05:00",
   "last_check_status": "new_findings"
 }
