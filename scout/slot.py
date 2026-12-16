@@ -72,13 +72,17 @@ def prepare(current, sweep, base, revision, clock, attempt_id):
     validate_feed(current)
     slot = parse_slot(sweep['slot'])
     started, ended = check_inputs(sweep, slot, clock)
-    updated = compose(current, {'coverage': sweep['coverage'], 'items': sweep['items']},
-                      ended, check_sources=False)
+    research = {'coverage': sweep['coverage'], 'items': sweep['items']}
+    updated = compose(current, research, ended, check_sources=False)
+    evidence, skipped = [], []
     if updated:
         retained = {item['id'] for item in current['items']}
-        evidence = verify_findings([item for item in updated['items'] if item['id'] not in retained])
-    else:
-        evidence = []
+        evidence, skipped = verify_findings(
+            [item for item in updated['items'] if item['id'] not in retained])
+        if skipped:
+            skipped_ids = {entry['item_id'] for entry in skipped}
+            research['items'] = [item for item in sweep['items'] if item['id'] not in skipped_ids]
+            updated = compose(current, research, ended, check_sources=False)
     feed = json.loads(serialize_feed(checked_feed(current, updated, ended)))
     receipt = {
         'version': 1, 'slot': slot.isoformat(), 'operator': sweep['operator'], 'attempt_id': attempt_id,
@@ -88,6 +92,8 @@ def prepare(current, sweep, base, revision, clock, attempt_id):
         'feed_blob_sha': blob_sha(feed), 'feed_status': feed['last_check_status'],
         'source_checks': evidence,
     }
+    if skipped:
+        receipt['source_skips'] = skipped
     return {FEED: feed, receipt_path(slot): receipt}
 
 

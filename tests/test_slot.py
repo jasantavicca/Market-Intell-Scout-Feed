@@ -43,7 +43,34 @@ class SlotTests(unittest.TestCase):
         with self.assertRaises(slot.VerificationFailed):
             slot.verify_readback(files, {**files, PATH: {}}, slot.blob_sha(feed), COMMIT)
 
-    def test_bad_source_or_research_never_certifies_quiet(self):
+    def test_unreachable_finding_is_skipped_with_receipt(self):
+        bad = dict(ITEM, id='scout-20261108-1030-blocked', title='Blocked finding',
+                   sources=[{'title': 'Blocked', 'url': 'https://blocked.example/news'}])
+        good = dict(ITEM, id='scout-20261108-1030-valid', title='Valid finding',
+                    sources=[{'title': 'Valid', 'url': 'https://valid.example/news'}])
+
+        def check(url):
+            if url == bad['sources'][0]['url']:
+                raise OSError('Source HTTP 403')
+            return {'final_url': url, 'http_status': 200}
+
+        for items, published in (([bad, good], [good]), ([bad], [])):
+            with self.subTest(published=bool(published)), patch.object(source, 'verify', side_effect=check):
+                files = slot.prepare(CURRENT, sweep(items), BASE, REVISION, ENDED, 'attempt')
+                feed, receipt = files[slot.FEED], files[PATH]
+                self.assertEqual(feed['items'], published + CURRENT['items'])
+                self.assertEqual(feed['last_check_status'],
+                                 'new_findings' if published else 'no_new_findings')
+                self.assertEqual(feed['last_checked_at'], ENDED.isoformat())
+                self.assertEqual(receipt['source_skips'], [{
+                    'item_id': bad['id'], 'prior_failures': ['OSError: Source HTTP 403']}])
+                self.assertEqual([entry['item_id'] for entry in receipt['source_checks']],
+                                 [item['id'] for item in published])
+                self.assertEqual(receipt['feed_blob_sha'], slot.blob_sha(feed))
+                self.assertEqual(slot.verify_readback(files, files, slot.blob_sha(feed), COMMIT)
+                                 ['readback'], 'verified')
+
+    def test_unexpected_validation_failure_or_incomplete_research_blocks_publication(self):
         fresh = dict(ITEM, id='scout-20261108-1030-new', title='New material event')
         with patch.object(slot, 'verify_findings', side_effect=ValueError('source failed')):
             with self.assertRaisesRegex(ValueError, 'source failed'):
@@ -112,7 +139,9 @@ class SourceTests(unittest.TestCase):
         item = dict(ITEM, sources=[{'url': 'https://bad.example'}, {'url': 'https://good.example'}])
         with patch.object(source, 'verify', side_effect=[OSError('HTTP 403'),
                           {'final_url': 'https://good.example', 'http_status': 200}]):
-            evidence, = source.verify_findings([item])
+            checks, skips = source.verify_findings([item])
+            evidence, = checks
+            self.assertEqual(skips, [])
         self.assertEqual(evidence['url'], 'https://good.example')
         self.assertEqual(len(evidence['prior_failures']), 1)
         with self.assertRaises(ValueError):

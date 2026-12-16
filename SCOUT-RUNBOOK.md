@@ -1,6 +1,6 @@
 # Tactical Scout governance (v1.0)
 
-Updated December 13, 2026.
+Updated December 16, 2026.
 
 [RUNNER.md](RUNNER.md) is the operating procedure for the scheduled
 ChatGPT primary and Muse's independent monitoring and recovery. This
@@ -119,6 +119,13 @@ Item level:
 A completed quiet sweep retains the exact items, sets
 `last_check_status` to `no_new_findings`, and advances `generated_at`,
 `as_of_et`, and `last_checked_at` using the actual completion time.
-An incomplete sweep or failed source gate leaves the public feed
-untouched. The public timestamp shows freshness. The exact-slot receipt
+Source validation applies to each finding. After all its source alternatives
+fail, skip that finding and publish the validated findings with the exact-slot
+receipt. The receipt records skipped item IDs and source failures. If every new
+finding is skipped, a completed sweep publishes the quiet update described
+above. Reconsider a skipped finding in a later sweep when a credible, reachable
+source is available.
+
+An incomplete sweep or an unexpected failure in preparation leaves the public
+feed untouched. The public timestamp shows freshness. The exact-slot receipt
 establishes coverage.

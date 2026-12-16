@@ -1,6 +1,6 @@
 # Tactical Scout v1.0 operations
 
-Updated December 13, 2026.
+Updated December 16, 2026.
 
 Use this procedure for scheduled publication, manual recovery, and
 independent verification. Follow [SCOUT-RUNBOOK.md](SCOUT-RUNBOOK.md)
@@ -49,17 +49,19 @@ it starts. Prepare its sweep before that deadline.
    [Scout remote preparation](https://github.com/jasantavicca/Market-Intell-Scout-Feed/blob/scout-v1-test-remote-validation/.github/workflows/scout-remote-prepare.yml).
    The job reads the submitted payload at the triggering commit and
    the feed at its declared base. It runs the shared `scout/slot.py prepare`
-   at pinned revision `4c074916e6f7229336973dc7fd160b5006dd1b04`.
-   The source gate checks public DNS and HTTPS 200 and tries alternate
-   links when needed. Discovery excerpts cannot satisfy that gate.
+   at the immutable revision pinned in the workflow. The source gate checks
+   public DNS and HTTPS 200 and tries alternative links per finding. Follow
+   the [source validation policy](SCOUT-RUNBOOK.md)
+   for skipped findings. Discovery excerpts cannot satisfy the source gate.
 4. **Verify the prepared candidate.** Find the push run by the exact
    request commit SHA and require a successful preparation job with
    `scout-prepared/intended.json` (the `intended.json` file in the
    `scout-prepared` artifact). The job logs also emit that exact JSON
    when artifact retrieval is unavailable. Require the intended
    `scout-latest.json` and only the exact-slot receipt, matching the
-   submitted slot and base. Confirm the receipt's validation revision
-   and the canonical feed blob hash. Use the prepared bytes for each
+   submitted slot and base. Match the receipt's validation revision to the
+   workflow pin at the triggering request commit and check the canonical feed
+   blob hash. Use the prepared bytes for each
    file with the shared serializer, including the final newline.
 5. **Publish atomically.** Recheck the live head and exact receipt
    immediately before writing. Create a Git tree based on the captured

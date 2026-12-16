@@ -79,7 +79,7 @@ def verify(url):
 
 
 def verify_findings(items):
-    """Check source alternatives in parallel, requiring one success per item."""
+    """Return source checks and skips after exhausting each finding independently."""
     def verify_item(item):
         failures = []
         for source in item['sources']:
@@ -88,6 +88,10 @@ def verify_findings(items):
                         'prior_failures': failures}
             except (OSError, ValueError) as exc:
                 failures.append(type(exc).__name__ + ': ' + str(exc))
-        raise ValueError('No working public source for ' + item['id'] + ' (' + ', '.join(failures) + ')')
+        return {'item_id': item['id'], 'prior_failures': failures}
+
+    checks, skips = [], []
     with ThreadPoolExecutor(max_workers=5) as pool:
-        return list(pool.map(verify_item, items))
+        for result in pool.map(verify_item, items):
+            (checks if 'http_status' in result else skips).append(result)
+    return checks, skips
