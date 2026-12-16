@@ -1,165 +1,151 @@
 {
-  "base": "f5c81fd66cd5d65b996738504ed6825bdef8f901",
+  "base": "3767ff0181ba259a9866655b53968ea27d100bbb",
   "sweep": {
-    "slot": "2026-12-16T12:30:00-05:00",
+    "slot": "2026-12-16T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-16T12:31:17-05:00",
-    "completed_at": "2026-12-16T12:31:50-05:00",
+    "started_at": "2026-12-16T15:54:04-05:00",
+    "completed_at": "2026-12-16T15:55:42-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Apple/Micron primary release and Reuters 10:42–10:54 ET coverage, WiseView 10 ET chip breadth and Jabil already in feed.",
-      "software_networking": "Checked ST AWS optical contract and Reuters Almae capacity/warrant reporting, Digitimes Marvell Ethernet report and MarketWatch IBM midday move. Selected ST optical catalyst.",
-      "power_grid": "Checked WMTMT 9:40 ET utilities breadth (22/30 fell, XLU -0.17%) and prior published GE Vernova dividend catalyst. No new broad grid rotation established.",
-      "healthcare": "Checked Xenon SEC exhibit, Nasdaq/Fintel and Nexqual 10:41 ET quote; UnitedHealth SEC guidance and Reuters/Barron's turnaround context; prior ALKS item and PRAX premarket data.",
-      "international": "Checked Reuters global equity and dollar report, eurozone activity weakness and STM European catalyst. Global risk appetite remains mixed.",
-      "oil_shipping": "Checked MARAD active Gulf/Red Sea advisories and UKMTO notices; Reuters Basra incident, DTN 9:24 ET WTI/Brent rebound, Breakwave Dec 15 freight and Saudi bypass pipeline context; WSJ EIA crude/product/SPR/refinery/export data and Investing EIA release, prior published EIA item. Checked OFAC Dec 16 list actions, IEA Dec 11 report including Hormuz flows and OPEC+ output/refinery estimates, Baker Hughes 608 rigs and CFTC 41.9K Dec 11. XLE -0.11% at 11:51 ET, XOP +0.93% at 9:06 premarket; not comparable times. No new verified aggregate physical flow loss or matched post-release oil quote established.",
-      "macro_markets": "Checked MarketWatch 12:10 ET Dow +0.3%, S&P/Nasdaq +0.6%; StoneX morning yields/VIX; Corticorp prior-day breadth, not current; prior PMI and retail sales already covered."
+      "semiconductors_ai": "Reuters afternoon sector update and AP index snapshot showed the chip rebound broadened beyond Micron, whose Apple deal was already in the feed.",
+      "software_networking": "Reviewed the AppLovin–Criteo terms and STMicroelectronics–AWS optical supply announcement and broad market performance. The two deal catalysts were already in the feed.",
+      "power_grid": "Reviewed GE Vernova's dividend doubling and board transition, IBD coverage of GEV and Bloom Energy gains, and Nasdaq midday coverage of Vertiv.",
+      "healthcare": "Compared Alkermes's SEC-filed alixorexton Phase 2 data with independent RTTNews reporting and reviewed the latest Xenon move against the existing feed.",
+      "international": "Reviewed Reuters coverage of Asia's selloff and the European three-week low, Eurozone flash PMI and the upcoming ECB decision, with STMicroelectronics ADR context.",
+      "oil_shipping": "Reviewed Gulf tanker incidents, UKMTO/MARAD notices for Hormuz and Red Sea approaches, tracker and freight reporting, EIA stock/refinery/SPR figures and API, OFAC and DOE headlines, available XLE and XOP indications, and slower IEA/OPEC, CFTC and rig-count context. Stale or unquantified flow, freight and ETF comparisons were excluded from findings.",
+      "macro_markets": "Compared Reuters and AP intraday index reporting, TheStreet exchange breadth, VIX and Treasury observations, and the already-published flash PMI slowdown."
     },
     "items": [
       {
-        "id": "scout-20261216-1231-micron-apple-memory-agreement",
-        "observed_at": "2026-12-16T12:31:50-05:00",
-        "title": "Micron gains after $8.5 billion Apple domestic memory agreement",
-        "summary": "Apple and Micron announced approximately $8.5 billion in direct financial commitments for memory used in Apple cellular modems. Production at Micron’s Virginia facility is expected to begin in 2028 and continue beyond 2030. Reuters reported Micron up 6.3% in its 10:42–10:54 a.m. ET market update.",
+        "id": "scout-20261216-1530-gulf-tanker-risk-crude-rebound",
+        "observed_at": "2026-12-16T15:55:42-05:00",
+        "title": "Brent and WTI rebound more than 3% amid Gulf tanker incidents and U.S. crude draw",
+        "summary": "Reuters reported Brent up 3.7% to $86.23 and WTI up 3.1% to $78.46 at 12:55 p.m. ET after reports of tanker incidents near Basra and a surprise U.S. crude draw. UKMTO separately verified a tanker attack off Djibouti. The incidents raise shipping risk, though the size of any new export-volume loss remains unverified.",
         "tickers": [
-          "MU",
-          "AAPL"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "Consumer electronics"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Capacity",
-            "value": "Micron plans more than $1 billion in additional Manassas capacity investment, per the joint announcement."
+            "label": "Physical risk",
+            "value": "Iraqi port and security officials reported two tankers hit near Basra. UKMTO verified a separate Gulf of Aden attack. A new sustained loss of export volume remains unquantified."
           },
           {
-            "label": "Market move",
-            "value": "WiseView quoted MU +5.87% at 10 a.m. ET; Reuters subsequently reported +6.3%. Intraday, not closing prices."
+            "label": "U.S. inventories",
+            "value": "EIA reported commercial crude down 2.1 million barrels and gasoline stocks up 3.1 million for the week ended December 11."
           },
           {
             "label": "Next checks",
-            "value": "2028 production ramp, purchase timing, capital intensity and memory margins."
+            "value": "Track loaded tanker departures, war-risk premiums and freight, crude futures and sustained export changes. The IEA still projects a 2027 surplus."
           }
         ],
-        "key_finding": "The agreement provides evidence of long-duration demand for domestic low-power memory, separate from the AI server cycle; it does not imply immediate recognition of the full commitment as revenue.",
+        "key_finding": "A surprise U.S. crude draw and documented shipping incidents supported the intraday rally. Cargo departures and export volumes will show whether supply is being lost.",
         "sources": [
           {
-            "title": "Apple joint announcement",
-            "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            "title": "Reuters oil market report via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/oil-climbs-over-3-surprise-us-crude-draw-middle-east-tanker-attacks"
           },
           {
-            "title": "Reuters market update",
-            "url": "https://ca.investing.com/news/economy-news/sp-500-nasdaq-climb-as-rebound-in-chips-leads-tech-higher-5017103"
+            "title": "UKMTO warning 250-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26.pdf?rev=2747ea4b9f3c4dffb044d600c3658fb9"
           },
           {
-            "title": "Reuters agreement report",
-            "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
-          },
-          {
-            "title": "Micron investor relations",
-            "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
-          },
-          {
-            "title": "WiseView 10 a.m. chip snapshot",
-            "url": "https://wiseview.ai/news/semiconductors-stocks-today-2026-12-16"
+            "title": "Wall Street Journal, U.S. crude oil stockpiles",
+            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261216-1231-xenon-depression-pivotal-data",
-        "observed_at": "2026-12-16T12:31:50-05:00",
-        "title": "Xenon advances after positive pivotal depression trial",
-        "summary": "Xenon reported that azetukalner met the primary endpoint in its Phase 3 X-NOVA2 major depressive disorder study, with a 3.94-point greater reduction in HAMD-17 score versus placebo at six weeks. Nexqual reported XENE up 26.68% at 10:41 a.m. ET. The sponsor plans FDA discussions in Q1 2027.",
+        "id": "scout-20261216-1530-alkermes-hypersomnia-phase-2",
+        "observed_at": "2026-12-16T15:55:42-05:00",
+        "title": "Alkermes jumps on Phase 2 idiopathic hypersomnia results",
+        "summary": "Alkermes said its Phase 2 Vibrance-3 trial of alixorexton met the primary and secondary endpoints it tested. The 24 mg split-dose group improved 5.3 points more than placebo on the Epworth Sleepiness Scale at week eight. RTTNews reported shares up more than 24% in its 2:06 p.m. ET update. Alkermes plans to advance to Phase 3.",
         "tickers": [
-          "XENE"
+          "ALKS"
         ],
         "sectors": [
+          "Healthcare",
           "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Trial results",
-            "value": "Sponsor also reported improvement on anhedonia and generally consistent tolerability; full data and further regulatory work remain relevant."
+            "label": "Trial",
+            "value": "Randomized, double-blind, placebo-controlled Phase 2 in adults with idiopathic hypersomnia."
           },
           {
             "label": "Market move",
-            "value": "Nexqual 10:41 a.m. ET: $53.63, +26.68%; single-source intraday quote."
+            "value": "RTTNews reported a gain of more than 24% at publication, 2:06 p.m. ET. The move is intraday."
           },
           {
             "label": "Next checks",
-            "value": "FDA feedback, other pivotal studies, full safety data and commercialization path."
+            "value": "Phase 3 design, durability and safety, and regulatory feedback."
           }
         ],
-        "key_finding": "Positive pivotal evidence supports continued psychiatric development but does not establish regulatory approval.",
+        "key_finding": "The placebo-adjusted sleepiness improvement supports pivotal development. Replication and longer-term safety remain material.",
         "sources": [
           {
-            "title": "SEC company release",
-            "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm"
+            "title": "Alkermes trial release filed with SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm"
           },
           {
-            "title": "Fintel coverage via Nasdaq",
-            "url": "https://www.nasdaq.com/articles/xenon-announces-positive-topline-data-phase-3-x-nova2-trial-azetukalner-major-depressive"
-          },
-          {
-            "title": "Nexqual intraday movers",
-            "url": "https://nexqual.com/discover/movers"
-          },
-          {
-            "title": "Sponsor release via Yahoo",
-            "url": "https://finance.yahoo.com/healthcare/articles/xenon-announces-positive-topline-data-120000555.html"
+            "title": "RTTNews coverage via Nasdaq",
+            "url": "https://www.nasdaq.com/articles/healthcare-stocks-advance-clinical-updates-alks-24-xene-21-aray-20"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261216-1231-stm-aws-optical-contract",
-        "observed_at": "2026-12-16T12:31:50-05:00",
-        "title": "STMicroelectronics expands AWS optical interconnect supply agreement",
-        "summary": "STMicroelectronics announced another multiyear, multibillion-dollar AWS commercial agreement, this time centered on optical interconnect laser supply. Reuters reported additional warrants and a separate acquisition of Almae laser technology and manufacturing capacity. A dated 8:30 a.m. ET premarket snapshot reported STM up 8.67%.",
+        "id": "scout-20261216-1530-chip-led-afternoon-rebound",
+        "observed_at": "2026-12-16T15:55:42-05:00",
+        "title": "Semiconductors lead an afternoon rebound in U.S. stocks",
+        "summary": "Reuters reported the Philadelphia semiconductor index up 5.7% and S&P 500 technology up more than 2% in its 2:56 p.m. ET update. AP reported the Nasdaq up 1.4% and the Dow up 0.5% at 2:45 p.m. ET. This was a chip-led rebound after recent losses, with Treasury yields still elevated.",
         "tickers": [
-          "STM",
-          "AMZN"
+          "SOXX",
+          "NVDA",
+          "MU"
         ],
         "sectors": [
           "Semiconductors",
-          "Networking",
-          "AI infrastructure"
+          "AI infrastructure",
+          "Macro and markets"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Capacity",
-            "value": "Reuters reported planned investment exceeding $250 million at the Tours facility."
+            "label": "Sector leadership",
+            "value": "Reuters reported SOX had gained as much as 6% and was last up 5.7%, while Nvidia was up 2.5%."
           },
           {
-            "label": "Economics",
-            "value": "New warrants could increase Amazon’s potential ownership; Reuters reported combined potential holdings of 4.3%."
+            "label": "Macro context",
+            "value": "AP reported the 10-year Treasury yield had risen to 4.89%."
           },
           {
             "label": "Next checks",
-            "value": "Production ramp, contracted volume, margins and customer concentration."
+            "value": "Closing and next-session breadth, rate moves and chip-sector follow-through."
           }
         ],
-        "key_finding": "A named hyperscaler supply agreement supports optical interconnect demand; the timing and profitability of capacity deployment remain uncertain.",
+        "key_finding": "Chip leadership strengthened through the afternoon. Elevated yields and the narrower early breadth leave the durability of the rebound open.",
         "sources": [
           {
-            "title": "STMicroelectronics release",
-            "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+            "title": "Reuters market update via MarketScreener",
+            "url": "https://www.marketscreener.com/news/us-stocks-jump-powered-by-tech-shares-ce7850dcdd8ff421"
           },
           {
-            "title": "Reuters",
-            "url": "https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086"
+            "title": "Associated Press afternoon market update",
+            "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
           },
           {
-            "title": "Prebell 8:30 a.m. snapshot",
-            "url": "https://prebell.laldinsoft.com/day/2026-12-16"
+            "title": "TheStreet midday breadth",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-16"
           }
         ],
         "status": "new",
