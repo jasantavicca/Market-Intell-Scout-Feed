@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "slot": "2026-12-16T11:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "6c585687007c421ebea4ffbeacaea375",
+  "started_at": "2026-12-16T11:34:24-05:00",
+  "completed_at": "2026-12-16T11:34:54-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-16-01",
+  "feed_blob_sha": "97205069ce13915e3adc1b11761f4b77b910344c",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261216-1134-jabil-results-correction",
+      "url": "https://wallstreetnavigator.com/news/jabil-raises-fiscal-2027-outlook-on-ai-demand-shares-jump-pre-market",
+      "final_url": "https://wallstreetnavigator.com/news/jabil-raises-fiscal-2027-outlook-on-ai-demand-shares-jump-pre-market",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261216-1134-jabil-results-correction",
+      "url": "https://kabutowire.com/en/news/jabil-jbl-raises-fiscal-2027-revenue-outlook-to-50-4-billion",
+      "final_url": "https://kabutowire.com/en/news/jabil-jbl-raises-fiscal-2027-revenue-outlook-to-50-4-billion",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

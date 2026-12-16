@@ -1,54 +1,52 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T09:53:32-05:00",
-  "as_of_et": "December 16, 2026 at 09:53 AM UTC-05:00",
+  "generated_at": "2026-12-16T11:34:54-05:00",
+  "as_of_et": "December 16, 2026 at 11:34 AM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261216-0953-open-bounce-third-attempt",
-      "observed_at": "2026-12-16T09:53:32-05:00",
-      "title": "Third straight morning bounce attempt: chips and Jabil lead the open",
-      "summary": "Stocks opened higher Wednesday, led by chips and a near-19 percent premarket jump in Jabil after its beat-and-raise, with Nasdaq futures up about 1.2 percent before the bell. The caution: the Nasdaq also opened up more than 1 percent on both Monday and Tuesday and finished each day down at least 0.85 percent. Tuesday's close put the S&P 500 at a marginal new low versus November 20. Intraday figures are as reported at the open.",
+      "id": "scout-20261216-1134-jabil-results-correction",
+      "observed_at": "2026-12-16T11:34:54-05:00",
+      "title": "Jabil beats and raises its fiscal 2027 outlook on AI demand",
+      "summary": "Jabil reported fiscal first-quarter revenue of $12.5 billion and core earnings of $4.96 a share, well above estimates near $4.09 and $11.0 billion. The electronics manufacturer raised its fiscal 2027 outlook to $50.4 billion in revenue and $22.25 in core earnings, with artificial-intelligence-related revenue guided to about $27.6 billion, up 92 percent. This entry replaces an earlier item that led with intraday market pattern commentary instead of the underlying results.",
       "tickers": [
-        "JBL",
-        "NVDA",
-        "QQQ"
+        "JBL"
       ],
       "sectors": [
-        "Semiconductors & AI",
-        "Macro Markets"
+        "Electronics Manufacturing",
+        "Industrials"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "The pattern",
-          "value": "Per Bespoke's morning note, early Nasdaq gains above 1 percent faded to losses of at least 0.85 percent on both Monday and Tuesday; Wednesday's open is the third attempt."
+          "label": "Results",
+          "value": "Fiscal Q1 revenue $12.5 billion and core EPS $4.96, versus estimates near $4.09 EPS and $11.03 billion revenue; GAAP diluted EPS was $3.88."
         },
         {
-          "label": "Leaders",
-          "value": "Jabil traded up about 18.9 percent premarket near $282.50 after raising its outlook; Nvidia rose about 1.6\u20131.8 percent premarket after closing Tuesday at a 52-week low of $119.22."
+          "label": "Raised outlook",
+          "value": "Fiscal 2027 revenue guided to $50.4 billion, core EPS to $22.25, core operating margin 6.5 percent, adjusted free cash flow above $1.8 billion."
         },
         {
-          "label": "Levels",
-          "value": "The S&P 500 and Dow made marginal new lows versus their November 20 lows on Tuesday's close, round-tripping a bounce of more than 7.5 percent that had briefly reclaimed the 200-day average."
+          "label": "AI revenue",
+          "value": "AI-related revenue guided to about $27.6 billion for fiscal 2027, up 92 percent, per the company's release as reported from its SEC filing."
         },
         {
           "label": "What to watch",
-          "value": "Whether the bounce survives the first hour this time; flash PMI at 9:45 AM, then Lennar after the close and Micron Thursday."
+          "value": "Lennar reports after today's close and Micron on Thursday \u2014 the next reads on housing demand and AI memory pricing."
         }
       ],
-      "key_finding": "The open is a rerun until proven otherwise: two straight days of strong opens sold off into the close, so the midday tape \u2014 not the opening print \u2014 decides whether the chip bounce is real.",
+      "key_finding": "A contract manufacturer at the center of the AI hardware build-out is raising its year on real orders \u2014 $27.6 billion of guided AI revenue is the hard number behind the morning's chip strength.",
       "sources": [
         {
-          "title": "Bespoke Investment Group, Morning Market Note \u2014 12/16/26",
-          "url": "https://bespokeinvest.substack.com/p/quitters-morning-market-note-121626"
+          "title": "Wall Street Navigator, Jabil Raises Fiscal 2027 Outlook on AI Demand; Shares Jump Pre-Market",
+          "url": "https://wallstreetnavigator.com/news/jabil-raises-fiscal-2027-outlook-on-ai-demand-shares-jump-pre-market"
         },
         {
-          "title": "First Feed News, Market Opening Preview, Dec. 16: Nasdaq Futures Jump as Chip Stocks Rebound",
-          "url": "https://firstfeednews.com/2026/12/16/market-opening-preview-dec-16-2026/"
+          "title": "Kabuto Wire, Jabil (JBL) raises fiscal 2027 revenue outlook to $50.4 billion",
+          "url": "https://kabutowire.com/en/news/jabil-jbl-raises-fiscal-2027-revenue-outlook-to-50-4-billion"
         }
       ],
-      "status": "new",
-      "supersedes": null
+      "status": "updated",
+      "supersedes": "scout-20261216-0953-open-bounce-third-attempt"
     },
     {
       "id": "scout-20261216-0830-retail-sales-flat-core-strong",
@@ -245,6 +243,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T09:53:32-05:00",
+  "last_checked_at": "2026-12-16T11:34:54-05:00",
   "last_check_status": "new_findings"
 }
