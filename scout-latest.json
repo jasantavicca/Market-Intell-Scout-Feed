@@ -1,8 +1,139 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T08:37:39-05:00",
-  "as_of_et": "December 17, 2026 at 08:37 AM UTC-05:00",
+  "generated_at": "2026-12-17T10:49:44-05:00",
+  "as_of_et": "December 17, 2026 at 10:49 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261217-1030-nvidia-chip-rally",
+      "observed_at": "2026-12-17T10:49:44-05:00",
+      "title": "Nvidia leads another morning chip rally before Micron results",
+      "summary": "At 10 a.m. ET, AP reported Nvidia up 8.2%, the Nasdaq Composite up 2.8% and the S&P 500 up 2%. The advance followed Wednesday’s rebound. Micron’s results after the close and developments from the Senate chip-export hearing are the next checks on the rally.",
+      "tickers": [
+        "NVDA",
+        "MU"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10 a.m. ET snapshot",
+          "value": "NVDA +8.2%, Nasdaq Composite +2.8%, S&P 500 +2.0% (AP)."
+        },
+        {
+          "label": "Next checks",
+          "value": "Micron memory demand and margin guidance, chip-export policy and whether gains broaden through the close."
+        }
+      ],
+      "key_finding": "The morning advance was led by AI stocks; export policy and memory economics remain open questions.",
+      "sources": [
+        {
+          "title": "Associated Press morning market report",
+          "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
+        },
+        {
+          "title": "Charles Schwab opening market update",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open?send_id=slate-b20260911-084845"
+        },
+        {
+          "title": "Yahoo Finance live market coverage",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261217-1030-ecb-boe-divergence",
+      "observed_at": "2026-12-17T10:49:44-05:00",
+      "title": "ECB raises its deposit rate to 2.75% as Bank of England holds at 4%",
+      "summary": "The ECB raised its deposit rate by 25 basis points. The Bank of England held at 4% in a 5–4 vote, surprising investors positioned for a hike. Reuters reported sterling fell against the euro and dollar after the UK decision.",
+      "tickers": [],
+      "sectors": [
+        "International markets",
+        "Monetary policy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "ECB deposit rate",
+          "value": "2.75%, up from 2.50%."
+        },
+        {
+          "label": "UK Bank Rate",
+          "value": "4.00%, with four members favoring a 25-basis-point increase."
+        },
+        {
+          "label": "Next checks",
+          "value": "Sterling, short-dated yields and how sustained energy prices feed into inflation."
+        }
+      ],
+      "key_finding": "The two decisions put different near-term pressures on sterling and euro-area rates, with both outlooks sensitive to energy prices.",
+      "sources": [
+        {
+          "title": "ECB decision and statement",
+          "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
+        },
+        {
+          "title": "Bank of England decision and minutes",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        },
+        {
+          "title": "Reuters sterling reaction",
+          "url": "https://www.marketscreener.com/news/sterling-falls-as-bank-of-england-unexpectedly-holds-rates-steady-ce7850ddd981fe20"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261217-1030-ukmto-hormuz-followup",
+      "observed_at": "2026-12-17T10:49:44-05:00",
+      "title": "UKMTO issues fresh Hormuz warning as Brent moves above $88",
+      "summary": "UKMTO issued a new warning Thursday covering a December 16 incident in the Strait of Hormuz. In an early Thursday snapshot, MarketWatch reported Brent at $88.25, up 2.4%, and WTI at $80.50, up 2.8%. The warning and price move indicate heightened shipping risk. The volume of any lost cargo remains unverified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Crude snapshot",
+          "value": "Early Thursday, Brent $88.25 (+2.4%) and WTI $80.50 (+2.8%), per MarketWatch."
+        },
+        {
+          "label": "Physical-flow check",
+          "value": "UKMTO warning 252-26 adds an incident report. Cargo losses and sustained changes in loaded crossings remain unverified."
+        },
+        {
+          "label": "Next checks",
+          "value": "Loaded transits, freight and insurance, and XLE/XOP relative strength."
+        }
+      ],
+      "key_finding": "Shipping-risk evidence strengthened after the overnight check. A sustained change in loaded transits would establish whether the risk is translating into physical disruption.",
+      "sources": [
+        {
+          "title": "UKMTO warning 252-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_252_26.pdf"
+        },
+        {
+          "title": "MarketWatch crude snapshot",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/oil-prices-rise-after-more-ships-attacked-in-gulf-lk8eSAEg5aZajAJi9q6X"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261217-0830-moderna-merck-bladder-study",
       "observed_at": "2026-12-17T08:37:39-05:00",
@@ -97,153 +228,8 @@
       "evidence_grade": "corroborated",
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261217-0730-oil-overnight-followthrough",
-      "observed_at": "2026-12-17T07:33:12-05:00",
-      "title": "Oil extends gains overnight while energy shares lag prior crude rebound",
-      "summary": "Reuters reported Brent at $87.75, up 1.8%, and WTI at $79.85, up 1.9%, at 2:33 a.m. ET following renewed tanker security concerns. Windward identified seven tanker crossings on December 16, six without visible AIS signals. XLE and XOP rose only about 0.4% and 0.5% Wednesday, below the S&P 500's 1.2% advance.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Overnight price snapshot",
-          "value": "Brent $87.75 (+1.8%); WTI $79.85 (+1.9%), 2:33 a.m. ET."
-        },
-        {
-          "label": "Physical-flow evidence",
-          "value": "Windward's count is a single-provider estimate and cannot quantify lost cargo volumes."
-        },
-        {
-          "label": "Next checks",
-          "value": "Loaded cargo volumes, insurance and freight, and energy equity relative strength after the open."
-        }
-      ],
-      "key_finding": "Crude is extending its rally, but the prior session's energy equities did not confirm its relative strength; incremental physical supply losses remain unquantified.",
-      "sources": [
-        {
-          "title": "Reuters overnight oil report",
-          "url": "https://malaysia.news.yahoo.com/oil-prices-rise-middle-east-012801310.html"
-        },
-        {
-          "title": "Windward December 16 maritime intelligence",
-          "url": "https://insights.windward.ai/"
-        },
-        {
-          "title": "XLE closing history",
-          "url": "https://stockanalysis.com/etf/xle/history/"
-        },
-        {
-          "title": "XOP closing history",
-          "url": "https://stockanalysis.com/etf/xop/history/"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261217-0730-grail-priced-offering",
-      "observed_at": "2026-12-17T07:33:12-05:00",
-      "title": "GRAIL prices upsized $350 million offering after FDA approval",
-      "summary": "GRAIL priced its equity and pre-funded warrant offering at approximately $350 million gross, versus the $300 million originally proposed. Common shares are priced at $91, with closing expected December 18 subject to conditions. Proceeds are intended in part for commercialization and reimbursement following the FDA's December 15 Galleri approval.",
-      "tickers": [
-        "GRAL"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Diagnostics"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Offering terms",
-          "value": "2,748,099 shares plus warrants for 1,098,901 shares; underwriter option for 577,050 additional shares."
-        },
-        {
-          "label": "Risk",
-          "value": "Equity dilution and uncertain payer coverage; no verified fresh premarket price."
-        },
-        {
-          "label": "Next checks",
-          "value": "Closing, reimbursement decisions, clinical uptake and post-approval evidence."
-        }
-      ],
-      "key_finding": "The priced financing adds commercialization resources but increases share count; FDA approval does not guarantee reimbursement or adoption.",
-      "sources": [
-        {
-          "title": "GRAIL pricing announcement",
-          "url": "https://grail.com/press-releases/grail-announces-pricing-of-upsized-350-million-underwritten-offering-of-common-stock-and-pre-funded-warrants/"
-        },
-        {
-          "title": "Investing.com offering coverage",
-          "url": "https://www.investing.com/news/company-news/grail-prices-350m-stock-offering-at-91-per-share-93CH-5091690"
-        },
-        {
-          "title": "FDA approval",
-          "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-2030-broadcom-customer-concentration",
-      "observed_at": "2026-12-16T20:54:57-05:00",
-      "title": "Broadcom’s five largest end customers accounted for about half of fiscal 2026 revenue",
-      "summary": "Broadcom’s December 16 annual filing said sales through all channels to its five largest end customers reached about 50% of fiscal 2026 revenue, up from 40% in fiscal 2025. The company also disclosed that direct sales to one semiconductor distributor accounted for 49% of revenue, up from 32%. The two measures describe different channels and should be read separately.",
-      "tickers": [
-        "AVGO"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Networking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "End customers",
-          "value": "Top five end customers through all channels: about 50% in fiscal 2026 versus about 40% in fiscal 2025. Broadcom said the group’s composition varied between periods."
-        },
-        {
-          "label": "Distributor exposure",
-          "value": "Direct sales to one semiconductor distributor made up about 49% of revenue versus 32% the prior year."
-        },
-        {
-          "label": "Next checks",
-          "value": "Track the mix of custom accelerator and networking demand, the timing of orders from large buyers and whether later filings show a broader customer base."
-        }
-      ],
-      "key_finding": "The annual filing quantifies exposure to a concentrated customer base, making the timing of large buyers’ orders more consequential for revenue.",
-      "sources": [
-        {
-          "title": "SEC, Broadcom annual filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
-        },
-        {
-          "title": "Yahoo Finance, December 16 analysis of the filing",
-          "url": "https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-year-223714136.html"
-        },
-        {
-          "title": "Stock Titan, Broadcom annual filing",
-          "url": "https://www.stocktitan.net/sec-filings/AVGO/10-k-broadcom-inc-files-annual-report-b5d8a51b57b5.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-17T08:37:39-05:00",
+  "last_checked_at": "2026-12-17T10:49:44-05:00",
   "last_check_status": "new_findings"
 }

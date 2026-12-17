@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "slot": "2026-12-17T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "abd434751c0d4119b7e481a60b1b60c1",
+  "started_at": "2026-12-17T10:48:25-05:00",
+  "completed_at": "2026-12-17T10:49:44-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "cc4895d6c4c628fedfe4b31f54d194643c6cdb66",
+  "feed_blob_sha": "bb80ae3aed023ffce8d6f1afa7aec445d7ee6436",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261217-1030-nvidia-chip-rally",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open?send_id=slate-b20260911-084845",
+      "final_url": "https://www.schwab.com/learn/story/stock-market-update-open?send_id=slate-b20260911-084845",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261217-1030-ecb-boe-divergence",
+      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf",
+      "final_url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261217-1030-ukmto-hormuz-followup",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_252_26.pdf",
+      "final_url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_252_26.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
