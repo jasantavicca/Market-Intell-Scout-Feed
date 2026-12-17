@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "slot": "2026-12-17T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "0e36b910e0114bbaa1cc371618f8a340",
+  "started_at": "2026-12-17T08:36:50-05:00",
+  "completed_at": "2026-12-17T08:37:39-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "748c5e5847f6f36ae49d3c7bbea932cdabbd03d6",
+  "feed_blob_sha": "19bc489360ef3c8ffb69dd365bef5ca8f221ff08",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261217-0830-moderna-merck-bladder-study",
+      "url": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/",
+      "final_url": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261217-0830-accenture-bookings-growth",
+      "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
+      "final_url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261217-0830-nvidia-export-oversight",
+      "prior_failures": [
+        "OSError: Source HTTP 404",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

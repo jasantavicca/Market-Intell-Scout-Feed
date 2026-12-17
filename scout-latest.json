@@ -1,8 +1,103 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T07:33:12-05:00",
-  "as_of_et": "December 17, 2026 at 07:33 AM UTC-05:00",
+  "generated_at": "2026-12-17T08:37:39-05:00",
+  "as_of_et": "December 17, 2026 at 08:37 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261217-0830-moderna-merck-bladder-study",
+      "observed_at": "2026-12-17T08:37:39-05:00",
+      "title": "Moderna jumps premarket after encouraging interim bladder cancer study",
+      "summary": "Moderna and Merck reported encouraging interim Phase 2 results for their individualized mRNA therapy with Keytruda in high-risk bladder cancer after surgery. Barron's reported Moderna up 27% to $281 in a premarket snapshot at 8:04 AM ET. The interim signal expands the potential beyond melanoma, but mature efficacy data, regulatory review and commercial adoption remain uncertain.",
+      "tickers": [
+        "MRNA",
+        "MRK"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Oncology"
+      ],
+      "observations": [
+        {
+          "label": "Premarket snapshot",
+          "value": "Barron's 8:04 AM ET: MRNA +27% to $281; prices may change."
+        },
+        {
+          "label": "Clinical stage",
+          "value": "Interim Phase 2, not a regulatory approval or definitive efficacy comparison."
+        },
+        {
+          "label": "Next checks",
+          "value": "Full disease-free survival results, safety and the subsequent development plan."
+        }
+      ],
+      "key_finding": "The move reflects a potential additional indication for the personalized cancer platform, not confirmed clinical or commercial success.",
+      "sources": [
+        {
+          "title": "Barron's premarket and trial coverage",
+          "url": "https://www.barrons.com/articles/moderna-mrna-merck-mrk-stock-bladder-cancer-vaccine-c199fa85"
+        },
+        {
+          "title": "WSJ trial coverage",
+          "url": "https://www.wsj.com/health/pharma/merck-moderna-see-positive-results-for-cancer-vaccine-in-bladder-cancer-study-49a05e0f"
+        },
+        {
+          "title": "Investor's Business Daily interim results",
+          "url": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/"
+        },
+        {
+          "title": "Financial Times trial and market report",
+          "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6"
+        }
+      ],
+      "evidence_grade": "corroborated",
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261217-0830-accenture-bookings-growth",
+      "observed_at": "2026-12-17T08:37:39-05:00",
+      "title": "Accenture reports $21.45 billion in bookings and retains FY27 growth outlook",
+      "summary": "Accenture's fiscal first-quarter revenue rose 3.7% to $19.44 billion. New bookings reached $21.45 billion, up 4% in local currency, with a 1.1 book-to-bill ratio. The company maintained its 3%–6% local-currency revenue-growth outlook for fiscal 2027, a demand signal for enterprise technology services rather than proof of accelerating AI revenue.",
+      "tickers": [
+        "ACN"
+      ],
+      "sectors": [
+        "Enterprise software",
+        "IT services"
+      ],
+      "observations": [
+        {
+          "label": "Bookings",
+          "value": "$21.45 billion, +2% USD and +4% local currency."
+        },
+        {
+          "label": "Outlook",
+          "value": "FY27 local-currency revenue growth 3%–6%, unchanged."
+        },
+        {
+          "label": "Next checks",
+          "value": "Conversion of bookings into revenue, consulting versus managed services, and margin trends."
+        }
+      ],
+      "key_finding": "Bookings exceeded the prior-year level, but unchanged full-year guidance limits evidence of broad demand acceleration.",
+      "sources": [
+        {
+          "title": "Accenture first-quarter release",
+          "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf"
+        },
+        {
+          "title": "WSJ quarterly results",
+          "url": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b"
+        },
+        {
+          "title": "Barron's bookings analysis",
+          "url": "https://www.barrons.com/articles/accenture-earnings-stock-price-d846c475"
+        }
+      ],
+      "evidence_grade": "corroborated",
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261217-0730-oil-overnight-followthrough",
       "observed_at": "2026-12-17T07:33:12-05:00",
@@ -147,108 +242,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-2030-pjm-data-center-summer-reliability",
-      "observed_at": "2026-12-16T20:54:57-05:00",
-      "title": "PJM flags possible data-center curtailment during extreme summer demand",
-      "summary": "PJM may need to reduce grid power to data centers during extreme summer conditions to help avoid rolling outages around Washington, D.C., the Associated Press reported. PJM officials described emergency power purchases and voluntary reductions among the measures they would try first. Auction results, emergency procedures and any formal commitments from large customers will help clarify how often curtailment could be needed.",
-      "tickers": [],
-      "sectors": [
-        "Power grid",
-        "Data centers"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "What was reported",
-          "value": "AP reported a contingency for the hottest days next summer in the Washington, D.C., area."
-        },
-        {
-          "label": "Emergency sequence",
-          "value": "PJM officials described steps including emergency purchases and voluntary reductions from large users before more severe measures."
-        },
-        {
-          "label": "Next checks",
-          "value": "Review finalized emergency procedures, capacity availability and whether large loads agree to curtailment or can support it with permitted backup power."
-        }
-      ],
-      "key_finding": "PJM's warning highlights reliability and interconnection risks for large data-center loads in a constrained region.",
-      "sources": [
-        {
-          "title": "Associated Press via ABC News, PJM’s warning",
-          "url": "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966"
-        },
-        {
-          "title": "PJM, December 16 committee emergency procedures presentation",
-          "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-04---1-capacity-alert-emergency-procedure---presentation.pdf"
-        },
-        {
-          "title": "Associated Press via Yahoo Finance, reliability details",
-          "url": "https://ca.finance.yahoo.com/news/cutting-power-data-centers-may-224925179.html"
-        },
-        {
-          "title": "Associated Press via Greenwich Time",
-          "url": "https://www.greenwichtime.com/business/article/cutting-power-to-data-centers-may-be-only-way-to-22584850.php"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1930-lennar-orders-margin",
-      "observed_at": "2026-12-16T20:17:13-05:00",
-      "title": "Lennar falls about 7% after hours as new orders and home-sale margins slide",
-      "summary": "Lennar fell about 7.3% in a 6:58 p.m. ET after-hours snapshot after reporting fourth-quarter new orders down 20% year over year and home-sale gross margin of 12.2%, or 14.4% excluding inventory impairments. Management guided to about 11% home-sale gross margin in the first quarter. The release points to demand and margin pressure heading into fiscal 2027.",
-      "tickers": [
-        "LEN"
-      ],
-      "sectors": [
-        "Housing",
-        "Consumer demand"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Price snapshot",
-          "value": "Market Chameleon, 6:58 p.m. ET: LEN −7.3% after hours. Early after-hours reports showed a larger drop."
-        },
-        {
-          "label": "Quarter",
-          "value": "15,954 new orders (−20% year over year) and $0.06 diluted EPS, or $0.79 excluding specified investment losses and inventory impairments."
-        },
-        {
-          "label": "Next checks",
-          "value": "December 17 earnings call, sales incentives, incoming orders and the first-quarter margin outlook."
-        }
-      ],
-      "key_finding": "The new-order decline and weaker margin outlook give a fresh signal on affordability and pricing pressure at a major U.S. homebuilder.",
-      "sources": [
-        {
-          "title": "Lennar, fourth-quarter release",
-          "url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809"
-        },
-        {
-          "title": "Lennar release via PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html"
-        },
-        {
-          "title": "Market Chameleon, after-hours snapshot",
-          "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
-        },
-        {
-          "title": "Investing.com, after-hours reaction",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-lennar-stock-tumbling-today-93CH-5091078"
-        },
-        {
-          "title": "Barron’s, earnings and housing context",
-          "url": "https://www.barrons.com/articles/lennar-earnings-stock-price-8f3d9971"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-17T07:33:12-05:00",
+  "last_checked_at": "2026-12-17T08:37:39-05:00",
   "last_check_status": "new_findings"
 }
