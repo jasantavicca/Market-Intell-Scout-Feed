@@ -1,8 +1,100 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T14:51:42-05:00",
-  "as_of_et": "December 17, 2026 at 02:51 PM UTC-05:00",
+  "generated_at": "2026-12-17T15:58:00-05:00",
+  "as_of_et": "December 17, 2026 at 03:58 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261217-1530-nvidia-late-rally",
+      "observed_at": "2026-12-17T15:58:00-05:00",
+      "title": "Nvidia up 11.6% late as chip rally nears the close",
+      "summary": "Finnhub priced Nvidia at $137.64 at 3:54 p.m. ET, up 11.6% from Wednesday's $123.28 close, while afternoon coverage put the Nasdaq Composite up about 3.8%. Micron was up about 4.5% ahead of its results after the close. The late levels extend the noon advance; Micron's memory demand and margin outlook are the next check.",
+      "tickers": [
+        "NVDA",
+        "MU"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Late snapshot",
+          "value": "NVDA $137.64 (+11.6% vs prior close) at 3:54 p.m. ET (Finnhub); MU +4.5% at 3:51 p.m. ET."
+        },
+        {
+          "label": "Afternoon indexes",
+          "value": "Nasdaq Composite up about 3.8% in afternoon coverage; semiconductor names led."
+        },
+        {
+          "label": "Next check",
+          "value": "Micron's after-close results: memory demand, pricing and margin outlook."
+        }
+      ],
+      "key_finding": "The chip rally held and extended into the close, with Micron’s after-close results now the test of whether the move has fundamental support.",
+      "sources": [
+        {
+          "title": "Motley Fool December 17 market coverage",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
+        },
+        {
+          "title": "Eurasia Business News December 17 market report",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
+        },
+        {
+          "title": "Position Tracker afternoon intraday movers, December 17",
+          "url": "https://newsletter.positiontracker.trading/p/intraday-movers-afternoon-intraday-4cc"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261217-1230-nvidia-noon-export-hearing"
+    },
+    {
+      "id": "scout-20261217-1530-crude-settlement",
+      "observed_at": "2026-12-17T15:58:00-05:00",
+      "title": "Brent settles 4% higher at $89.66 as tanker attacks intensify",
+      "summary": "Brent settled up 4% at $89.66 a barrel and WTI up 4% at $81.51, CNBC reported, as tanker attacks in the Gulf intensified. Maritime security sources put at least eight tankers hit in 24 hours, the most in a single day since February. Whether loaded transits and export volumes actually fall remains unquantified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Maritime shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Settlement",
+          "value": "Brent $89.66 (+4%) and WTI $81.51 (+4%) on December 17 (CNBC)."
+        },
+        {
+          "label": "Incident count",
+          "value": "Maritime security sources: at least eight tankers hit in 24 hours, the highest single-day total since February."
+        },
+        {
+          "label": "Next checks",
+          "value": "Loaded Hormuz transits, export-terminal volumes, tanker freight and war-risk insurance."
+        }
+      ],
+      "key_finding": "Crude settled sharply higher on the tanker attacks, while reports still leave any actual loss of delivered supply unquantified.",
+      "sources": [
+        {
+          "title": "Capital Wire Brent settlement report, December 17",
+          "url": "https://capital-wire.com/en/2026/12/17/brent-settled-higher-tanker-attacks-17-december-2026"
+        },
+        {
+          "title": "Wall Street Journal oil and shipping-risk report",
+          "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c"
+        },
+        {
+          "title": "Oil & Gas Journal oil prices on renewed tanker attacks",
+          "url": "https://www.ogj.com/general-interest/economics-markets/news/55425950/oil-prices-rise-on-renewed-tanker-attacks"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261217-1330-hormuz-tanker-crude"
+    },
     {
       "id": "scout-20261217-1430-carmax-earnings",
       "observed_at": "2026-12-17T14:51:42-05:00",
@@ -135,92 +227,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261217-1030-nvidia-chip-rally"
-    },
-    {
-      "id": "scout-20261217-1130-basra-delayed-tanker-report",
-      "observed_at": "2026-12-17T11:34:31-05:00",
-      "title": "UKMTO adds delayed Basra tanker report as crude extends gains",
-      "summary": "UKMTO warning 253-26 adds a verified report of a tanker struck south of Basra on December 15. The crew was reported safe and the vessel’s condition remained unconfirmed. Reuters reported Brent at $88.83 (+3.1%) and WTI at $81.06 (+3.5%) at 8:14 a.m. ET. The additional incident report leaves lost cargo and changes in loaded transits unquantified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Incident timing",
-          "value": "UKMTO’s report is delayed and dates the strike to December 15."
-        },
-        {
-          "label": "Crude snapshot",
-          "value": "Reuters at 8:14 a.m. ET: Brent $88.83 (+3.1%), WTI $81.06 (+3.5%)."
-        },
-        {
-          "label": "Next checks",
-          "value": "Loaded Hormuz transits, Basra export operations, and freight and insurance rates."
-        }
-      ],
-      "key_finding": "The incident adds to the Gulf shipping-risk picture while the size of any incremental physical supply loss remains unverified.",
-      "sources": [
-        {
-          "title": "UKMTO warning 253-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_253.pdf?rev=be4d8b0a23dc46519fdaf439b26ab97f"
-        },
-        {
-          "title": "Reuters oil and tanker coverage",
-          "url": "https://au.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-4839656"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261217-1030-ukmto-hormuz-followup"
-    },
-    {
-      "id": "scout-20261217-1030-nvidia-chip-rally",
-      "observed_at": "2026-12-17T10:49:44-05:00",
-      "title": "Nvidia leads another morning chip rally before Micron results",
-      "summary": "At 10 a.m. ET, AP reported Nvidia up 8.2%, the Nasdaq Composite up 2.8% and the S&P 500 up 2%. The advance followed Wednesday’s rebound. Micron’s results after the close and developments from the Senate chip-export hearing are the next checks on the rally.",
-      "tickers": [
-        "NVDA",
-        "MU"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10 a.m. ET snapshot",
-          "value": "NVDA +8.2%, Nasdaq Composite +2.8%, S&P 500 +2.0% (AP)."
-        },
-        {
-          "label": "Next checks",
-          "value": "Micron memory demand and margin guidance, chip-export policy and whether gains broaden through the close."
-        }
-      ],
-      "key_finding": "The morning advance was led by AI stocks; export policy and memory economics remain open questions.",
-      "sources": [
-        {
-          "title": "Associated Press morning market report",
-          "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
-        },
-        {
-          "title": "Charles Schwab opening market update",
-          "url": "https://www.schwab.com/learn/story/stock-market-update-open?send_id=slate-b20260911-084845"
-        },
-        {
-          "title": "Yahoo Finance live market coverage",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-17T14:51:42-05:00",
+  "last_checked_at": "2026-12-17T15:58:00-05:00",
   "last_check_status": "new_findings"
 }
