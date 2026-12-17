@@ -1,62 +1,66 @@
 {
-  "base": "88383289f1c115034bed78ed177890c0406a3863",
+  "base": "51a88097a09e55e8328d437be397cc8f4f28042b",
   "sweep": {
-    "slot": "2026-12-17T12:30:00-05:00",
+    "slot": "2026-12-17T13:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-17T12:39:10-05:00",
-    "completed_at": "2026-12-17T12:40:19-05:00",
+    "started_at": "2026-12-17T13:42:50-05:00",
+    "completed_at": "2026-12-17T13:44:04-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP's noon equity snapshot, the Senate Banking hearing and independent hearing coverage, and Micron's after-close earnings schedule. The noon rally extended the earlier move while the hearing clarified enforcement scrutiny.",
-      "software_networking": "Reviewed Accenture's SEC-filed first-quarter results and reiterated full-year revenue outlook, Oracle's recent earnings context, and reporting on Cisco, Broadcom and Microsoft. Accenture's catalyst was already covered in the morning.",
-      "power_grid": "Reviewed the December 17 FERC agenda for PJM and co-located large loads, an independent docket summary, and PJM's December 18 load forecast agenda. The reviewed documents identify agenda items and forecast work.",
-      "healthcare": "Reviewed intraday coverage of the Moderna and Merck oncology catalyst already covered in the feed, plus FDA's press index and updated biotech regulatory coverage.",
-      "international": "Reviewed Reuters on Asian trading, the European technology rebound and the trimming of European gains after the ECB decision. The ECB and Bank of England decisions were already covered in the feed.",
-      "oil_shipping": "Checked the UKMTO Basra notice, JMIC and MARAD Hormuz and Red Sea advisories, Reuters crude and tanker reporting, freight context from Kpler and Transport Topics, and refinery and inventory context in the EIA weekly release versus API. Checked available XLE and XOP quotes without establishing a synchronized relative-strength reading. Reviewed DOE SPR and OFAC releases and slower CFTC, Baker Hughes, IEA and OPEC releases or calendars. The reports reviewed did not quantify fresh losses in loaded cargo or establish a pipeline stoppage.",
-      "macro_markets": "Reviewed AP's noon index snapshot, early Treasury yields and VIX reporting, the Labor Department's jobless claims and the Philadelphia Fed survey readings. The noon Nasdaq lead was clear, while the volatility and rates observations were from earlier snapshots."
+      "semiconductors_ai": "Reviewed AP and Reuters coverage of the second day of chip gains, Nvidia's Senate hearing follow-up already covered in the feed, and Micron's after-close results as the next catalyst.",
+      "software_networking": "Checked Accenture's filed quarterly results and reaffirmed revenue growth outlook, recent Oracle results and reporting on Cisco and Broadcom for incremental software and networking catalysts.",
+      "power_grid": "Checked FERC's December 17 meeting page and fast-track decisions against the docket agenda for PJM and co-located loads. The fast-track decisions reviewed did not include the co-location order.",
+      "healthcare": "Reviewed the updated Reuters and MarketWatch coverage of Moderna and Merck's interim bladder-cancer trial and the Nasdaq Biotechnology sector snapshot. The underlying trial result was previously reported.",
+      "international": "Reviewed Reuters on Europe's technology rebound, the ECB and Bank of England decisions already covered, Norway's hold and overnight Asian trading. Checked Japan's upcoming policy decision as the next regional catalyst.",
+      "oil_shipping": "Reviewed UKMTO warning 254-26 and MARAD advisories, Windward Hormuz and Red Sea transit context, Bloomberg cargo and loading reporting, Kpler tanker rates and Saudi pipeline context, and Dow Jones Brent and WTI prices. Checked XLE and XOP quote availability without establishing synchronized relative strength. Compared the EIA inventory release with the API estimate, and reviewed DOE SPR, OFAC, CFTC, Baker Hughes, IEA and OPEC context. The tanker report does not quantify lost cargo.",
+      "macro_markets": "Checked AP and Reuters equity-index reporting, late-morning exchange breadth and VIX coverage, Treasury yield readings, and the day's U.S. jobless claims and Philadelphia Fed data."
     },
     "items": [
       {
-        "id": "scout-20261217-1230-nvidia-noon-export-hearing",
-        "observed_at": "2026-12-17T12:40:19-05:00",
-        "title": "Nvidia gains 10.6% at noon as senators press Lutnick on chip exports",
-        "summary": "AP reported Nvidia up 10.6% at noon ET, with the Nasdaq Composite up 3.6% and the S&P 500 up 2.7%. Nvidia had been up 8.2% at 10 a.m. Senators from both parties pressed Commerce Secretary Howard Lutnick on enforcement. The next checks are any formal licensing changes and Micron’s after-close memory-demand and margin outlook.",
+        "id": "scout-20261217-1330-hormuz-tanker-crude",
+        "observed_at": "2026-12-17T13:44:04-05:00",
+        "title": "UKMTO reports another Hormuz tanker strike as Brent trades above $89",
+        "summary": "UKMTO warning 254-26 relayed a tanker captain’s report of a projectile strike in the Strait of Hormuz on December 17. UKMTO said there was no reported environmental impact. In an update published at 12:59 p.m. ET, Dow Jones reported Brent up 3.5% to $89.19 and WTI up 3.8% to $81.35. The report adds to shipping risk, while cargo losses and any sustained disruption to loaded transits remain unquantified.",
         "tickers": [
-          "NVDA",
-          "MU"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Oil and energy",
+          "Maritime shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Noon ET, intraday (AP)",
-            "value": "NVDA +10.6%, Nasdaq Composite +3.6%, S&P 500 +2.7%."
+            "label": "Incident report",
+            "value": "UKMTO 254-26 records a December 17 incident based on a report from the tanker captain. Authorities are investigating."
           },
           {
-            "label": "Export controls",
-            "value": "The hearing focused on enforcement of existing restrictions. The testimony reviewed did not establish a new licensing rule."
+            "label": "U.S. trading snapshot",
+            "value": "Brent $89.19 (+3.5%) and WTI $81.35 (+3.8%), per Dow Jones at 12:59 p.m. ET."
+          },
+          {
+            "label": "Next checks",
+            "value": "Loaded transits and export-terminal volumes, tanker freight, and war-risk insurance."
           }
         ],
-        "key_finding": "The chip rally broadened and Nvidia extended its lead while export enforcement remained under congressional scrutiny.",
+        "key_finding": "Another tanker incident raises shipping risk while current reports leave the impact on delivered crude uncertain.",
         "sources": [
           {
-            "title": "Associated Press noon market report",
-            "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
+            "title": "UKMTO warning 254-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf?rev=c63eab27a71a4e03b1e083fa1f8b377b"
           },
           {
-            "title": "ABC News Senate hearing live coverage",
-            "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?entryId=139004363&id=138951567"
+            "title": "Bloomberg shipping and crude coverage via Transport Topics",
+            "url": "https://www.ttnews.com/articles/oil-prices-selloff-overdone"
           },
           {
-            "title": "MarketWatch report on the Senate hearing",
-            "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5"
+            "title": "Dow Jones U.S. crude market update",
+            "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261217-1030-nvidia-chip-rally"
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
