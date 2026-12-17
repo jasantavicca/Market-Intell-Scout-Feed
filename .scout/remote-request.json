@@ -1,122 +1,109 @@
 {
-  "base": "d8fcdd857414e0a023261e859c4449d0fee4c0d1",
+  "base": "68251acf241ad76c4bd6ed3a3111d66a4cf63696",
   "sweep": {
-    "slot": "2026-12-16T19:30:00-05:00",
+    "slot": "2026-12-16T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-16T20:16:06-05:00",
-    "completed_at": "2026-12-16T20:17:13-05:00",
+    "started_at": "2026-12-16T20:53:59-05:00",
+    "completed_at": "2026-12-16T20:54:57-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Broadcom evening 10-K and concentration reporting, after-hours chip quotes, the earlier Jabil and STMicro items and Micron earnings timing.",
-      "software_networking": "Reviewed evening technology and telecom reporting, Broadcom networking and customer concentration, and checked the previously published STMicro/AWS agreement.",
-      "power_grid": "Reviewed AP coverage of PJM emergency load-management scenarios, Fervo’s previously published conditional geothermal financing and power-equipment market context.",
-      "healthcare": "Reviewed evening biotech wires and the daytime Annexon, Xenon and Alkermes trial updates against recent coverage; did not identify a distinct verified evening catalyst for the feed.",
-      "international": "Reviewed European close, earlier Asia coverage, the international macro calendar and the already-published STMicro ADR result.",
-      "oil_shipping": "Checked UKMTO Basra and Gulf of Aden warnings, Fujairah and Hormuz reporting, standing MARAD Red Sea and Gulf advisories, tanker-flow and freight context, earlier Brent/WTI settlements, available XLE/XOP context, EIA/API and refinery activity, sanctions and SPR reporting, and slower IEA/OPEC, CFTC and rig context. A fresh, sustained export loss was not established.",
-      "macro_markets": "Reviewed regular U.S. session closes, breadth, Treasury and volatility context, and separately checked after-hours corporate releases and prices for Lennar and MillerKnoll."
+      "semiconductors_ai": "Read Broadcom’s annual customer disclosure and compared with earlier chip closes, Jabil and Micron earnings context.",
+      "software_networking": "Reviewed Broadcom’s semiconductor and networking context, Cloudflare and SSNC market reporting, and the previously published STMicro AWS optical-supply item.",
+      "power_grid": "Checked PJM summer reliability reporting and emergency procedures against the existing Fervo item.",
+      "healthcare": "Checked Annexon after-hours and prior Xenon and Alkermes coverage against the current and earlier feed. Found no distinct verified evening clinical development.",
+      "international": "Reviewed December 17 Asia opening brief, Europe close, currency and central-bank calendar context.",
+      "oil_shipping": "Reviewed UKMTO and MARAD Gulf and Red Sea advisories, Basra and Fujairah reporting and tanker transit tracking, earlier Brent and WTI settlement, available XLE and XOP data, EIA and API inventories and refinery reports, reviewed SPR and sanctions context and slower IEA/OPEC, CFTC and rig indicators. Did not infer a fresh sustained physical supply loss.",
+      "macro_markets": "Checked U.S. closing breadth, volatility and rates context, evening futures and the already-published Lennar and MillerKnoll releases."
     },
     "items": [
       {
-        "id": "scout-20261216-1930-lennar-orders-margin",
-        "observed_at": "2026-12-16T20:17:13-05:00",
-        "title": "Lennar falls about 7% after hours as new orders and home-sale margins slide",
-        "summary": "Lennar fell about 7.3% in a 6:58 p.m. ET after-hours snapshot after reporting fourth-quarter new orders down 20% year over year and home-sale gross margin of 12.2%, or 14.4% excluding inventory impairments. Management guided to about 11% home-sale gross margin in the first quarter. The release points to demand and margin pressure heading into fiscal 2027.",
+        "id": "scout-20261216-2030-broadcom-customer-concentration",
+        "observed_at": "2026-12-16T20:54:57-05:00",
+        "title": "Broadcom’s five largest end customers accounted for about half of fiscal 2026 revenue",
+        "summary": "Broadcom’s December 16 annual filing said sales through all channels to its five largest end customers reached about 50% of fiscal 2026 revenue, up from 40% in fiscal 2025. The company also disclosed that direct sales to one semiconductor distributor accounted for 49% of revenue, up from 32%. The two measures describe different channels and should be read separately.",
         "tickers": [
-          "LEN"
+          "AVGO"
         ],
         "sectors": [
-          "Housing",
-          "Consumer demand"
+          "Semiconductors",
+          "AI infrastructure",
+          "Networking"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Price snapshot",
-            "value": "Market Chameleon, 6:58 p.m. ET: LEN −7.3% after hours. Early after-hours reports showed a larger drop."
+            "label": "End customers",
+            "value": "Top five end customers through all channels: about 50% in fiscal 2026 versus about 40% in fiscal 2025. Broadcom said the group’s composition varied between periods."
           },
           {
-            "label": "Quarter",
-            "value": "15,954 new orders (−20% year over year) and $0.06 diluted EPS, or $0.79 excluding specified investment losses and inventory impairments."
+            "label": "Distributor exposure",
+            "value": "Direct sales to one semiconductor distributor made up about 49% of revenue versus 32% the prior year."
           },
           {
             "label": "Next checks",
-            "value": "December 17 earnings call, sales incentives, incoming orders and the first-quarter margin outlook."
+            "value": "Track the mix of custom accelerator and networking demand, the timing of orders from large buyers and whether later filings show a broader customer base."
           }
         ],
-        "key_finding": "The new-order decline and weaker margin outlook give a fresh signal on affordability and pricing pressure at a major U.S. homebuilder.",
+        "key_finding": "The annual filing quantifies exposure to a concentrated customer base, making the timing of large buyers’ orders more consequential for revenue.",
         "sources": [
           {
-            "title": "Lennar, fourth-quarter release",
-            "url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809"
+            "title": "SEC, Broadcom annual filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
-            "title": "Lennar release via PR Newswire",
-            "url": "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html"
+            "title": "Yahoo Finance, December 16 analysis of the filing",
+            "url": "https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-year-223714136.html"
           },
           {
-            "title": "Market Chameleon, after-hours snapshot",
-            "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
-          },
-          {
-            "title": "Investing.com, after-hours reaction",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-lennar-stock-tumbling-today-93CH-5091078"
-          },
-          {
-            "title": "Barron’s, earnings and housing context",
-            "url": "https://www.barrons.com/articles/lennar-earnings-stock-price-8f3d9971"
+            "title": "Stock Titan, Broadcom annual filing",
+            "url": "https://www.stocktitan.net/sec-filings/AVGO/10-k-broadcom-inc-files-annual-report-b5d8a51b57b5.html"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261216-1930-millerknoll-guidance-cut",
-        "observed_at": "2026-12-16T20:17:13-05:00",
-        "title": "MillerKnoll drops about 18% after hours after cutting its fiscal 2027 outlook",
-        "summary": "MillerKnoll fell roughly 18% after hours following its fiscal second-quarter results and a lower annual outlook. It reported adjusted earnings of $0.43 per share and now expects fiscal 2027 sales of $3.76 billion to $3.86 billion. The reaction puts the focus on order trends and margins across its office and residential businesses.",
-        "tickers": [
-          "MLKN"
-        ],
+        "id": "scout-20261216-2030-pjm-data-center-summer-reliability",
+        "observed_at": "2026-12-16T20:54:57-05:00",
+        "title": "PJM flags possible data-center curtailment during extreme summer demand",
+        "summary": "PJM may need to reduce grid power to data centers during extreme summer conditions to help avoid rolling outages around Washington, D.C., the Associated Press reported. PJM officials described emergency power purchases and voluntary reductions among the measures they would try first. Auction results, emergency procedures and any formal commitments from large customers will help clarify how often curtailment could be needed.",
+        "tickers": [],
         "sectors": [
-          "Industrials",
-          "Office and home furnishings"
+          "Power grid",
+          "Data centers"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Price snapshot",
-            "value": "Market Chameleon, 6:58 p.m. ET: MLKN −17.9% after hours. Investing.com reported −17.8% earlier in the session."
+            "label": "What was reported",
+            "value": "AP reported a contingency for the hottest days next summer in the Washington, D.C., area."
           },
           {
-            "label": "Fiscal outlook",
-            "value": "New full-year sales guidance of $3.76 billion to $3.86 billion, per the company’s filing."
+            "label": "Emergency sequence",
+            "value": "PJM officials described steps including emergency purchases and voluntary reductions from large users before more severe measures."
           },
           {
             "label": "Next checks",
-            "value": "Track new orders, North American contract demand and whether margins stabilize under the revised outlook."
+            "value": "Review finalized emergency procedures, capacity availability and whether large loads agree to curtailment or can support it with permitted backup power."
           }
         ],
-        "key_finding": "The sizeable after-hours repricing followed reduced expectations for the full fiscal year.",
+        "key_finding": "PJM's warning highlights reliability and interconnection risks for large data-center loads in a constrained region.",
         "sources": [
           {
-            "title": "SEC, MillerKnoll earnings exhibit",
-            "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm"
+            "title": "Associated Press via ABC News, PJM’s warning",
+            "url": "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966"
           },
           {
-            "title": "Nasdaq, MillerKnoll fiscal Q2 release",
-            "url": "https://www.nasdaq.com/articles/millerknoll-inc-reports-second-quarter-fiscal-2027-results"
+            "title": "PJM, December 16 committee emergency procedures presentation",
+            "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-04---1-capacity-alert-emergency-procedure---presentation.pdf"
           },
           {
-            "title": "Stock Titan, fiscal outlook and filing",
-            "url": "https://www.stocktitan.net/sec-filings/MLKN/8-k-millerknoll-inc-reports-material-event-30bcf2de44a6.html"
+            "title": "Associated Press via Yahoo Finance, reliability details",
+            "url": "https://ca.finance.yahoo.com/news/cutting-power-data-centers-may-224925179.html"
           },
           {
-            "title": "Market Chameleon, after-hours snapshot",
-            "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
-          },
-          {
-            "title": "Investing.com, after-hours reaction",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-millerknoll-stock-plunging-today-93CH-5091017"
+            "title": "Associated Press via Greenwich Time",
+            "url": "https://www.greenwichtime.com/business/article/cutting-power-to-data-centers-may-be-only-way-to-22584850.php"
           }
         ],
         "status": "new",
