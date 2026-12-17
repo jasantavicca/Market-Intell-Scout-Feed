@@ -1,158 +1,149 @@
 {
-  "base": "748c5e5847f6f36ae49d3c7bbea932cdabbd03d6",
+  "base": "cc4895d6c4c628fedfe4b31f54d194643c6cdb66",
   "sweep": {
-    "slot": "2026-12-17T08:30:00-05:00",
+    "slot": "2026-12-17T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-17T08:36:50-05:00",
-    "completed_at": "2026-12-17T08:37:39-05:00",
+    "started_at": "2026-12-17T10:48:25-05:00",
+    "completed_at": "2026-12-17T10:49:44-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP premarket semiconductor rally, Senate export-control hearing, Micron after-close earnings calendar and AI financing coverage; export catalyst distinct from prior feed.",
-      "software_networking": "Reviewed Accenture actual first-quarter earnings and bookings, Broadcom existing concentration finding, technology/networking premarket reports.",
-      "power_grid": "Reviewed FuelCell Energy earnings announcement and prior SEC data-center backlog, PJM existing reliability report; no independently verified new results yet.",
-      "healthcare": "Reviewed Moderna/Merck Phase 2 bladder cancer interim coverage and premarket reaction; GRAIL financing already in feed.",
-      "international": "Checked Barron's Asia/Europe snapshots (Nikkei up, Shanghai lower, STOXX higher), Reuters ECB decision watch, export control risk and BOJ calendar.",
-      "oil_shipping": "Reviewed Reuters crude, prior XLE/XOP comparison, UKMTO warning and MARAD active Gulf/Red Sea advisories, freight/transit reports, EIA inventories/refinery utilization and IEA supply plus rig/CFTC reports; no verified new pipeline, DOE/SPR or OFAC announcement or physical cargo loss established; early warning remains elevated. Prior oil item already captures overnight move.",
-      "macro_markets": "Reviewed futures, yields and gold/oil snapshots, Census housing and claims/Philly Fed schedules; actual 8:30 data not independently available in reviewed releases; regular-session breadth not yet available."
+      "semiconductors_ai": "Checked the opening chip-led rally, Nvidia, scheduled Micron earnings and export-control hearing coverage.",
+      "software_networking": "Reviewed Accenture results and morning networking coverage including Arista and Cisco; no independently supported new company catalyst to add.",
+      "power_grid": "Reviewed PJM operations material and AP reporting on potential summer 2027 data-center curtailment in the Washington region; the warning concerns a contingency.",
+      "healthcare": "Checked Moderna/Merck trial coverage and morning stock reaction; the interim trial result was already on the feed.",
+      "international": "Checked Asian and European equity moves, ECB and Bank of England decisions, and Reuters sterling coverage.",
+      "oil_shipping": "Checked UKMTO, MARAD Hormuz and Red Sea notices, price snapshots and prior XLE/XOP relative strength, EIA and API inventory coverage, and slower CFTC, rig-count, IEA and OPEC context. Fresh freight, refinery or pipeline effects, DOE/SPR and OFAC actions, and physical cargo losses were not independently substantiated in the reviewed coverage.",
+      "macro_markets": "Checked morning index leadership, yields and volatility coverage, U.S. jobless claims and central-bank releases; no reliable synchronized breadth print was established."
     },
     "items": [
       {
-        "id": "scout-20261217-0830-moderna-merck-bladder-study",
-        "observed_at": "2026-12-17T08:37:39-05:00",
-        "title": "Moderna jumps premarket after encouraging interim bladder cancer study",
-        "summary": "Moderna and Merck reported encouraging interim Phase 2 results for their individualized mRNA therapy with Keytruda in high-risk bladder cancer after surgery. Barron's reported Moderna up 27% to $281 in a premarket snapshot at 8:04 AM ET. The interim signal expands the potential beyond melanoma, but mature efficacy data, regulatory review and commercial adoption remain uncertain.",
+        "id": "scout-20261217-1030-nvidia-chip-rally",
+        "observed_at": "2026-12-17T10:49:44-05:00",
+        "title": "Nvidia leads another morning chip rally before Micron results",
+        "summary": "At 10 a.m. ET, AP reported Nvidia up 8.2%, the Nasdaq Composite up 2.8% and the S&P 500 up 2%. The advance followed Wednesday’s rebound. Micron’s results after the close and developments from the Senate chip-export hearing are the next checks on the rally.",
         "tickers": [
-          "MRNA",
-          "MRK"
-        ],
-        "sectors": [
-          "Biotechnology",
-          "Oncology"
-        ],
-        "observations": [
-          {
-            "label": "Premarket snapshot",
-            "value": "Barron's 8:04 AM ET: MRNA +27% to $281; prices may change."
-          },
-          {
-            "label": "Clinical stage",
-            "value": "Interim Phase 2, not a regulatory approval or definitive efficacy comparison."
-          },
-          {
-            "label": "Next checks",
-            "value": "Full disease-free survival results, safety and the subsequent development plan."
-          }
-        ],
-        "key_finding": "The move reflects a potential additional indication for the personalized cancer platform, not confirmed clinical or commercial success.",
-        "sources": [
-          {
-            "title": "Barron's premarket and trial coverage",
-            "url": "https://www.barrons.com/articles/moderna-mrna-merck-mrk-stock-bladder-cancer-vaccine-c199fa85"
-          },
-          {
-            "title": "WSJ trial coverage",
-            "url": "https://www.wsj.com/health/pharma/merck-moderna-see-positive-results-for-cancer-vaccine-in-bladder-cancer-study-49a05e0f"
-          },
-          {
-            "title": "Investor's Business Daily interim results",
-            "url": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/"
-          },
-          {
-            "title": "Financial Times trial and market report",
-            "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6"
-          }
-        ],
-        "evidence_grade": "corroborated",
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261217-0830-accenture-bookings-growth",
-        "observed_at": "2026-12-17T08:37:39-05:00",
-        "title": "Accenture reports $21.45 billion in bookings and retains FY27 growth outlook",
-        "summary": "Accenture's fiscal first-quarter revenue rose 3.7% to $19.44 billion. New bookings reached $21.45 billion, up 4% in local currency, with a 1.1 book-to-bill ratio. The company maintained its 3%–6% local-currency revenue-growth outlook for fiscal 2027, a demand signal for enterprise technology services rather than proof of accelerating AI revenue.",
-        "tickers": [
-          "ACN"
-        ],
-        "sectors": [
-          "Enterprise software",
-          "IT services"
-        ],
-        "observations": [
-          {
-            "label": "Bookings",
-            "value": "$21.45 billion, +2% USD and +4% local currency."
-          },
-          {
-            "label": "Outlook",
-            "value": "FY27 local-currency revenue growth 3%–6%, unchanged."
-          },
-          {
-            "label": "Next checks",
-            "value": "Conversion of bookings into revenue, consulting versus managed services, and margin trends."
-          }
-        ],
-        "key_finding": "Bookings exceeded the prior-year level, but unchanged full-year guidance limits evidence of broad demand acceleration.",
-        "sources": [
-          {
-            "title": "Accenture first-quarter release",
-            "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf"
-          },
-          {
-            "title": "WSJ quarterly results",
-            "url": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b"
-          },
-          {
-            "title": "Barron's bookings analysis",
-            "url": "https://www.barrons.com/articles/accenture-earnings-stock-price-d846c475"
-          }
-        ],
-        "evidence_grade": "corroborated",
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261217-0830-nvidia-export-oversight",
-        "observed_at": "2026-12-17T08:37:39-05:00",
-        "title": "Nvidia chip export oversight hearing adds policy catalyst to AI rally",
-        "summary": "The Senate Banking Committee scheduled Commerce Secretary Howard Lutnick to address US export controls at 10 AM ET today. Associated Press reported scrutiny of AI chip shipments reaching China. Investopedia reported Nasdaq-100 futures up 1.9% in an 8:29 AM ET report; the hearing adds a policy risk to the tech-led premarket advance, not evidence that new restrictions are already enacted.",
-        "tickers": [
-          "NVDA"
+          "NVDA",
+          "MU"
         ],
         "sectors": [
           "Semiconductors",
           "AI infrastructure"
         ],
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Scheduled catalyst",
-            "value": "Senate Banking Committee, 10 AM ET, December 17."
-          },
-          {
-            "label": "Premarket snapshot",
-            "value": "Investopedia 8:29 AM ET report: Nasdaq-100 futures about +1.9%."
+            "label": "10 a.m. ET snapshot",
+            "value": "NVDA +8.2%, Nasdaq Composite +2.8%, S&P 500 +2.0% (AP)."
           },
           {
             "label": "Next checks",
-            "value": "Testimony, Commerce licensing actions and official policy changes; distinguish allegations from verified decisions."
+            "value": "Micron memory demand and margin guidance, chip-export policy and whether gains broaden through the close."
           }
         ],
-        "key_finding": "The hearing may clarify regulatory exposure for advanced AI chip sales; no new export rule is established by the scheduled hearing.",
+        "key_finding": "The morning advance was led by AI stocks; export policy and memory economics remain open questions.",
         "sources": [
           {
-            "title": "Senate Banking Committee hearing",
-            "url": "https://www.banking.senate.gov/hearings/oversight-of-us-export-controls"
+            "title": "Associated Press morning market report",
+            "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
           },
           {
-            "title": "Associated Press export oversight report",
-            "url": "https://apnews.com/article/84cbf14c570a3165ab23866abc760a57"
+            "title": "Charles Schwab opening market update",
+            "url": "https://www.schwab.com/learn/story/stock-market-update-open?send_id=slate-b20260911-084845"
           },
           {
-            "title": "Investopedia premarket snapshot",
-            "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-17-2026-12385241"
+            "title": "Yahoo Finance live market coverage",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
           }
         ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261217-1030-ecb-boe-divergence",
+        "observed_at": "2026-12-17T10:49:44-05:00",
+        "title": "ECB raises its deposit rate to 2.75% as Bank of England holds at 4%",
+        "summary": "The ECB raised its deposit rate by 25 basis points. The Bank of England held at 4% in a 5–4 vote, surprising investors positioned for a hike. Reuters reported sterling fell against the euro and dollar after the UK decision.",
+        "tickers": [],
+        "sectors": [
+          "International markets",
+          "Monetary policy"
+        ],
         "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "ECB deposit rate",
+            "value": "2.75%, up from 2.50%."
+          },
+          {
+            "label": "UK Bank Rate",
+            "value": "4.00%, with four members favoring a 25-basis-point increase."
+          },
+          {
+            "label": "Next checks",
+            "value": "Sterling, short-dated yields and how sustained energy prices feed into inflation."
+          }
+        ],
+        "key_finding": "The two decisions put different near-term pressures on sterling and euro-area rates, with both outlooks sensitive to energy prices.",
+        "sources": [
+          {
+            "title": "ECB decision and statement",
+            "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
+          },
+          {
+            "title": "Bank of England decision and minutes",
+            "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+          },
+          {
+            "title": "Reuters sterling reaction",
+            "url": "https://www.marketscreener.com/news/sterling-falls-as-bank-of-england-unexpectedly-holds-rates-steady-ce7850ddd981fe20"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261217-1030-ukmto-hormuz-followup",
+        "observed_at": "2026-12-17T10:49:44-05:00",
+        "title": "UKMTO issues fresh Hormuz warning as Brent moves above $88",
+        "summary": "UKMTO issued a new warning Thursday covering a December 16 incident in the Strait of Hormuz. In an early Thursday snapshot, MarketWatch reported Brent at $88.25, up 2.4%, and WTI at $80.50, up 2.8%. The warning and price move indicate heightened shipping risk. The volume of any lost cargo remains unverified.",
+        "tickers": [
+          "XLE",
+          "XOP"
+        ],
+        "sectors": [
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Crude snapshot",
+            "value": "Early Thursday, Brent $88.25 (+2.4%) and WTI $80.50 (+2.8%), per MarketWatch."
+          },
+          {
+            "label": "Physical-flow check",
+            "value": "UKMTO warning 252-26 adds an incident report. Cargo losses and sustained changes in loaded crossings remain unverified."
+          },
+          {
+            "label": "Next checks",
+            "value": "Loaded transits, freight and insurance, and XLE/XOP relative strength."
+          }
+        ],
+        "key_finding": "Shipping-risk evidence strengthened after the overnight check. A sustained change in loaded transits would establish whether the risk is translating into physical disruption.",
+        "sources": [
+          {
+            "title": "UKMTO warning 252-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_252_26.pdf"
+          },
+          {
+            "title": "MarketWatch crude snapshot",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/oil-prices-rise-after-more-ships-attacked-in-gulf-lk8eSAEg5aZajAJi9q6X"
+          },
+          {
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
+          }
+        ],
         "status": "new",
         "supersedes": null
       }
