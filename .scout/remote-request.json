@@ -1,140 +1,62 @@
 {
-  "base": "f83dd4face321d219679bef179f4264a024c6fc5",
+  "base": "88383289f1c115034bed78ed177890c0406a3863",
   "sweep": {
-    "slot": "2026-12-17T11:30:00-05:00",
+    "slot": "2026-12-17T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-17T11:32:57-05:00",
-    "completed_at": "2026-12-17T11:34:31-05:00",
+    "started_at": "2026-12-17T12:39:10-05:00",
+    "completed_at": "2026-12-17T12:40:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked the morning chip rally, Micron’s after-close catalyst and live reporting on the Senate AI-chip export hearing. The hearing added scrutiny of enforcement, with no verified new licensing action in the sources reviewed.",
-      "software_networking": "Reviewed Accenture’s reported bookings and unchanged fiscal-year outlook, plus networking coverage of Arista, F5, A10 and Cisco. Accenture was covered in the prior feed.",
-      "power_grid": "Reviewed PJM’s summer reliability warning and the December FERC meeting agenda for large-load and capacity matters.",
-      "healthcare": "Reviewed the Moderna/Merck interim oncology news and equity reaction already covered in the feed, plus the December biotech deal tracker.",
-      "international": "Reviewed Reuters European equity coverage, the ECB and Bank of England policy divergence already in the feed, and AP and RTHK coverage of Asian markets.",
-      "oil_shipping": "Checked UKMTO and MARAD advisories, Windward Hormuz and Red Sea transits, tanker and freight reporting, and Reuters crude snapshots. Reviewed XLE/XOP comparisons, EIA's Dec. 16 commercial stocks and refinery runs versus API, DOE/SPR and OFAC context, and slower IEA, OPEC release calendar, rig count and positioning context. No reliable fresh loaded-cargo loss estimate or synchronized XLE/XOP reading was established.",
-      "macro_markets": "Reviewed the Labor Department claims release, reported Treasury yields and signs of equity breadth and volatility, plus the Philadelphia Fed release calendar. Yield figures are timestamped intraday observations."
+      "semiconductors_ai": "Reviewed AP's noon equity snapshot, the Senate Banking hearing and independent hearing coverage, and Micron's after-close earnings schedule. The noon rally extended the earlier move while the hearing clarified enforcement scrutiny.",
+      "software_networking": "Reviewed Accenture's SEC-filed first-quarter results and reiterated full-year revenue outlook, Oracle's recent earnings context, and reporting on Cisco, Broadcom and Microsoft. Accenture's catalyst was already covered in the morning.",
+      "power_grid": "Reviewed the December 17 FERC agenda for PJM and co-located large loads, an independent docket summary, and PJM's December 18 load forecast agenda. The reviewed documents identify agenda items and forecast work.",
+      "healthcare": "Reviewed intraday coverage of the Moderna and Merck oncology catalyst already covered in the feed, plus FDA's press index and updated biotech regulatory coverage.",
+      "international": "Reviewed Reuters on Asian trading, the European technology rebound and the trimming of European gains after the ECB decision. The ECB and Bank of England decisions were already covered in the feed.",
+      "oil_shipping": "Checked the UKMTO Basra notice, JMIC and MARAD Hormuz and Red Sea advisories, Reuters crude and tanker reporting, freight context from Kpler and Transport Topics, and refinery and inventory context in the EIA weekly release versus API. Checked available XLE and XOP quotes without establishing a synchronized relative-strength reading. Reviewed DOE SPR and OFAC releases and slower CFTC, Baker Hughes, IEA and OPEC releases or calendars. The reports reviewed did not quantify fresh losses in loaded cargo or establish a pipeline stoppage.",
+      "macro_markets": "Reviewed AP's noon index snapshot, early Treasury yields and VIX reporting, the Labor Department's jobless claims and the Philadelphia Fed survey readings. The noon Nasdaq lead was clear, while the volatility and rates observations were from earlier snapshots."
     },
     "items": [
       {
-        "id": "scout-20261217-1130-basra-delayed-tanker-report",
-        "observed_at": "2026-12-17T11:34:31-05:00",
-        "title": "UKMTO adds delayed Basra tanker report as crude extends gains",
-        "summary": "UKMTO warning 253-26 adds a verified report of a tanker struck south of Basra on December 15. The crew was reported safe and the vessel’s condition remained unconfirmed. Reuters reported Brent at $88.83 (+3.1%) and WTI at $81.06 (+3.5%) at 8:14 a.m. ET. The additional incident report leaves lost cargo and changes in loaded transits unquantified.",
+        "id": "scout-20261217-1230-nvidia-noon-export-hearing",
+        "observed_at": "2026-12-17T12:40:19-05:00",
+        "title": "Nvidia gains 10.6% at noon as senators press Lutnick on chip exports",
+        "summary": "AP reported Nvidia up 10.6% at noon ET, with the Nasdaq Composite up 3.6% and the S&P 500 up 2.7%. Nvidia had been up 8.2% at 10 a.m. Senators from both parties pressed Commerce Secretary Howard Lutnick on enforcement. The next checks are any formal licensing changes and Micron’s after-close memory-demand and margin outlook.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "NVDA",
+          "MU"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "Semiconductors",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Incident timing",
-            "value": "UKMTO’s report is delayed and dates the strike to December 15."
+            "label": "Noon ET, intraday (AP)",
+            "value": "NVDA +10.6%, Nasdaq Composite +3.6%, S&P 500 +2.7%."
           },
           {
-            "label": "Crude snapshot",
-            "value": "Reuters at 8:14 a.m. ET: Brent $88.83 (+3.1%), WTI $81.06 (+3.5%)."
-          },
-          {
-            "label": "Next checks",
-            "value": "Loaded Hormuz transits, Basra export operations, and freight and insurance rates."
+            "label": "Export controls",
+            "value": "The hearing focused on enforcement of existing restrictions. The testimony reviewed did not establish a new licensing rule."
           }
         ],
-        "key_finding": "The incident adds to the Gulf shipping-risk picture while the size of any incremental physical supply loss remains unverified.",
+        "key_finding": "The chip rally broadened and Nvidia extended its lead while export enforcement remained under congressional scrutiny.",
         "sources": [
           {
-            "title": "UKMTO warning 253-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_253.pdf?rev=be4d8b0a23dc46519fdaf439b26ab97f"
+            "title": "Associated Press noon market report",
+            "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
           },
           {
-            "title": "Reuters oil and tanker coverage",
-            "url": "https://au.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-4839656"
+            "title": "ABC News Senate hearing live coverage",
+            "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?entryId=139004363&id=138951567"
+          },
+          {
+            "title": "MarketWatch report on the Senate hearing",
+            "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261217-1030-ukmto-hormuz-followup"
-      },
-      {
-        "id": "scout-20261217-1130-claims-treasury-yields",
-        "observed_at": "2026-12-17T11:34:31-05:00",
-        "title": "Treasury yields rise as initial jobless claims drop to 181,000",
-        "summary": "Initial jobless claims fell by 14,000 to 181,000 in the week ended December 12. Continuing claims increased by 30,000 to 1.683 million for the preceding week. MarketWatch’s 9:06 a.m. ET report put the 10-year yield near 4.95%, up about 6 basis points. Fewer new claims and more continuing claims give a mixed labor-market reading.",
-        "tickers": [],
-        "sectors": [
-          "U.S. rates",
-          "Labor market"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Initial claims",
-            "value": "181,000 versus a revised 195,000 the previous week."
-          },
-          {
-            "label": "Rates snapshot",
-            "value": "10-year near 4.95% and 2-year near 4.76%, per the 9:06 a.m. ET MarketWatch report."
-          },
-          {
-            "label": "Next checks",
-            "value": "Whether yields hold near these levels and whether the divergence between initial and continuing claims persists."
-          }
-        ],
-        "key_finding": "The morning equity rebound coincided with rising Treasury yields, keeping financing costs in focus.",
-        "sources": [
-          {
-            "title": "U.S. Department of Labor weekly claims release",
-            "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261879.pdf"
-          },
-          {
-            "title": "MarketWatch Treasury yield snapshot",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/treasury-yields-are-rising-after-fresh-data-show-initial-jobless-claims-fell-9QG3J0iMST1aSkh6WuHi"
-          },
-          {
-            "title": "Investopedia morning market and yield snapshot",
-            "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-17-2026-12385241"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261217-1130-pjm-data-center-curtailment",
-        "observed_at": "2026-12-17T11:34:31-05:00",
-        "title": "PJM flags possible data-center curtailment during summer peaks",
-        "summary": "PJM told members on December 16 that it may need authority to cut power to data centers during extreme summer demand to avert rolling outages in the Washington, D.C., area, the Associated Press reported. The warning puts the availability of firm power in focus for data center operators while new generation and transmission are built.",
-        "tickers": [],
-        "sectors": [
-          "Data centers",
-          "Utilities and grid"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Area",
-            "value": "PJM cited parts of Maryland, Northern Virginia and Washington, D.C."
-          },
-          {
-            "label": "Timing",
-            "value": "The warning applies to a potential extreme-demand scenario in summer 2027."
-          },
-          {
-            "label": "Next checks",
-            "value": "Federal emergency authority, utility curtailment terms, and generation and transmission milestones."
-          }
-        ],
-        "key_finding": "If PJM needs emergency curtailment, usable grid capacity during peaks could depend on whether data centers can shift or supply their own load.",
-        "sources": [
-          {
-            "title": "Associated Press report on PJM’s member briefing",
-            "url": "https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
+        "supersedes": "scout-20261217-1030-nvidia-chip-rally"
       }
     ]
   }
