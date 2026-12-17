@@ -1,15 +1,14 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T15:58:00-05:00",
-  "as_of_et": "December 17, 2026 at 03:58 PM UTC-05:00",
+  "generated_at": "2026-12-17T17:50:12-05:00",
+  "as_of_et": "December 17, 2026 at 05:50 PM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261217-1530-nvidia-late-rally",
-      "observed_at": "2026-12-17T15:58:00-05:00",
-      "title": "Nvidia up 11.6% late as chip rally nears the close",
-      "summary": "Finnhub priced Nvidia at $137.64 at 3:54 p.m. ET, up 11.6% from Wednesday's $123.28 close, while afternoon coverage put the Nasdaq Composite up about 3.8%. Micron was up about 4.5% ahead of its results after the close. The late levels extend the noon advance; Micron's memory demand and margin outlook are the next check.",
+      "id": "scout-20261217-1730-micron-record-quarter",
+      "observed_at": "2026-12-17T17:50:12-05:00",
+      "title": "Micron posts record quarter and guides higher on AI memory demand",
+      "summary": "Micron reported fiscal first-quarter revenue of $63.61 billion, above the high end of its guidance and the roughly $62.2 billion consensus, with non-GAAP earnings of $39.93 a share versus about $38.4 expected. It guided the February quarter to $68.0 billion in revenue, plus or minus $1.5 billion, at roughly 87% gross margin, and added $36 billion to its buyback authorization. Shares slipped after hours after closing up 7.2%.",
       "tickers": [
-        "NVDA",
         "MU"
       ],
       "sectors": [
@@ -19,81 +18,113 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Late snapshot",
-          "value": "NVDA $137.64 (+11.6% vs prior close) at 3:54 p.m. ET (Finnhub); MU +4.5% at 3:51 p.m. ET."
+          "label": "Fiscal Q1 result",
+          "value": "Revenue $63.61B vs about $62.2B expected; non-GAAP EPS $39.93 vs about $38.4 expected; GAAP EPS $41.19."
         },
         {
-          "label": "Afternoon indexes",
-          "value": "Nasdaq Composite up about 3.8% in afternoon coverage; semiconductor names led."
+          "label": "Fiscal Q2 guidance",
+          "value": "Revenue $68.0B plus or minus $1.5B; non-GAAP EPS $43.50 plus or minus $1.00; gross margin about 87%."
         },
         {
-          "label": "Next check",
-          "value": "Micron's after-close results: memory demand, pricing and margin outlook."
+          "label": "Reaction",
+          "value": "Shares down roughly 4 to 6% after hours after a 7.2% regular-session gain."
         }
       ],
-      "key_finding": "The chip rally held and extended into the close, with Micron’s after-close results now the test of whether the move has fundamental support.",
+      "key_finding": "AI data-center memory demand is still outrunning expectations: Micron beat the top of its own guidance range and guided to another record quarter.",
       "sources": [
         {
-          "title": "Motley Fool December 17 market coverage",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
+          "title": "Micron Q1 revenue surges 366%, while margins strengthen (Seeking Alpha via TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:ece782eb6094b:0-micron-q1-revenue-surges-366-while-margins-strengthen/"
         },
         {
-          "title": "Eurasia Business News December 17 market report",
-          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
-        },
-        {
-          "title": "Position Tracker afternoon intraday movers, December 17",
-          "url": "https://newsletter.positiontracker.trading/p/intraday-movers-afternoon-intraday-4cc"
+          "title": "Micron Revenue Hits a Record $63.6 Billion as AI Memory Demand Lifts Its Guidance to $68 Billion (TickerGrove)",
+          "url": "https://tickergrove.com/stories/micron-q1-fiscal-2027-record-revenue-63-6-billion-guidance-20261217"
         }
       ],
-      "status": "updated",
-      "supersedes": "scout-20261217-1230-nvidia-noon-export-hearing"
+      "status": "new",
+      "supersedes": null
     },
     {
-      "id": "scout-20261217-1530-crude-settlement",
-      "observed_at": "2026-12-17T15:58:00-05:00",
-      "title": "Brent settles 4% higher at $89.66 as tanker attacks intensify",
-      "summary": "Brent settled up 4% at $89.66 a barrel and WTI up 4% at $81.51, CNBC reported, as tanker attacks in the Gulf intensified. Maritime security sources put at least eight tankers hit in 24 hours, the most in a single day since February. Whether loaded transits and export volumes actually fall remains unquantified.",
+      "id": "scout-20261217-1730-chip-led-close",
+      "observed_at": "2026-12-17T17:50:12-05:00",
+      "title": "Stocks close sharply higher as chips lead the best session in weeks",
+      "summary": "The S&P 500 closed up 3.19% at 7,196.60, the Nasdaq Composite up 4.14% at 24,420.18 and the Dow Jones Industrial Average up 2.21% at 48,973.79, with Nvidia up about 11.6% and all eleven sectors higher. It was the S&P 500's largest one-day gain since November 23, closing back above 7,100, and the VIX fell to about 20.3.",
       "tickers": [
-        "XLE",
-        "XOP"
+        "NVDA"
       ],
       "sectors": [
-        "Oil and energy",
-        "Maritime shipping"
+        "Equities",
+        "Semiconductors"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Settlement",
-          "value": "Brent $89.66 (+4%) and WTI $81.51 (+4%) on December 17 (CNBC)."
+          "label": "Closes",
+          "value": "S&P 500 7,196.60 (+3.19%); Nasdaq Composite 24,420.18 (+4.14%); Dow 48,973.79 (+2.21%); Russell 2000 2,667.88 (+2.34%)."
         },
         {
-          "label": "Incident count",
-          "value": "Maritime security sources: at least eight tankers hit in 24 hours, the highest single-day total since February."
+          "label": "Leadership",
+          "value": "Chip stocks led for a second day; Nvidia closed up about 11.6%; all eleven S&P sectors gained."
         },
         {
-          "label": "Next checks",
-          "value": "Loaded Hormuz transits, export-terminal volumes, tanker freight and war-risk insurance."
+          "label": "Volatility",
+          "value": "VIX fell to about 20.3 at the close."
         }
       ],
-      "key_finding": "Crude settled sharply higher on the tanker attacks, while reports still leave any actual loss of delivered supply unquantified.",
+      "key_finding": "The chip-led rebound broadened into the strongest broad-market session in weeks, retaking the 7,100 level on the S&P 500.",
       "sources": [
         {
-          "title": "Capital Wire Brent settlement report, December 17",
-          "url": "https://capital-wire.com/en/2026/12/17/brent-settled-higher-tanker-attacks-17-december-2026"
+          "title": "Stock Market Close December 17, 2026: S&P 500 7,196.60 (+3.19%) (Portfolio Terminal)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
         },
         {
-          "title": "Wall Street Journal oil and shipping-risk report",
-          "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c"
-        },
-        {
-          "title": "Oil & Gas Journal oil prices on renewed tanker attacks",
-          "url": "https://www.ogj.com/general-interest/economics-markets/news/55425950/oil-prices-rise-on-renewed-tanker-attacks"
+          "title": "Stock Market Today: S&P 500, Dow, Nasdaq, Movers (InsiderFinance)",
+          "url": "https://www.insiderfinance.io/stock-market-today"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261217-1330-hormuz-tanker-crude"
+      "supersedes": "scout-20261217-1530-nvidia-late-rally"
+    },
+    {
+      "id": "scout-20261217-1730-nike-results",
+      "observed_at": "2026-12-17T17:50:12-05:00",
+      "title": "Nike sales fall 11% as the China slump deepens; full-year outlook held",
+      "summary": "Nike's fiscal second-quarter revenue fell 11% to $11.0 billion, just below the roughly $11.1 billion expected, with diluted earnings of $0.37 a share versus $0.38 expected and net income down 31% to $543 million. Greater China revenue fell 29%. Nike reaffirmed its fiscal 2027 outlook, including adjusted earnings of $1.15 to $1.35 a share; shares fell about 3% after hours.",
+      "tickers": [
+        "NKE"
+      ],
+      "sectors": [
+        "Consumer",
+        "Retail"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fiscal Q2 result",
+          "value": "Revenue $11.0B, down 11%; diluted EPS $0.37 vs $0.38 expected; net income $543M, down 31%; gross margin 40.8%."
+        },
+        {
+          "label": "Regions",
+          "value": "Greater China revenue down 29%; North America down 8%."
+        },
+        {
+          "label": "Outlook",
+          "value": "Fiscal 2027 guidance reaffirmed: revenue down high-single digits; adjusted EPS $1.15 to $1.35."
+        }
+      ],
+      "key_finding": "The consumer picture split from the chip boom: Nike's turnaround is still quarters away, with China the deepest drag, even as it held its full-year outlook.",
+      "sources": [
+        {
+          "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results (NIKE, Inc.)",
+          "url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
+        },
+        {
+          "title": "Nike Reaffirms High-Single-Digit Fiscal 2027 Revenue Decline (The Tip Desk)",
+          "url": "https://tip.inventingindices.com/article-2026-12-17-earnings-nke-nike-reaffirms-high-single-digit-fiscal-2027-revenue-decline"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
     },
     {
       "id": "scout-20261217-1430-carmax-earnings",
@@ -185,50 +216,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261217-1230-nvidia-noon-export-hearing",
-      "observed_at": "2026-12-17T12:40:19-05:00",
-      "title": "Nvidia gains 10.6% at noon as senators press Lutnick on chip exports",
-      "summary": "AP reported Nvidia up 10.6% at noon ET, with the Nasdaq Composite up 3.6% and the S&P 500 up 2.7%. Nvidia had been up 8.2% at 10 a.m. Senators from both parties pressed Commerce Secretary Howard Lutnick on enforcement. The next checks are any formal licensing changes and Micron’s after-close memory-demand and margin outlook.",
-      "tickers": [
-        "NVDA",
-        "MU"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Noon ET, intraday (AP)",
-          "value": "NVDA +10.6%, Nasdaq Composite +3.6%, S&P 500 +2.7%."
-        },
-        {
-          "label": "Export controls",
-          "value": "The hearing focused on enforcement of existing restrictions. The testimony reviewed did not establish a new licensing rule."
-        }
-      ],
-      "key_finding": "The chip rally broadened and Nvidia extended its lead while export enforcement remained under congressional scrutiny.",
-      "sources": [
-        {
-          "title": "Associated Press noon market report",
-          "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
-        },
-        {
-          "title": "ABC News Senate hearing live coverage",
-          "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?entryId=139004363&id=138951567"
-        },
-        {
-          "title": "MarketWatch report on the Senate hearing",
-          "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261217-1030-nvidia-chip-rally"
     }
   ],
-  "last_checked_at": "2026-12-17T15:58:00-05:00",
+  "last_checked_at": "2026-12-17T17:50:12-05:00",
   "last_check_status": "new_findings"
 }
