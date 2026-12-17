@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T11:34:31-05:00",
-  "as_of_et": "December 17, 2026 at 11:34 AM UTC-05:00",
+  "generated_at": "2026-12-17T12:40:19-05:00",
+  "as_of_et": "December 17, 2026 at 12:40 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261217-1230-nvidia-noon-export-hearing",
+      "observed_at": "2026-12-17T12:40:19-05:00",
+      "title": "Nvidia gains 10.6% at noon as senators press Lutnick on chip exports",
+      "summary": "AP reported Nvidia up 10.6% at noon ET, with the Nasdaq Composite up 3.6% and the S&P 500 up 2.7%. Nvidia had been up 8.2% at 10 a.m. Senators from both parties pressed Commerce Secretary Howard Lutnick on enforcement. The next checks are any formal licensing changes and Micron’s after-close memory-demand and margin outlook.",
+      "tickers": [
+        "NVDA",
+        "MU"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Noon ET, intraday (AP)",
+          "value": "NVDA +10.6%, Nasdaq Composite +3.6%, S&P 500 +2.7%."
+        },
+        {
+          "label": "Export controls",
+          "value": "The hearing focused on enforcement of existing restrictions. The testimony reviewed did not establish a new licensing rule."
+        }
+      ],
+      "key_finding": "The chip rally broadened and Nvidia extended its lead while export enforcement remained under congressional scrutiny.",
+      "sources": [
+        {
+          "title": "Associated Press noon market report",
+          "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
+        },
+        {
+          "title": "ABC News Senate hearing live coverage",
+          "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?entryId=139004363&id=138951567"
+        },
+        {
+          "title": "MarketWatch report on the Senate hearing",
+          "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261217-1030-nvidia-chip-rally"
+    },
     {
       "id": "scout-20261217-1130-basra-delayed-tanker-report",
       "observed_at": "2026-12-17T11:34:31-05:00",
@@ -175,58 +217,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261217-0830-moderna-merck-bladder-study",
-      "observed_at": "2026-12-17T08:37:39-05:00",
-      "title": "Moderna jumps premarket after encouraging interim bladder cancer study",
-      "summary": "Moderna and Merck reported encouraging interim Phase 2 results for their individualized mRNA therapy with Keytruda in high-risk bladder cancer after surgery. Barron's reported Moderna up 27% to $281 in a premarket snapshot at 8:04 AM ET. The interim signal expands the potential beyond melanoma, but mature efficacy data, regulatory review and commercial adoption remain uncertain.",
-      "tickers": [
-        "MRNA",
-        "MRK"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Oncology"
-      ],
-      "observations": [
-        {
-          "label": "Premarket snapshot",
-          "value": "Barron's 8:04 AM ET: MRNA +27% to $281; prices may change."
-        },
-        {
-          "label": "Clinical stage",
-          "value": "Interim Phase 2, not a regulatory approval or definitive efficacy comparison."
-        },
-        {
-          "label": "Next checks",
-          "value": "Full disease-free survival results, safety and the subsequent development plan."
-        }
-      ],
-      "key_finding": "The move reflects a potential additional indication for the personalized cancer platform, not confirmed clinical or commercial success.",
-      "sources": [
-        {
-          "title": "Barron's premarket and trial coverage",
-          "url": "https://www.barrons.com/articles/moderna-mrna-merck-mrk-stock-bladder-cancer-vaccine-c199fa85"
-        },
-        {
-          "title": "WSJ trial coverage",
-          "url": "https://www.wsj.com/health/pharma/merck-moderna-see-positive-results-for-cancer-vaccine-in-bladder-cancer-study-49a05e0f"
-        },
-        {
-          "title": "Investor's Business Daily interim results",
-          "url": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/"
-        },
-        {
-          "title": "Financial Times trial and market report",
-          "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6"
-        }
-      ],
-      "evidence_grade": "corroborated",
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-17T11:34:31-05:00",
+  "last_checked_at": "2026-12-17T12:40:19-05:00",
   "last_check_status": "new_findings"
 }
