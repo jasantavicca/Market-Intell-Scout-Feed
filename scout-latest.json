@@ -1,8 +1,53 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T13:44:04-05:00",
-  "as_of_et": "December 17, 2026 at 01:44 PM UTC-05:00",
+  "generated_at": "2026-12-17T14:51:42-05:00",
+  "as_of_et": "December 17, 2026 at 02:51 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261217-1430-carmax-earnings",
+      "observed_at": "2026-12-17T14:51:42-05:00",
+      "title": "CarMax jumps 14.2% as used-car sales accelerate",
+      "summary": "AP reported CarMax up 14.2% in early afternoon ET after quarterly profit topped expectations. CarMax reported adjusted earnings of $0.76 a share and a 13.5% rise in comparable-store used-vehicle unit sales. Competitive pricing and more saleable inventory helped drive volume. Retail gross profit per used vehicle fell $74, and auto-finance income fell 17.7%, making margins and credit costs the next checks.",
+      "tickers": [
+        "KMX"
+      ],
+      "sectors": [
+        "Auto retail",
+        "Consumer discretionary"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Early afternoon ET (AP)",
+          "value": "KMX +14.2%, intraday."
+        },
+        {
+          "label": "Fiscal Q3 2027",
+          "value": "Adjusted EPS $0.76 versus $0.52 a year earlier. Comparable-store used units +13.5%."
+        },
+        {
+          "label": "Next checks",
+          "value": "Retail gross profit per vehicle, loan-loss provisions and whether unit growth persists."
+        }
+      ],
+      "key_finding": "The earnings beat and stronger volumes lifted shares, while lower unit gross profit and financing income show where the turnaround still needs to prove itself.",
+      "sources": [
+        {
+          "title": "CarMax quarterly earnings release",
+          "url": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx"
+        },
+        {
+          "title": "Associated Press early-afternoon market report",
+          "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
+        },
+        {
+          "title": "Barron's CarMax earnings and share reaction",
+          "url": "https://www.barrons.com/articles/carmax-earnings-stock-price-75346681"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261217-1330-hormuz-tanker-crude",
       "observed_at": "2026-12-17T13:44:04-05:00",
@@ -174,51 +219,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261217-1030-ecb-boe-divergence",
-      "observed_at": "2026-12-17T10:49:44-05:00",
-      "title": "ECB raises its deposit rate to 2.75% as Bank of England holds at 4%",
-      "summary": "The ECB raised its deposit rate by 25 basis points. The Bank of England held at 4% in a 5–4 vote, surprising investors positioned for a hike. Reuters reported sterling fell against the euro and dollar after the UK decision.",
-      "tickers": [],
-      "sectors": [
-        "International markets",
-        "Monetary policy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "ECB deposit rate",
-          "value": "2.75%, up from 2.50%."
-        },
-        {
-          "label": "UK Bank Rate",
-          "value": "4.00%, with four members favoring a 25-basis-point increase."
-        },
-        {
-          "label": "Next checks",
-          "value": "Sterling, short-dated yields and how sustained energy prices feed into inflation."
-        }
-      ],
-      "key_finding": "The two decisions put different near-term pressures on sterling and euro-area rates, with both outlooks sensitive to energy prices.",
-      "sources": [
-        {
-          "title": "ECB decision and statement",
-          "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
-        },
-        {
-          "title": "Bank of England decision and minutes",
-          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-        },
-        {
-          "title": "Reuters sterling reaction",
-          "url": "https://www.marketscreener.com/news/sterling-falls-as-bank-of-england-unexpectedly-holds-rates-steady-ce7850ddd981fe20"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-17T13:44:04-05:00",
+  "last_checked_at": "2026-12-17T14:51:42-05:00",
   "last_check_status": "new_findings"
 }

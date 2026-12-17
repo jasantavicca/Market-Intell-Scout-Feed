@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-17T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "198e7c649cb84351b9132476d0ee2382",
+  "started_at": "2026-12-17T14:50:59-05:00",
+  "completed_at": "2026-12-17T14:51:42-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "d394ee7a2ba82f524952dee1fface612d183ea98",
+  "feed_blob_sha": "3a153158b81a97c507878e1414e804dd4ce5b4a2",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261217-1430-carmax-earnings",
+      "url": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx",
+      "final_url": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
