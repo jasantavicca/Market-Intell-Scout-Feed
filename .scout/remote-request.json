@@ -1,109 +1,169 @@
 {
-  "base": "68251acf241ad76c4bd6ed3a3111d66a4cf63696",
+  "base": "6fe1eaec7578721564b25ff90092fbe7be0f3858",
   "sweep": {
-    "slot": "2026-12-16T20:30:00-05:00",
+    "slot": "2026-12-17T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-16T20:53:59-05:00",
-    "completed_at": "2026-12-16T20:54:57-05:00",
+    "started_at": "2026-12-17T07:32:34-05:00",
+    "completed_at": "2026-12-17T07:33:12-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Read Broadcom’s annual customer disclosure and compared with earlier chip closes, Jabil and Micron earnings context.",
-      "software_networking": "Reviewed Broadcom’s semiconductor and networking context, Cloudflare and SSNC market reporting, and the previously published STMicro AWS optical-supply item.",
-      "power_grid": "Checked PJM summer reliability reporting and emergency procedures against the existing Fervo item.",
-      "healthcare": "Checked Annexon after-hours and prior Xenon and Alkermes coverage against the current and earlier feed. Found no distinct verified evening clinical development.",
-      "international": "Reviewed December 17 Asia opening brief, Europe close, currency and central-bank calendar context.",
-      "oil_shipping": "Reviewed UKMTO and MARAD Gulf and Red Sea advisories, Basra and Fujairah reporting and tanker transit tracking, earlier Brent and WTI settlement, available XLE and XOP data, EIA and API inventories and refinery reports, reviewed SPR and sanctions context and slower IEA/OPEC, CFTC and rig indicators. Did not infer a fresh sustained physical supply loss.",
-      "macro_markets": "Checked U.S. closing breadth, volatility and rates context, evening futures and the already-published Lennar and MillerKnoll releases."
+      "semiconductors_ai": "Reviewed Dec 17 futures, European semiconductor gains, Micron earnings calendar and Dec 16 Anthropic financing report; financing remains preliminary.",
+      "software_networking": "Reviewed Accenture earnings calendar and early technology market coverage, compared ST optical and Broadcom networking exposure already covered; no new verified distinct networking catalyst.",
+      "power_grid": "Reviewed AP PJM reliability coverage and compared prior PJM and Fervo findings; no new distinct confirmed development found.",
+      "healthcare": "Reviewed GRAIL pricing release and FDA approval with independent coverage; reviewed premarket earnings/mover scan.",
+      "international": "Reviewed Reuters European equity rebound and central bank expectations, Asian Nikkei snapshot and dollar context; decisions not assumed final.",
+      "oil_shipping": "Reviewed Reuters overnight crude, Windward transit estimates, UKMTO report via tracking site, MARAD active advisories, EIA refinery/export/SPR and API draw, XLE/XOP closing prices, OFAC latest actions, IEA and rig count and COT summaries; standalone current OPEC report and fresh freight/pipeline figures not retrieved. No new aggregate export loss quantified.",
+      "macro_markets": "Reviewed Investing.com and FXStreet futures, Reuters European central bank preview, dated Treasury and VIX snapshots, prior close and 08:30 economic calendar; fresh cash-session breadth unavailable premarket."
     },
     "items": [
       {
-        "id": "scout-20261216-2030-broadcom-customer-concentration",
-        "observed_at": "2026-12-16T20:54:57-05:00",
-        "title": "Broadcom’s five largest end customers accounted for about half of fiscal 2026 revenue",
-        "summary": "Broadcom’s December 16 annual filing said sales through all channels to its five largest end customers reached about 50% of fiscal 2026 revenue, up from 40% in fiscal 2025. The company also disclosed that direct sales to one semiconductor distributor accounted for 49% of revenue, up from 32%. The two measures describe different channels and should be read separately.",
+        "id": "scout-20261217-0730-oil-overnight-followthrough",
+        "observed_at": "2026-12-17T07:33:12-05:00",
+        "title": "Oil extends gains overnight while energy shares lag prior crude rebound",
+        "summary": "Reuters reported Brent at $87.75, up 1.8%, and WTI at $79.85, up 1.9%, at 2:33 a.m. ET following renewed tanker security concerns. Windward identified seven tanker crossings on December 16, six without visible AIS signals. XLE and XOP rose only about 0.4% and 0.5% Wednesday, below the S&P 500's 1.2% advance.",
         "tickers": [
-          "AVGO"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "Networking"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "End customers",
-            "value": "Top five end customers through all channels: about 50% in fiscal 2026 versus about 40% in fiscal 2025. Broadcom said the group’s composition varied between periods."
+            "label": "Overnight price snapshot",
+            "value": "Brent $87.75 (+1.8%); WTI $79.85 (+1.9%), 2:33 a.m. ET."
           },
           {
-            "label": "Distributor exposure",
-            "value": "Direct sales to one semiconductor distributor made up about 49% of revenue versus 32% the prior year."
+            "label": "Physical-flow evidence",
+            "value": "Windward's count is a single-provider estimate and cannot quantify lost cargo volumes."
           },
           {
             "label": "Next checks",
-            "value": "Track the mix of custom accelerator and networking demand, the timing of orders from large buyers and whether later filings show a broader customer base."
+            "value": "Loaded cargo volumes, insurance and freight, and energy equity relative strength after the open."
           }
         ],
-        "key_finding": "The annual filing quantifies exposure to a concentrated customer base, making the timing of large buyers’ orders more consequential for revenue.",
+        "key_finding": "Crude is extending its rally, but the prior session's energy equities did not confirm its relative strength; incremental physical supply losses remain unquantified.",
         "sources": [
           {
-            "title": "SEC, Broadcom annual filing",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+            "title": "Reuters overnight oil report",
+            "url": "https://malaysia.news.yahoo.com/oil-prices-rise-middle-east-012801310.html"
           },
           {
-            "title": "Yahoo Finance, December 16 analysis of the filing",
-            "url": "https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-year-223714136.html"
+            "title": "Windward December 16 maritime intelligence",
+            "url": "https://insights.windward.ai/"
           },
           {
-            "title": "Stock Titan, Broadcom annual filing",
-            "url": "https://www.stocktitan.net/sec-filings/AVGO/10-k-broadcom-inc-files-annual-report-b5d8a51b57b5.html"
+            "title": "XLE closing history",
+            "url": "https://stockanalysis.com/etf/xle/history/"
+          },
+          {
+            "title": "XOP closing history",
+            "url": "https://stockanalysis.com/etf/xop/history/"
+          },
+          {
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261216-2030-pjm-data-center-summer-reliability",
-        "observed_at": "2026-12-16T20:54:57-05:00",
-        "title": "PJM flags possible data-center curtailment during extreme summer demand",
-        "summary": "PJM may need to reduce grid power to data centers during extreme summer conditions to help avoid rolling outages around Washington, D.C., the Associated Press reported. PJM officials described emergency power purchases and voluntary reductions among the measures they would try first. Auction results, emergency procedures and any formal commitments from large customers will help clarify how often curtailment could be needed.",
-        "tickers": [],
+        "id": "scout-20261217-0730-grail-priced-offering",
+        "observed_at": "2026-12-17T07:33:12-05:00",
+        "title": "GRAIL prices upsized $350 million offering after FDA approval",
+        "summary": "GRAIL priced its equity and pre-funded warrant offering at approximately $350 million gross, versus the $300 million originally proposed. Common shares are priced at $91, with closing expected December 18 subject to conditions. Proceeds are intended in part for commercialization and reimbursement following the FDA's December 15 Galleri approval.",
+        "tickers": [
+          "GRAL"
+        ],
         "sectors": [
-          "Power grid",
-          "Data centers"
+          "Biotechnology",
+          "Diagnostics"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "What was reported",
-            "value": "AP reported a contingency for the hottest days next summer in the Washington, D.C., area."
+            "label": "Offering terms",
+            "value": "2,748,099 shares plus warrants for 1,098,901 shares; underwriter option for 577,050 additional shares."
           },
           {
-            "label": "Emergency sequence",
-            "value": "PJM officials described steps including emergency purchases and voluntary reductions from large users before more severe measures."
+            "label": "Risk",
+            "value": "Equity dilution and uncertain payer coverage; no verified fresh premarket price."
           },
           {
             "label": "Next checks",
-            "value": "Review finalized emergency procedures, capacity availability and whether large loads agree to curtailment or can support it with permitted backup power."
+            "value": "Closing, reimbursement decisions, clinical uptake and post-approval evidence."
           }
         ],
-        "key_finding": "PJM's warning highlights reliability and interconnection risks for large data-center loads in a constrained region.",
+        "key_finding": "The priced financing adds commercialization resources but increases share count; FDA approval does not guarantee reimbursement or adoption.",
         "sources": [
           {
-            "title": "Associated Press via ABC News, PJM’s warning",
-            "url": "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966"
+            "title": "GRAIL pricing announcement",
+            "url": "https://grail.com/press-releases/grail-announces-pricing-of-upsized-350-million-underwritten-offering-of-common-stock-and-pre-funded-warrants/"
           },
           {
-            "title": "PJM, December 16 committee emergency procedures presentation",
-            "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-04---1-capacity-alert-emergency-procedure---presentation.pdf"
+            "title": "Investing.com offering coverage",
+            "url": "https://www.investing.com/news/company-news/grail-prices-350m-stock-offering-at-91-per-share-93CH-5091690"
           },
           {
-            "title": "Associated Press via Yahoo Finance, reliability details",
-            "url": "https://ca.finance.yahoo.com/news/cutting-power-data-centers-may-224925179.html"
+            "title": "FDA approval",
+            "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261217-0730-ai-premarket-followthrough",
+        "observed_at": "2026-12-17T07:33:12-05:00",
+        "title": "Nasdaq futures rise as European chip shares rebound ahead of Micron results",
+        "summary": "At 3:14 a.m. ET Nasdaq 100 futures rose 1.3%, S&P 500 futures 0.8% and Dow futures 0.5%, per Investing.com. Reuters reported European technology shares up 2.4% at 3:05 a.m. ET. Micron reports after the U.S. close; central bank decisions and elevated yields remain risks.",
+        "tickers": [
+          "QQQ",
+          "SPY",
+          "MU",
+          "STM",
+          "ASML"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure",
+          "Macro and markets"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "European snapshot",
+            "value": "STOXX 600 +0.63%, tech +2.4%; STMicroelectronics +5.4%, Infineon +4.4%."
           },
           {
-            "title": "Associated Press via Greenwich Time",
-            "url": "https://www.greenwichtime.com/business/article/cutting-power-to-data-centers-may-be-only-way-to-22584850.php"
+            "label": "Financing context",
+            "value": "Reported $17 billion Anthropic chip financing remains early-stage, not completed."
+          },
+          {
+            "label": "Next checks",
+            "value": "U.S. open breadth, Micron demand and margin outlook, ECB and BoE decisions."
+          }
+        ],
+        "key_finding": "Overnight strength extends the prior chip-led rebound across regions; earnings and financing conditions will test persistence.",
+        "sources": [
+          {
+            "title": "Investing.com futures snapshot",
+            "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915"
+          },
+          {
+            "title": "Reuters European shares",
+            "url": "https://www.investing.com/news/stock-market-news/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision-5091863"
+          },
+          {
+            "title": "FXStreet futures",
+            "url": "https://www.fxstreet.com//news/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846"
+          },
+          {
+            "title": "Reuters financing report",
+            "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
           }
         ],
         "status": "new",
