@@ -1,8 +1,101 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T20:17:13-05:00",
-  "as_of_et": "December 16, 2026 at 08:17 PM UTC-05:00",
+  "generated_at": "2026-12-16T20:54:57-05:00",
+  "as_of_et": "December 16, 2026 at 08:54 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-2030-broadcom-customer-concentration",
+      "observed_at": "2026-12-16T20:54:57-05:00",
+      "title": "Broadcom’s five largest end customers accounted for about half of fiscal 2026 revenue",
+      "summary": "Broadcom’s December 16 annual filing said sales through all channels to its five largest end customers reached about 50% of fiscal 2026 revenue, up from 40% in fiscal 2025. The company also disclosed that direct sales to one semiconductor distributor accounted for 49% of revenue, up from 32%. The two measures describe different channels and should be read separately.",
+      "tickers": [
+        "AVGO"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Networking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "End customers",
+          "value": "Top five end customers through all channels: about 50% in fiscal 2026 versus about 40% in fiscal 2025. Broadcom said the group’s composition varied between periods."
+        },
+        {
+          "label": "Distributor exposure",
+          "value": "Direct sales to one semiconductor distributor made up about 49% of revenue versus 32% the prior year."
+        },
+        {
+          "label": "Next checks",
+          "value": "Track the mix of custom accelerator and networking demand, the timing of orders from large buyers and whether later filings show a broader customer base."
+        }
+      ],
+      "key_finding": "The annual filing quantifies exposure to a concentrated customer base, making the timing of large buyers’ orders more consequential for revenue.",
+      "sources": [
+        {
+          "title": "SEC, Broadcom annual filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
+        {
+          "title": "Yahoo Finance, December 16 analysis of the filing",
+          "url": "https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-year-223714136.html"
+        },
+        {
+          "title": "Stock Titan, Broadcom annual filing",
+          "url": "https://www.stocktitan.net/sec-filings/AVGO/10-k-broadcom-inc-files-annual-report-b5d8a51b57b5.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-2030-pjm-data-center-summer-reliability",
+      "observed_at": "2026-12-16T20:54:57-05:00",
+      "title": "PJM flags possible data-center curtailment during extreme summer demand",
+      "summary": "PJM may need to reduce grid power to data centers during extreme summer conditions to help avoid rolling outages around Washington, D.C., the Associated Press reported. PJM officials described emergency power purchases and voluntary reductions among the measures they would try first. Auction results, emergency procedures and any formal commitments from large customers will help clarify how often curtailment could be needed.",
+      "tickers": [],
+      "sectors": [
+        "Power grid",
+        "Data centers"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "What was reported",
+          "value": "AP reported a contingency for the hottest days next summer in the Washington, D.C., area."
+        },
+        {
+          "label": "Emergency sequence",
+          "value": "PJM officials described steps including emergency purchases and voluntary reductions from large users before more severe measures."
+        },
+        {
+          "label": "Next checks",
+          "value": "Review finalized emergency procedures, capacity availability and whether large loads agree to curtailment or can support it with permitted backup power."
+        }
+      ],
+      "key_finding": "PJM's warning highlights reliability and interconnection risks for large data-center loads in a constrained region.",
+      "sources": [
+        {
+          "title": "Associated Press via ABC News, PJM’s warning",
+          "url": "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966"
+        },
+        {
+          "title": "PJM, December 16 committee emergency procedures presentation",
+          "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-04---1-capacity-alert-emergency-procedure---presentation.pdf"
+        },
+        {
+          "title": "Associated Press via Yahoo Finance, reliability details",
+          "url": "https://ca.finance.yahoo.com/news/cutting-power-data-centers-may-224925179.html"
+        },
+        {
+          "title": "Associated Press via Greenwich Time",
+          "url": "https://www.greenwichtime.com/business/article/cutting-power-to-data-centers-may-be-only-way-to-22584850.php"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-1930-lennar-orders-margin",
       "observed_at": "2026-12-16T20:17:13-05:00",
@@ -153,91 +246,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1830-jabil-ai-manufacturing-guidance",
-      "observed_at": "2026-12-16T18:33:05-05:00",
-      "title": "Jabil closes up 21% after raising its fiscal 2027 outlook",
-      "summary": "Jabil raised its fiscal 2027 revenue outlook to $50.4 billion and forecast about $27.6 billion in AI-related revenue, up 92% year over year. Management cited stronger customer demand and new capacity performing ahead of plan. The figures increase visibility into AI hardware manufacturing demand, while delivery and margin execution remain important.",
-      "tickers": [
-        "JBL"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Electronics manufacturing"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec. 16 regular close",
-          "value": "$287.42, up 20.99%"
-        },
-        {
-          "label": "FY2027 core operating margin outlook",
-          "value": "6.5%"
-        }
-      ],
-      "key_finding": "Watch whether shipments and core margins track the higher forecast as new capacity ramps.",
-      "sources": [
-        {
-          "title": "Jabil earnings release",
-          "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
-        },
-        {
-          "title": "BestStocks closing data",
-          "url": "https://beststocks.com/market-today"
-        },
-        {
-          "title": "Barron's reporting",
-          "url": "https://www.barrons.com/articles/jabil-earnings-stock-price-ai-f48a9ea5"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1830-stm-aws-optical-lasers",
-      "observed_at": "2026-12-16T18:33:05-05:00",
-      "title": "STMicroelectronics closes up 9.7% after expanding its AWS optical supply agreement",
-      "summary": "STMicroelectronics will develop and supply indium phosphide lasers for optical interconnects in AWS AI data centers. The agreement includes warrants whose vesting is largely tied to product payments. The deal links ST to higher-volume optical deployments, with commercial impact still dependent on production and AWS purchasing.",
-      "tickers": [
-        "STM",
-        "AMZN"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Optical networking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec. 16 U.S. regular close",
-          "value": "$43.84, up 9.71%"
-        },
-        {
-          "label": "AWS warrants",
-          "value": "Up to 13.6 million ST ordinary shares"
-        }
-      ],
-      "key_finding": "Watch for volume shipments and product payments as the manufacturing program scales.",
-      "sources": [
-        {
-          "title": "STMicroelectronics announcement",
-          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
-        },
-        {
-          "title": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser"
-        },
-        {
-          "title": "Stock Analysis U.S. close",
-          "url": "https://stockanalysis.com/stocks/stm/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T20:17:13-05:00",
+  "last_checked_at": "2026-12-16T20:54:57-05:00",
   "last_check_status": "new_findings"
 }

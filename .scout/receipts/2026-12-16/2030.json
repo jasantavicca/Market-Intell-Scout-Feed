@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-16T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "2574107a376947d8902b5a901c4523ef",
+  "started_at": "2026-12-16T20:53:59-05:00",
+  "completed_at": "2026-12-16T20:54:57-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "68251acf241ad76c4bd6ed3a3111d66a4cf63696",
+  "feed_blob_sha": "685658ef00e285257f91542e51db98f87d2c2c45",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261216-2030-broadcom-customer-concentration",
+      "url": "https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-year-223714136.html",
+      "final_url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261216-2030-pjm-data-center-summer-reliability",
+      "url": "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966",
+      "final_url": "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
