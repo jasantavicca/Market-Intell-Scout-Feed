@@ -1,171 +1,158 @@
 {
-  "base": "6fe1eaec7578721564b25ff90092fbe7be0f3858",
+  "base": "748c5e5847f6f36ae49d3c7bbea932cdabbd03d6",
   "sweep": {
-    "slot": "2026-12-17T07:30:00-05:00",
+    "slot": "2026-12-17T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-17T07:32:34-05:00",
-    "completed_at": "2026-12-17T07:33:12-05:00",
+    "started_at": "2026-12-17T08:36:50-05:00",
+    "completed_at": "2026-12-17T08:37:39-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Dec 17 futures, European semiconductor gains, Micron earnings calendar and Dec 16 Anthropic financing report; financing remains preliminary.",
-      "software_networking": "Reviewed Accenture earnings calendar and early technology market coverage, compared ST optical and Broadcom networking exposure already covered; no new verified distinct networking catalyst.",
-      "power_grid": "Reviewed AP PJM reliability coverage and compared prior PJM and Fervo findings; no new distinct confirmed development found.",
-      "healthcare": "Reviewed GRAIL pricing release and FDA approval with independent coverage; reviewed premarket earnings/mover scan.",
-      "international": "Reviewed Reuters European equity rebound and central bank expectations, Asian Nikkei snapshot and dollar context; decisions not assumed final.",
-      "oil_shipping": "Reviewed Reuters overnight crude, Windward transit estimates, UKMTO report via tracking site, MARAD active advisories, EIA refinery/export/SPR and API draw, XLE/XOP closing prices, OFAC latest actions, IEA and rig count and COT summaries; standalone current OPEC report and fresh freight/pipeline figures not retrieved. No new aggregate export loss quantified.",
-      "macro_markets": "Reviewed Investing.com and FXStreet futures, Reuters European central bank preview, dated Treasury and VIX snapshots, prior close and 08:30 economic calendar; fresh cash-session breadth unavailable premarket."
+      "semiconductors_ai": "Checked AP premarket semiconductor rally, Senate export-control hearing, Micron after-close earnings calendar and AI financing coverage; export catalyst distinct from prior feed.",
+      "software_networking": "Reviewed Accenture actual first-quarter earnings and bookings, Broadcom existing concentration finding, technology/networking premarket reports.",
+      "power_grid": "Reviewed FuelCell Energy earnings announcement and prior SEC data-center backlog, PJM existing reliability report; no independently verified new results yet.",
+      "healthcare": "Reviewed Moderna/Merck Phase 2 bladder cancer interim coverage and premarket reaction; GRAIL financing already in feed.",
+      "international": "Checked Barron's Asia/Europe snapshots (Nikkei up, Shanghai lower, STOXX higher), Reuters ECB decision watch, export control risk and BOJ calendar.",
+      "oil_shipping": "Reviewed Reuters crude, prior XLE/XOP comparison, UKMTO warning and MARAD active Gulf/Red Sea advisories, freight/transit reports, EIA inventories/refinery utilization and IEA supply plus rig/CFTC reports; no verified new pipeline, DOE/SPR or OFAC announcement or physical cargo loss established; early warning remains elevated. Prior oil item already captures overnight move.",
+      "macro_markets": "Reviewed futures, yields and gold/oil snapshots, Census housing and claims/Philly Fed schedules; actual 8:30 data not independently available in reviewed releases; regular-session breadth not yet available."
     },
     "items": [
       {
-        "id": "scout-20261217-0730-oil-overnight-followthrough",
-        "observed_at": "2026-12-17T07:33:12-05:00",
-        "title": "Oil extends gains overnight while energy shares lag prior crude rebound",
-        "summary": "Reuters reported Brent at $87.75, up 1.8%, and WTI at $79.85, up 1.9%, at 2:33 a.m. ET following renewed tanker security concerns. Windward identified seven tanker crossings on December 16, six without visible AIS signals. XLE and XOP rose only about 0.4% and 0.5% Wednesday, below the S&P 500's 1.2% advance.",
+        "id": "scout-20261217-0830-moderna-merck-bladder-study",
+        "observed_at": "2026-12-17T08:37:39-05:00",
+        "title": "Moderna jumps premarket after encouraging interim bladder cancer study",
+        "summary": "Moderna and Merck reported encouraging interim Phase 2 results for their individualized mRNA therapy with Keytruda in high-risk bladder cancer after surgery. Barron's reported Moderna up 27% to $281 in a premarket snapshot at 8:04 AM ET. The interim signal expands the potential beyond melanoma, but mature efficacy data, regulatory review and commercial adoption remain uncertain.",
         "tickers": [
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Overnight price snapshot",
-            "value": "Brent $87.75 (+1.8%); WTI $79.85 (+1.9%), 2:33 a.m. ET."
-          },
-          {
-            "label": "Physical-flow evidence",
-            "value": "Windward's count is a single-provider estimate and cannot quantify lost cargo volumes."
-          },
-          {
-            "label": "Next checks",
-            "value": "Loaded cargo volumes, insurance and freight, and energy equity relative strength after the open."
-          }
-        ],
-        "key_finding": "Crude is extending its rally, but the prior session's energy equities did not confirm its relative strength; incremental physical supply losses remain unquantified.",
-        "sources": [
-          {
-            "title": "Reuters overnight oil report",
-            "url": "https://malaysia.news.yahoo.com/oil-prices-rise-middle-east-012801310.html"
-          },
-          {
-            "title": "Windward December 16 maritime intelligence",
-            "url": "https://insights.windward.ai/"
-          },
-          {
-            "title": "XLE closing history",
-            "url": "https://stockanalysis.com/etf/xle/history/"
-          },
-          {
-            "title": "XOP closing history",
-            "url": "https://stockanalysis.com/etf/xop/history/"
-          },
-          {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261217-0730-grail-priced-offering",
-        "observed_at": "2026-12-17T07:33:12-05:00",
-        "title": "GRAIL prices upsized $350 million offering after FDA approval",
-        "summary": "GRAIL priced its equity and pre-funded warrant offering at approximately $350 million gross, versus the $300 million originally proposed. Common shares are priced at $91, with closing expected December 18 subject to conditions. Proceeds are intended in part for commercialization and reimbursement following the FDA's December 15 Galleri approval.",
-        "tickers": [
-          "GRAL"
+          "MRNA",
+          "MRK"
         ],
         "sectors": [
           "Biotechnology",
-          "Diagnostics"
+          "Oncology"
         ],
-        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Offering terms",
-            "value": "2,748,099 shares plus warrants for 1,098,901 shares; underwriter option for 577,050 additional shares."
+            "label": "Premarket snapshot",
+            "value": "Barron's 8:04 AM ET: MRNA +27% to $281; prices may change."
           },
           {
-            "label": "Risk",
-            "value": "Equity dilution and uncertain payer coverage; no verified fresh premarket price."
+            "label": "Clinical stage",
+            "value": "Interim Phase 2, not a regulatory approval or definitive efficacy comparison."
           },
           {
             "label": "Next checks",
-            "value": "Closing, reimbursement decisions, clinical uptake and post-approval evidence."
+            "value": "Full disease-free survival results, safety and the subsequent development plan."
           }
         ],
-        "key_finding": "The priced financing adds commercialization resources but increases share count; FDA approval does not guarantee reimbursement or adoption.",
+        "key_finding": "The move reflects a potential additional indication for the personalized cancer platform, not confirmed clinical or commercial success.",
         "sources": [
           {
-            "title": "GRAIL pricing announcement",
-            "url": "https://grail.com/press-releases/grail-announces-pricing-of-upsized-350-million-underwritten-offering-of-common-stock-and-pre-funded-warrants/"
+            "title": "Barron's premarket and trial coverage",
+            "url": "https://www.barrons.com/articles/moderna-mrna-merck-mrk-stock-bladder-cancer-vaccine-c199fa85"
           },
           {
-            "title": "Investing.com offering coverage",
-            "url": "https://www.investing.com/news/company-news/grail-prices-350m-stock-offering-at-91-per-share-93CH-5091690"
+            "title": "WSJ trial coverage",
+            "url": "https://www.wsj.com/health/pharma/merck-moderna-see-positive-results-for-cancer-vaccine-in-bladder-cancer-study-49a05e0f"
           },
           {
-            "title": "FDA approval",
-            "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+            "title": "Investor's Business Daily interim results",
+            "url": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine-keytruda-bladder-cancer-treatment/"
+          },
+          {
+            "title": "Financial Times trial and market report",
+            "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6"
           }
         ],
+        "evidence_grade": "corroborated",
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261217-0730-ai-premarket-followthrough",
-        "observed_at": "2026-12-17T07:33:12-05:00",
-        "title": "Nasdaq futures rise as European chip shares rebound ahead of Micron results",
-        "summary": "At 3:14 a.m. ET Nasdaq 100 futures rose 1.3%, S&P 500 futures 0.8% and Dow futures 0.5%, per Investing.com. Reuters reported European technology shares up 2.4% at 3:05 a.m. ET. Micron reports after the U.S. close; central bank decisions and elevated yields remain risks.",
+        "id": "scout-20261217-0830-accenture-bookings-growth",
+        "observed_at": "2026-12-17T08:37:39-05:00",
+        "title": "Accenture reports $21.45 billion in bookings and retains FY27 growth outlook",
+        "summary": "Accenture's fiscal first-quarter revenue rose 3.7% to $19.44 billion. New bookings reached $21.45 billion, up 4% in local currency, with a 1.1 book-to-bill ratio. The company maintained its 3%–6% local-currency revenue-growth outlook for fiscal 2027, a demand signal for enterprise technology services rather than proof of accelerating AI revenue.",
         "tickers": [
-          "QQQ",
-          "SPY",
-          "MU",
-          "STM",
-          "ASML"
+          "ACN"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "Macro and markets"
+          "Enterprise software",
+          "IT services"
         ],
-        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "European snapshot",
-            "value": "STOXX 600 +0.63%, tech +2.4%; STMicroelectronics +5.4%, Infineon +4.4%."
+            "label": "Bookings",
+            "value": "$21.45 billion, +2% USD and +4% local currency."
           },
           {
-            "label": "Financing context",
-            "value": "Reported $17 billion Anthropic chip financing remains early-stage, not completed."
+            "label": "Outlook",
+            "value": "FY27 local-currency revenue growth 3%–6%, unchanged."
           },
           {
             "label": "Next checks",
-            "value": "U.S. open breadth, Micron demand and margin outlook, ECB and BoE decisions."
+            "value": "Conversion of bookings into revenue, consulting versus managed services, and margin trends."
           }
         ],
-        "key_finding": "Overnight strength extends the prior chip-led rebound across regions; earnings and financing conditions will test persistence.",
+        "key_finding": "Bookings exceeded the prior-year level, but unchanged full-year guidance limits evidence of broad demand acceleration.",
         "sources": [
           {
-            "title": "Investing.com futures snapshot",
-            "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915"
+            "title": "Accenture first-quarter release",
+            "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf"
           },
           {
-            "title": "Reuters European shares",
-            "url": "https://www.investing.com/news/stock-market-news/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision-5091863"
+            "title": "WSJ quarterly results",
+            "url": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b"
           },
           {
-            "title": "FXStreet futures",
-            "url": "https://www.fxstreet.com//news/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846"
-          },
-          {
-            "title": "Reuters financing report",
-            "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+            "title": "Barron's bookings analysis",
+            "url": "https://www.barrons.com/articles/accenture-earnings-stock-price-d846c475"
           }
         ],
+        "evidence_grade": "corroborated",
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261217-0830-nvidia-export-oversight",
+        "observed_at": "2026-12-17T08:37:39-05:00",
+        "title": "Nvidia chip export oversight hearing adds policy catalyst to AI rally",
+        "summary": "The Senate Banking Committee scheduled Commerce Secretary Howard Lutnick to address US export controls at 10 AM ET today. Associated Press reported scrutiny of AI chip shipments reaching China. Investopedia reported Nasdaq-100 futures up 1.9% in an 8:29 AM ET report; the hearing adds a policy risk to the tech-led premarket advance, not evidence that new restrictions are already enacted.",
+        "tickers": [
+          "NVDA"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "observations": [
+          {
+            "label": "Scheduled catalyst",
+            "value": "Senate Banking Committee, 10 AM ET, December 17."
+          },
+          {
+            "label": "Premarket snapshot",
+            "value": "Investopedia 8:29 AM ET report: Nasdaq-100 futures about +1.9%."
+          },
+          {
+            "label": "Next checks",
+            "value": "Testimony, Commerce licensing actions and official policy changes; distinguish allegations from verified decisions."
+          }
+        ],
+        "key_finding": "The hearing may clarify regulatory exposure for advanced AI chip sales; no new export rule is established by the scheduled hearing.",
+        "sources": [
+          {
+            "title": "Senate Banking Committee hearing",
+            "url": "https://www.banking.senate.gov/hearings/oversight-of-us-export-controls"
+          },
+          {
+            "title": "Associated Press export oversight report",
+            "url": "https://apnews.com/article/84cbf14c570a3165ab23866abc760a57"
+          },
+          {
+            "title": "Investopedia premarket snapshot",
+            "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-17-2026-12385241"
+          }
+        ],
+        "evidence_grade": "corroborated",
         "status": "new",
         "supersedes": null
       }
