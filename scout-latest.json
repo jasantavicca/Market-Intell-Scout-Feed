@@ -1,8 +1,114 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T18:33:05-05:00",
-  "as_of_et": "December 16, 2026 at 06:33 PM UTC-05:00",
+  "generated_at": "2026-12-16T20:17:13-05:00",
+  "as_of_et": "December 16, 2026 at 08:17 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261216-1930-lennar-orders-margin",
+      "observed_at": "2026-12-16T20:17:13-05:00",
+      "title": "Lennar falls about 7% after hours as new orders and home-sale margins slide",
+      "summary": "Lennar fell about 7.3% in a 6:58 p.m. ET after-hours snapshot after reporting fourth-quarter new orders down 20% year over year and home-sale gross margin of 12.2%, or 14.4% excluding inventory impairments. Management guided to about 11% home-sale gross margin in the first quarter. The release points to demand and margin pressure heading into fiscal 2027.",
+      "tickers": [
+        "LEN"
+      ],
+      "sectors": [
+        "Housing",
+        "Consumer demand"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Price snapshot",
+          "value": "Market Chameleon, 6:58 p.m. ET: LEN −7.3% after hours. Early after-hours reports showed a larger drop."
+        },
+        {
+          "label": "Quarter",
+          "value": "15,954 new orders (−20% year over year) and $0.06 diluted EPS, or $0.79 excluding specified investment losses and inventory impairments."
+        },
+        {
+          "label": "Next checks",
+          "value": "December 17 earnings call, sales incentives, incoming orders and the first-quarter margin outlook."
+        }
+      ],
+      "key_finding": "The new-order decline and weaker margin outlook give a fresh signal on affordability and pricing pressure at a major U.S. homebuilder.",
+      "sources": [
+        {
+          "title": "Lennar, fourth-quarter release",
+          "url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809"
+        },
+        {
+          "title": "Lennar release via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html"
+        },
+        {
+          "title": "Market Chameleon, after-hours snapshot",
+          "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
+        },
+        {
+          "title": "Investing.com, after-hours reaction",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-lennar-stock-tumbling-today-93CH-5091078"
+        },
+        {
+          "title": "Barron’s, earnings and housing context",
+          "url": "https://www.barrons.com/articles/lennar-earnings-stock-price-8f3d9971"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261216-1930-millerknoll-guidance-cut",
+      "observed_at": "2026-12-16T20:17:13-05:00",
+      "title": "MillerKnoll drops about 18% after hours after cutting its fiscal 2027 outlook",
+      "summary": "MillerKnoll fell roughly 18% after hours following its fiscal second-quarter results and a lower annual outlook. It reported adjusted earnings of $0.43 per share and now expects fiscal 2027 sales of $3.76 billion to $3.86 billion. The reaction puts the focus on order trends and margins across its office and residential businesses.",
+      "tickers": [
+        "MLKN"
+      ],
+      "sectors": [
+        "Industrials",
+        "Office and home furnishings"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Price snapshot",
+          "value": "Market Chameleon, 6:58 p.m. ET: MLKN −17.9% after hours. Investing.com reported −17.8% earlier in the session."
+        },
+        {
+          "label": "Fiscal outlook",
+          "value": "New full-year sales guidance of $3.76 billion to $3.86 billion, per the company’s filing."
+        },
+        {
+          "label": "Next checks",
+          "value": "Track new orders, North American contract demand and whether margins stabilize under the revised outlook."
+        }
+      ],
+      "key_finding": "The sizeable after-hours repricing followed reduced expectations for the full fiscal year.",
+      "sources": [
+        {
+          "title": "SEC, MillerKnoll earnings exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm"
+        },
+        {
+          "title": "Nasdaq, MillerKnoll fiscal Q2 release",
+          "url": "https://www.nasdaq.com/articles/millerknoll-inc-reports-second-quarter-fiscal-2027-results"
+        },
+        {
+          "title": "Stock Titan, fiscal outlook and filing",
+          "url": "https://www.stocktitan.net/sec-filings/MLKN/8-k-millerknoll-inc-reports-material-event-30bcf2de44a6.html"
+        },
+        {
+          "title": "Market Chameleon, after-hours snapshot",
+          "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
+        },
+        {
+          "title": "Investing.com, after-hours reaction",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-millerknoll-stock-plunging-today-93CH-5091017"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-1830-fervo-cape-geothermal",
       "observed_at": "2026-12-16T18:33:05-05:00",
@@ -130,102 +236,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1830-annexon-geographic-atrophy",
-      "observed_at": "2026-12-16T18:33:05-05:00",
-      "title": "Annexon closes down about 45% after Phase 3 trial misses early efficacy threshold",
-      "summary": "Annexon said its ARCHER II geographic atrophy trial missed the early Month 15 efficacy threshold. The independent monitoring committee recommended continuing the masked trial through Month 24 after reviewing efficacy, safety and futility. The update delays a decisive readout and increases uncertainty around the drug’s clinical outlook.",
-      "tickers": [
-        "ANNX"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Ophthalmology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec. 16 regular close",
-          "value": "$1.53, down 44.77%"
-        },
-        {
-          "label": "Next clinical milestone",
-          "value": "Month 24 assessment in ARCHER II"
-        }
-      ],
-      "key_finding": "The Month 24 readout is the next material test of whether the treatment slows geographic atrophy progression.",
-      "sources": [
-        {
-          "title": "Annexon SEC exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981dex991.htm"
-        },
-        {
-          "title": "Investing.com historical prices",
-          "url": "https://www.investing.com/equities/annexon-inc-historical-data"
-        },
-        {
-          "title": "BioPharmCatalyst mover report",
-          "url": "https://www.biopharmcatalyst.com/news/2026/biotech-movers-december-16-2026-annx-44-after-archer-ii-update-alks-27-on-phase-2-win"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1630-chip-led-us-close",
-      "observed_at": "2026-12-16T16:37:55-05:00",
-      "title": "Nasdaq closes up 1.5% as chip gains lift U.S. stocks",
-      "summary": "The Nasdaq Composite rose 1.5% and the S&P 500 gained 1.2% at Wednesday’s close, with Micron, Nvidia and other AI-related names helping lead the rebound. The Dow rose 0.4% and the Russell 2000 gained 0.8%. Micron reports Thursday, offering a fresh read on memory pricing, demand and margins.",
-      "tickers": [
-        "QQQ",
-        "SPY",
-        "MU",
-        "NVDA"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Macro and markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regular-session close",
-          "value": "Nasdaq Composite 23,448.50 (+1.5%); S&P 500 6,974.08 (+1.2%); Dow 47,916.42 (+0.4%); Russell 2000 2,606.77 (+0.8%), rounded per AP."
-        },
-        {
-          "label": "Breadth context",
-          "value": "A 3:20 p.m. ET snapshot showed 2,727 advances against 2,442 declines across three U.S. exchanges. The Nasdaq led at the close."
-        },
-        {
-          "label": "Next checks",
-          "value": "Micron’s December 17 results and whether the broader market participates in any follow-through."
-        }
-      ],
-      "key_finding": "The rebound held through the close and extended beyond tech, while the Nasdaq led the major indexes.",
-      "sources": [
-        {
-          "title": "AP, U.S. index closes",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073"
-        },
-        {
-          "title": "MarketWatch, closing market coverage",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stock-market-selloff-chip-stocks"
-        },
-        {
-          "title": "The Wall Street Journal, U.S. stock close",
-          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2"
-        },
-        {
-          "title": "Micron, December 17 earnings announcement",
-          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T18:33:05-05:00",
+  "last_checked_at": "2026-12-16T20:17:13-05:00",
   "last_check_status": "new_findings"
 }

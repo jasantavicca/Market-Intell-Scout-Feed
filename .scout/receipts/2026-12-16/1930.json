@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "slot": "2026-12-16T19:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "ecc0ab6badae4a768fe4997dce51cd83",
+  "started_at": "2026-12-16T20:16:06-05:00",
+  "completed_at": "2026-12-16T20:17:13-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "d8fcdd857414e0a023261e859c4449d0fee4c0d1",
+  "feed_blob_sha": "117f62378e99025c17e4445f65f9fb301d6adc52",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261216-1930-lennar-orders-margin",
+      "url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809",
+      "final_url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261216-1930-millerknoll-guidance-cut",
+      "url": "https://www.stocktitan.net/sec-filings/MLKN/8-k-millerknoll-inc-reports-material-event-30bcf2de44a6.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/MLKN/8-k-millerknoll-inc-reports-material-event-30bcf2de44a6.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
