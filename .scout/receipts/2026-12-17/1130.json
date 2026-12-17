@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "slot": "2026-12-17T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "291b10afef894fb4b3fee8e5eca72231",
+  "started_at": "2026-12-17T11:32:57-05:00",
+  "completed_at": "2026-12-17T11:34:31-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "f83dd4face321d219679bef179f4264a024c6fc5",
+  "feed_blob_sha": "4749c5aedde3598360507bdc5e7913eedf8728ec",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261217-1130-basra-delayed-tanker-report",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_253.pdf?rev=be4d8b0a23dc46519fdaf439b26ab97f",
+      "final_url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_253.pdf?rev=be4d8b0a23dc46519fdaf439b26ab97f",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261217-1130-claims-treasury-yields",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261217-1130-pjm-data-center-curtailment",
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

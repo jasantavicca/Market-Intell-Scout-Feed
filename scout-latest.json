@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T10:49:44-05:00",
-  "as_of_et": "December 17, 2026 at 10:49 AM UTC-05:00",
+  "generated_at": "2026-12-17T11:34:31-05:00",
+  "as_of_et": "December 17, 2026 at 11:34 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261217-1130-basra-delayed-tanker-report",
+      "observed_at": "2026-12-17T11:34:31-05:00",
+      "title": "UKMTO adds delayed Basra tanker report as crude extends gains",
+      "summary": "UKMTO warning 253-26 adds a verified report of a tanker struck south of Basra on December 15. The crew was reported safe and the vessel’s condition remained unconfirmed. Reuters reported Brent at $88.83 (+3.1%) and WTI at $81.06 (+3.5%) at 8:14 a.m. ET. The additional incident report leaves lost cargo and changes in loaded transits unquantified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Incident timing",
+          "value": "UKMTO’s report is delayed and dates the strike to December 15."
+        },
+        {
+          "label": "Crude snapshot",
+          "value": "Reuters at 8:14 a.m. ET: Brent $88.83 (+3.1%), WTI $81.06 (+3.5%)."
+        },
+        {
+          "label": "Next checks",
+          "value": "Loaded Hormuz transits, Basra export operations, and freight and insurance rates."
+        }
+      ],
+      "key_finding": "The incident adds to the Gulf shipping-risk picture while the size of any incremental physical supply loss remains unverified.",
+      "sources": [
+        {
+          "title": "UKMTO warning 253-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_253.pdf?rev=be4d8b0a23dc46519fdaf439b26ab97f"
+        },
+        {
+          "title": "Reuters oil and tanker coverage",
+          "url": "https://au.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-4839656"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261217-1030-ukmto-hormuz-followup"
+    },
     {
       "id": "scout-20261217-1030-nvidia-chip-rally",
       "observed_at": "2026-12-17T10:49:44-05:00",
@@ -183,53 +225,8 @@
       "evidence_grade": "corroborated",
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261217-0830-accenture-bookings-growth",
-      "observed_at": "2026-12-17T08:37:39-05:00",
-      "title": "Accenture reports $21.45 billion in bookings and retains FY27 growth outlook",
-      "summary": "Accenture's fiscal first-quarter revenue rose 3.7% to $19.44 billion. New bookings reached $21.45 billion, up 4% in local currency, with a 1.1 book-to-bill ratio. The company maintained its 3%–6% local-currency revenue-growth outlook for fiscal 2027, a demand signal for enterprise technology services rather than proof of accelerating AI revenue.",
-      "tickers": [
-        "ACN"
-      ],
-      "sectors": [
-        "Enterprise software",
-        "IT services"
-      ],
-      "observations": [
-        {
-          "label": "Bookings",
-          "value": "$21.45 billion, +2% USD and +4% local currency."
-        },
-        {
-          "label": "Outlook",
-          "value": "FY27 local-currency revenue growth 3%–6%, unchanged."
-        },
-        {
-          "label": "Next checks",
-          "value": "Conversion of bookings into revenue, consulting versus managed services, and margin trends."
-        }
-      ],
-      "key_finding": "Bookings exceeded the prior-year level, but unchanged full-year guidance limits evidence of broad demand acceleration.",
-      "sources": [
-        {
-          "title": "Accenture first-quarter release",
-          "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf"
-        },
-        {
-          "title": "WSJ quarterly results",
-          "url": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b"
-        },
-        {
-          "title": "Barron's bookings analysis",
-          "url": "https://www.barrons.com/articles/accenture-earnings-stock-price-d846c475"
-        }
-      ],
-      "evidence_grade": "corroborated",
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-17T10:49:44-05:00",
+  "last_checked_at": "2026-12-17T11:34:31-05:00",
   "last_check_status": "new_findings"
 }
