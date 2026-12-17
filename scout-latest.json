@@ -1,8 +1,107 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-16T20:54:57-05:00",
-  "as_of_et": "December 16, 2026 at 08:54 PM UTC-05:00",
+  "generated_at": "2026-12-17T07:33:12-05:00",
+  "as_of_et": "December 17, 2026 at 07:33 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261217-0730-oil-overnight-followthrough",
+      "observed_at": "2026-12-17T07:33:12-05:00",
+      "title": "Oil extends gains overnight while energy shares lag prior crude rebound",
+      "summary": "Reuters reported Brent at $87.75, up 1.8%, and WTI at $79.85, up 1.9%, at 2:33 a.m. ET following renewed tanker security concerns. Windward identified seven tanker crossings on December 16, six without visible AIS signals. XLE and XOP rose only about 0.4% and 0.5% Wednesday, below the S&P 500's 1.2% advance.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Overnight price snapshot",
+          "value": "Brent $87.75 (+1.8%); WTI $79.85 (+1.9%), 2:33 a.m. ET."
+        },
+        {
+          "label": "Physical-flow evidence",
+          "value": "Windward's count is a single-provider estimate and cannot quantify lost cargo volumes."
+        },
+        {
+          "label": "Next checks",
+          "value": "Loaded cargo volumes, insurance and freight, and energy equity relative strength after the open."
+        }
+      ],
+      "key_finding": "Crude is extending its rally, but the prior session's energy equities did not confirm its relative strength; incremental physical supply losses remain unquantified.",
+      "sources": [
+        {
+          "title": "Reuters overnight oil report",
+          "url": "https://malaysia.news.yahoo.com/oil-prices-rise-middle-east-012801310.html"
+        },
+        {
+          "title": "Windward December 16 maritime intelligence",
+          "url": "https://insights.windward.ai/"
+        },
+        {
+          "title": "XLE closing history",
+          "url": "https://stockanalysis.com/etf/xle/history/"
+        },
+        {
+          "title": "XOP closing history",
+          "url": "https://stockanalysis.com/etf/xop/history/"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261217-0730-grail-priced-offering",
+      "observed_at": "2026-12-17T07:33:12-05:00",
+      "title": "GRAIL prices upsized $350 million offering after FDA approval",
+      "summary": "GRAIL priced its equity and pre-funded warrant offering at approximately $350 million gross, versus the $300 million originally proposed. Common shares are priced at $91, with closing expected December 18 subject to conditions. Proceeds are intended in part for commercialization and reimbursement following the FDA's December 15 Galleri approval.",
+      "tickers": [
+        "GRAL"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Diagnostics"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Offering terms",
+          "value": "2,748,099 shares plus warrants for 1,098,901 shares; underwriter option for 577,050 additional shares."
+        },
+        {
+          "label": "Risk",
+          "value": "Equity dilution and uncertain payer coverage; no verified fresh premarket price."
+        },
+        {
+          "label": "Next checks",
+          "value": "Closing, reimbursement decisions, clinical uptake and post-approval evidence."
+        }
+      ],
+      "key_finding": "The priced financing adds commercialization resources but increases share count; FDA approval does not guarantee reimbursement or adoption.",
+      "sources": [
+        {
+          "title": "GRAIL pricing announcement",
+          "url": "https://grail.com/press-releases/grail-announces-pricing-of-upsized-350-million-underwritten-offering-of-common-stock-and-pre-funded-warrants/"
+        },
+        {
+          "title": "Investing.com offering coverage",
+          "url": "https://www.investing.com/news/company-news/grail-prices-350m-stock-offering-at-91-per-share-93CH-5091690"
+        },
+        {
+          "title": "FDA approval",
+          "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261216-2030-broadcom-customer-concentration",
       "observed_at": "2026-12-16T20:54:57-05:00",
@@ -148,106 +247,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1930-millerknoll-guidance-cut",
-      "observed_at": "2026-12-16T20:17:13-05:00",
-      "title": "MillerKnoll drops about 18% after hours after cutting its fiscal 2027 outlook",
-      "summary": "MillerKnoll fell roughly 18% after hours following its fiscal second-quarter results and a lower annual outlook. It reported adjusted earnings of $0.43 per share and now expects fiscal 2027 sales of $3.76 billion to $3.86 billion. The reaction puts the focus on order trends and margins across its office and residential businesses.",
-      "tickers": [
-        "MLKN"
-      ],
-      "sectors": [
-        "Industrials",
-        "Office and home furnishings"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Price snapshot",
-          "value": "Market Chameleon, 6:58 p.m. ET: MLKN −17.9% after hours. Investing.com reported −17.8% earlier in the session."
-        },
-        {
-          "label": "Fiscal outlook",
-          "value": "New full-year sales guidance of $3.76 billion to $3.86 billion, per the company’s filing."
-        },
-        {
-          "label": "Next checks",
-          "value": "Track new orders, North American contract demand and whether margins stabilize under the revised outlook."
-        }
-      ],
-      "key_finding": "The sizeable after-hours repricing followed reduced expectations for the full fiscal year.",
-      "sources": [
-        {
-          "title": "SEC, MillerKnoll earnings exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm"
-        },
-        {
-          "title": "Nasdaq, MillerKnoll fiscal Q2 release",
-          "url": "https://www.nasdaq.com/articles/millerknoll-inc-reports-second-quarter-fiscal-2027-results"
-        },
-        {
-          "title": "Stock Titan, fiscal outlook and filing",
-          "url": "https://www.stocktitan.net/sec-filings/MLKN/8-k-millerknoll-inc-reports-material-event-30bcf2de44a6.html"
-        },
-        {
-          "title": "Market Chameleon, after-hours snapshot",
-          "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
-        },
-        {
-          "title": "Investing.com, after-hours reaction",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-millerknoll-stock-plunging-today-93CH-5091017"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261216-1830-fervo-cape-geothermal",
-      "observed_at": "2026-12-16T18:33:05-05:00",
-      "title": "Fervo Energy closes up 22.6% on conditional financing for 1 GW of geothermal power",
-      "summary": "The U.S. Department of Energy announced up to $4.3 billion in conditional loan principal for Fervo’s Utah expansion. Fervo’s SEC filing puts the total at up to $4.8 billion including capitalized interest. The commitment advances a potential source of round-the-clock power for large loads and still depends on financing, technical and other closing conditions.",
-      "tickers": [
-        "FRVO"
-      ],
-      "sectors": [
-        "Geothermal",
-        "Data-center power"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Dec. 16 regular close",
-          "value": "$16.55, up 22.59%"
-        },
-        {
-          "label": "Project Cape expansion",
-          "value": "1 GW of proposed new capacity"
-        }
-      ],
-      "key_finding": "Watch for definitive financing and construction milestones before counting the proposed capacity as available supply.",
-      "sources": [
-        {
-          "title": "U.S. Department of Energy",
-          "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced"
-        },
-        {
-          "title": "Fervo SEC filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm"
-        },
-        {
-          "title": "BestStocks closing data",
-          "url": "https://beststocks.com/market-today"
-        },
-        {
-          "title": "Reuters reporting",
-          "url": "https://www.lse.co.uk/news/fervo-secures-us-loan-commitment-of-up-to-48-billion-for-utah-geothermal-project-ofmimi0nzoue4yt.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-16T20:54:57-05:00",
+  "last_checked_at": "2026-12-17T07:33:12-05:00",
   "last_check_status": "new_findings"
 }
