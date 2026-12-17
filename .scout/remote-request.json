@@ -1,62 +1,61 @@
 {
-  "base": "51a88097a09e55e8328d437be397cc8f4f28042b",
+  "base": "d394ee7a2ba82f524952dee1fface612d183ea98",
   "sweep": {
-    "slot": "2026-12-17T13:30:00-05:00",
+    "slot": "2026-12-17T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-17T13:42:50-05:00",
-    "completed_at": "2026-12-17T13:44:04-05:00",
+    "started_at": "2026-12-17T14:50:59-05:00",
+    "completed_at": "2026-12-17T14:51:42-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP and Reuters coverage of the second day of chip gains, Nvidia's Senate hearing follow-up already covered in the feed, and Micron's after-close results as the next catalyst.",
-      "software_networking": "Checked Accenture's filed quarterly results and reaffirmed revenue growth outlook, recent Oracle results and reporting on Cisco and Broadcom for incremental software and networking catalysts.",
-      "power_grid": "Checked FERC's December 17 meeting page and fast-track decisions against the docket agenda for PJM and co-located loads. The fast-track decisions reviewed did not include the co-location order.",
-      "healthcare": "Reviewed the updated Reuters and MarketWatch coverage of Moderna and Merck's interim bladder-cancer trial and the Nasdaq Biotechnology sector snapshot. The underlying trial result was previously reported.",
-      "international": "Reviewed Reuters on Europe's technology rebound, the ECB and Bank of England decisions already covered, Norway's hold and overnight Asian trading. Checked Japan's upcoming policy decision as the next regional catalyst.",
-      "oil_shipping": "Reviewed UKMTO warning 254-26 and MARAD advisories, Windward Hormuz and Red Sea transit context, Bloomberg cargo and loading reporting, Kpler tanker rates and Saudi pipeline context, and Dow Jones Brent and WTI prices. Checked XLE and XOP quote availability without establishing synchronized relative strength. Compared the EIA inventory release with the API estimate, and reviewed DOE SPR, OFAC, CFTC, Baker Hughes, IEA and OPEC context. The tanker report does not quantify lost cargo.",
-      "macro_markets": "Checked AP and Reuters equity-index reporting, late-morning exchange breadth and VIX coverage, Treasury yield readings, and the day's U.S. jobless claims and Philadelphia Fed data."
+      "semiconductors_ai": "Reviewed AP's early-afternoon Nvidia and Nasdaq readings and Reuters chip-rally coverage, including the export hearing and Micron's after-close results. The rally and hearing were already covered in the feed.",
+      "software_networking": "Checked Oracle's recent earnings, Jabil's AI revenue outlook, and the day's megacap, chip and networking coverage for a separate material catalyst.",
+      "power_grid": "Reviewed AP's reporting on PJM's summer reliability risk and FERC's meeting agenda and fast-track decisions. PJM discussed emergency curtailment as a contingency while grid upgrades are built.",
+      "healthcare": "Reviewed the Moderna and Merck oncology news, AP's afternoon price snapshot and further market coverage. The clinical announcement was previously covered.",
+      "international": "Checked European equities and central-bank coverage, Japan's policy calendar, and Dow Jones reporting that Banxico held at 6.25%. The hold was broadly expected.",
+      "oil_shipping": "Checked UKMTO and MARAD advisories, Clarksons and Windward transit reporting, freight context, and Reuters and Dow Jones crude coverage. The latest corroborated tanker warning found was already in the feed. Reviewed pipeline and refinery context, DOE SPR and OFAC releases, EIA versus API inventories, and CFTC, Baker Hughes, IEA and OPEC context. Available XLE and XOP snapshots did not provide a synchronized relative-strength comparison.",
+      "macro_markets": "Reviewed AP's afternoon equity indexes, independent Treasury, breadth and volatility snapshots, U.S. weekly claims and Philadelphia Fed readings, and investigated CarMax's large move against its earnings release."
     },
     "items": [
       {
-        "id": "scout-20261217-1330-hormuz-tanker-crude",
-        "observed_at": "2026-12-17T13:44:04-05:00",
-        "title": "UKMTO reports another Hormuz tanker strike as Brent trades above $89",
-        "summary": "UKMTO warning 254-26 relayed a tanker captain’s report of a projectile strike in the Strait of Hormuz on December 17. UKMTO said there was no reported environmental impact. In an update published at 12:59 p.m. ET, Dow Jones reported Brent up 3.5% to $89.19 and WTI up 3.8% to $81.35. The report adds to shipping risk, while cargo losses and any sustained disruption to loaded transits remain unquantified.",
+        "id": "scout-20261217-1430-carmax-earnings",
+        "observed_at": "2026-12-17T14:51:42-05:00",
+        "title": "CarMax jumps 14.2% as used-car sales accelerate",
+        "summary": "AP reported CarMax up 14.2% in early afternoon ET after quarterly profit topped expectations. CarMax reported adjusted earnings of $0.76 a share and a 13.5% rise in comparable-store used-vehicle unit sales. Competitive pricing and more saleable inventory helped drive volume. Retail gross profit per used vehicle fell $74, and auto-finance income fell 17.7%, making margins and credit costs the next checks.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "KMX"
         ],
         "sectors": [
-          "Oil and energy",
-          "Maritime shipping"
+          "Auto retail",
+          "Consumer discretionary"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Incident report",
-            "value": "UKMTO 254-26 records a December 17 incident based on a report from the tanker captain. Authorities are investigating."
+            "label": "Early afternoon ET (AP)",
+            "value": "KMX +14.2%, intraday."
           },
           {
-            "label": "U.S. trading snapshot",
-            "value": "Brent $89.19 (+3.5%) and WTI $81.35 (+3.8%), per Dow Jones at 12:59 p.m. ET."
+            "label": "Fiscal Q3 2027",
+            "value": "Adjusted EPS $0.76 versus $0.52 a year earlier. Comparable-store used units +13.5%."
           },
           {
             "label": "Next checks",
-            "value": "Loaded transits and export-terminal volumes, tanker freight, and war-risk insurance."
+            "value": "Retail gross profit per vehicle, loan-loss provisions and whether unit growth persists."
           }
         ],
-        "key_finding": "Another tanker incident raises shipping risk while current reports leave the impact on delivered crude uncertain.",
+        "key_finding": "The earnings beat and stronger volumes lifted shares, while lower unit gross profit and financing income show where the turnaround still needs to prove itself.",
         "sources": [
           {
-            "title": "UKMTO warning 254-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf?rev=c63eab27a71a4e03b1e083fa1f8b377b"
+            "title": "CarMax quarterly earnings release",
+            "url": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx"
           },
           {
-            "title": "Bloomberg shipping and crude coverage via Transport Topics",
-            "url": "https://www.ttnews.com/articles/oil-prices-selloff-overdone"
+            "title": "Associated Press early-afternoon market report",
+            "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
           },
           {
-            "title": "Dow Jones U.S. crude market update",
-            "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c"
+            "title": "Barron's CarMax earnings and share reaction",
+            "url": "https://www.barrons.com/articles/carmax-earnings-stock-price-75346681"
           }
         ],
         "status": "new",
