@@ -1,111 +1,26 @@
 {
-  "base": "cc4895d6c4c628fedfe4b31f54d194643c6cdb66",
+  "base": "f83dd4face321d219679bef179f4264a024c6fc5",
   "sweep": {
-    "slot": "2026-12-17T10:30:00-05:00",
+    "slot": "2026-12-17T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-17T10:48:25-05:00",
-    "completed_at": "2026-12-17T10:49:44-05:00",
+    "started_at": "2026-12-17T11:32:57-05:00",
+    "completed_at": "2026-12-17T11:34:31-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked the opening chip-led rally, Nvidia, scheduled Micron earnings and export-control hearing coverage.",
-      "software_networking": "Reviewed Accenture results and morning networking coverage including Arista and Cisco; no independently supported new company catalyst to add.",
-      "power_grid": "Reviewed PJM operations material and AP reporting on potential summer 2027 data-center curtailment in the Washington region; the warning concerns a contingency.",
-      "healthcare": "Checked Moderna/Merck trial coverage and morning stock reaction; the interim trial result was already on the feed.",
-      "international": "Checked Asian and European equity moves, ECB and Bank of England decisions, and Reuters sterling coverage.",
-      "oil_shipping": "Checked UKMTO, MARAD Hormuz and Red Sea notices, price snapshots and prior XLE/XOP relative strength, EIA and API inventory coverage, and slower CFTC, rig-count, IEA and OPEC context. Fresh freight, refinery or pipeline effects, DOE/SPR and OFAC actions, and physical cargo losses were not independently substantiated in the reviewed coverage.",
-      "macro_markets": "Checked morning index leadership, yields and volatility coverage, U.S. jobless claims and central-bank releases; no reliable synchronized breadth print was established."
+      "semiconductors_ai": "Checked the morning chip rally, Micron’s after-close catalyst and live reporting on the Senate AI-chip export hearing. The hearing added scrutiny of enforcement, with no verified new licensing action in the sources reviewed.",
+      "software_networking": "Reviewed Accenture’s reported bookings and unchanged fiscal-year outlook, plus networking coverage of Arista, F5, A10 and Cisco. Accenture was covered in the prior feed.",
+      "power_grid": "Reviewed PJM’s summer reliability warning and the December FERC meeting agenda for large-load and capacity matters.",
+      "healthcare": "Reviewed the Moderna/Merck interim oncology news and equity reaction already covered in the feed, plus the December biotech deal tracker.",
+      "international": "Reviewed Reuters European equity coverage, the ECB and Bank of England policy divergence already in the feed, and AP and RTHK coverage of Asian markets.",
+      "oil_shipping": "Checked UKMTO and MARAD advisories, Windward Hormuz and Red Sea transits, tanker and freight reporting, and Reuters crude snapshots. Reviewed XLE/XOP comparisons, EIA's Dec. 16 commercial stocks and refinery runs versus API, DOE/SPR and OFAC context, and slower IEA, OPEC release calendar, rig count and positioning context. No reliable fresh loaded-cargo loss estimate or synchronized XLE/XOP reading was established.",
+      "macro_markets": "Reviewed the Labor Department claims release, reported Treasury yields and signs of equity breadth and volatility, plus the Philadelphia Fed release calendar. Yield figures are timestamped intraday observations."
     },
     "items": [
       {
-        "id": "scout-20261217-1030-nvidia-chip-rally",
-        "observed_at": "2026-12-17T10:49:44-05:00",
-        "title": "Nvidia leads another morning chip rally before Micron results",
-        "summary": "At 10 a.m. ET, AP reported Nvidia up 8.2%, the Nasdaq Composite up 2.8% and the S&P 500 up 2%. The advance followed Wednesday’s rebound. Micron’s results after the close and developments from the Senate chip-export hearing are the next checks on the rally.",
-        "tickers": [
-          "NVDA",
-          "MU"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "10 a.m. ET snapshot",
-            "value": "NVDA +8.2%, Nasdaq Composite +2.8%, S&P 500 +2.0% (AP)."
-          },
-          {
-            "label": "Next checks",
-            "value": "Micron memory demand and margin guidance, chip-export policy and whether gains broaden through the close."
-          }
-        ],
-        "key_finding": "The morning advance was led by AI stocks; export policy and memory economics remain open questions.",
-        "sources": [
-          {
-            "title": "Associated Press morning market report",
-            "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
-          },
-          {
-            "title": "Charles Schwab opening market update",
-            "url": "https://www.schwab.com/learn/story/stock-market-update-open?send_id=slate-b20260911-084845"
-          },
-          {
-            "title": "Yahoo Finance live market coverage",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261217-1030-ecb-boe-divergence",
-        "observed_at": "2026-12-17T10:49:44-05:00",
-        "title": "ECB raises its deposit rate to 2.75% as Bank of England holds at 4%",
-        "summary": "The ECB raised its deposit rate by 25 basis points. The Bank of England held at 4% in a 5–4 vote, surprising investors positioned for a hike. Reuters reported sterling fell against the euro and dollar after the UK decision.",
-        "tickers": [],
-        "sectors": [
-          "International markets",
-          "Monetary policy"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "ECB deposit rate",
-            "value": "2.75%, up from 2.50%."
-          },
-          {
-            "label": "UK Bank Rate",
-            "value": "4.00%, with four members favoring a 25-basis-point increase."
-          },
-          {
-            "label": "Next checks",
-            "value": "Sterling, short-dated yields and how sustained energy prices feed into inflation."
-          }
-        ],
-        "key_finding": "The two decisions put different near-term pressures on sterling and euro-area rates, with both outlooks sensitive to energy prices.",
-        "sources": [
-          {
-            "title": "ECB decision and statement",
-            "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf"
-          },
-          {
-            "title": "Bank of England decision and minutes",
-            "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-          },
-          {
-            "title": "Reuters sterling reaction",
-            "url": "https://www.marketscreener.com/news/sterling-falls-as-bank-of-england-unexpectedly-holds-rates-steady-ce7850ddd981fe20"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261217-1030-ukmto-hormuz-followup",
-        "observed_at": "2026-12-17T10:49:44-05:00",
-        "title": "UKMTO issues fresh Hormuz warning as Brent moves above $88",
-        "summary": "UKMTO issued a new warning Thursday covering a December 16 incident in the Strait of Hormuz. In an early Thursday snapshot, MarketWatch reported Brent at $88.25, up 2.4%, and WTI at $80.50, up 2.8%. The warning and price move indicate heightened shipping risk. The volume of any lost cargo remains unverified.",
+        "id": "scout-20261217-1130-basra-delayed-tanker-report",
+        "observed_at": "2026-12-17T11:34:31-05:00",
+        "title": "UKMTO adds delayed Basra tanker report as crude extends gains",
+        "summary": "UKMTO warning 253-26 adds a verified report of a tanker struck south of Basra on December 15. The crew was reported safe and the vessel’s condition remained unconfirmed. Reuters reported Brent at $88.83 (+3.1%) and WTI at $81.06 (+3.5%) at 8:14 a.m. ET. The additional incident report leaves lost cargo and changes in loaded transits unquantified.",
         "tickers": [
           "XLE",
           "XOP"
@@ -117,31 +32,105 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Crude snapshot",
-            "value": "Early Thursday, Brent $88.25 (+2.4%) and WTI $80.50 (+2.8%), per MarketWatch."
+            "label": "Incident timing",
+            "value": "UKMTO’s report is delayed and dates the strike to December 15."
           },
           {
-            "label": "Physical-flow check",
-            "value": "UKMTO warning 252-26 adds an incident report. Cargo losses and sustained changes in loaded crossings remain unverified."
+            "label": "Crude snapshot",
+            "value": "Reuters at 8:14 a.m. ET: Brent $88.83 (+3.1%), WTI $81.06 (+3.5%)."
           },
           {
             "label": "Next checks",
-            "value": "Loaded transits, freight and insurance, and XLE/XOP relative strength."
+            "value": "Loaded Hormuz transits, Basra export operations, and freight and insurance rates."
           }
         ],
-        "key_finding": "Shipping-risk evidence strengthened after the overnight check. A sustained change in loaded transits would establish whether the risk is translating into physical disruption.",
+        "key_finding": "The incident adds to the Gulf shipping-risk picture while the size of any incremental physical supply loss remains unverified.",
         "sources": [
           {
-            "title": "UKMTO warning 252-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_252_26.pdf"
+            "title": "UKMTO warning 253-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_253.pdf?rev=be4d8b0a23dc46519fdaf439b26ab97f"
           },
           {
-            "title": "MarketWatch crude snapshot",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/oil-prices-rise-after-more-ships-attacked-in-gulf-lk8eSAEg5aZajAJi9q6X"
+            "title": "Reuters oil and tanker coverage",
+            "url": "https://au.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-4839656"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261217-1030-ukmto-hormuz-followup"
+      },
+      {
+        "id": "scout-20261217-1130-claims-treasury-yields",
+        "observed_at": "2026-12-17T11:34:31-05:00",
+        "title": "Treasury yields rise as initial jobless claims drop to 181,000",
+        "summary": "Initial jobless claims fell by 14,000 to 181,000 in the week ended December 12. Continuing claims increased by 30,000 to 1.683 million for the preceding week. MarketWatch’s 9:06 a.m. ET report put the 10-year yield near 4.95%, up about 6 basis points. Fewer new claims and more continuing claims give a mixed labor-market reading.",
+        "tickers": [],
+        "sectors": [
+          "U.S. rates",
+          "Labor market"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Initial claims",
+            "value": "181,000 versus a revised 195,000 the previous week."
           },
           {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "label": "Rates snapshot",
+            "value": "10-year near 4.95% and 2-year near 4.76%, per the 9:06 a.m. ET MarketWatch report."
+          },
+          {
+            "label": "Next checks",
+            "value": "Whether yields hold near these levels and whether the divergence between initial and continuing claims persists."
+          }
+        ],
+        "key_finding": "The morning equity rebound coincided with rising Treasury yields, keeping financing costs in focus.",
+        "sources": [
+          {
+            "title": "U.S. Department of Labor weekly claims release",
+            "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261879.pdf"
+          },
+          {
+            "title": "MarketWatch Treasury yield snapshot",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/treasury-yields-are-rising-after-fresh-data-show-initial-jobless-claims-fell-9QG3J0iMST1aSkh6WuHi"
+          },
+          {
+            "title": "Investopedia morning market and yield snapshot",
+            "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-17-2026-12385241"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261217-1130-pjm-data-center-curtailment",
+        "observed_at": "2026-12-17T11:34:31-05:00",
+        "title": "PJM flags possible data-center curtailment during summer peaks",
+        "summary": "PJM told members on December 16 that it may need authority to cut power to data centers during extreme summer demand to avert rolling outages in the Washington, D.C., area, the Associated Press reported. The warning puts the availability of firm power in focus for data center operators while new generation and transmission are built.",
+        "tickers": [],
+        "sectors": [
+          "Data centers",
+          "Utilities and grid"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Area",
+            "value": "PJM cited parts of Maryland, Northern Virginia and Washington, D.C."
+          },
+          {
+            "label": "Timing",
+            "value": "The warning applies to a potential extreme-demand scenario in summer 2027."
+          },
+          {
+            "label": "Next checks",
+            "value": "Federal emergency authority, utility curtailment terms, and generation and transmission milestones."
+          }
+        ],
+        "key_finding": "If PJM needs emergency curtailment, usable grid capacity during peaks could depend on whether data centers can shift or supply their own load.",
+        "sources": [
+          {
+            "title": "Associated Press report on PJM’s member briefing",
+            "url": "https://apnews.com/article/pjm-states-data-centers-power-electricity-transmission-outages-e7c300d2645e4e9cbeaa42231fc68a00"
           }
         ],
         "status": "new",
