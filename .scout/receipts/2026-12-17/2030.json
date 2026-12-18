@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "slot": "2026-12-17T20:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "ae99f627f45d4affa1c8274c51775284",
+  "started_at": "2026-12-17T22:43:42-05:00",
+  "completed_at": "2026-12-17T22:44:41-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-17-02",
+  "feed_blob_sha": "d60e2f3eada07bcc5eec1ab13474a6b2beb80e9a",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261217-2245-blackberry-qnx-record",
+      "url": "https://feeds.issuerdirect.com/news-release.html?newsid=7446505356429107&symbol=BB,BB:CA",
+      "final_url": "https://feeds.issuerdirect.com/news-release.html?newsid=7446505356429107&symbol=BB,BB:CA",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261217-2245-progress-software-warning",
+      "url": "https://theapexwire.com/tech/progress-software-revenue-miss-stock-falls/",
+      "final_url": "https://theapexwire.com/tech/progress-software-revenue-miss-stock-falls/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261217-2245-hormuz-oil-settlement",
+      "url": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/",
+      "final_url": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
