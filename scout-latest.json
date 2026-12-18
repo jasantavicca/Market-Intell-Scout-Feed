@@ -1,8 +1,90 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T11:04:25-05:00",
-  "as_of_et": "December 18, 2026 at 11:04 AM UTC-05:00",
+  "generated_at": "2026-12-18T11:56:46-05:00",
+  "as_of_et": "December 18, 2026 at 11:56 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-1130-rally-broadens-cybersecurity",
+      "observed_at": "2026-12-18T11:56:46-05:00",
+      "title": "Rally broadens into midday as cybersecurity leads and the Dow jumps about 700 points",
+      "summary": "Stocks extended their rally into midday Friday, with the Dow up about 1.4%, or roughly 700 points, and the S&P 500 and Nasdaq each up about 1.2%, putting the S&P 500 on track for a third straight gain above 1%. Cybersecurity led the advance: CrowdStrike and Fortinet rose about 9% and Palo Alto Networks about 7% after Wells Fargo raised targets across the group. Micron stayed the main drag, down about 10%. The record options expiry can still amplify moves into the close.",
+      "tickers": [
+        "CRWD",
+        "FTNT",
+        "PANW"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Equities"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Indexes late morning",
+          "value": "Dow up about 1.4% (about 700 points); S&P 500 up about 1.2%; Nasdaq up about 1.2% (Investopedia live coverage)."
+        },
+        {
+          "label": "Cybersecurity movers",
+          "value": "CrowdStrike and Fortinet up roughly 9%; Palo Alto Networks up about 7%; Cisco and IBM up about 4% (Investopedia)."
+        },
+        {
+          "label": "Breadth",
+          "value": "S&P 500 up about 1.7% in Barron's midday read with about 450 components higher, a third straight gain above 1%."
+        }
+      ],
+      "key_finding": "The advance is broadening beyond the chip rebound: security software is leading and most stocks are rising, even as Micron's drop keeps memory names under pressure.",
+      "sources": [
+        {
+          "title": "Dow Aims for 3rd Straight Gains (Bay Street)",
+          "url": "https://www.baystreet.ca/amp/articles/Market_Updates_us.aspx?articleid=126282"
+        },
+        {
+          "title": "Stock Market Today: Dow Jumps 500 Points, Led By Cisco; Fortinet Scores Breakout (Investor's Business Daily)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-survey-micron-stock-mu-earnings/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1130-current-account-ai-imports",
+      "observed_at": "2026-12-18T11:56:46-05:00",
+      "title": "Current-account deficit widens 39% to $361.4 billion as AI spending lifts imports",
+      "summary": "The Bureau of Economic Analysis said the U.S. current-account deficit widened by $101.4 billion, or 39.0%, to $361.4 billion in the third quarter, the highest since early 2025 and well above the roughly $320 billion economists expected. The deficit rose to 4.4% of GDP from 3.2% in the second quarter, mostly on a wider goods deficit as business spending on artificial intelligence boosted imports to a record. The second-quarter shortfall was revised to $260.0 billion.",
+      "tickers": [],
+      "sectors": [
+        "Macro",
+        "Trade"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Third-quarter deficit",
+          "value": "$361.4B, up $101.4B or 39.0% from a revised $260.0B in the second quarter (BEA)."
+        },
+        {
+          "label": "Share of GDP",
+          "value": "4.4% of current-dollar GDP, up from 3.2% in the second quarter, the highest ratio since the first quarter of 2025 (BEA)."
+        },
+        {
+          "label": "Driver",
+          "value": "The widening mostly reflected a larger goods deficit as aggressive AI spending boosted goods imports to a record high (Reuters)."
+        }
+      ],
+      "key_finding": "The AI buildout is now visible in the external accounts: record goods imports pushed the current-account deficit to 4.4% of GDP, its widest share since early 2025.",
+      "sources": [
+        {
+          "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026 (U.S. Bureau of Economic Analysis)",
+          "url": "https://bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+        },
+        {
+          "title": "US current account widens sharply in third quarter as AI spending boosts imports (Reuters)",
+          "url": "https://wtbx.com/2026/12/18/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261218-1030-michigan-sentiment-final",
       "observed_at": "2026-12-18T11:04:25-05:00",
@@ -128,94 +210,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261218-0930-carnival-results",
-      "observed_at": "2026-12-18T09:56:50-05:00",
-      "title": "Carnival beats its own guidance on record revenue and raises its dividend",
-      "summary": "Carnival reported fourth-quarter record revenue of about $6.5 billion and adjusted earnings of $0.24 a share, 20% ahead of its September guidance, with full-year revenue a record $27.7 billion. The cruise operator cut debt by $3.6 billion in 2026 and raised its quarterly dividend 33% to $0.20 a share. Shares rose about 4.2% to near $30.59 by 9:54 a.m. ET, a firmer consumer reading alongside Darden's growth.",
-      "tickers": [
-        "CCL"
-      ],
-      "sectors": [
-        "Consumer",
-        "Cruise travel"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Fourth quarter",
-          "value": "Revenue about $6.5B, a record; adjusted EPS $0.24, 20% ahead of September guidance; net income $257M."
-        },
-        {
-          "label": "Full year and dividend",
-          "value": "Record revenue $27.7B; debt cut $3.6B to about $23B; quarterly dividend raised 33% to $0.20 a share."
-        },
-        {
-          "label": "Reaction",
-          "value": "Shares up about 4.2% to near $30.59 at 9:54 a.m. ET, from Thursday's $29.34 close (Finnhub)."
-        }
-      ],
-      "key_finding": "Carnival's record revenue, guidance beat and dividend raise point to still-strong cruise demand, even as its first-quarter 2027 yield guide is softer.",
-      "sources": [
-        {
-          "title": "Carnival Corporation results release via PR Newswire (Herriman Journal)",
-          "url": "https://pr.herrimanjournal.com/article/CARNIVAL-CORPORATION-OUTPERFORMS-GUIDANCE-DELIVERING-BEST-EVER-FULL-YEAR-REVENUES-NET-YIELDS-AND-ADJUSTED-NET-INCOME/6b2540be95886b8aded63fd6"
-        },
-        {
-          "title": "Carnival announces 2026 Q4 and full-year earnings (Cruise Industry News)",
-          "url": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-announces-2026-q4-and-full-year-earnings/"
-        },
-        {
-          "title": "Carnival reports $6.46 billion fourth-quarter revenue (Quiver Quantitative)",
-          "url": "https://www.quiverquant.com/news/Carnival+Reports+%246.46+Billion+Fourth-Quarter+Revenue+and+%24257+Million+Net+Income"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-0830-darden-results",
-      "observed_at": "2026-12-18T08:54:01-05:00",
-      "title": "Darden posts 6% sales growth and guides the year in line",
-      "summary": "Darden Restaurants reported fiscal second-quarter total sales up 6.0% to $3.29 billion and diluted earnings of $2.21 a share, and set fiscal 2027 earnings guidance at $11.20 to $11.35 a share. The Olive Garden owner also said the chain will join Uber Eats in early 2027. Shares rose about 2.7% premarket, a steadier consumer reading than Nike's miss the evening before.",
-      "tickers": [
-        "DRI"
-      ],
-      "sectors": [
-        "Consumer",
-        "Restaurants"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Fiscal Q2 result",
-          "value": "Total sales $3.29B, up 6.0%; diluted EPS $2.21."
-        },
-        {
-          "label": "Guidance",
-          "value": "Fiscal 2027 diluted EPS from continuing operations guided to $11.20 to $11.35."
-        },
-        {
-          "label": "Reaction",
-          "value": "Shares up about 2.7% premarket."
-        }
-      ],
-      "key_finding": "Casual dining is still growing: Darden's 6% sales gain and steady guide contrast with Nike's double-digit decline, splitting the consumer picture by category.",
-      "sources": [
-        {
-          "title": "Market Briefing Dec 18 2026: Darden results (Alertsify)",
-          "url": "https://beta.alertsify.com/blog/daily-briefing-2026-12-18"
-        },
-        {
-          "title": "US Pre-Market 18 December 2026: Darden among premarket gainers (Swingfolio)",
-          "url": "https://swingfolio.com/daily/us/2026-12-18/morning"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-18T11:04:25-05:00",
+  "last_checked_at": "2026-12-18T11:56:46-05:00",
   "last_check_status": "new_findings"
 }
