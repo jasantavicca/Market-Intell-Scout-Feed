@@ -1,8 +1,176 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T07:39:44-05:00",
-  "as_of_et": "December 18, 2026 at 07:39 AM UTC-05:00",
+  "generated_at": "2026-12-18T08:54:01-05:00",
+  "as_of_et": "December 18, 2026 at 08:54 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-0830-premarket-record-expiry",
+      "observed_at": "2026-12-18T08:54:01-05:00",
+      "title": "Futures point to a mixed open into a record $7.6 trillion options expiry",
+      "summary": "Premarket futures were mixed to slightly lower after Thursday's surge: S&P 500 futures down about 0.1 to 0.3%, Nasdaq 100 futures down about 0.3 to 0.5% and Dow futures near flat. Micron fell about 5% premarket, leading chip names lower. Today is quarterly triple witching, with about $7.6 trillion of options expiring, the largest one-day total on record, which can amplify moves into the close.",
+      "tickers": [
+        "MU"
+      ],
+      "sectors": [
+        "Equities",
+        "Semiconductors"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket futures",
+          "value": "S&P 500 futures about -0.1% to -0.3%; Nasdaq 100 about -0.3% to -0.5%; Dow near flat, at about 7:23 a.m. ET reads."
+        },
+        {
+          "label": "Chips premarket",
+          "value": "Micron about -5% near $816; the semiconductor fund SMH about -1.2% after Thursday's 8.3% gain."
+        },
+        {
+          "label": "Expiry",
+          "value": "About $7.6 trillion of options expire today, a record, per Citigroup figures cited by Bloomberg."
+        }
+      ],
+      "key_finding": "After the biggest rally in weeks, the morning question is mechanical as much as fundamental: a record options expiry can magnify moves, especially into the closing auction.",
+      "sources": [
+        {
+          "title": "US Pre-Market 18 December 2026: Nasdaq 100 Futures -0.30% as MU Slides on Its Outlook (Swingfolio)",
+          "url": "https://swingfolio.com/daily/us/2026-12-18/morning"
+        },
+        {
+          "title": "Market Briefing Dec 18 2026: Chip Rally, Micron, Quad-Witching (Alertsify)",
+          "url": "https://beta.alertsify.com/blog/daily-briefing-2026-12-18"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261218-0730-micron-premarket-reversal"
+    },
+    {
+      "id": "scout-20261218-0830-darden-results",
+      "observed_at": "2026-12-18T08:54:01-05:00",
+      "title": "Darden posts 6% sales growth and guides the year in line",
+      "summary": "Darden Restaurants reported fiscal second-quarter total sales up 6.0% to $3.29 billion and diluted earnings of $2.21 a share, and set fiscal 2027 earnings guidance at $11.20 to $11.35 a share. The Olive Garden owner also said the chain will join Uber Eats in early 2027. Shares rose about 2.7% premarket, a steadier consumer reading than Nike's miss the evening before.",
+      "tickers": [
+        "DRI"
+      ],
+      "sectors": [
+        "Consumer",
+        "Restaurants"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fiscal Q2 result",
+          "value": "Total sales $3.29B, up 6.0%; diluted EPS $2.21."
+        },
+        {
+          "label": "Guidance",
+          "value": "Fiscal 2027 diluted EPS from continuing operations guided to $11.20 to $11.35."
+        },
+        {
+          "label": "Reaction",
+          "value": "Shares up about 2.7% premarket."
+        }
+      ],
+      "key_finding": "Casual dining is still growing: Darden's 6% sales gain and steady guide contrast with Nike's double-digit decline, splitting the consumer picture by category.",
+      "sources": [
+        {
+          "title": "Market Briefing Dec 18 2026: Darden results (Alertsify)",
+          "url": "https://beta.alertsify.com/blog/daily-briefing-2026-12-18"
+        },
+        {
+          "title": "US Pre-Market 18 December 2026: Darden among premarket gainers (Swingfolio)",
+          "url": "https://swingfolio.com/daily/us/2026-12-18/morning"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-0730-boj-hike-japan",
+      "observed_at": "2026-12-18T07:39:44-05:00",
+      "title": "Bank of Japan raises its policy rate to 1.50%",
+      "summary": "The Bank of Japan raised its overnight call-rate target by a quarter point to 1.50% in a 7–2 vote, effective Dec. 21. Japan’s Nikkei 225 closed up 1.2%, and the yen strengthened modestly against the dollar in an early AP snapshot. Watch Japanese government bond yields and dollar-yen for a sustained response.",
+      "tickers": [
+        "EWJ"
+      ],
+      "sectors": [
+        "International equities",
+        "Monetary policy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Policy decision",
+          "value": "1.50% overnight rate target, effective Dec. 21."
+        },
+        {
+          "label": "Asia close and FX",
+          "value": "Nikkei 225 closed at 60,482.35, up 1.2%. AP reported USD/JPY near 161.32, versus 161.52 previously."
+        }
+      ],
+      "key_finding": "A third rate increase this year took the policy rate to its highest since 1995, while the initial yen response was modest.",
+      "sources": [
+        {
+          "title": "Bank of Japan policy statement",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        },
+        {
+          "title": "Associated Press market report",
+          "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7"
+        },
+        {
+          "title": "Emirates NBD morning research",
+          "url": "https://www.emiratesnbdresearch.com/en/articles/daily-outlook-18-december-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-0730-novo-glemway-approval",
+      "observed_at": "2026-12-18T07:39:44-05:00",
+      "title": "Novo Nordisk gains in Copenhagen after FDA approves Glemway",
+      "summary": "The FDA approved Novo Nordisk’s once-weekly semaglutide and cagrilintide combination for eligible adults for weight reduction and maintenance. Copenhagen shares rose as much as 4.4% early Friday before paring gains to about 1.5%, according to The Wall Street Journal. Novo expects U.S. availability in early January. Launch access, coverage and uptake will help gauge the commercial impact.",
+      "tickers": [
+        "NVO"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biopharma"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Copenhagen trading",
+          "value": "Up as much as 4.4% early Friday and later up about 1.5%, reported at 4:03 a.m. ET."
+        },
+        {
+          "label": "Launch timing",
+          "value": "Novo expects early January 2027 U.S. availability."
+        }
+      ],
+      "key_finding": "Glemway expands Novo’s U.S. obesity portfolio. The early gain narrowed ahead of commercial evidence such as payer coverage and prescriptions.",
+      "sources": [
+        {
+          "title": "FDA approval notice",
+          "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+        },
+        {
+          "title": "Novo Nordisk announcement",
+          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643"
+        },
+        {
+          "title": "The Wall Street Journal market reaction",
+          "url": "https://www.wsj.com/health/pharma/novo-nordisk-shares-gain-on-u-s-approval-of-next-generation-weight-loss-drug-b1a6fe87"
+        },
+        {
+          "title": "Reuters European markets",
+          "url": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261218-0730-hormuz-oil-pullback",
       "observed_at": "2026-12-18T07:39:44-05:00",
@@ -52,178 +220,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261217-2245-hormuz-oil-settlement"
-    },
-    {
-      "id": "scout-20261218-0730-novo-glemway-approval",
-      "observed_at": "2026-12-18T07:39:44-05:00",
-      "title": "Novo Nordisk gains in Copenhagen after FDA approves Glemway",
-      "summary": "The FDA approved Novo Nordisk’s once-weekly semaglutide and cagrilintide combination for eligible adults for weight reduction and maintenance. Copenhagen shares rose as much as 4.4% early Friday before paring gains to about 1.5%, according to The Wall Street Journal. Novo expects U.S. availability in early January. Launch access, coverage and uptake will help gauge the commercial impact.",
-      "tickers": [
-        "NVO"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biopharma"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Copenhagen trading",
-          "value": "Up as much as 4.4% early Friday and later up about 1.5%, reported at 4:03 a.m. ET."
-        },
-        {
-          "label": "Launch timing",
-          "value": "Novo expects early January 2027 U.S. availability."
-        }
-      ],
-      "key_finding": "Glemway expands Novo’s U.S. obesity portfolio. The early gain narrowed ahead of commercial evidence such as payer coverage and prescriptions.",
-      "sources": [
-        {
-          "title": "FDA approval notice",
-          "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
-        },
-        {
-          "title": "Novo Nordisk announcement",
-          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643"
-        },
-        {
-          "title": "The Wall Street Journal market reaction",
-          "url": "https://www.wsj.com/health/pharma/novo-nordisk-shares-gain-on-u-s-approval-of-next-generation-weight-loss-drug-b1a6fe87"
-        },
-        {
-          "title": "Reuters European markets",
-          "url": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-0730-boj-hike-japan",
-      "observed_at": "2026-12-18T07:39:44-05:00",
-      "title": "Bank of Japan raises its policy rate to 1.50%",
-      "summary": "The Bank of Japan raised its overnight call-rate target by a quarter point to 1.50% in a 7–2 vote, effective Dec. 21. Japan’s Nikkei 225 closed up 1.2%, and the yen strengthened modestly against the dollar in an early AP snapshot. Watch Japanese government bond yields and dollar-yen for a sustained response.",
-      "tickers": [
-        "EWJ"
-      ],
-      "sectors": [
-        "International equities",
-        "Monetary policy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Policy decision",
-          "value": "1.50% overnight rate target, effective Dec. 21."
-        },
-        {
-          "label": "Asia close and FX",
-          "value": "Nikkei 225 closed at 60,482.35, up 1.2%. AP reported USD/JPY near 161.32, versus 161.52 previously."
-        }
-      ],
-      "key_finding": "A third rate increase this year took the policy rate to its highest since 1995, while the initial yen response was modest.",
-      "sources": [
-        {
-          "title": "Bank of Japan policy statement",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-        },
-        {
-          "title": "Associated Press market report",
-          "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7"
-        },
-        {
-          "title": "Emirates NBD morning research",
-          "url": "https://www.emiratesnbdresearch.com/en/articles/daily-outlook-18-december-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-0730-micron-premarket-reversal",
-      "observed_at": "2026-12-18T07:39:44-05:00",
-      "title": "Micron gives back much of Thursday’s rally before the open",
-      "summary": "Micron fell in Friday premarket trading after rising 7.2% Thursday. Its record quarter and roughly $68 billion revenue outlook beat some forecasts, while other estimates were higher. Sandisk and Western Digital also weakened, according to Investor’s Business Daily. Watch whether the memory stocks’ losses persist after the opening auction.",
-      "tickers": [
-        "MU",
-        "SNDK",
-        "WDC"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket move",
-          "value": "Investor’s Business Daily’s 7:24 a.m. ET report said Micron erased most of Thursday’s 7.2% gain."
-        },
-        {
-          "label": "Memory peers",
-          "value": "Sandisk and Western Digital also retreated in premarket trading."
-        }
-      ],
-      "key_finding": "The premarket reversal shows how high expectations had climbed for memory suppliers after Thursday’s broad AI rally.",
-      "sources": [
-        {
-          "title": "Investor’s Business Daily premarket report",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/"
-        },
-        {
-          "title": "Reuters global markets",
-          "url": "https://www.lse.co.uk/news/global-markets-stocks-mixed-as-ai-concerns-persist-ecb-boj-lift-euro-yen-q8l2nc1yb2l6d3c.html"
-        },
-        {
-          "title": "Saxo morning market note",
-          "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261217-1730-micron-record-quarter"
-    },
-    {
-      "id": "scout-20261217-2245-blackberry-qnx-record",
-      "observed_at": "2026-12-17T22:44:41-05:00",
-      "title": "BlackBerry raises its outlook as QNX automotive software posts a record quarter",
-      "summary": "BlackBerry's fiscal third-quarter revenue rose 15% to $163.7 million, well above the roughly $146 million analysts expected, with adjusted earnings of $0.09 a share against $0.05 expected. QNX, its automotive and embedded software unit, grew 35% to a record $92.7 million as vehicle programs entered production. BlackBerry raised its full-year revenue outlook to $635 million to $643 million; shares eased after hours despite the beat.",
-      "tickers": [
-        "BB"
-      ],
-      "sectors": [
-        "Software",
-        "Automotive"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Fiscal Q3 result",
-          "value": "Revenue $163.7M, up 15% year over year; adjusted EPS $0.09 vs $0.05 expected; GAAP net income $19.0M, a seventh straight profitable quarter."
-        },
-        {
-          "label": "QNX",
-          "value": "Automotive and embedded software revenue up 35% to a record $92.7M; Secure Communications revenue down 9% to $60.7M."
-        },
-        {
-          "label": "Outlook and reaction",
-          "value": "Full-year revenue outlook raised to $635M to $643M; shares down roughly 4 to 6% after hours."
-        }
-      ],
-      "key_finding": "Software defined vehicle programs reaching production are turning into real royalty revenue: QNX's record quarter carried BlackBerry to a beat and an outlook raise.",
-      "sources": [
-        {
-          "title": "BlackBerry Reports Third Quarter Fiscal Year 2027 Results (ACCESS Newswire)",
-          "url": "https://feeds.issuerdirect.com/news-release.html?newsid=7446505356429107&symbol=BB,BB:CA"
-        },
-        {
-          "title": "BlackBerry Revenue Rises 15% to $163.7 Million as QNX Posts a Record Quarter and the Outlook Is Raised (TickerGrove)",
-          "url": "https://tickergrove.com/stories/blackberry-q3-fiscal-2027-qnx-record-outlook-raised-20261217"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-18T07:39:44-05:00",
+  "last_checked_at": "2026-12-18T08:54:01-05:00",
   "last_check_status": "new_findings"
 }
