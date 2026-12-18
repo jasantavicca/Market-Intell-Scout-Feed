@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-18T14:30:00-05:00",
+  "operator": "claude-fallback",
+  "outcome": "repair",
+  "incident": "INC-2026-12-18-01",
+  "attempt_id": "5006f9be148f4a999eeb950d0f9bd2c4",
+  "coverage": [
+    "semiconductors_ai",
+    "software_networking",
+    "power_grid",
+    "healthcare",
+    "international",
+    "oil_shipping",
+    "macro_markets"
+  ],
+  "feed_blob_sha": "ad2d03dd2ad768aadb250a024e7774d7ef3beb40",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261218-1430-ferc-miso-transmission",
+      "url": "https://www.edf.org/media/ferc-supports-24-transmission-projects-unlocking-affordable-and-clean-power-midwest-and",
+      "status": 200
+    },
+    {
+      "item_id": "scout-20261218-1430-boj-hike-31-year-high",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-japan-raises-interest-rates-to-31-year-high-of-15/article71829707.ece",
+      "status": 200
+    },
+    {
+      "item_id": "scout-20261218-1430-arrowhead-plozasiran-snda",
+      "url": "https://www.hcplive.com/view/fda-accepts-plozasiran-snda-severe-hypertriglyceridemia-priority-review",
+      "status": 200
+    },
+    {
+      "item_id": "scout-20261218-1430-record-options-expiry",
+      "url": "https://cosanalyst.com/articles/is-today-triple-witching-friday-record-options-expiry-boj-rate-hike-2026-12-18/",
+      "status": 200
+    }
+  ]
+}

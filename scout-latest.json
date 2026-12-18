@@ -1,8 +1,169 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T13:34:00-05:00",
-  "as_of_et": "December 18, 2026 at 01:34 PM UTC-05:00",
+  "generated_at": "2026-12-18T14:34:08-05:00",
+  "as_of_et": "December 18, 2026 at 02:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-1430-ferc-miso-transmission",
+      "observed_at": "2026-12-18T14:34:08-05:00",
+      "title": "FERC rejects five-state complaint, clearing MISO's $21.8 billion transmission plan",
+      "summary": "The Federal Energy Regulatory Commission rejected a complaint from five states challenging MISO's $21.8 billion Tranche 2.1 transmission portfolio, preserving cost sharing across 24 projects and 3,631 miles of lines. MISO estimates benefits up to three and a half times the cost, enabling nearly 116 gigawatts of new generation across 15 states from Louisiana to Michigan.",
+      "tickers": [],
+      "sectors": [
+        "Power and grid",
+        "Transmission"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Decision",
+          "value": "FERC denied the five-state Section 206 complaint at its December 17 open meeting, finding MISO reasonably determined net benefits (EDF, PGI)."
+        },
+        {
+          "label": "Portfolio",
+          "value": "24 projects, 3,631 miles, estimated cost nearly $22 billion; benefits as high as $80 billion for over 45 million homes (EDF)."
+        },
+        {
+          "label": "Generation enabled",
+          "value": "Nearly 116 gigawatts of new generation enabled across the MISO footprint (Clean Grid Alliance via EDF)."
+        }
+      ],
+      "key_finding": "The Midwest's biggest regional grid upgrade survives its legal challenge: cost allocation stands, so the 24-project transmission build can proceed.",
+      "sources": [
+        {
+          "title": "FERC supports 24 transmission projects, unlocking affordable and clean power for the Midwest and Louisiana (EDF)",
+          "url": "https://www.edf.org/media/ferc-supports-24-transmission-projects-unlocking-affordable-and-clean-power-midwest-and"
+        },
+        {
+          "title": "Power Grid Insights — Daily Grid Briefing, December 18, 2026",
+          "url": "https://pgi-web.pages.dev/briefings/2026-12-18"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1430-boj-hike-31-year-high",
+      "observed_at": "2026-12-18T14:34:08-05:00",
+      "title": "Bank of Japan raises rates to 1.5%, highest since 1995, and signals more hikes",
+      "summary": "The Bank of Japan raised its policy rate by a quarter point to 1.5%, its highest since 1995, in a 7-2 vote, its third hike of 2026. Two board members dissented in favor of holding steady. The bank said it will keep raising rates depending on the economy and prices, with the new rate effective December 21.",
+      "tickers": [],
+      "sectors": [
+        "International",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Decision",
+          "value": "Policy rate raised to 1.5% from 1.25% by a 7-2 vote; Asada and Sato dissented (Reuters via Hindu BusinessLine)."
+        },
+        {
+          "label": "Guidance",
+          "value": "Bank said more increases will follow, with no timetable; effective December 21 (investingLive)."
+        },
+        {
+          "label": "Context",
+          "value": "Third hike of 2026, the most in a year since 1989; November core inflation rose to 2.6% (investingLive)."
+        }
+      ],
+      "key_finding": "Japan completes a week of global tightening: rates at a 31-year high, with the bank explicitly guiding toward further hikes in 2027.",
+      "sources": [
+        {
+          "title": "Bank of Japan raises interest rates to 31-year high of 1.5% (The Hindu BusinessLine)",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-japan-raises-interest-rates-to-31-year-high-of-15/article71829707.ece"
+        },
+        {
+          "title": "investingLive Asia-Pacific market news wrap: Japan raises rates to a 31-year high",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1430-arrowhead-plozasiran-snda",
+      "observed_at": "2026-12-18T14:34:08-05:00",
+      "title": "FDA accepts Arrowhead's plozasiran expansion application with Priority Review",
+      "summary": "Arrowhead Pharmaceuticals said the Food and Drug Administration accepted its supplemental application to expand plozasiran (Redemplo) to adults with severe hypertriglyceridemia, granting Priority Review with a target action date of May 2, 2027. The filing rests on the SHASTA-3 and SHASTA-4 phase 3 trials in 757 adults, where triglycerides fell about 79% to 81% at month 12. Acceptance is not approval.",
+      "tickers": [
+        "ARWR"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Review",
+          "value": "Priority Review under the STAR pilot; PDUFA target May 2, 2027, with possible action at least a month earlier (Arrowhead via HCPLive)."
+        },
+        {
+          "label": "Trial data",
+          "value": "SHASTA-3 and SHASTA-4 enrolled 757 adults; median triglyceride reductions of 79% and 81% at month 12 (HCPLive)."
+        },
+        {
+          "label": "Current label",
+          "value": "Plozasiran is already approved as Redemplo for familial chylomicronemia syndrome; this filing seeks the broader severe hypertriglyceridemia population."
+        }
+      ],
+      "key_finding": "A six-month Priority Review puts a decision on a much larger triglyceride market by May 2027 for a drug already approved in a rare-disease niche.",
+      "sources": [
+        {
+          "title": "FDA Accepts Plozasiran sNDA for Severe Hypertriglyceridemia With Priority Review (HCPLive)",
+          "url": "https://www.hcplive.com/view/fda-accepts-plozasiran-snda-severe-hypertriglyceridemia-priority-review"
+        },
+        {
+          "title": "FDA Accepts Arrowhead's Plozasiran Label-Expansion Application With Priority Review (GSM Global News)",
+          "url": "https://gsmglobalnews.com/article/d20261218-gap0812-plozasiran1.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1430-record-options-expiry",
+      "observed_at": "2026-12-18T14:34:08-05:00",
+      "title": "Record $7.6 trillion options expiry lands as stocks extend their rally",
+      "summary": "About $7.6 trillion of options notional expires Friday in the year's final triple witching, the largest on record by Citigroup data, with most single-stock and ETF options running to the 4:00 p.m. close. At 1:28 p.m. the S&P 500 was up 1.38% at 7,295.92 and the Nasdaq up 1.39%, ahead of Monday's Nasdaq-100 reshuffle taking effect.",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "sectors": [
+        "Macro",
+        "Markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Expiring notional",
+          "value": "About $7.6 trillion (Citigroup via Bloomberg); Citadel Securities estimated near $7.7 trillion, about 28% of outstanding U.S. stock options."
+        },
+        {
+          "label": "Afternoon levels",
+          "value": "S&P 500 up 1.38% at 7,295.92 and Nasdaq Composite up 1.39% at 24,758.81 at 1:28 p.m. ET (TradingView via CosAnalyst)."
+        },
+        {
+          "label": "Next step",
+          "value": "Nasdaq-100 reshuffle takes effect Monday, December 21, adding index buying pressure at Friday’s close."
+        }
+      ],
+      "key_finding": "The largest options expiry on record is being absorbed by a rising market so far, but closing auctions and the index reshuffle concentrate flows into the final hour.",
+      "sources": [
+        {
+          "title": "Is Today Triple Witching Friday? Record $7.6T Expiry, BoJ Hike (CosAnalyst)",
+          "url": "https://cosanalyst.com/articles/is-today-triple-witching-friday-record-options-expiry-boj-rate-hike-2026-12-18/"
+        },
+        {
+          "title": "Record $7.6 Trillion Triple Witching Hits Wall Street Friday (The Apex Wire)",
+          "url": "https://theapexwire.com/stock-market/record-triple-witching-options-expiry-friday/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261218-1330-baker-hughes-rig-count-612",
       "observed_at": "2026-12-18T13:34:00-05:00",
@@ -43,168 +204,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1330-cbo-raises-growth-forecast",
-      "observed_at": "2026-12-18T13:34:00-05:00",
-      "title": "CBO raises U.S. growth forecast to 2.6% for 2026, sees growth at or above 2% through 2029",
-      "summary": "The Congressional Budget Office raised its U.S. growth forecast on Friday, projecting real GDP growth of 2.6% in 2026, up from 2.2% in its February outlook, and growth at or above 2% through 2029. The agency credited consumer spending and investment in artificial intelligence, while also raising its inflation view: PCE inflation of 3.7% in 2026, easing to 2.4% in 2027. Unemployment is projected to hold near 4.0%, rising to 4.1% by 2029.",
-      "tickers": [],
-      "sectors": [
-        "Macro",
-        "Economy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Real GDP",
-          "value": "2.6% in 2026, up from 2.2% in the February forecast; 2.2% in 2027 and 2028 and 2.0% in 2029 (CBO)."
-        },
-        {
-          "label": "Inflation",
-          "value": "PCE inflation 3.7% in 2026, easing to 2.4% in 2027 in the updated projections (CBO)."
-        },
-        {
-          "label": "Unemployment",
-          "value": "4.0% in the fourth quarter of 2026, gradually rising to 4.1% by the end of 2029 (CBO)."
-        }
-      ],
-      "key_finding": "The official forecaster now sees stronger growth and higher inflation than in February: AI investment and consumer spending keep growth at or above 2% through 2029, with rates staying higher for longer.",
-      "sources": [
-        {
-          "title": "CBO's Current View of the Economy From 2027 to 2029 (Congressional Budget Office)",
-          "url": "https://www.cbo.gov/publication/63032"
-        },
-        {
-          "title": "U.S. Growth Forecast Looks Rosier, CBO Says (Wall Street Journal via TradingView)",
-          "url": "https://www.tradingview.com/news/DJN_DN20261218005724:0-u-s-growth-forecast-looks-rosier-cbo-says-wsj/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1230-fda-trialblazer-overhaul",
-      "observed_at": "2026-12-18T12:34:04-05:00",
-      "title": "FDA proposes first major clinical trial overhaul in nearly 40 years under TrialBlazer",
-      "summary": "The Food and Drug Administration proposed the first major overhaul of its clinical trial rules in nearly 40 years, advancing Operation TrialBlazer, and selected nine sponsor and research-institution pairs for an expedited first-in-human pilot. The proposed rule would cut administrative burdens, clarify sponsor and investigator duties, and align U.S. rules with international standards. The agency said it received more than 100 applications for the pilot and retains full oversight authority.",
-      "tickers": [],
-      "sectors": [
-        "Healthcare",
-        "Regulatory"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Proposed rule",
-          "value": "First major revision of FDA clinical trial regulations since 1987; would reduce administrative burdens and align U.S. requirements with international standards (FDA)."
-        },
-        {
-          "label": "Expedited IND pilot",
-          "value": "Nine sponsor and Qualified Research Institution pairs selected, from more than 100 applications, spanning oncology, rare disease and chronic conditions (FDA)."
-        },
-        {
-          "label": "Oversight",
-          "value": "FDA retains full regulatory authority, including whether a trial may proceed or a clinical hold should be imposed (FDA)."
-        }
-      ],
-      "key_finding": "The FDA is trying to shorten the path from discovery to first-in-human trials without lowering safety standards: a rewritten rulebook plus a nine-pair pilot to test rolling, partnered IND preparation.",
-      "sources": [
-        {
-          "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer (FDA)",
-          "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer"
-        },
-        {
-          "title": "FDA Proposes First Major Overhaul of Clinical Trial Rules in Nearly 40 Years, Selects Nine Pairs for Expedited IND Pilot (GSM Global News)",
-          "url": "https://gsmglobalnews.com/article/d20261218-rt0915-fdatrial1.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1130-rally-broadens-cybersecurity",
-      "observed_at": "2026-12-18T11:56:46-05:00",
-      "title": "Rally broadens into midday as cybersecurity leads and the Dow jumps about 700 points",
-      "summary": "Stocks extended their rally into midday Friday, with the Dow up about 1.4%, or roughly 700 points, and the S&P 500 and Nasdaq each up about 1.2%, putting the S&P 500 on track for a third straight gain above 1%. Cybersecurity led the advance: CrowdStrike and Fortinet rose about 9% and Palo Alto Networks about 7% after Wells Fargo raised targets across the group. Micron stayed the main drag, down about 10%. The record options expiry can still amplify moves into the close.",
-      "tickers": [
-        "CRWD",
-        "FTNT",
-        "PANW"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Equities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Indexes late morning",
-          "value": "Dow up about 1.4% (about 700 points); S&P 500 up about 1.2%; Nasdaq up about 1.2% (Investopedia live coverage)."
-        },
-        {
-          "label": "Cybersecurity movers",
-          "value": "CrowdStrike and Fortinet up roughly 9%; Palo Alto Networks up about 7%; Cisco and IBM up about 4% (Investopedia)."
-        },
-        {
-          "label": "Breadth",
-          "value": "S&P 500 up about 1.7% in Barron's midday read with about 450 components higher, a third straight gain above 1%."
-        }
-      ],
-      "key_finding": "The advance is broadening beyond the chip rebound: security software is leading and most stocks are rising, even as Micron's drop keeps memory names under pressure.",
-      "sources": [
-        {
-          "title": "Dow Aims for 3rd Straight Gains (Bay Street)",
-          "url": "https://www.baystreet.ca/amp/articles/Market_Updates_us.aspx?articleid=126282"
-        },
-        {
-          "title": "Stock Market Today: Dow Jumps 500 Points, Led By Cisco; Fortinet Scores Breakout (Investor's Business Daily)",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-survey-micron-stock-mu-earnings/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1130-current-account-ai-imports",
-      "observed_at": "2026-12-18T11:56:46-05:00",
-      "title": "Current-account deficit widens 39% to $361.4 billion as AI spending lifts imports",
-      "summary": "The Bureau of Economic Analysis said the U.S. current-account deficit widened by $101.4 billion, or 39.0%, to $361.4 billion in the third quarter, the highest since early 2025 and well above the roughly $320 billion economists expected. The deficit rose to 4.4% of GDP from 3.2% in the second quarter, mostly on a wider goods deficit as business spending on artificial intelligence boosted imports to a record. The second-quarter shortfall was revised to $260.0 billion.",
-      "tickers": [],
-      "sectors": [
-        "Macro",
-        "Trade"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Third-quarter deficit",
-          "value": "$361.4B, up $101.4B or 39.0% from a revised $260.0B in the second quarter (BEA)."
-        },
-        {
-          "label": "Share of GDP",
-          "value": "4.4% of current-dollar GDP, up from 3.2% in the second quarter, the highest ratio since the first quarter of 2025 (BEA)."
-        },
-        {
-          "label": "Driver",
-          "value": "The widening mostly reflected a larger goods deficit as aggressive AI spending boosted goods imports to a record high (Reuters)."
-        }
-      ],
-      "key_finding": "The AI buildout is now visible in the external accounts: record goods imports pushed the current-account deficit to 4.4% of GDP, its widest share since early 2025.",
-      "sources": [
-        {
-          "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026 (U.S. Bureau of Economic Analysis)",
-          "url": "https://bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
-        },
-        {
-          "title": "US current account widens sharply in third quarter as AI spending boosts imports (Reuters)",
-          "url": "https://wtbx.com/2026/12/18/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-18T13:34:00-05:00",
+  "last_checked_at": "2026-12-18T14:34:08-05:00",
   "last_check_status": "new_findings"
 }
