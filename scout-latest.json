@@ -1,48 +1,98 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T08:54:01-05:00",
-  "as_of_et": "December 18, 2026 at 08:54 AM UTC-05:00",
+  "generated_at": "2026-12-18T09:56:50-05:00",
+  "as_of_et": "December 18, 2026 at 9:56 AM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261218-0830-premarket-record-expiry",
-      "observed_at": "2026-12-18T08:54:01-05:00",
-      "title": "Futures point to a mixed open into a record $7.6 trillion options expiry",
-      "summary": "Premarket futures were mixed to slightly lower after Thursday's surge: S&P 500 futures down about 0.1 to 0.3%, Nasdaq 100 futures down about 0.3 to 0.5% and Dow futures near flat. Micron fell about 5% premarket, leading chip names lower. Today is quarterly triple witching, with about $7.6 trillion of options expiring, the largest one-day total on record, which can amplify moves into the close.",
+      "id": "scout-20261218-0930-micron-open-slide",
+      "observed_at": "2026-12-18T09:56:50-05:00",
+      "title": "Micron slides about 8% at the open as chip stocks pull back",
+      "summary": "Micron fell about 8.6% to near $786 by 9:54 a.m. ET, from Thursday's $859.81 close, after its record quarter and guidance were judged not strong enough for a stock up more than 55% from its late-November lows. At the open the Dow rose about 0.4%, the S&P 500 was near flat and the Nasdaq slipped, with Arm and other chip names also lower. A record $7.6 trillion options expiry today can amplify moves into the close.",
       "tickers": [
-        "MU"
+        "MU",
+        "ARM"
       ],
       "sectors": [
-        "Equities",
-        "Semiconductors"
+        "Semiconductors",
+        "Equities"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Premarket futures",
-          "value": "S&P 500 futures about -0.1% to -0.3%; Nasdaq 100 about -0.3% to -0.5%; Dow near flat, at about 7:23 a.m. ET reads."
+          "label": "Micron at 9:54 a.m. ET",
+          "value": "About $785.75, down 8.6% from Thursday's $859.81 close; opened at $797.88, low $781.67 (Finnhub)."
         },
         {
-          "label": "Chips premarket",
-          "value": "Micron about -5% near $816; the semiconductor fund SMH about -1.2% after Thursday's 8.3% gain."
+          "label": "Indexes at the open",
+          "value": "Dow up about 0.44%, S&P 500 up about 0.05%, Nasdaq down about 0.14%; Arm down about 3.3%."
         },
         {
           "label": "Expiry",
           "value": "About $7.6 trillion of options expire today, a record, per Citigroup figures cited by Bloomberg."
         }
       ],
-      "key_finding": "After the biggest rally in weeks, the morning question is mechanical as much as fundamental: a record options expiry can magnify moves, especially into the closing auction.",
+      "key_finding": "The premarket Micron drop deepened at the open, taking back more than Thursday's gain, while the broader market held near flat — the chip group, not the whole market, is carrying the morning's decline.",
       "sources": [
         {
-          "title": "US Pre-Market 18 December 2026: Nasdaq 100 Futures -0.30% as MU Slides on Its Outlook (Swingfolio)",
-          "url": "https://swingfolio.com/daily/us/2026-12-18/morning"
+          "title": "AI stocks fall at US open as Micron drops 7.7% (Investin News)",
+          "url": "https://investin.news/newsfeeds/flash/f-3fb1d996b1d350bd"
         },
         {
-          "title": "Market Briefing Dec 18 2026: Chip Rally, Micron, Quad-Witching (Alertsify)",
-          "url": "https://beta.alertsify.com/blog/daily-briefing-2026-12-18"
+          "title": "Micron shares slide as much as 7.4% at the open (Financial Juice)",
+          "url": "https://beta.financialjuice.com/news/00oiKB/micron-shares-slide-as-much-as-7-4-at-the-open-micron-shares-down-8-after-q1"
+        },
+        {
+          "title": "Why is Micron stock down? Record earnings reaction (Cranes Financial News)",
+          "url": "https://cranesfinancialnews.com/2026/12/why-is-micron-stock-down-premarket-december-18-2026/"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261218-0730-micron-premarket-reversal"
+      "supersedes": "scout-20261218-0830-premarket-record-expiry"
+    },
+    {
+      "id": "scout-20261218-0930-carnival-results",
+      "observed_at": "2026-12-18T09:56:50-05:00",
+      "title": "Carnival beats its own guidance on record revenue and raises its dividend",
+      "summary": "Carnival reported fourth-quarter record revenue of about $6.5 billion and adjusted earnings of $0.24 a share, 20% ahead of its September guidance, with full-year revenue a record $27.7 billion. The cruise operator cut debt by $3.6 billion in 2026 and raised its quarterly dividend 33% to $0.20 a share. Shares rose about 4.2% to near $30.59 by 9:54 a.m. ET, a firmer consumer reading alongside Darden's growth.",
+      "tickers": [
+        "CCL"
+      ],
+      "sectors": [
+        "Consumer",
+        "Cruise travel"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fourth quarter",
+          "value": "Revenue about $6.5B, a record; adjusted EPS $0.24, 20% ahead of September guidance; net income $257M."
+        },
+        {
+          "label": "Full year and dividend",
+          "value": "Record revenue $27.7B; debt cut $3.6B to about $23B; quarterly dividend raised 33% to $0.20 a share."
+        },
+        {
+          "label": "Reaction",
+          "value": "Shares up about 4.2% to near $30.59 at 9:54 a.m. ET, from Thursday's $29.34 close (Finnhub)."
+        }
+      ],
+      "key_finding": "Carnival's record revenue, guidance beat and dividend raise point to still-strong cruise demand, even as its first-quarter 2027 yield guide is softer.",
+      "sources": [
+        {
+          "title": "Carnival Corporation results release via PR Newswire (Herriman Journal)",
+          "url": "https://pr.herrimanjournal.com/article/CARNIVAL-CORPORATION-OUTPERFORMS-GUIDANCE-DELIVERING-BEST-EVER-FULL-YEAR-REVENUES-NET-YIELDS-AND-ADJUSTED-NET-INCOME/6b2540be95886b8aded63fd6"
+        },
+        {
+          "title": "Carnival announces 2026 Q4 and full-year earnings (Cruise Industry News)",
+          "url": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-announces-2026-q4-and-full-year-earnings/"
+        },
+        {
+          "title": "Carnival reports $6.46 billion fourth-quarter revenue (Quiver Quantitative)",
+          "url": "https://www.quiverquant.com/news/Carnival+Reports+%246.46+Billion+Fourth-Quarter+Revenue+and+%24257+Million+Net+Income"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
     },
     {
       "id": "scout-20261218-0830-darden-results",
@@ -170,58 +220,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261218-0730-hormuz-oil-pullback",
-      "observed_at": "2026-12-18T07:39:44-05:00",
-      "title": "Oil pulls back after Thursday’s tanker-driven rally",
-      "summary": "Brent and WTI were down more than 1% early Friday after both rose about 4% Thursday. UK Maritime Trade Operations logged a tanker master’s report of a projectile strike in the Strait of Hormuz. Shipment data reported by Bloomberg through Thursday showed resilient regional exports. Monitor loaded departures and freight and insurance costs for signs of a sustained disruption.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Maritime shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Early Friday, 4:29 a.m. ET",
-          "value": "Brent $88.47 (−1.3%) and WTI $80.36 (−1.4%), per Reuters."
-        },
-        {
-          "label": "Thursday U.S. close",
-          "value": "XLE and XOP each gained about 2.6%, versus a 3.2% rise in the S&P 500."
-        }
-      ],
-      "key_finding": "Friday’s price reversal trims some of Thursday’s risk premium. New incident reports raise shipping risk, while the available shipment data still show resilient exports.",
-      "sources": [
-        {
-          "title": "Reuters early Friday oil update",
-          "url": "https://www.lse.co.uk/news/oil-prices-pull-back-after-gains-on-middle-east-tanker-attacks-obs32d6j8c9acdk.html"
-        },
-        {
-          "title": "UKMTO warning 254-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf"
-        },
-        {
-          "title": "Bloomberg shipment analysis via Rigzone",
-          "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/"
-        },
-        {
-          "title": "XOP historical close",
-          "url": "https://stockanalysis.com/etf/xop/history/"
-        },
-        {
-          "title": "Investor’s Business Daily market report",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261217-2245-hormuz-oil-settlement"
     }
   ],
-  "last_checked_at": "2026-12-18T08:54:01-05:00",
+  "last_checked_at": "2026-12-18T09:56:50-05:00",
   "last_check_status": "new_findings"
 }
