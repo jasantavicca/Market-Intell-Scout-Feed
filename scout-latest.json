@@ -1,16 +1,59 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T09:56:50-05:00",
-  "as_of_et": "December 18, 2026 at 9:56 AM UTC-05:00",
+  "generated_at": "2026-12-18T11:04:25-05:00",
+  "as_of_et": "December 18, 2026 at 11:04 AM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261218-0930-micron-open-slide",
-      "observed_at": "2026-12-18T09:56:50-05:00",
-      "title": "Micron slides about 8% at the open as chip stocks pull back",
-      "summary": "Micron fell about 8.6% to near $786 by 9:54 a.m. ET, from Thursday's $859.81 close, after its record quarter and guidance were judged not strong enough for a stock up more than 55% from its late-November lows. At the open the Dow rose about 0.4%, the S&P 500 was near flat and the Nasdaq slipped, with Arm and other chip names also lower. A record $7.6 trillion options expiry today can amplify moves into the close.",
+      "id": "scout-20261218-1030-michigan-sentiment-final",
+      "observed_at": "2026-12-18T11:04:25-05:00",
+      "title": "Consumer sentiment revised up to 56.4 in December's final reading",
+      "summary": "The University of Michigan's final December sentiment index was revised up to 56.4 from a preliminary 55.7, beating forecasts and rising from 51.5 in November — a second straight monthly gain and the highest since February. Year-ahead inflation expectations eased to 3.5% from 3.7% in November, and five-to-ten-year expectations held at 3.2%. The survey director cautioned consumers remain subdued despite better buying conditions for durable goods.",
+      "tickers": [],
+      "sectors": [
+        "Macro",
+        "Consumer"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Final December index",
+          "value": "56.4, revised up from 55.7 preliminary and up from 51.5 in November."
+        },
+        {
+          "label": "Components",
+          "value": "Current conditions 52.9; expectations 58.7, both above November."
+        },
+        {
+          "label": "Inflation expectations",
+          "value": "One-year 3.5%, down from 3.7% in November; five-to-ten-year 3.2%."
+        }
+      ],
+      "key_finding": "Sentiment improved more than expected in December as inflation expectations eased, but the level remains low — households are less pessimistic, not optimistic.",
+      "sources": [
+        {
+          "title": "Consumer sentiment revised higher in December's final print (Seeking Alpha)",
+          "url": "https://seekingalpha.com/news/4684431-consumer-sentiment-revised-higher-in-decembers-final-print"
+        },
+        {
+          "title": "US consumer sentiment rises 9.5% in December as inflation expectations ease (Gradiente Business)",
+          "url": "https://www.gradientebusiness.com/news/us-consumer-sentiment-rises-95-in-december-as-inflation-expectations-ease"
+        },
+        {
+          "title": "UMich 5-10 yr inflation expectations at 3.2%, matching prelim (Financial Juice)",
+          "url": "https://beta.financialjuice.com/news/3Xztez/umich-5-10-yr-inflation-expectations-at-3-2-matching-prelim"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1030-micron-deepens-market-holds",
+      "observed_at": "2026-12-18T11:04:25-05:00",
+      "title": "Micron's slide deepens to about 10% while the broader market drifts higher",
+      "summary": "Micron fell about 9.6% to near $777 by 11:01 a.m. ET, with an intraday low near $764, as investors judged its roughly $68 billion revenue guide too light after a huge run. The broader market held up: at 10:00 a.m. ET the Dow was up about 0.5%, the S&P 500 about 0.3% and the Nasdaq about 0.2%, helped by cruise lines after Carnival's results. The record roughly $7.6 trillion options expiry can still amplify moves into the close.",
       "tickers": [
         "MU",
-        "ARM"
+        "CCL"
       ],
       "sectors": [
         "Semiconductors",
@@ -19,35 +62,72 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Micron at 9:54 a.m. ET",
-          "value": "About $785.75, down 8.6% from Thursday's $859.81 close; opened at $797.88, low $781.67 (Finnhub)."
+          "label": "Micron at 11:01 a.m. ET",
+          "value": "About $776.89, down 9.64% from Thursday's $859.81 close; intraday low $764.38 (Finnhub)."
         },
         {
-          "label": "Indexes at the open",
-          "value": "Dow up about 0.44%, S&P 500 up about 0.05%, Nasdaq down about 0.14%; Arm down about 3.3%."
+          "label": "Indexes at 10:00 a.m. ET",
+          "value": "Dow up about 0.5% (246 points), S&P 500 up about 0.3%, Nasdaq up about 0.2% (Associated Press)."
         },
         {
-          "label": "Expiry",
-          "value": "About $7.6 trillion of options expire today, a record, per Citigroup figures cited by Bloomberg."
+          "label": "Cruise lines at 10:00 a.m. ET",
+          "value": "Carnival up about 4.8%, Norwegian up about 4.6%, Royal Caribbean up about 4.1% (Associated Press)."
         }
       ],
-      "key_finding": "The premarket Micron drop deepened at the open, taking back more than Thursday's gain, while the broader market held near flat — the chip group, not the whole market, is carrying the morning's decline.",
+      "key_finding": "The morning's decline remains concentrated in Micron and chip names; the wider market is still drifting higher, so this is a sector reset, not a broad selloff.",
       "sources": [
         {
-          "title": "AI stocks fall at US open as Micron drops 7.7% (Investin News)",
-          "url": "https://investin.news/newsfeeds/flash/f-3fb1d996b1d350bd"
+          "title": "Stock market today, December 18, 2026: what moved and which stocks stood out (Moneyheap)",
+          "url": "https://moneyheap.ai/stock-market-today/2026-12-18"
         },
         {
-          "title": "Micron shares slide as much as 7.4% at the open (Financial Juice)",
-          "url": "https://beta.financialjuice.com/news/00oiKB/micron-shares-slide-as-much-as-7-4-at-the-open-micron-shares-down-8-after-q1"
-        },
-        {
-          "title": "Why is Micron stock down? Record earnings reaction (Cranes Financial News)",
-          "url": "https://cranesfinancialnews.com/2026/12/why-is-micron-stock-down-premarket-december-18-2026/"
+          "title": "US stocks are drifting higher a day after Wall Street's euphoric rally (Associated Press)",
+          "url": "https://member.compuserve.com/news/world/story/0001/20261218/a75a8821396d828af35003cb0aafb3b7"
         }
       ],
       "status": "updated",
-      "supersedes": "scout-20261218-0830-premarket-record-expiry"
+      "supersedes": "scout-20261218-0930-micron-open-slide"
+    },
+    {
+      "id": "scout-20261218-1030-winnebago-loss-guidance-cut",
+      "observed_at": "2026-12-18T11:04:25-05:00",
+      "title": "Winnebago swings to a loss as towable RV sales fall 26% and cuts its outlook",
+      "summary": "Winnebago reported fiscal first-quarter revenue down 9.9% to $633.1 million and a net loss of $6.2 million, or $0.22 a share, as towable RV revenue fell 26.3% on weaker demand. Motorhome revenue was nearly flat and marine revenue rose 7.8%. The company cut fiscal 2027 guidance to revenue of $2.55 billion to $2.70 billion and adjusted earnings of $1.40 to $2.00 a share, while keeping its $0.36 quarterly dividend.",
+      "tickers": [
+        "WGO"
+      ],
+      "sectors": [
+        "RV and powersports",
+        "Consumer"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fiscal Q1 result",
+          "value": "Revenue $633.1M, down 9.9%; net loss $6.2M, or $0.22 a share; adjusted EPS $0.22."
+        },
+        {
+          "label": "Towables",
+          "value": "Revenue $216.4M, down 26.3%, swinging to a $0.7M operating loss; motorhomes nearly flat, marine up 7.8%."
+        },
+        {
+          "label": "Guidance",
+          "value": "Fiscal 2027 revenue guided to $2.55B to $2.70B; adjusted EPS $1.40 to $2.00; dividend held at $0.36."
+        }
+      ],
+      "key_finding": "The RV downturn is concentrated in towables: Winnebago's loss and guidance cut show buyers and dealers pulling back on trailers even as motorhomes hold steady and marine grows.",
+      "sources": [
+        {
+          "title": "Winnebago Industries reports Q1 fiscal 2027 loss, updates earnings guidance (TradingView)",
+          "url": "https://www.tradingview.com/news/tradingview:7b1c854dca932:0-winnebago-industries-reports-q1-fiscal-2027-loss-updates-earnings-guidance/"
+        },
+        {
+          "title": "Winnebago revenue falls 9.9% to $633.1 million as towable weakness produces a quarterly loss (TickerGrove)",
+          "url": "https://tickergrove.com/stories/winnebago-q1-fiscal-2027-revenue-falls-loss-guidance-updated-20261218"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
     },
     {
       "id": "scout-20261218-0930-carnival-results",
@@ -134,94 +214,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261218-0730-boj-hike-japan",
-      "observed_at": "2026-12-18T07:39:44-05:00",
-      "title": "Bank of Japan raises its policy rate to 1.50%",
-      "summary": "The Bank of Japan raised its overnight call-rate target by a quarter point to 1.50% in a 7–2 vote, effective Dec. 21. Japan’s Nikkei 225 closed up 1.2%, and the yen strengthened modestly against the dollar in an early AP snapshot. Watch Japanese government bond yields and dollar-yen for a sustained response.",
-      "tickers": [
-        "EWJ"
-      ],
-      "sectors": [
-        "International equities",
-        "Monetary policy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Policy decision",
-          "value": "1.50% overnight rate target, effective Dec. 21."
-        },
-        {
-          "label": "Asia close and FX",
-          "value": "Nikkei 225 closed at 60,482.35, up 1.2%. AP reported USD/JPY near 161.32, versus 161.52 previously."
-        }
-      ],
-      "key_finding": "A third rate increase this year took the policy rate to its highest since 1995, while the initial yen response was modest.",
-      "sources": [
-        {
-          "title": "Bank of Japan policy statement",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-        },
-        {
-          "title": "Associated Press market report",
-          "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7"
-        },
-        {
-          "title": "Emirates NBD morning research",
-          "url": "https://www.emiratesnbdresearch.com/en/articles/daily-outlook-18-december-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-0730-novo-glemway-approval",
-      "observed_at": "2026-12-18T07:39:44-05:00",
-      "title": "Novo Nordisk gains in Copenhagen after FDA approves Glemway",
-      "summary": "The FDA approved Novo Nordisk’s once-weekly semaglutide and cagrilintide combination for eligible adults for weight reduction and maintenance. Copenhagen shares rose as much as 4.4% early Friday before paring gains to about 1.5%, according to The Wall Street Journal. Novo expects U.S. availability in early January. Launch access, coverage and uptake will help gauge the commercial impact.",
-      "tickers": [
-        "NVO"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biopharma"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Copenhagen trading",
-          "value": "Up as much as 4.4% early Friday and later up about 1.5%, reported at 4:03 a.m. ET."
-        },
-        {
-          "label": "Launch timing",
-          "value": "Novo expects early January 2027 U.S. availability."
-        }
-      ],
-      "key_finding": "Glemway expands Novo’s U.S. obesity portfolio. The early gain narrowed ahead of commercial evidence such as payer coverage and prescriptions.",
-      "sources": [
-        {
-          "title": "FDA approval notice",
-          "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
-        },
-        {
-          "title": "Novo Nordisk announcement",
-          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643"
-        },
-        {
-          "title": "The Wall Street Journal market reaction",
-          "url": "https://www.wsj.com/health/pharma/novo-nordisk-shares-gain-on-u-s-approval-of-next-generation-weight-loss-drug-b1a6fe87"
-        },
-        {
-          "title": "Reuters European markets",
-          "url": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-18T09:56:50-05:00",
+  "last_checked_at": "2026-12-18T11:04:25-05:00",
   "last_check_status": "new_findings"
 }
