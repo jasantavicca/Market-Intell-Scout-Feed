@@ -1,8 +1,187 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-17T22:44:41-05:00",
-  "as_of_et": "December 17, 2026 at 10:44 PM UTC-05:00",
+  "generated_at": "2026-12-18T07:39:44-05:00",
+  "as_of_et": "December 18, 2026 at 07:39 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-0730-hormuz-oil-pullback",
+      "observed_at": "2026-12-18T07:39:44-05:00",
+      "title": "Oil pulls back after Thursday’s tanker-driven rally",
+      "summary": "Brent and WTI were down more than 1% early Friday after both rose about 4% Thursday. UK Maritime Trade Operations logged a tanker master’s report of a projectile strike in the Strait of Hormuz. Shipment data reported by Bloomberg through Thursday showed resilient regional exports. Monitor loaded departures and freight and insurance costs for signs of a sustained disruption.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Maritime shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Early Friday, 4:29 a.m. ET",
+          "value": "Brent $88.47 (−1.3%) and WTI $80.36 (−1.4%), per Reuters."
+        },
+        {
+          "label": "Thursday U.S. close",
+          "value": "XLE and XOP each gained about 2.6%, versus a 3.2% rise in the S&P 500."
+        }
+      ],
+      "key_finding": "Friday’s price reversal trims some of Thursday’s risk premium. New incident reports raise shipping risk, while the available shipment data still show resilient exports.",
+      "sources": [
+        {
+          "title": "Reuters early Friday oil update",
+          "url": "https://www.lse.co.uk/news/oil-prices-pull-back-after-gains-on-middle-east-tanker-attacks-obs32d6j8c9acdk.html"
+        },
+        {
+          "title": "UKMTO warning 254-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261217-ukmto_warning_254_26.pdf"
+        },
+        {
+          "title": "Bloomberg shipment analysis via Rigzone",
+          "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/"
+        },
+        {
+          "title": "XOP historical close",
+          "url": "https://stockanalysis.com/etf/xop/history/"
+        },
+        {
+          "title": "Investor’s Business Daily market report",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261217-2245-hormuz-oil-settlement"
+    },
+    {
+      "id": "scout-20261218-0730-novo-glemway-approval",
+      "observed_at": "2026-12-18T07:39:44-05:00",
+      "title": "Novo Nordisk gains in Copenhagen after FDA approves Glemway",
+      "summary": "The FDA approved Novo Nordisk’s once-weekly semaglutide and cagrilintide combination for eligible adults for weight reduction and maintenance. Copenhagen shares rose as much as 4.4% early Friday before paring gains to about 1.5%, according to The Wall Street Journal. Novo expects U.S. availability in early January. Launch access, coverage and uptake will help gauge the commercial impact.",
+      "tickers": [
+        "NVO"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biopharma"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Copenhagen trading",
+          "value": "Up as much as 4.4% early Friday and later up about 1.5%, reported at 4:03 a.m. ET."
+        },
+        {
+          "label": "Launch timing",
+          "value": "Novo expects early January 2027 U.S. availability."
+        }
+      ],
+      "key_finding": "Glemway expands Novo’s U.S. obesity portfolio. The early gain narrowed ahead of commercial evidence such as payer coverage and prescriptions.",
+      "sources": [
+        {
+          "title": "FDA approval notice",
+          "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+        },
+        {
+          "title": "Novo Nordisk announcement",
+          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643"
+        },
+        {
+          "title": "The Wall Street Journal market reaction",
+          "url": "https://www.wsj.com/health/pharma/novo-nordisk-shares-gain-on-u-s-approval-of-next-generation-weight-loss-drug-b1a6fe87"
+        },
+        {
+          "title": "Reuters European markets",
+          "url": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-0730-boj-hike-japan",
+      "observed_at": "2026-12-18T07:39:44-05:00",
+      "title": "Bank of Japan raises its policy rate to 1.50%",
+      "summary": "The Bank of Japan raised its overnight call-rate target by a quarter point to 1.50% in a 7–2 vote, effective Dec. 21. Japan’s Nikkei 225 closed up 1.2%, and the yen strengthened modestly against the dollar in an early AP snapshot. Watch Japanese government bond yields and dollar-yen for a sustained response.",
+      "tickers": [
+        "EWJ"
+      ],
+      "sectors": [
+        "International equities",
+        "Monetary policy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Policy decision",
+          "value": "1.50% overnight rate target, effective Dec. 21."
+        },
+        {
+          "label": "Asia close and FX",
+          "value": "Nikkei 225 closed at 60,482.35, up 1.2%. AP reported USD/JPY near 161.32, versus 161.52 previously."
+        }
+      ],
+      "key_finding": "A third rate increase this year took the policy rate to its highest since 1995, while the initial yen response was modest.",
+      "sources": [
+        {
+          "title": "Bank of Japan policy statement",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        },
+        {
+          "title": "Associated Press market report",
+          "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7"
+        },
+        {
+          "title": "Emirates NBD morning research",
+          "url": "https://www.emiratesnbdresearch.com/en/articles/daily-outlook-18-december-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-0730-micron-premarket-reversal",
+      "observed_at": "2026-12-18T07:39:44-05:00",
+      "title": "Micron gives back much of Thursday’s rally before the open",
+      "summary": "Micron fell in Friday premarket trading after rising 7.2% Thursday. Its record quarter and roughly $68 billion revenue outlook beat some forecasts, while other estimates were higher. Sandisk and Western Digital also weakened, according to Investor’s Business Daily. Watch whether the memory stocks’ losses persist after the opening auction.",
+      "tickers": [
+        "MU",
+        "SNDK",
+        "WDC"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket move",
+          "value": "Investor’s Business Daily’s 7:24 a.m. ET report said Micron erased most of Thursday’s 7.2% gain."
+        },
+        {
+          "label": "Memory peers",
+          "value": "Sandisk and Western Digital also retreated in premarket trading."
+        }
+      ],
+      "key_finding": "The premarket reversal shows how high expectations had climbed for memory suppliers after Thursday’s broad AI rally.",
+      "sources": [
+        {
+          "title": "Investor’s Business Daily premarket report",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/"
+        },
+        {
+          "title": "Reuters global markets",
+          "url": "https://www.lse.co.uk/news/global-markets-stocks-mixed-as-ai-concerns-persist-ecb-boj-lift-euro-yen-q8l2nc1yb2l6d3c.html"
+        },
+        {
+          "title": "Saxo morning market note",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261217-1730-micron-record-quarter"
+    },
     {
       "id": "scout-20261217-2245-blackberry-qnx-record",
       "observed_at": "2026-12-17T22:44:41-05:00",
@@ -43,176 +222,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261217-2245-progress-software-warning",
-      "observed_at": "2026-12-17T22:44:41-05:00",
-      "title": "Progress Software warns revenue will miss guidance on slipped deals",
-      "summary": "Progress Software said preliminary fourth-quarter revenue will be about $288 million, below its $297 million to $305 million guidance, blaming deals that slipped into fiscal 2027, a lower close rate on some products and currency headwinds. Adjusted earnings of about $1.37 a share came in above guidance. Shares fell about 17% after hours; full results and the fiscal 2027 outlook arrive January 19.",
-      "tickers": [
-        "PRGS"
-      ],
-      "sectors": [
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Preliminary Q4",
-          "value": "Revenue about $288M vs $297M to $305M guidance; fiscal 2026 revenue about $1,035M vs $1,044M to $1,052M guided."
-        },
-        {
-          "label": "Cause given",
-          "value": "Late-quarter deal slippage into fiscal 2027, lower in-quarter close rates and foreign exchange headwinds; Domo performed to plan."
-        },
-        {
-          "label": "Profit and reaction",
-          "value": "Non-GAAP EPS about $1.37, above the $1.24 to $1.33 guide; shares down about 17% after hours."
-        }
-      ],
-      "key_finding": "A demand signal from enterprise software: customers scrutinized spending and let deals slip a quarter, even as the AI infrastructure vendor protected profit and cash flow.",
-      "sources": [
-        {
-          "title": "Progress Software Revenue Miss Sends Stock Down 17%: What Happened (The Apex Wire)",
-          "url": "https://theapexwire.com/tech/progress-software-revenue-miss-stock-falls/"
-        },
-        {
-          "title": "Progress Software (PRGS) Q4 2026 Earnings: Revenue Misses Guidance (Panabee)",
-          "url": "https://www.panabee.com/news/progress-software-earnings-q4-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261217-2245-hormuz-oil-settlement",
-      "observed_at": "2026-12-17T22:44:41-05:00",
-      "title": "Oil settles up 4% as tanker attacks widen: Brent $89.66, WTI $81.51",
-      "summary": "Oil settled sharply higher for a second day as tanker attacks in and around the Strait of Hormuz escalated, with at least five tankers reported attacked in 24 hours. Brent settled up 4% at $89.66 a barrel and West Texas Intermediate up 4% at $81.51. Reports said flows through the region have so far stayed resilient, so the size of any actual supply loss remains unquantified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Maritime shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Settlement",
-          "value": "Brent $89.66, up 4% (+$3.48); WTI $81.51, up 4% (+$3.17), a second straight daily gain."
-        },
-        {
-          "label": "Attacks",
-          "value": "At least five tankers attacked in the Gulf and Hormuz in 24 hours per UKMTO reports cited by CNBC; other reports put the count at eight or more."
-        },
-        {
-          "label": "Next checks",
-          "value": "Loaded transits and export volumes, tanker freight and war-risk insurance; flows reported resilient so far."
-        }
-      ],
-      "key_finding": "Crude's settlement confirms the intraday spike: tanker attacks, not a confirmed supply loss, are driving a 4% daily gain in both benchmarks.",
-      "sources": [
-        {
-          "title": "Oil Surges as Iran Intensifies Attacks (Rigzone)",
-          "url": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/"
-        },
-        {
-          "title": "Oil Jumps 4%, Rallying 2nd Day in Row on Gulf Attacks (DTN)",
-          "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row"
-        },
-        {
-          "title": "Brent settled 4% higher at USD 89.66 on 17 December (Capital Wire)",
-          "url": "https://capital-wire.com/en/2026/12/17/brent-settled-higher-tanker-attacks-17-december-2026"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261217-1330-hormuz-tanker-crude"
-    },
-    {
-      "id": "scout-20261217-1730-micron-record-quarter",
-      "observed_at": "2026-12-17T17:50:12-05:00",
-      "title": "Micron posts record quarter and guides higher on AI memory demand",
-      "summary": "Micron reported fiscal first-quarter revenue of $63.61 billion, above the high end of its guidance and the roughly $62.2 billion consensus, with non-GAAP earnings of $39.93 a share versus about $38.4 expected. It guided the February quarter to $68.0 billion in revenue, plus or minus $1.5 billion, at roughly 87% gross margin, and added $36 billion to its buyback authorization. Shares slipped after hours after closing up 7.2%.",
-      "tickers": [
-        "MU"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Fiscal Q1 result",
-          "value": "Revenue $63.61B vs about $62.2B expected; non-GAAP EPS $39.93 vs about $38.4 expected; GAAP EPS $41.19."
-        },
-        {
-          "label": "Fiscal Q2 guidance",
-          "value": "Revenue $68.0B plus or minus $1.5B; non-GAAP EPS $43.50 plus or minus $1.00; gross margin about 87%."
-        },
-        {
-          "label": "Reaction",
-          "value": "Shares down roughly 4 to 6% after hours after a 7.2% regular-session gain."
-        }
-      ],
-      "key_finding": "AI data-center memory demand is still outrunning expectations: Micron beat the top of its own guidance range and guided to another record quarter.",
-      "sources": [
-        {
-          "title": "Micron Q1 revenue surges 366%, while margins strengthen (Seeking Alpha via TradingView)",
-          "url": "https://www.tradingview.com/news/seekingalpha:ece782eb6094b:0-micron-q1-revenue-surges-366-while-margins-strengthen/"
-        },
-        {
-          "title": "Micron Revenue Hits a Record $63.6 Billion as AI Memory Demand Lifts Its Guidance to $68 Billion (TickerGrove)",
-          "url": "https://tickergrove.com/stories/micron-q1-fiscal-2027-record-revenue-63-6-billion-guidance-20261217"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261217-1730-chip-led-close",
-      "observed_at": "2026-12-17T17:50:12-05:00",
-      "title": "Stocks close sharply higher as chips lead the best session in weeks",
-      "summary": "The S&P 500 closed up 3.19% at 7,196.60, the Nasdaq Composite up 4.14% at 24,420.18 and the Dow Jones Industrial Average up 2.21% at 48,973.79, with Nvidia up about 11.6% and all eleven sectors higher. It was the S&P 500's largest one-day gain since November 23, closing back above 7,100, and the VIX fell to about 20.3.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "Equities",
-        "Semiconductors"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Closes",
-          "value": "S&P 500 7,196.60 (+3.19%); Nasdaq Composite 24,420.18 (+4.14%); Dow 48,973.79 (+2.21%); Russell 2000 2,667.88 (+2.34%)."
-        },
-        {
-          "label": "Leadership",
-          "value": "Chip stocks led for a second day; Nvidia closed up about 11.6%; all eleven S&P sectors gained."
-        },
-        {
-          "label": "Volatility",
-          "value": "VIX fell to about 20.3 at the close."
-        }
-      ],
-      "key_finding": "The chip-led rebound broadened into the strongest broad-market session in weeks, retaking the 7,100 level on the S&P 500.",
-      "sources": [
-        {
-          "title": "Stock Market Close December 17, 2026: S&P 500 7,196.60 (+3.19%) (Portfolio Terminal)",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
-        },
-        {
-          "title": "Stock Market Today: S&P 500, Dow, Nasdaq, Movers (InsiderFinance)",
-          "url": "https://www.insiderfinance.io/stock-market-today"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261217-1530-nvidia-late-rally"
     }
   ],
-  "last_checked_at": "2026-12-17T22:44:41-05:00",
+  "last_checked_at": "2026-12-18T07:39:44-05:00",
   "last_check_status": "new_findings"
 }

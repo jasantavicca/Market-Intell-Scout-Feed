@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "slot": "2026-12-18T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "997527d4cddd4ac19cff00dc252e5949",
+  "started_at": "2026-12-18T07:37:59-05:00",
+  "completed_at": "2026-12-18T07:39:44-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "19fdd8e27d42e6e58be89a473a4d5a2e213b16ec",
+  "feed_blob_sha": "3f920357ceba7011a2f7089b029b8181d2bda6fe",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261218-0730-hormuz-oil-pullback",
+      "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/",
+      "final_url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261218-0730-novo-glemway-approval",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+      "final_url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 404"
+      ]
+    },
+    {
+      "item_id": "scout-20261218-0730-boj-hike-japan",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "final_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261218-0730-micron-premarket-reversal",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/",
+      "final_url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261218-0730-ferc-pjm-colocation",
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
