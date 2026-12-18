@@ -1,8 +1,47 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T11:56:46-05:00",
-  "as_of_et": "December 18, 2026 at 11:56 AM UTC-05:00",
+  "generated_at": "2026-12-18T12:34:04-05:00",
+  "as_of_et": "December 18, 2026 at 12:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-1230-fda-trialblazer-overhaul",
+      "observed_at": "2026-12-18T12:34:04-05:00",
+      "title": "FDA proposes first major clinical trial overhaul in nearly 40 years under TrialBlazer",
+      "summary": "The Food and Drug Administration proposed the first major overhaul of its clinical trial rules in nearly 40 years, advancing Operation TrialBlazer, and selected nine sponsor and research-institution pairs for an expedited first-in-human pilot. The proposed rule would cut administrative burdens, clarify sponsor and investigator duties, and align U.S. rules with international standards. The agency said it received more than 100 applications for the pilot and retains full oversight authority.",
+      "tickers": [],
+      "sectors": [
+        "Healthcare",
+        "Regulatory"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Proposed rule",
+          "value": "First major revision of FDA clinical trial regulations since 1987; would reduce administrative burdens and align U.S. requirements with international standards (FDA)."
+        },
+        {
+          "label": "Expedited IND pilot",
+          "value": "Nine sponsor and Qualified Research Institution pairs selected, from more than 100 applications, spanning oncology, rare disease and chronic conditions (FDA)."
+        },
+        {
+          "label": "Oversight",
+          "value": "FDA retains full regulatory authority, including whether a trial may proceed or a clinical hold should be imposed (FDA)."
+        }
+      ],
+      "key_finding": "The FDA is trying to shorten the path from discovery to first-in-human trials without lowering safety standards: a rewritten rulebook plus a nine-pair pilot to test rolling, partnered IND preparation.",
+      "sources": [
+        {
+          "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer (FDA)",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer"
+        },
+        {
+          "title": "FDA Proposes First Major Overhaul of Clinical Trial Rules in Nearly 40 Years, Selects Nine Pairs for Expedited IND Pilot (GSM Global News)",
+          "url": "https://gsmglobalnews.com/article/d20261218-rt0915-fdatrial1.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261218-1130-rally-broadens-cybersecurity",
       "observed_at": "2026-12-18T11:56:46-05:00",
@@ -169,49 +208,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261218-0930-micron-open-slide"
-    },
-    {
-      "id": "scout-20261218-1030-winnebago-loss-guidance-cut",
-      "observed_at": "2026-12-18T11:04:25-05:00",
-      "title": "Winnebago swings to a loss as towable RV sales fall 26% and cuts its outlook",
-      "summary": "Winnebago reported fiscal first-quarter revenue down 9.9% to $633.1 million and a net loss of $6.2 million, or $0.22 a share, as towable RV revenue fell 26.3% on weaker demand. Motorhome revenue was nearly flat and marine revenue rose 7.8%. The company cut fiscal 2027 guidance to revenue of $2.55 billion to $2.70 billion and adjusted earnings of $1.40 to $2.00 a share, while keeping its $0.36 quarterly dividend.",
-      "tickers": [
-        "WGO"
-      ],
-      "sectors": [
-        "RV and powersports",
-        "Consumer"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Fiscal Q1 result",
-          "value": "Revenue $633.1M, down 9.9%; net loss $6.2M, or $0.22 a share; adjusted EPS $0.22."
-        },
-        {
-          "label": "Towables",
-          "value": "Revenue $216.4M, down 26.3%, swinging to a $0.7M operating loss; motorhomes nearly flat, marine up 7.8%."
-        },
-        {
-          "label": "Guidance",
-          "value": "Fiscal 2027 revenue guided to $2.55B to $2.70B; adjusted EPS $1.40 to $2.00; dividend held at $0.36."
-        }
-      ],
-      "key_finding": "The RV downturn is concentrated in towables: Winnebago's loss and guidance cut show buyers and dealers pulling back on trailers even as motorhomes hold steady and marine grows.",
-      "sources": [
-        {
-          "title": "Winnebago Industries reports Q1 fiscal 2027 loss, updates earnings guidance (TradingView)",
-          "url": "https://www.tradingview.com/news/tradingview:7b1c854dca932:0-winnebago-industries-reports-q1-fiscal-2027-loss-updates-earnings-guidance/"
-        },
-        {
-          "title": "Winnebago revenue falls 9.9% to $633.1 million as towable weakness produces a quarterly loss (TickerGrove)",
-          "url": "https://tickergrove.com/stories/winnebago-q1-fiscal-2027-revenue-falls-loss-guidance-updated-20261218"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-18T11:56:46-05:00",
+  "last_checked_at": "2026-12-18T12:34:04-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "slot": "2026-12-18T12:30:00-05:00",
+  "operator": "claude-fallback",
+  "outcome": "repair",
+  "incident": "INC-2026-12-18-01",
+  "attempt_id": "f0e4605258354fa2988f3270bfa57e30",
+  "coverage": [
+    "semiconductors_ai",
+    "software_networking",
+    "power_grid",
+    "healthcare",
+    "international",
+    "oil_shipping",
+    "macro_markets"
+  ],
+  "feed_blob_sha": "37540ade6be73143095d6dc7b2677dc4afbf4e2e",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261218-1230-fda-trialblazer-overhaul",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "status": 200,
+      "verified": true
+    }
+  ]
+}
