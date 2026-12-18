@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-18T15:30:00-05:00",
+  "operator": "claude-fallback",
+  "outcome": "repair",
+  "incident": "INC-2026-12-18-01",
+  "attempt_id": "07c301d5071d4dbd8455116880eea048",
+  "coverage": [
+    "semiconductors_ai",
+    "software_networking",
+    "power_grid",
+    "healthcare",
+    "international",
+    "oil_shipping",
+    "macro_markets"
+  ],
+  "feed_blob_sha": "45c751154a771578060b2db7ce7a18e75da9701b",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261218-1530-fda-trialblazer-overhaul",
+      "url": "https://gsmglobalnews.com/article/d20261218-rt0915-fdatrial1.html",
+      "status": 200
+    },
+    {
+      "item_id": "scout-20261218-1530-huawei-2m-ai-chips-2027",
+      "url": "https://insidetelecom.com/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal/",
+      "status": 200
+    },
+    {
+      "item_id": "scout-20261218-1530-carnival-record-results",
+      "url": "https://www.tradingview.com/news/prnewswire:a4dd0c3123907:0-carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income/",
+      "status": 200
+    },
+    {
+      "item_id": "scout-20261218-1530-umich-sentiment-final-564",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/us-consumer-sentiment-improves-december-inflation-concerns-remain",
+      "status": 200
+    }
+  ]
+}
