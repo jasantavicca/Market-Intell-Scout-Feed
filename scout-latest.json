@@ -1,8 +1,88 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T12:34:04-05:00",
-  "as_of_et": "December 18, 2026 at 12:34 PM UTC-05:00",
+  "generated_at": "2026-12-18T13:34:00-05:00",
+  "as_of_et": "December 18, 2026 at 01:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-1330-baker-hughes-rig-count-612",
+      "observed_at": "2026-12-18T13:34:00-05:00",
+      "title": "U.S. rig count rises to 612, highest since April 2024, as oil rigs reach 476",
+      "summary": "The Baker Hughes weekly count, released at 1:00 p.m. ET, put the total U.S. rig count at 612, up four from 608 a week earlier and the highest since April 2024. Oil rigs rose to 476, their highest since April 2025, while gas rigs held at 126. The total is up 13% from a year earlier, pointing to steady U.S. drilling activity even as crude prices stay elevated on Middle East tanker attacks.",
+      "tickers": [
+        "BKR"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil and gas"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Total rigs",
+          "value": "612, up 4 from 608 a week earlier and up 13% year over year; highest since April 2024 (Baker Hughes via Reuters)."
+        },
+        {
+          "label": "Oil and gas rigs",
+          "value": "Oil rigs 476, the highest since April 2025; gas rigs 126, unchanged (Baker Hughes)."
+        },
+        {
+          "label": "Canada",
+          "value": "Canadian rig count 223 (Baker Hughes via MNI)."
+        }
+      ],
+      "key_finding": "U.S. drilling is still expanding: the rig count is at its highest since April 2024, led by oil rigs, even with crude prices driven by supply risk rather than demand.",
+      "sources": [
+        {
+          "title": "US oil rig count rises to 612, Baker Hughes says",
+          "url": "https://www.mxcrypto.net/en/news/us-oil-rig-count-rises-to-612-baker-hughes-says-ccb89199be"
+        },
+        {
+          "title": "US energy firms' drilling rig count rises to highest since April 2024, says Baker Hughes (Reuters via NewsSignalsAI)",
+          "url": "https://newssignalsai.com/news/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-s--WyJ0cmFkaW5ndmlldyIsInRhZzpyZXV0ZXJzLmNvbSwyMDI2Om5ld3NtbF9MNk40N1QxMVk6MCJd"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1330-cbo-raises-growth-forecast",
+      "observed_at": "2026-12-18T13:34:00-05:00",
+      "title": "CBO raises U.S. growth forecast to 2.6% for 2026, sees growth at or above 2% through 2029",
+      "summary": "The Congressional Budget Office raised its U.S. growth forecast on Friday, projecting real GDP growth of 2.6% in 2026, up from 2.2% in its February outlook, and growth at or above 2% through 2029. The agency credited consumer spending and investment in artificial intelligence, while also raising its inflation view: PCE inflation of 3.7% in 2026, easing to 2.4% in 2027. Unemployment is projected to hold near 4.0%, rising to 4.1% by 2029.",
+      "tickers": [],
+      "sectors": [
+        "Macro",
+        "Economy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Real GDP",
+          "value": "2.6% in 2026, up from 2.2% in the February forecast; 2.2% in 2027 and 2028 and 2.0% in 2029 (CBO)."
+        },
+        {
+          "label": "Inflation",
+          "value": "PCE inflation 3.7% in 2026, easing to 2.4% in 2027 in the updated projections (CBO)."
+        },
+        {
+          "label": "Unemployment",
+          "value": "4.0% in the fourth quarter of 2026, gradually rising to 4.1% by the end of 2029 (CBO)."
+        }
+      ],
+      "key_finding": "The official forecaster now sees stronger growth and higher inflation than in February: AI investment and consumer spending keep growth at or above 2% through 2029, with rates staying higher for longer.",
+      "sources": [
+        {
+          "title": "CBO's Current View of the Economy From 2027 to 2029 (Congressional Budget Office)",
+          "url": "https://www.cbo.gov/publication/63032"
+        },
+        {
+          "title": "U.S. Growth Forecast Looks Rosier, CBO Says (Wall Street Journal via TradingView)",
+          "url": "https://www.tradingview.com/news/DJN_DN20261218005724:0-u-s-growth-forecast-looks-rosier-cbo-says-wsj/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261218-1230-fda-trialblazer-overhaul",
       "observed_at": "2026-12-18T12:34:04-05:00",
@@ -123,93 +203,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1030-michigan-sentiment-final",
-      "observed_at": "2026-12-18T11:04:25-05:00",
-      "title": "Consumer sentiment revised up to 56.4 in December's final reading",
-      "summary": "The University of Michigan's final December sentiment index was revised up to 56.4 from a preliminary 55.7, beating forecasts and rising from 51.5 in November — a second straight monthly gain and the highest since February. Year-ahead inflation expectations eased to 3.5% from 3.7% in November, and five-to-ten-year expectations held at 3.2%. The survey director cautioned consumers remain subdued despite better buying conditions for durable goods.",
-      "tickers": [],
-      "sectors": [
-        "Macro",
-        "Consumer"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Final December index",
-          "value": "56.4, revised up from 55.7 preliminary and up from 51.5 in November."
-        },
-        {
-          "label": "Components",
-          "value": "Current conditions 52.9; expectations 58.7, both above November."
-        },
-        {
-          "label": "Inflation expectations",
-          "value": "One-year 3.5%, down from 3.7% in November; five-to-ten-year 3.2%."
-        }
-      ],
-      "key_finding": "Sentiment improved more than expected in December as inflation expectations eased, but the level remains low — households are less pessimistic, not optimistic.",
-      "sources": [
-        {
-          "title": "Consumer sentiment revised higher in December's final print (Seeking Alpha)",
-          "url": "https://seekingalpha.com/news/4684431-consumer-sentiment-revised-higher-in-decembers-final-print"
-        },
-        {
-          "title": "US consumer sentiment rises 9.5% in December as inflation expectations ease (Gradiente Business)",
-          "url": "https://www.gradientebusiness.com/news/us-consumer-sentiment-rises-95-in-december-as-inflation-expectations-ease"
-        },
-        {
-          "title": "UMich 5-10 yr inflation expectations at 3.2%, matching prelim (Financial Juice)",
-          "url": "https://beta.financialjuice.com/news/3Xztez/umich-5-10-yr-inflation-expectations-at-3-2-matching-prelim"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1030-micron-deepens-market-holds",
-      "observed_at": "2026-12-18T11:04:25-05:00",
-      "title": "Micron's slide deepens to about 10% while the broader market drifts higher",
-      "summary": "Micron fell about 9.6% to near $777 by 11:01 a.m. ET, with an intraday low near $764, as investors judged its roughly $68 billion revenue guide too light after a huge run. The broader market held up: at 10:00 a.m. ET the Dow was up about 0.5%, the S&P 500 about 0.3% and the Nasdaq about 0.2%, helped by cruise lines after Carnival's results. The record roughly $7.6 trillion options expiry can still amplify moves into the close.",
-      "tickers": [
-        "MU",
-        "CCL"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Equities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Micron at 11:01 a.m. ET",
-          "value": "About $776.89, down 9.64% from Thursday's $859.81 close; intraday low $764.38 (Finnhub)."
-        },
-        {
-          "label": "Indexes at 10:00 a.m. ET",
-          "value": "Dow up about 0.5% (246 points), S&P 500 up about 0.3%, Nasdaq up about 0.2% (Associated Press)."
-        },
-        {
-          "label": "Cruise lines at 10:00 a.m. ET",
-          "value": "Carnival up about 4.8%, Norwegian up about 4.6%, Royal Caribbean up about 4.1% (Associated Press)."
-        }
-      ],
-      "key_finding": "The morning's decline remains concentrated in Micron and chip names; the wider market is still drifting higher, so this is a sector reset, not a broad selloff.",
-      "sources": [
-        {
-          "title": "Stock market today, December 18, 2026: what moved and which stocks stood out (Moneyheap)",
-          "url": "https://moneyheap.ai/stock-market-today/2026-12-18"
-        },
-        {
-          "title": "US stocks are drifting higher a day after Wall Street's euphoric rally (Associated Press)",
-          "url": "https://member.compuserve.com/news/world/story/0001/20261218/a75a8821396d828af35003cb0aafb3b7"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261218-0930-micron-open-slide"
     }
   ],
-  "last_checked_at": "2026-12-18T12:34:04-05:00",
+  "last_checked_at": "2026-12-18T13:34:00-05:00",
   "last_check_status": "new_findings"
 }

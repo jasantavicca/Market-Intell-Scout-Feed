@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "slot": "2026-12-18T13:30:00-05:00",
+  "operator": "claude-fallback",
+  "outcome": "repair",
+  "incident": "INC-2026-12-18-01",
+  "attempt_id": "f829f94fc30f4c379babd3b48a582ce1",
+  "coverage": [
+    "semiconductors_ai",
+    "software_networking",
+    "power_grid",
+    "healthcare",
+    "international",
+    "oil_shipping",
+    "macro_markets"
+  ],
+  "feed_blob_sha": "dbd2b23b63ea96b508150f4fc093696354d5ebe3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261218-1330-baker-hughes-rig-count-612",
+      "url": "https://www.mxcrypto.net/en/news/us-oil-rig-count-rises-to-612-baker-hughes-says-ccb89199be",
+      "status": 200,
+      "verified": true
+    },
+    {
+      "item_id": "scout-20261218-1330-cbo-raises-growth-forecast",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218005724:0-u-s-growth-forecast-looks-rosier-cbo-says-wsj/",
+      "status": 200,
+      "verified": true
+    }
+  ]
+}
