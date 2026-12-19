@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-19T15:53:03-05:00",
-  "as_of_et": "December 19, 2026 at 3:53 PM UTC-05:00",
+  "generated_at": "2026-12-19T16:52:25-05:00",
+  "as_of_et": "December 19, 2026 at 4:52 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261219-1630-houthis-red-sea-ports-warning",
+      "observed_at": "2026-12-19T16:52:25-05:00",
+      "title": "Houthis tell Saudi Red Sea ports to evacuate after claimed power-station strikes",
+      "summary": "Yemen's Houthis said Saturday they struck three power stations in Saudi Arabia's Jazan region and called for the evacuation of all Saudi Red Sea ports, including Jeddah, the kingdom's largest commercial port. Saudi Arabia confirmed Friday's hit on the al-Madaya station but has not confirmed Saturday's claimed damage. The warning followed Saudi-led coalition strikes on vessels accused of smuggling supplies into the Houthi-held port of Ras Isa.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Claimed strikes",
+          "value": "Three Jazan power stations, including al-Madaya for a second day; claimed damage and outages not confirmed by Riyadh."
+        },
+        {
+          "label": "Confirmed",
+          "value": "Friday's al-Madaya hit set a transformer on fire and cut power briefly to a small number of customers, no injuries (Saudi Energy Ministry)."
+        },
+        {
+          "label": "Escalation",
+          "value": "Evacuation call covers every Saudi Red Sea port including Jeddah; followed coalition action against three vessels at Ras Isa."
+        }
+      ],
+      "key_finding": "The Red Sea route that bypasses Hormuz is now under an explicit port-evacuation threat, widening the shipping-risk map to both Saudi coasts at once.",
+      "sources": [
+        {
+          "title": "PolicyQuant — Houthis claim 3 Saudi power station strikes, tell Red Sea ports to evacuate",
+          "url": "https://policyquant.com/news/houthis-claim-saudi-power-station-strikes-red-sea-ports-evacuation-2026/"
+        },
+        {
+          "title": "Equator Post — Houthis say they hit 3 Saudi power stations and tell Red Sea ports to evacuate",
+          "url": "https://equatorpost.com/article/houthis-say-they-hit-3-saudi-power-stations-and-tell-red-sea-ports-to-evacuate"
+        },
+        {
+          "title": "Zot News — Houthis claim strikes on three Saudi power stations, urge Red Sea port evacuations",
+          "url": "https://zot.news/article/houthis-claim-strikes-three-saudi-power-stations-urge-red-9pw8j"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261219-1530-hormuz-war-risk-premiums",
       "observed_at": "2026-12-19T15:53:03-05:00",
@@ -177,44 +223,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261219-0930-texas-grid-costs",
-      "observed_at": "2026-12-19T09:33:05-05:00",
-      "title": "Texas shifts transmission cost allocation toward large power users",
-      "summary": "Texas utility regulators approved changes shifting more grid expansion costs toward large industrial users including data centers. Independent trade and local reporting highlight the potential impact on demand flexibility and behind-the-meter development. The ultimate project-level costs will depend on implementation and load profiles.",
-      "tickers": [],
-      "sectors": [
-        "Data-center power",
-        "Utilities",
-        "Grid"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regulatory change",
-          "value": "Large-load transmission cost allocation revised."
-        },
-        {
-          "label": "Next checks",
-          "value": "Final tariffs, implementation timing and customer siting decisions."
-        }
-      ],
-      "key_finding": "Power procurement economics and flexible-load capabilities become more important to Texas AI projects.",
-      "sources": [
-        {
-          "title": "TD World",
-          "url": "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge"
-        },
-        {
-          "title": "NBC Dallas Fort Worth",
-          "url": "https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-19T15:53:03-05:00",
+  "last_checked_at": "2026-12-19T16:52:25-05:00",
   "last_check_status": "new_findings"
 }
