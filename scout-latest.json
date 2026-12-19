@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-19T07:56:04-05:00",
-  "as_of_et": "December 19, 2026 at 07:56 AM UTC-05:00",
+  "generated_at": "2026-12-19T09:33:05-05:00",
+  "as_of_et": "December 19, 2026 at 09:33 AM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261218-2030-berlin-maritime-statement",
-      "observed_at": "2026-12-18T20:33:36-05:00",
-      "title": "Eight nations issue joint maritime security statement as energy shares outperform",
-      "summary": "Eight foreign ministers meeting in Berlin called for safe navigation through Hormuz and Bab al-Mandab and supported diplomatic de-escalation. Friday closing price data showed XLE up 2.32% and XOP up 2.08%, versus the S&P 500's 1.46% gain. The statement does not establish a change in actual shipping flows.",
+      "id": "scout-20261219-0930-iran-petroleum-sanctions",
+      "observed_at": "2026-12-19T09:33:05-05:00",
+      "title": "New Iran petroleum sanctions add to tanker-cost pressure",
+      "summary": "OFAC announced new Iran petroleum and petrochemical trade measures Friday, including a wind-down license. Reuters separately reported Goldman Sachs expects elevated freight costs until the regional conflict ends, citing constrained tanker availability. These are policy and cost signals, not proof of an incremental physical supply loss.",
       "tickers": [
         "XLE",
         "XOP"
@@ -19,205 +19,207 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Diplomacy",
-          "value": "Joint statement issued December 18; no verified operational change."
+          "label": "Policy",
+          "value": "December 18 OFAC designations and wind-down license."
         },
         {
-          "label": "Market confirmation",
-          "value": "Energy ETFs outperformed the S&P 500 Friday."
+          "label": "Market context",
+          "value": "Friday WTI settled near $81.25 and Brent near $90; both gained more than 5% on the week."
         },
         {
           "label": "Next checks",
-          "value": "Loaded cargo departures, freight and insurance, and concrete security arrangements."
+          "value": "Cargo departures, tanker availability, freight and insurance, and implementation of sanctions."
         }
       ],
-      "key_finding": "Energy equity relative strength improved, but diplomacy and physical-flow evidence remain distinct.",
+      "key_finding": "Sanctions and freight constraints reinforce supply-risk monitoring, while actual cargo flows remain the decisive confirmation.",
       "sources": [
         {
-          "title": "German foreign ministry joint statement",
-          "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2815980-2815980"
+          "title": "OFAC actions",
+          "url": "https://ofac.treasury.gov/recent-actions/20261218/"
         },
         {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/3b9c8cabeea340f2e2840462fc15b3e0"
+          "title": "Reuters freight outlook",
+          "url": "https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139"
         },
         {
-          "title": "XLE history",
-          "url": "https://finance.yahoo.com/quote/XLE/history/"
+          "title": "EnergyNow closing prices",
+          "url": "https://energynow.ca/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
         },
         {
-          "title": "XOP history",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        },
-        {
-          "title": "Reuters market close",
-          "url": "https://www.lse.co.uk/news/us-stocks-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-9rxt3shb1jqs402.html"
+          "title": "MARAD advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20261218-2030-reddit-licensing",
-      "observed_at": "2026-12-18T20:33:36-05:00",
-      "title": "Reddit rallies as Google licensing talks continue",
-      "summary": "Reddit confirmed its existing Google data agreement is entering its final 120-day period, with payments continuing under current terms. Barron's reported shares rose 7.5% Friday. A longer-term agreement remains unannounced, leaving licensing economics and search referral traffic uncertain.",
+      "id": "scout-20261219-0930-bis-entity-list",
+      "observed_at": "2026-12-19T09:33:05-05:00",
+      "title": "US expands export blacklist by 47 entities across 12 destinations",
+      "summary": "A BIS final rule effective December 18 adds 47 entities across 12 jurisdictions to the Entity List and modifies three existing entries. Reuters reports the additions include Megaspeed Indonesia amid chip-diversion concerns. The action heightens compliance exposure for AI server supply chains; financial impacts are not yet quantified.",
       "tickers": [
-        "RDDT",
-        "GOOGL"
+        "NVDA"
       ],
       "sectors": [
-        "Software",
-        "AI data licensing"
+        "Semiconductors",
+        "AI infrastructure"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Current agreement",
-          "value": "Existing terms continue for the final 120 days."
+          "label": "Scope",
+          "value": "47 added entities, three modified entries."
         },
         {
           "label": "Next checks",
-          "value": "Renewal terms, usage-based pricing and referral traffic."
+          "value": "Supplier compliance disclosures, licensing and regional server orders."
         }
       ],
-      "key_finding": "The rally reflects relief over ongoing negotiations rather than a completed renewal.",
+      "key_finding": "Export compliance now merits closer monitoring across Asian AI hardware distribution.",
       "sources": [
         {
-          "title": "Reddit announcement",
-          "url": "https://redditinc.com/news/data-licensing-update"
+          "title": "Federal Register public inspection rule",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
         },
         {
-          "title": "Barrons",
-          "url": "https://www.barrons.com/articles/reddit-stock-google-partnwership-ai-a20b3ff1"
-        },
-        {
-          "title": "WSJ closing coverage",
-          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
+          "title": "Reuters",
+          "url": "https://www.marketscreener.com/news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-ce7850d2da8bf121"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20261218-2030-green-chile-pipeline",
-      "observed_at": "2026-12-18T20:33:36-05:00",
-      "title": "FERC authorizes dedicated gas pipeline for AI campus",
-      "summary": "FERC authorized Transwestern's Green Chile project December 17, designed for up to 400,000 dekatherms per day of firm gas supply for a New Mexico data-center campus. Local reporting identifies an Oracle subsidiary as the sole contracted shipper. Authorization does not establish operating capacity.",
-      "tickers": [
-        "ET",
-        "ORCL"
-      ],
+      "id": "scout-20261219-0930-texas-grid-costs",
+      "observed_at": "2026-12-19T09:33:05-05:00",
+      "title": "Texas shifts transmission cost allocation toward large power users",
+      "summary": "Texas utility regulators approved changes shifting more grid expansion costs toward large industrial users including data centers. Independent trade and local reporting highlight the potential impact on demand flexibility and behind-the-meter development. The ultimate project-level costs will depend on implementation and load profiles.",
+      "tickers": [],
       "sectors": [
         "Data-center power",
-        "Natural gas infrastructure"
+        "Utilities",
+        "Grid"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Capacity",
-          "value": "400,000 dekatherms per day."
+          "label": "Regulatory change",
+          "value": "Large-load transmission cost allocation revised."
         },
         {
           "label": "Next checks",
-          "value": "Construction, permit conditions and generation commissioning."
+          "value": "Final tariffs, implementation timing and customer siting decisions."
         }
       ],
-      "key_finding": "Dedicated fuel supply is an increasingly consequential part of AI infrastructure development.",
+      "key_finding": "Power procurement economics and flexible-load capabilities become more important to Texas AI projects.",
       "sources": [
         {
-          "title": "FERC announcement",
-          "url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
+          "title": "TD World",
+          "url": "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge"
         },
         {
-          "title": "Albuquerque Journal",
-          "url": "https://www.abqjournal.com/business/feds-approve-pipeline-to-fuel-project-jupiter-data-center/3183295"
+          "title": "NBC Dallas Fort Worth",
+          "url": "https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20261218-2030-rig-count",
-      "observed_at": "2026-12-18T20:33:36-05:00",
-      "title": "US drilling rig count rises to 612",
-      "summary": "Baker Hughes reported four additional US rigs for the week ending December 18, bringing the total to 612, up 70 year over year. Reuters reported oil rigs rose to 476 while gas rigs remained at 126. This is a leading activity indicator, not immediate production growth.",
+      "id": "scout-20261219-0930-biotech-manufacturing-crls",
+      "observed_at": "2026-12-19T09:33:05-05:00",
+      "title": "Hansa and Camurus disclose FDA manufacturing-related setbacks",
+      "summary": "Hansa Biopharma and Camurus reported complete response letters for imlifidase and CAM2029 respectively, citing manufacturing inspection deficiencies. Camurus said its proposed switch to a US manufacturer was not reviewed in this cycle. Hansa separately reported EMA validation of its European full-authorization application. Weekend announcements may affect the next trading session; no price reaction is yet established.",
       "tickers": [
-        "XLE",
-        "XOP"
+        "HNSA",
+        "CAMX"
       ],
       "sectors": [
-        "Oil and energy"
+        "Healthcare",
+        "Biotechnology"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Weekly count",
-          "value": "612 total, +4 weekly; 476 oil rigs."
+          "label": "US approvals",
+          "value": "Both applications declined in current form."
         },
         {
           "label": "Next checks",
-          "value": "Completion activity and EIA output estimates."
+          "value": "Remediation, resubmission acceptance and revised review deadlines."
         }
       ],
-      "key_finding": "Higher drilling activity provides a domestic supply-side counterweight to geopolitical risk.",
+      "key_finding": "Contract manufacturing compliance is a material launch-timing risk even where companies report no new clinical concerns.",
       "sources": [
         {
-          "title": "Baker Hughes",
-          "url": "https://rigcount.bakerhughes.com/"
+          "title": "Hansa announcement",
+          "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/"
         },
         {
-          "title": "Reuters via BOE Report",
-          "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/"
+          "title": "Camurus announcement",
+          "url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/"
+        },
+        {
+          "title": "Reuters on Camurus",
+          "url": "https://y94.com/2026/12/18/us-fda-declines-to-approve-camurus-hormone-disorder-drug-again/"
+        },
+        {
+          "title": "Medical Daily on Hansa",
+          "url": "https://www.medicaldaily.com/imlifidase-fda-manufacturing-deficiencies-approval-delay-482595"
+        },
+        {
+          "title": "Hansa EU update",
+          "url": "https://www.hansabiopharma.com/media/press-releases/?year=2026"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20261218-1730-markets-close-third-gain",
-      "observed_at": "2026-12-18T17:50:04-05:00",
-      "title": "Stocks close higher for a third straight session, reclaiming 7,300 on the S&P 500",
-      "summary": "U.S. stocks closed higher for a third straight session on Friday, with the S&P 500 rising 1.46 percent to 7,301.33, the Nasdaq Composite gaining 1.92 percent to 24,888.18 and the Dow Jones Industrial Average adding 1.23 percent to 49,574.63. The advance came through a record quarterly options expiration, with buying broadening beyond semiconductors as software, cybersecurity and consumer discretionary shares led, while Micron and Nike fell after their results.",
-      "tickers": [
-        "SPX",
-        "IXIC",
-        "DJI"
-      ],
+      "id": "scout-20261219-0930-boj-ecb-rates",
+      "observed_at": "2026-12-19T09:33:05-05:00",
+      "title": "BOJ and ECB tighten while Friday stock rally broadens",
+      "summary": "The Bank of Japan voted to raise its overnight rate target to 1.5% effective Monday, following the ECB's Thursday 25-basis-point rate increase. Reuters reported the yen pared early gains Friday even as major equity indexes advanced. Higher policy rates may constrain valuations, but the currency response remains inconclusive.",
+      "tickers": [],
       "sectors": [
-        "Macro",
-        "Markets"
+        "International markets",
+        "Macro"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "S&P 500",
-          "value": "Closed at 7,301.33, up 104.73 points or 1.46 percent, for a third straight gain (Motley Fool, Waverider)."
+          "label": "Japan",
+          "value": "1.5% target effective December 21."
         },
         {
-          "label": "Nasdaq and Dow",
-          "value": "Nasdaq Composite 24,888.18, up 1.92 percent; Dow 49,574.63, up 600.84 points or 1.23 percent (Motley Fool)."
+          "label": "Euro area",
+          "value": "25 basis point hike December 17."
         },
         {
-          "label": "Breadth",
-          "value": "Buying broadened beyond semiconductors, with software and cybersecurity leading and consumer discretionary strong, while Micron fell about 6.2 percent (Motley Fool)."
+          "label": "Next checks",
+          "value": "Yen and euro performance, sovereign yields and next-week US inflation data."
         }
       ],
-      "key_finding": "The three-day recovery broadened beyond chips on the close, with all major indexes up more than 1 percent despite declines in Micron and Nike.",
+      "key_finding": "Global monetary tightening remains a counterweight to the equity rebound.",
       "sources": [
         {
-          "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300 (The Motley Fool)",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+          "title": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
         },
         {
-          "title": "Market Summary — Post market — 2026-12-18 (Waverider)",
-          "url": "https://www.waverider.ai/market-analysis/market-summary-post-market-2026-12-18/"
+          "title": "ECB",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/stocks-jump-more-1-yen-briefly-strengthens-after-boj-hike"
         }
       ],
       "status": "new",
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-19T07:56:04-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-19T09:33:05-05:00",
+  "last_check_status": "new_findings"
 }

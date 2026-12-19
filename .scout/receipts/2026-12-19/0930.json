@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "slot": "2026-12-19T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "b31bf1646b5942eda84ebeddb36d109a",
+  "started_at": "2026-12-19T09:32:23-05:00",
+  "completed_at": "2026-12-19T09:33:05-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "4de52d64e5e489a0b11e1a362bc7389383b04405",
+  "feed_blob_sha": "6d3a8e1e1d68c9bdd8392ad6c4be0b2476125ad2",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261219-0930-iran-petroleum-sanctions",
+      "url": "https://ofac.treasury.gov/recent-actions/20261218/",
+      "final_url": "https://ofac.treasury.gov/recent-actions/20261218/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261219-0930-bis-entity-list",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "final_url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261219-0930-texas-grid-costs",
+      "url": "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge",
+      "final_url": "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261219-0930-biotech-manufacturing-crls",
+      "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+      "final_url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261219-0930-boj-ecb-rates",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "final_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
