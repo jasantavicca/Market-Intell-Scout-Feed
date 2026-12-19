@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-19T15:17:49-05:00",
-  "as_of_et": "December 19, 2026 at 3:17 PM UTC-05:00",
+  "generated_at": "2026-12-19T15:53:03-05:00",
+  "as_of_et": "December 19, 2026 at 3:53 PM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261219-1030-hormuz-tankers-mine-claim",
-      "observed_at": "2026-12-19T10:56:13-05:00",
-      "title": "Iran says two tankers hit mines in Hormuz; mine claim disputed",
-      "summary": "Iran's Revolutionary Guard Navy said Saturday two oil tankers exploded, caught fire and were abandoned after striking naval mines on unauthorized routes in the Strait of Hormuz. The vessels were not named and the claim was not independently confirmed. An AFP review of about 200 Hormuz attack reports found none citing a mine strike, with experts pointing to drone and missile strikes instead.",
+      "id": "scout-20261219-1530-hormuz-war-risk-premiums",
+      "observed_at": "2026-12-19T15:53:03-05:00",
+      "title": "Hormuz war-risk premiums rise to about 7% of ship value",
+      "summary": "War-risk premiums for transiting the Strait of Hormuz have risen to about 7 percent of a vessel's value, from about 5 percent in recent weeks, according to insurance broker McGill and Partners via Bloomberg, as attacks on Gulf shipping widen. Insuring a $100 million tanker now costs about $7 million for one transit. No-claims bonuses have also fallen, from about 50 percent to about 25 percent, while Gulf export volumes held near pre-war levels in early December.",
       "tickers": [
         "XLE",
         "XOP"
@@ -16,38 +16,38 @@
         "Oil and energy",
         "Shipping"
       ],
-      "evidence_grade": "unverified",
+      "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Claim",
-          "value": "Two tankers ablaze, one north of Al Ghanam Island, one in the eastern strait."
+          "label": "Premium",
+          "value": "About 7% of hull value per Hormuz transit, up from about 5% in recent weeks (McGill and Partners via Bloomberg)."
         },
         {
-          "label": "Verification",
-          "value": "No vessel names, flags or crews disclosed; no independent confirmation yet."
+          "label": "Cost example",
+          "value": "About $7 million to insure a $100 million tanker for one transit; rates have touched 10% during the war."
         },
         {
-          "label": "Next checks",
-          "value": "UKMTO or maritime confirmation, vessel identities, and damage location above or below the waterline."
+          "label": "Volumes",
+          "value": "Gulf shipments held near 23 million barrels a day in early December (Kpler), close to pre-war levels."
         }
       ],
-      "key_finding": "The tanker incidents remain unverified, and the mine explanation conflicts with AFP's review of the wider attack record.",
+      "key_finding": "The price of moving oil through Hormuz has risen to about 7 percent of ship value per transit even as export volumes hold, so the cost lands in freight and crude pricing rather than lost supply so far.",
       "sources": [
         {
-          "title": "Xinhua on IRGC statement",
-          "url": "https://english.news.cn/20261219/06a6cd78c0744d73ba7b101de75e9974/c.html"
+          "title": "Bloomberg via The Hindu BusinessLine — Hormuz war insurance costs rise after latest wave of attacks",
+          "url": "https://www.thehindubusinessline.com/news/world/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/article71834028.ece"
         },
         {
-          "title": "The Diplomatic Insight",
-          "url": "https://thediplomaticinsight.com/iran-says-two-oil-tankers-catch-fire-after-striking-mines-hormuz/"
+          "title": "Hormuz war insurance premiums rise to 7 percent of ship value",
+          "url": "https://news.kilambi.com/stories/2026-12-19-hormuz-war-insurance-premiums-rise-7-percent/"
         },
         {
-          "title": "AFP analysis via Al-Monitor",
-          "url": "https://aped.fi/app/news/afp-analysis-finds-no-evidence-of-mine-strikes-in-strait-of-hormuz-attacks-evt_fe4f7e4dfdbd747e6dbfed10e4f9a56e"
+          "title": "Vessels — Hormuz war-risk premiums push toward 7%",
+          "url": "https://vessels.news/articles/iran-strikes-hit-wartime-high-as-hormuz-war-premiums-push-toward-7"
         }
       ],
-      "status": "new",
-      "supersedes": null
+      "status": "updated",
+      "supersedes": "scout-20261219-1030-hormuz-tankers-mine-claim"
     },
     {
       "id": "scout-20261219-1030-bitcoin-above-47000",
@@ -215,6 +215,6 @@
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-19T15:17:49-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-19T15:53:03-05:00",
+  "last_check_status": "new_findings"
 }

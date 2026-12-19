@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "slot": "2026-12-19T15:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "02001c589e30463cab22548eab1f6943",
+  "started_at": "2026-12-19T15:52:15-05:00",
+  "completed_at": "2026-12-19T15:53:03-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-19-02",
+  "feed_blob_sha": "a2cdcce6fabbcd70f41f52d3f24fa96c9fc99da6",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261219-1530-hormuz-war-risk-premiums",
+      "url": "https://www.thehindubusinessline.com/news/world/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/article71834028.ece",
+      "final_url": "https://www.thehindubusinessline.com/news/world/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/article71834028.ece",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
