@@ -1,8 +1,131 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T15:34:29-05:00",
-  "as_of_et": "December 18, 2026 at 03:34 PM UTC-05:00",
+  "generated_at": "2026-12-18T17:50:04-05:00",
+  "as_of_et": "December 18, 2026 at 05:50 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-1730-markets-close-third-gain",
+      "observed_at": "2026-12-18T17:50:04-05:00",
+      "title": "Stocks close higher for a third straight session, reclaiming 7,300 on the S&P 500",
+      "summary": "U.S. stocks closed higher for a third straight session on Friday, with the S&P 500 rising 1.46 percent to 7,301.33, the Nasdaq Composite gaining 1.92 percent to 24,888.18 and the Dow Jones Industrial Average adding 1.23 percent to 49,574.63. The advance came through a record quarterly options expiration, with buying broadening beyond semiconductors as software, cybersecurity and consumer discretionary shares led, while Micron and Nike fell after their results.",
+      "tickers": [
+        "SPX",
+        "IXIC",
+        "DJI"
+      ],
+      "sectors": [
+        "Macro",
+        "Markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "S&P 500",
+          "value": "Closed at 7,301.33, up 104.73 points or 1.46 percent, for a third straight gain (Motley Fool, Waverider)."
+        },
+        {
+          "label": "Nasdaq and Dow",
+          "value": "Nasdaq Composite 24,888.18, up 1.92 percent; Dow 49,574.63, up 600.84 points or 1.23 percent (Motley Fool)."
+        },
+        {
+          "label": "Breadth",
+          "value": "Buying broadened beyond semiconductors, with software and cybersecurity leading and consumer discretionary strong, while Micron fell about 6.2 percent (Motley Fool)."
+        }
+      ],
+      "key_finding": "The three-day recovery broadened beyond chips on the close, with all major indexes up more than 1 percent despite declines in Micron and Nike.",
+      "sources": [
+        {
+          "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300 (The Motley Fool)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+        },
+        {
+          "title": "Market Summary — Post market — 2026-12-18 (Waverider)",
+          "url": "https://www.waverider.ai/market-analysis/market-summary-post-market-2026-12-18/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1730-oil-biggest-weekly-gain",
+      "observed_at": "2026-12-18T17:50:04-05:00",
+      "title": "Oil posts biggest weekly gain in two months as tanker attacks lift risk premium",
+      "summary": "Oil posted its biggest weekly gain in two months as traders weighed attacks on tankers in the Middle East against evidence that Gulf exports kept flowing. Brent for February settled up 36 cents at $90.02 a barrel and West Texas Intermediate for January settled down 26 cents at $81.25 a barrel, after rising almost 7 percent in the previous two sessions. Middle East shipments stayed near pre-war levels in early December.",
+      "tickers": [],
+      "sectors": [
+        "Oil and shipping",
+        "Energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Settlement",
+          "value": "Brent February settled at $90.02 a barrel, up 36 cents; WTI January settled at $81.25, down 26 cents (Rigzone)."
+        },
+        {
+          "label": "Week",
+          "value": "Biggest weekly gain in two months after rising almost 7 percent in the previous two sessions (Rigzone)."
+        },
+        {
+          "label": "Flows",
+          "value": "Middle East shipments near pre-war levels of about 23 million barrels a day in early December, Kpler data via Rigzone; at least eight tankers hit on Thursday, Reuters via Euronext."
+        }
+      ],
+      "key_finding": "Tanker attacks lifted the oil risk premium for the week, but reported Gulf flows near pre-war levels limited the move at settlement on Friday.",
+      "sources": [
+        {
+          "title": "Oil Posts Biggest Weekly Gain in Two Months (Rigzone)",
+          "url": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/"
+        },
+        {
+          "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium (Reuters via Euronext)",
+          "url": "https://live.euronext.com/en/financial-news/oil-heads-5-weekly-gain-middle-east-tanker-attacks-reboot-risk-premium"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-1730-nike-china-slump",
+      "observed_at": "2026-12-18T17:50:04-05:00",
+      "title": "Nike sales fall 11 percent as Greater China drops 29 percent",
+      "summary": "Nike reported fiscal second-quarter revenue of $11.02 billion, down 11 percent from a year earlier and short of analyst expectations, as sales fell in every region. Greater China revenue dropped 29 percent to about $1.01 billion, the steepest regional decline, and net income fell 31 percent to $543 million, or $0.37 a share. Nike reaffirmed guidance for a high-single-digit full-year revenue decline.",
+      "tickers": [
+        "NKE"
+      ],
+      "sectors": [
+        "Consumer",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Revenue",
+          "value": "$11.02 billion, down 11 percent year over year, versus about $11.10 billion expected (Reuters via MoneyTimes, Zacks)."
+        },
+        {
+          "label": "Greater China",
+          "value": "Revenue $1.01 billion, down 29 percent reported and 32 percent currency-neutral (Nike via MoneyTimes)."
+        },
+        {
+          "label": "Guidance",
+          "value": "Full-year revenue decline in high-single digits reaffirmed; adjusted EPS $1.15 to $1.35 (Nike via Zacks)."
+        }
+      ],
+      "key_finding": "Nike's turnaround is being weighed down most by China, where sales fell far faster than in any other region and the marketplace reset continues into January.",
+      "sources": [
+        {
+          "title": "Nike Misses Estimates as Sales Fall 11% and China Slump Deepens (MoneyTimes)",
+          "url": "https://www.moneytimes.com/articles/60813/20261218/nike-misses-estimates-sales-fall-11-china-slump-deepens.htm"
+        },
+        {
+          "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3048074/nike-q2-earnings-beat-estimates-sales-decline-11-china-weighs"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261218-1530-fda-trialblazer-overhaul",
       "observed_at": "2026-12-18T15:34:29-05:00",
@@ -80,127 +203,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1530-carnival-record-results",
-      "observed_at": "2026-12-18T15:34:29-05:00",
-      "title": "Carnival posts record full-year revenue and raises its dividend by a third",
-      "summary": "Carnival Corporation reported record fourth-quarter revenue of $6.5 billion and record full-year revenue of $27.7 billion, with all-time high adjusted net income of $3.1 billion. Fourth-quarter adjusted earnings of $0.24 a share beat September guidance by 20 percent on strong close-in demand. Carnival raised its quarterly dividend by 33 percent and said nearly two-thirds of its 2027 capacity is already booked.",
-      "tickers": [
-        "CCL"
-      ],
-      "sectors": [
-        "Consumer",
-        "Travel"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Full year",
-          "value": "Record revenue of $27.7 billion and all-time high adjusted net income of $3.1 billion; net income $3.0 billion (Carnival via PR Newswire)."
-        },
-        {
-          "label": "Fourth quarter",
-          "value": "Record revenue of $6.5 billion; adjusted EPS $0.24, outperforming September guidance by 20 percent (Carnival)."
-        },
-        {
-          "label": "Capital returns",
-          "value": "Quarterly dividend raised 33 percent; $2.2 billion returned to shareholders and debt reduced by $3.6 billion in 2026 (Carnival)."
-        }
-      ],
-      "key_finding": "Cruise demand is still setting records into 2027 bookings, giving Carnival room to raise its payout while cutting debt.",
-      "sources": [
-        {
-          "title": "Carnival Corporation outperforms guidance, delivering best ever full year revenues, net yields and adjusted net income (PR Newswire via TradingView)",
-          "url": "https://www.tradingview.com/news/prnewswire:a4dd0c3123907:0-carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income/"
-        },
-        {
-          "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Carnival Surges (Investor’s Business Daily)",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-survey-micron-stock-mu-earnings/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1530-umich-sentiment-final-564",
-      "observed_at": "2026-12-18T15:34:29-05:00",
-      "title": "Consumer sentiment final reading rises to 56.4, a ten-month high",
-      "summary": "The University of Michigan's final consumer sentiment index for December rose to 56.4, above the preliminary 55.7 and up from 51.5 in November. Current conditions rose to 52.9 and expectations to 58.7. Year-ahead inflation expectations held at 3.5 percent, down from 3.7 percent in November, and long-run expectations eased to 3.2 percent. The survey director called the improvement tentative amid substantial uncertainty.",
-      "tickers": [],
-      "sectors": [
-        "Macro",
-        "Consumer"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Headline",
-          "value": "Final December sentiment 56.4, versus 55.7 preliminary and 51.5 in November (University of Michigan via Reuters)."
-        },
-        {
-          "label": "Components",
-          "value": "Current conditions 52.9, up from 49.4 in November; expectations 58.7, up from 52.9 (University of Michigan)."
-        },
-        {
-          "label": "Inflation expectations",
-          "value": "One-year 3.5%, down from 3.7% in November; five-year 3.2%, down from 3.3% (Reuters)."
-        }
-      ],
-      "key_finding": "Households ended 2026 less gloomy and with lower inflation expectations, but sentiment remains below its level before the February conflict began.",
-      "sources": [
-        {
-          "title": "US consumer sentiment improves in December (Reuters via Kitco)",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/us-consumer-sentiment-improves-december-inflation-concerns-remain"
-        },
-        {
-          "title": "US UMich final December consumer sentiment 56.4 vs 55.7 expected (investingLive)",
-          "url": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1430-ferc-miso-transmission",
-      "observed_at": "2026-12-18T14:34:08-05:00",
-      "title": "FERC rejects five-state complaint, clearing MISO's $21.8 billion transmission plan",
-      "summary": "The Federal Energy Regulatory Commission rejected a complaint from five states challenging MISO's $21.8 billion Tranche 2.1 transmission portfolio, preserving cost sharing across 24 projects and 3,631 miles of lines. MISO estimates benefits up to three and a half times the cost, enabling nearly 116 gigawatts of new generation across 15 states from Louisiana to Michigan.",
-      "tickers": [],
-      "sectors": [
-        "Power and grid",
-        "Transmission"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Decision",
-          "value": "FERC denied the five-state Section 206 complaint at its December 17 open meeting, finding MISO reasonably determined net benefits (EDF, PGI)."
-        },
-        {
-          "label": "Portfolio",
-          "value": "24 projects, 3,631 miles, estimated cost nearly $22 billion; benefits as high as $80 billion for over 45 million homes (EDF)."
-        },
-        {
-          "label": "Generation enabled",
-          "value": "Nearly 116 gigawatts of new generation enabled across the MISO footprint (Clean Grid Alliance via EDF)."
-        }
-      ],
-      "key_finding": "The Midwest's biggest regional grid upgrade survives its legal challenge: cost allocation stands, so the 24-project transmission build can proceed.",
-      "sources": [
-        {
-          "title": "FERC supports 24 transmission projects, unlocking affordable and clean power for the Midwest and Louisiana (EDF)",
-          "url": "https://www.edf.org/media/ferc-supports-24-transmission-projects-unlocking-affordable-and-clean-power-midwest-and"
-        },
-        {
-          "title": "Power Grid Insights — Daily Grid Briefing, December 18, 2026",
-          "url": "https://pgi-web.pages.dev/briefings/2026-12-18"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-18T15:34:29-05:00",
+  "last_checked_at": "2026-12-18T17:50:04-05:00",
   "last_check_status": "new_findings"
 }
