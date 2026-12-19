@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-19T17:33:37-05:00",
-  "as_of_et": "December 19, 2026 at 5:33 PM UTC-05:00",
+  "generated_at": "2026-12-19T18:32:45-05:00",
+  "as_of_et": "December 19, 2026 at 6:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261219-1830-hormuz-traffic-ban-storms",
+      "observed_at": "2026-12-19T18:32:45-05:00",
+      "title": "Iran bans Hormuz ship traffic until Sunday morning over storms",
+      "summary": "Iran's Hormozgan province has banned vessel traffic through the Strait of Hormuz from Saturday evening until Sunday morning, citing severe storms, high waves and red and orange marine warnings. Port arrivals and departures are also suspended. Authorities are expected to review the closure Sunday morning as conditions ease. The pause adds a formal halt to a day when Iran's Revolutionary Guards said four tankers caught fire in the strait.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Closure window",
+          "value": "Ship traffic banned from Saturday evening until Sunday morning, December 20, with port arrivals and departures suspended."
+        },
+        {
+          "label": "Weather",
+          "value": "Winds near 60 kilometres per hour and waves above 2.5 metres forecast; red-level warnings cover Bandar Abbas, Qeshm, Hormuz and nearby islands."
+        },
+        {
+          "label": "Context",
+          "value": "Closure follows the Guards' claim that four tankers caught fire in the strait on Saturday; the mine explanation for the fires remains unverified."
+        }
+      ],
+      "key_finding": "Hormuz transit is now formally halted until Sunday morning on weather grounds, on top of the day's tanker fires, so any backlog or delay will first show when crude trading resumes.",
+      "sources": [
+        {
+          "title": "DeskTerminal — Iran Closes Strait of Hormuz Until Sunday as Four Tankers Burn",
+          "url": "https://deskterminal.com/news/iran-closes-strait-of-hormuz-until-sunday-as-four-tankers-burn-691ji"
+        },
+        {
+          "title": "NaboraJS — Two Oil Tankers Ablaze in Strait of Hormuz as Iran Blames Naval Mines",
+          "url": "https://blog.naborajs.me/articles/two-oil-tankers-ablaze-in-strait-of-hormuz-as-iran-blames-naval-mines-6c0ff322fd"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261219-1730-hormuz-tanker-explosions-four",
       "observed_at": "2026-12-19T17:33:37-05:00",
@@ -182,58 +224,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261219-0930-iran-petroleum-sanctions",
-      "observed_at": "2026-12-19T09:33:05-05:00",
-      "title": "New Iran petroleum sanctions add to tanker-cost pressure",
-      "summary": "OFAC announced new Iran petroleum and petrochemical trade measures Friday, including a wind-down license. Reuters separately reported Goldman Sachs expects elevated freight costs until the regional conflict ends, citing constrained tanker availability. These are policy and cost signals, not proof of an incremental physical supply loss.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Policy",
-          "value": "December 18 OFAC designations and wind-down license."
-        },
-        {
-          "label": "Market context",
-          "value": "Friday WTI settled near $81.25 and Brent near $90; both gained more than 5% on the week."
-        },
-        {
-          "label": "Next checks",
-          "value": "Cargo departures, tanker availability, freight and insurance, and implementation of sanctions."
-        }
-      ],
-      "key_finding": "Sanctions and freight constraints reinforce supply-risk monitoring, while actual cargo flows remain the decisive confirmation.",
-      "sources": [
-        {
-          "title": "OFAC actions",
-          "url": "https://ofac.treasury.gov/recent-actions/20261218/"
-        },
-        {
-          "title": "Reuters freight outlook",
-          "url": "https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139"
-        },
-        {
-          "title": "EnergyNow closing prices",
-          "url": "https://energynow.ca/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
-        },
-        {
-          "title": "MARAD advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-19T17:33:37-05:00",
+  "last_checked_at": "2026-12-19T18:32:45-05:00",
   "last_check_status": "new_findings"
 }

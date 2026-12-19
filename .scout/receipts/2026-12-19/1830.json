@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "slot": "2026-12-19T18:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "2d1a651f829b4a148598dc1da6c1ba7e",
+  "started_at": "2026-12-19T18:32:45-05:00",
+  "completed_at": "2026-12-19T18:32:45-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-19-02",
+  "feed_blob_sha": "ef053b704ea1c45348021eb571c6f28456ec1761",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261219-1830-hormuz-traffic-ban-storms",
+      "url": "https://deskterminal.com/news/iran-closes-strait-of-hormuz-until-sunday-as-four-tankers-burn-691ji",
+      "final_url": "https://deskterminal.com/news/iran-closes-strait-of-hormuz-until-sunday-as-four-tankers-burn-691ji",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
