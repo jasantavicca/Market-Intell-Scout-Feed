@@ -1,8 +1,96 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-19T09:33:05-05:00",
-  "as_of_et": "December 19, 2026 at 09:33 AM UTC-05:00",
+  "generated_at": "2026-12-19T10:56:13-05:00",
+  "as_of_et": "December 19, 2026 at 10:56 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261219-1030-hormuz-tankers-mine-claim",
+      "observed_at": "2026-12-19T10:56:13-05:00",
+      "title": "Iran says two tankers hit mines in Hormuz; mine claim disputed",
+      "summary": "Iran's Revolutionary Guard Navy said Saturday two oil tankers exploded, caught fire and were abandoned after striking naval mines on unauthorized routes in the Strait of Hormuz. The vessels were not named and the claim was not independently confirmed. An AFP review of about 200 Hormuz attack reports found none citing a mine strike, with experts pointing to drone and missile strikes instead.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "unverified",
+      "observations": [
+        {
+          "label": "Claim",
+          "value": "Two tankers ablaze, one north of Al Ghanam Island, one in the eastern strait."
+        },
+        {
+          "label": "Verification",
+          "value": "No vessel names, flags or crews disclosed; no independent confirmation yet."
+        },
+        {
+          "label": "Next checks",
+          "value": "UKMTO or maritime confirmation, vessel identities, and damage location above or below the waterline."
+        }
+      ],
+      "key_finding": "The tanker incidents remain unverified, and the mine explanation conflicts with AFP's review of the wider attack record.",
+      "sources": [
+        {
+          "title": "Xinhua on IRGC statement",
+          "url": "https://english.news.cn/20261219/06a6cd78c0744d73ba7b101de75e9974/c.html"
+        },
+        {
+          "title": "The Diplomatic Insight",
+          "url": "https://thediplomaticinsight.com/iran-says-two-oil-tankers-catch-fire-after-striking-mines-hormuz/"
+        },
+        {
+          "title": "AFP analysis via Al-Monitor",
+          "url": "https://aped.fi/app/news/afp-analysis-finds-no-evidence-of-mine-strikes-in-strait-of-hormuz-attacks-evt_fe4f7e4dfdbd747e6dbfed10e4f9a56e"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261219-1030-bitcoin-above-47000",
+      "observed_at": "2026-12-19T10:56:13-05:00",
+      "title": "Bitcoin tops $47,000 Saturday as short positions are liquidated",
+      "summary": "Bitcoin rose more than 6% over 24 hours to above $47,000 on Saturday, while ether gained about 8.5% to near $1,565. CoinGlass data reported by multiple outlets put liquidated short positions at about $171.6 million for bitcoin and $141.8 million for ether. US spot bitcoin funds recorded about $12.6 million of inflows on Friday, ending a six-session outflow streak.",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
+      "sectors": [
+        "Crypto markets",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Bitcoin",
+          "value": "Above $47,000, up more than 6% over 24 hours."
+        },
+        {
+          "label": "Liquidations",
+          "value": "About $313 million in bitcoin and ether short positions liquidated."
+        },
+        {
+          "label": "Fund flows",
+          "value": "US spot bitcoin funds took in about $12.6 million Friday after six outflow sessions."
+        }
+      ],
+      "key_finding": "Weekend crypto prices moved sharply higher alongside heavy short liquidations, while fund flows only modestly turned positive.",
+      "sources": [
+        {
+          "title": "Bitcoin.com News",
+          "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+        },
+        {
+          "title": "PlainBTC",
+          "url": "https://plainbtc.com/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261219-0930-iran-petroleum-sanctions",
       "observed_at": "2026-12-19T09:33:05-05:00",
@@ -125,101 +213,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261219-0930-biotech-manufacturing-crls",
-      "observed_at": "2026-12-19T09:33:05-05:00",
-      "title": "Hansa and Camurus disclose FDA manufacturing-related setbacks",
-      "summary": "Hansa Biopharma and Camurus reported complete response letters for imlifidase and CAM2029 respectively, citing manufacturing inspection deficiencies. Camurus said its proposed switch to a US manufacturer was not reviewed in this cycle. Hansa separately reported EMA validation of its European full-authorization application. Weekend announcements may affect the next trading session; no price reaction is yet established.",
-      "tickers": [
-        "HNSA",
-        "CAMX"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "US approvals",
-          "value": "Both applications declined in current form."
-        },
-        {
-          "label": "Next checks",
-          "value": "Remediation, resubmission acceptance and revised review deadlines."
-        }
-      ],
-      "key_finding": "Contract manufacturing compliance is a material launch-timing risk even where companies report no new clinical concerns.",
-      "sources": [
-        {
-          "title": "Hansa announcement",
-          "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/"
-        },
-        {
-          "title": "Camurus announcement",
-          "url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/"
-        },
-        {
-          "title": "Reuters on Camurus",
-          "url": "https://y94.com/2026/12/18/us-fda-declines-to-approve-camurus-hormone-disorder-drug-again/"
-        },
-        {
-          "title": "Medical Daily on Hansa",
-          "url": "https://www.medicaldaily.com/imlifidase-fda-manufacturing-deficiencies-approval-delay-482595"
-        },
-        {
-          "title": "Hansa EU update",
-          "url": "https://www.hansabiopharma.com/media/press-releases/?year=2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261219-0930-boj-ecb-rates",
-      "observed_at": "2026-12-19T09:33:05-05:00",
-      "title": "BOJ and ECB tighten while Friday stock rally broadens",
-      "summary": "The Bank of Japan voted to raise its overnight rate target to 1.5% effective Monday, following the ECB's Thursday 25-basis-point rate increase. Reuters reported the yen pared early gains Friday even as major equity indexes advanced. Higher policy rates may constrain valuations, but the currency response remains inconclusive.",
-      "tickers": [],
-      "sectors": [
-        "International markets",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Japan",
-          "value": "1.5% target effective December 21."
-        },
-        {
-          "label": "Euro area",
-          "value": "25 basis point hike December 17."
-        },
-        {
-          "label": "Next checks",
-          "value": "Yen and euro performance, sovereign yields and next-week US inflation data."
-        }
-      ],
-      "key_finding": "Global monetary tightening remains a counterweight to the equity rebound.",
-      "sources": [
-        {
-          "title": "Bank of Japan",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-        },
-        {
-          "title": "ECB",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://live.euronext.com/en/financial-news/stocks-jump-more-1-yen-briefly-strengthens-after-boj-hike"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-19T09:33:05-05:00",
+  "last_checked_at": "2026-12-19T10:56:13-05:00",
   "last_check_status": "new_findings"
 }
