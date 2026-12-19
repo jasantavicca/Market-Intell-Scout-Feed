@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-19T16:52:25-05:00",
-  "as_of_et": "December 19, 2026 at 4:52 PM UTC-05:00",
+  "generated_at": "2026-12-19T17:33:37-05:00",
+  "as_of_et": "December 19, 2026 at 5:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261219-1730-hormuz-tanker-explosions-four",
+      "observed_at": "2026-12-19T17:33:37-05:00",
+      "title": "Iran's Guards say Hormuz tanker explosions today rise to four",
+      "summary": "Iran's Revolutionary Guards said Saturday afternoon that explosions hit two more tankers conducting ship-to-ship crude transfers east of the Strait of Hormuz, bringing the total hit today to four. The Guards said the first two struck naval mines on routes they call unauthorized and were abandoned ablaze. No vessel names, flags or casualties were reported, the claim has not been independently confirmed, and an AFP review of about 200 attack reports found none mentioning a mine strike.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Total today",
+          "value": "Four tankers, per the Guards' second statement Saturday: two in the strait and two more during ship-to-ship transfers east of it."
+        },
+        {
+          "label": "Mine claim disputed",
+          "value": "The Guards attribute the first two to naval mines; AFP's review of about 200 incident reports found none mentioning a mine strike, with experts pointing instead to drone or missile attacks."
+        },
+        {
+          "label": "Unconfirmed",
+          "value": "No vessel names, flags, crew status or casualties reported, and no independent confirmation as of this check."
+        }
+      ],
+      "key_finding": "The claimed count of tankers hit in Hormuz today has doubled to four, keeping transit risk elevated even though the mine explanation and the damage itself remain unconfirmed.",
+      "sources": [
+        {
+          "title": "Minuta Prima — Revolutionary Guards: Tankers Hit by Explosions in Strait of Hormuz Today Rise to Four",
+          "url": "https://minutaprima.com/en/news/2026-12-19-site-dunya-3-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak"
+        },
+        {
+          "title": "Dossier — Two tankers burn in Hormuz; mine claim disputed",
+          "url": "https://dossier.themuslim.company/article/two-tankers-burn-in-hormuz-mine-claim-disputed/"
+        },
+        {
+          "title": "Hamer Intel — Multiple Tanker Explosions Escalate Strait of Hormuz Risk",
+          "url": "https://hamerintel.com/data/alerts/34124"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261219-1630-houthis-red-sea-ports-warning",
       "observed_at": "2026-12-19T16:52:25-05:00",
@@ -186,45 +232,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261219-0930-bis-entity-list",
-      "observed_at": "2026-12-19T09:33:05-05:00",
-      "title": "US expands export blacklist by 47 entities across 12 destinations",
-      "summary": "A BIS final rule effective December 18 adds 47 entities across 12 jurisdictions to the Entity List and modifies three existing entries. Reuters reports the additions include Megaspeed Indonesia amid chip-diversion concerns. The action heightens compliance exposure for AI server supply chains; financial impacts are not yet quantified.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Scope",
-          "value": "47 added entities, three modified entries."
-        },
-        {
-          "label": "Next checks",
-          "value": "Supplier compliance disclosures, licensing and regional server orders."
-        }
-      ],
-      "key_finding": "Export compliance now merits closer monitoring across Asian AI hardware distribution.",
-      "sources": [
-        {
-          "title": "Federal Register public inspection rule",
-          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.marketscreener.com/news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-ce7850d2da8bf121"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-19T16:52:25-05:00",
+  "last_checked_at": "2026-12-19T17:33:37-05:00",
   "last_check_status": "new_findings"
 }

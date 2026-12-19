@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "slot": "2026-12-19T17:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "5b59dc2905ae4028bb6198f7156793f7",
+  "started_at": "2026-12-19T17:33:37-05:00",
+  "completed_at": "2026-12-19T17:33:37-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-19-02",
+  "feed_blob_sha": "a9f47adeb1048d28ba4e18de61d1887550fffa6f",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261219-1730-hormuz-tanker-explosions-four",
+      "url": "https://minutaprima.com/en/news/2026-12-19-site-dunya-3-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak",
+      "final_url": "https://minutaprima.com/en/news/2026-12-19-site-dunya-3-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
