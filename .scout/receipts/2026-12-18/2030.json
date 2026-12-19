@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "slot": "2026-12-18T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "b278867cc3464bdaba1f18aa514de8b2",
+  "started_at": "2026-12-18T20:33:00-05:00",
+  "completed_at": "2026-12-18T20:33:36-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "3378ce184c312417f32c6436d89ef695fd8c0e80",
+  "feed_blob_sha": "aea169b66d02abac22701c5a78adba6df0770d21",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261218-2030-berlin-maritime-statement",
+      "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2815980-2815980",
+      "final_url": "https://www.auswaertiges-amt.de/en/newsroom/news/2815980-2815980",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261218-2030-reddit-licensing",
+      "url": "https://redditinc.com/news/data-licensing-update",
+      "final_url": "https://redditinc.com/news/data-licensing-update",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261218-2030-green-chile-pipeline",
+      "url": "https://www.abqjournal.com/business/feds-approve-pipeline-to-fuel-project-jupiter-data-center/3183295",
+      "final_url": "https://www.abqjournal.com/business/feds-approve-pipeline-to-fuel-project-jupiter-data-center/3183295",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261218-2030-rig-count",
+      "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
+      "final_url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

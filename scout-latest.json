@@ -1,8 +1,179 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-18T17:50:04-05:00",
-  "as_of_et": "December 18, 2026 at 05:50 PM UTC-05:00",
+  "generated_at": "2026-12-18T20:33:36-05:00",
+  "as_of_et": "December 18, 2026 at 08:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261218-2030-berlin-maritime-statement",
+      "observed_at": "2026-12-18T20:33:36-05:00",
+      "title": "Eight nations issue joint maritime security statement as energy shares outperform",
+      "summary": "Eight foreign ministers meeting in Berlin called for safe navigation through Hormuz and Bab al-Mandab and supported diplomatic de-escalation. Friday closing price data showed XLE up 2.32% and XOP up 2.08%, versus the S&P 500's 1.46% gain. The statement does not establish a change in actual shipping flows.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Diplomacy",
+          "value": "Joint statement issued December 18; no verified operational change."
+        },
+        {
+          "label": "Market confirmation",
+          "value": "Energy ETFs outperformed the S&P 500 Friday."
+        },
+        {
+          "label": "Next checks",
+          "value": "Loaded cargo departures, freight and insurance, and concrete security arrangements."
+        }
+      ],
+      "key_finding": "Energy equity relative strength improved, but diplomacy and physical-flow evidence remain distinct.",
+      "sources": [
+        {
+          "title": "German foreign ministry joint statement",
+          "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2815980-2815980"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/3b9c8cabeea340f2e2840462fc15b3e0"
+        },
+        {
+          "title": "XLE history",
+          "url": "https://finance.yahoo.com/quote/XLE/history/"
+        },
+        {
+          "title": "XOP history",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
+        },
+        {
+          "title": "Reuters market close",
+          "url": "https://www.lse.co.uk/news/us-stocks-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-9rxt3shb1jqs402.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-2030-reddit-licensing",
+      "observed_at": "2026-12-18T20:33:36-05:00",
+      "title": "Reddit rallies as Google licensing talks continue",
+      "summary": "Reddit confirmed its existing Google data agreement is entering its final 120-day period, with payments continuing under current terms. Barron's reported shares rose 7.5% Friday. A longer-term agreement remains unannounced, leaving licensing economics and search referral traffic uncertain.",
+      "tickers": [
+        "RDDT",
+        "GOOGL"
+      ],
+      "sectors": [
+        "Software",
+        "AI data licensing"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Current agreement",
+          "value": "Existing terms continue for the final 120 days."
+        },
+        {
+          "label": "Next checks",
+          "value": "Renewal terms, usage-based pricing and referral traffic."
+        }
+      ],
+      "key_finding": "The rally reflects relief over ongoing negotiations rather than a completed renewal.",
+      "sources": [
+        {
+          "title": "Reddit announcement",
+          "url": "https://redditinc.com/news/data-licensing-update"
+        },
+        {
+          "title": "Barrons",
+          "url": "https://www.barrons.com/articles/reddit-stock-google-partnwership-ai-a20b3ff1"
+        },
+        {
+          "title": "WSJ closing coverage",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-2030-green-chile-pipeline",
+      "observed_at": "2026-12-18T20:33:36-05:00",
+      "title": "FERC authorizes dedicated gas pipeline for AI campus",
+      "summary": "FERC authorized Transwestern's Green Chile project December 17, designed for up to 400,000 dekatherms per day of firm gas supply for a New Mexico data-center campus. Local reporting identifies an Oracle subsidiary as the sole contracted shipper. Authorization does not establish operating capacity.",
+      "tickers": [
+        "ET",
+        "ORCL"
+      ],
+      "sectors": [
+        "Data-center power",
+        "Natural gas infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Capacity",
+          "value": "400,000 dekatherms per day."
+        },
+        {
+          "label": "Next checks",
+          "value": "Construction, permit conditions and generation commissioning."
+        }
+      ],
+      "key_finding": "Dedicated fuel supply is an increasingly consequential part of AI infrastructure development.",
+      "sources": [
+        {
+          "title": "FERC announcement",
+          "url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
+        },
+        {
+          "title": "Albuquerque Journal",
+          "url": "https://www.abqjournal.com/business/feds-approve-pipeline-to-fuel-project-jupiter-data-center/3183295"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261218-2030-rig-count",
+      "observed_at": "2026-12-18T20:33:36-05:00",
+      "title": "US drilling rig count rises to 612",
+      "summary": "Baker Hughes reported four additional US rigs for the week ending December 18, bringing the total to 612, up 70 year over year. Reuters reported oil rigs rose to 476 while gas rigs remained at 126. This is a leading activity indicator, not immediate production growth.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Weekly count",
+          "value": "612 total, +4 weekly; 476 oil rigs."
+        },
+        {
+          "label": "Next checks",
+          "value": "Completion activity and EIA output estimates."
+        }
+      ],
+      "key_finding": "Higher drilling activity provides a domestic supply-side counterweight to geopolitical risk.",
+      "sources": [
+        {
+          "title": "Baker Hughes",
+          "url": "https://rigcount.bakerhughes.com/"
+        },
+        {
+          "title": "Reuters via BOE Report",
+          "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261218-1730-markets-close-third-gain",
       "observed_at": "2026-12-18T17:50:04-05:00",
@@ -45,166 +216,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1730-oil-biggest-weekly-gain",
-      "observed_at": "2026-12-18T17:50:04-05:00",
-      "title": "Oil posts biggest weekly gain in two months as tanker attacks lift risk premium",
-      "summary": "Oil posted its biggest weekly gain in two months as traders weighed attacks on tankers in the Middle East against evidence that Gulf exports kept flowing. Brent for February settled up 36 cents at $90.02 a barrel and West Texas Intermediate for January settled down 26 cents at $81.25 a barrel, after rising almost 7 percent in the previous two sessions. Middle East shipments stayed near pre-war levels in early December.",
-      "tickers": [],
-      "sectors": [
-        "Oil and shipping",
-        "Energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Settlement",
-          "value": "Brent February settled at $90.02 a barrel, up 36 cents; WTI January settled at $81.25, down 26 cents (Rigzone)."
-        },
-        {
-          "label": "Week",
-          "value": "Biggest weekly gain in two months after rising almost 7 percent in the previous two sessions (Rigzone)."
-        },
-        {
-          "label": "Flows",
-          "value": "Middle East shipments near pre-war levels of about 23 million barrels a day in early December, Kpler data via Rigzone; at least eight tankers hit on Thursday, Reuters via Euronext."
-        }
-      ],
-      "key_finding": "Tanker attacks lifted the oil risk premium for the week, but reported Gulf flows near pre-war levels limited the move at settlement on Friday.",
-      "sources": [
-        {
-          "title": "Oil Posts Biggest Weekly Gain in Two Months (Rigzone)",
-          "url": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/"
-        },
-        {
-          "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium (Reuters via Euronext)",
-          "url": "https://live.euronext.com/en/financial-news/oil-heads-5-weekly-gain-middle-east-tanker-attacks-reboot-risk-premium"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1730-nike-china-slump",
-      "observed_at": "2026-12-18T17:50:04-05:00",
-      "title": "Nike sales fall 11 percent as Greater China drops 29 percent",
-      "summary": "Nike reported fiscal second-quarter revenue of $11.02 billion, down 11 percent from a year earlier and short of analyst expectations, as sales fell in every region. Greater China revenue dropped 29 percent to about $1.01 billion, the steepest regional decline, and net income fell 31 percent to $543 million, or $0.37 a share. Nike reaffirmed guidance for a high-single-digit full-year revenue decline.",
-      "tickers": [
-        "NKE"
-      ],
-      "sectors": [
-        "Consumer",
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Revenue",
-          "value": "$11.02 billion, down 11 percent year over year, versus about $11.10 billion expected (Reuters via MoneyTimes, Zacks)."
-        },
-        {
-          "label": "Greater China",
-          "value": "Revenue $1.01 billion, down 29 percent reported and 32 percent currency-neutral (Nike via MoneyTimes)."
-        },
-        {
-          "label": "Guidance",
-          "value": "Full-year revenue decline in high-single digits reaffirmed; adjusted EPS $1.15 to $1.35 (Nike via Zacks)."
-        }
-      ],
-      "key_finding": "Nike's turnaround is being weighed down most by China, where sales fell far faster than in any other region and the marketplace reset continues into January.",
-      "sources": [
-        {
-          "title": "Nike Misses Estimates as Sales Fall 11% and China Slump Deepens (MoneyTimes)",
-          "url": "https://www.moneytimes.com/articles/60813/20261218/nike-misses-estimates-sales-fall-11-china-slump-deepens.htm"
-        },
-        {
-          "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs (Zacks)",
-          "url": "https://www.zacks.com/stock/news/3048074/nike-q2-earnings-beat-estimates-sales-decline-11-china-weighs"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1530-fda-trialblazer-overhaul",
-      "observed_at": "2026-12-18T15:34:29-05:00",
-      "title": "FDA proposes first major clinical trial overhaul in nearly 40 years",
-      "summary": "The Food and Drug Administration proposed the first major overhaul of its clinical trial rules in nearly 40 years, requiring risk-based quality management from sponsors and clarifying oversight for novel trial designs. The agency also selected nine sponsor and research institution pairs, from more than 100 applications, for an Expedited IND pilot meant to shorten the path to first-in-human trials. The rule is a proposal, not a final regulation.",
-      "tickers": [],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Proposed rule",
-          "value": "First major revision since 1987; sponsors must manage risks in proportion to their impact on participants and result reliability (FDA via GSM)."
-        },
-        {
-          "label": "Pilot",
-          "value": "Nine sponsor and Qualified Research Institution pairs selected from over 100 applications for the Expedited IND Pilot Program (FDA)."
-        },
-        {
-          "label": "Next step",
-          "value": "Proposal scheduled for the Federal Register on December 21, with comments due 90 days after publication (Trend and Ticker)."
-        }
-      ],
-      "key_finding": "Washington is trying to speed first-in-human trials without giving up FDA oversight: a modernized rulebook plus a nine-team pilot to test faster IND preparation.",
-      "sources": [
-        {
-          "title": "FDA Proposes First Major Overhaul of Clinical Trial Rules in Nearly 40 Years, Selects Nine Pairs for Expedited IND Pilot (GSM Global News)",
-          "url": "https://gsmglobalnews.com/article/d20261218-rt0915-fdatrial1.html"
-        },
-        {
-          "title": "FDA clinical trial rule overhaul proposed for drug sponsors (Trend and Ticker)",
-          "url": "https://trendandticker.com/news/markets/pharma/2026-12-18/fda-proposes-clinical-trial-rule-overhaul-form-1572"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261218-1530-huawei-2m-ai-chips-2027",
-      "observed_at": "2026-12-18T15:34:29-05:00",
-      "title": "Huawei targets over 2 million AI chips in 2027, with memory the binding constraint",
-      "summary": "Huawei aims to double its AI chip shipments to more than 2 million in 2027, three people familiar with the matter told Reuters, after shipping more than 1 million Ascend chips in 2026. The figure was given to suppliers as planning guidance, not a delivery forecast. Shortages of high-bandwidth memory and limited domestic manufacturing capacity could prevent Huawei from reaching the target.",
-      "tickers": [],
-      "sectors": [
-        "Semiconductors and AI",
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Target",
-          "value": "More than 2 million AI chips in 2027, roughly double 2026 shipments of over 1 million Ascend units (Reuters)."
-        },
-        {
-          "label": "Memory constraint",
-          "value": "China's domestic HBM3E supply could support only about 800,000 AI accelerators in 2027, with CXMT yields around 40% (Morgan Stanley via Reuters)."
-        },
-        {
-          "label": "Manufacturing",
-          "value": "Target depends on improved production and quality from Chinese partners, particularly SMIC (Reuters)."
-        }
-      ],
-      "key_finding": "Huawei's plan to take Nvidia's China share runs into arithmetic: domestic memory supply supports well under half its 2 million chip target for 2027.",
-      "sources": [
-        {
-          "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal (Reuters via Inside Telecom)",
-          "url": "https://insidetelecom.com/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal/"
-        },
-        {
-          "title": "Exclusive-Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say (Reuters via Northland News Radio)",
-          "url": "https://northlandnewsradio.com/2026/12/17/exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-18T17:50:04-05:00",
+  "last_checked_at": "2026-12-18T20:33:36-05:00",
   "last_check_status": "new_findings"
 }
