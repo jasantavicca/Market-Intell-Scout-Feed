@@ -1,26 +1,26 @@
 {
-  "base": "cedab1084261b30d3d8aac9282623cdb63eadfa8",
+  "base": "cce1d8304af4e8262173baeae992c2d62439b1c0",
   "sweep": {
-    "slot": "2026-12-20T08:30:00-05:00",
+    "slot": "2026-12-20T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-20T08:54:57-05:00",
-    "completed_at": "2026-12-20T08:55:53-05:00",
+    "started_at": "2026-12-20T09:52:17-05:00",
+    "completed_at": "2026-12-20T09:53:52-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Micron fiscal Q1 results and prepared remarks, Friday market reporting and the BIS Entity List rule.",
-      "software_networking": "Reviewed Oracle's cloud and software segment earnings and reporting on AI software, networking and export exposure. No new standalone company finding selected.",
-      "power_grid": "Checked reporting on FERC's PJM co-location decision and PJM's summer reliability warning, including the scope of potential emergency curtailments.",
-      "healthcare": "Checked FDA novel-drug and TrialBlazer notices plus the Friday biotech catalyst recap and independent reporting on the proposed trial rule.",
-      "international": "Reviewed the Bank of Japan decision and Friday Reuters and BNY market recaps for yen, European and Asian equities and Asian ADR exposure.",
-      "oil_shipping": "Checked MARAD advisories, UKMTO/JMIC transit reporting, Hormuz and Red Sea claims, tanker freight, EIA commercial and SPR stocks, futures and energy ETF moves, and searched for updates to OFAC, DOE, API, CFTC, rig counts, IEA and OPEC. No verified fresh physical-flow change selected.",
-      "macro_markets": "Reviewed Friday index closes, small-cap participation, volatility and Treasury yields, and next week's short holiday trading calendar."
+      "oil_shipping": "Checked UKMTO/JMIC Hormuz transit and Gulf of Aden incident reporting, MARAD advisories, tanker/freight and physical-flow coverage, Friday Brent/WTI and XLE/XOP, EIA commercial inventories/SPR and refinery data, API inventory coverage, December IEA/OPEC outlooks, OFAC actions, CFTC positioning and Baker Hughes rig counts. No independently verified broad transit suspension or additional pipeline/refinery outage was established.",
+      "semiconductors_ai": "Reviewed Micron's results and Friday closing chip-market coverage, Nvidia's reversal, and the BIS Entity List rule already on the feed.",
+      "software_networking": "Reviewed Oracle's fiscal Q2 cloud capacity and deployment commentary and Friday networking/software coverage for Broadcom, Arista, Cisco and Palantir.",
+      "power_grid": "Checked FERC's December 17 co-location order, PJM's filing notice and reports on regional capacity and summer reliability.",
+      "healthcare": "Reviewed FDA's December 18 clinical trial proposal and pilot, diagnostic authorizations, cell and tissue guidance, and the week's drug announcements.",
+      "international": "Reviewed the Bank of Japan decision and yen response, Asia and Europe equity direction, and China demand and export controls affecting U.S.-listed issuers.",
+      "macro_markets": "Reviewed Friday closing index performance and small-cap participation, Treasury yields, volatility, Michigan consumer sentiment and BEA's holiday-week data calendar."
     },
     "items": [
       {
-        "id": "scout-20261220-0830-brent-weekly-rally",
-        "observed_at": "2026-12-20T08:55:53-05:00",
-        "title": "Brent gained 6.2% last week as Gulf shipping risk rose",
-        "summary": "Brent settled Friday at $90.02 a barrel and WTI at $81.25, up 6.2% and 5.2% for the week, respectively. Friday itself was mixed, with Brent up about 0.4% and WTI down about 0.3%. The weekly move shows a repricing of supply risk as attacks on Gulf shipping intensified. Confirmed transit and export data are needed to gauge any lasting loss of supply.",
+        "id": "scout-20261220-0930-gulf-of-aden-tanker-risk",
+        "observed_at": "2026-12-20T09:53:52-05:00",
+        "title": "Tanker off Djibouti remained afloat in revised UKMTO advisory",
+        "summary": "UK Maritime Trade Operations said the tanker struck on December 16 remained afloat and on fire in its revised advisory. The incident adds a shipping risk near the southern entrance to the Red Sea alongside the disruptions around Hormuz. Route diversions, freight rates and vessel counts will help establish whether the effects extend beyond the damaged tanker.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,96 +32,173 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Brent Friday settlement",
-            "value": "$90.02 per barrel, up 6.2% for the week."
+            "label": "Latest corroborated status",
+            "value": "UKMTO revised advisory and December 18 AP coverage reported the tanker remained afloat and on fire."
           },
           {
-            "label": "WTI Friday settlement",
-            "value": "$81.25 per barrel, up 5.2% for the week."
+            "label": "Market confirmation",
+            "value": "A wider disruption to oil flows or a sustained change in freight rates remains unverified."
           }
         ],
-        "key_finding": "Watch Sunday evening futures and updated transit counts for evidence that shipping risk is translating into a sustained supply disruption.",
+        "key_finding": "The tanker status is documented. Watch carrier notices and Bab el-Mandeb transits for a broader change in shipping activity.",
         "sources": [
           {
-            "title": "The Wall Street Journal | Friday crude settlements",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4"
+            "title": "UKMTO | Revised warning 250-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_250_26-update-001.pdf"
           },
           {
-            "title": "TankerBrief | Hormuz maritime reporting",
-            "url": "https://tankerbrief.com/strait-of-hormuz-status"
+            "title": "Associated Press | Tanker status off Djibouti",
+            "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-fire-fade43a9ffd568495b5039172e8136f8"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261220-0830-micron-memory-demand",
-        "observed_at": "2026-12-20T08:55:53-05:00",
-        "title": "Micron slid Friday despite record quarterly results",
-        "summary": "Micron reported $63.6 billion in quarterly revenue and guided to another record quarter. Reuters reported that the shares fell 7.5% in Friday morning trading after management flagged weaker consumer demand, financing constraints, export-license requirements and possible effects from tighter data-center regulations. The next check is whether weaker consumer memory demand affects pricing and margins while AI memory demand holds.",
+        "id": "scout-20261220-0930-iran-petroleum-sanctions",
+        "observed_at": "2026-12-20T09:53:52-05:00",
+        "title": "U.S. sanctions widen to Iranian petroleum trade intermediaries",
+        "summary": "The December 18 sanctions targeted businesses and individuals involved in trading Iranian petroleum and petrochemicals, including a customs broker, a shipping agent and vessel managers. The action increases compliance risk for counterparties. Export, loading and insurance data are needed to gauge any effect on physical supply.",
         "tickers": [
-          "MU"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Fiscal Q1 revenue",
-            "value": "$63.6 billion, per Micron's December 17 release."
-          },
-          {
-            "label": "Friday morning move",
-            "value": "Down 7.5% in Reuters' 10 a.m. ET update."
-          }
-        ],
-        "key_finding": "Micron's report points to different demand trends in consumer memory and AI memory. Watch pricing and margins for evidence that the split persists.",
-        "sources": [
-          {
-            "title": "Micron | Fiscal Q1 2027 earnings release",
-            "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
-          },
-          {
-            "title": "Reuters | Micron shares and outlook",
-            "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261220-0830-bis-entity-list-expansion",
-        "observed_at": "2026-12-20T08:55:53-05:00",
-        "title": "U.S. adds 47 entities to export-control list",
-        "summary": "The Bureau of Industry and Security added 47 entities to its Entity List and revised three entries in a rule effective December 18. BIS cited advanced-computing diversion concerns among several grounds for the additions. Licenses for the new entries generally face a presumption of denial. Watch for company disclosures about affected customers and orders.",
-        "tickers": [],
-        "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "Cloud computing"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Rule effective",
+            "label": "Action date",
             "value": "December 18, 2026."
           },
           {
-            "label": "Scope",
-            "value": "47 additions and three revised entries."
+            "label": "Affected services",
+            "value": "Customs brokerage, shipping agency and vessel management were among the services cited."
           }
         ],
-        "key_finding": "The rule adds compliance risk for affected counterparties in advanced computing supply chains. Company disclosures will help establish the effect on sales.",
+        "key_finding": "Track subsequent loading and export figures for a measurable impact on supply.",
         "sources": [
           {
-            "title": "Federal Register public inspection | Additions and Revisions to the Entity List",
-            "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+            "title": "U.S. Treasury OFAC | December 18 actions",
+            "url": "https://ofac.treasury.gov/recent-actions/20261218/"
           },
           {
-            "title": "KPMG | BIS Entity List additions and revisions",
-            "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-entity-list-additions-revisions.html"
+            "title": "Reuters | U.S. sanctions on Iran petroleum trade",
+            "url": "https://www.investing.com/news/world-news/us-issues-iranrelated-sanctions-targeting-petroleum-and-petrochemical-products-trade-5095447"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261220-0930-pjm-colocation-order",
+        "observed_at": "2026-12-20T09:53:52-05:00",
+        "title": "FERC keeps PJM's core rules for data centers built next to generators",
+        "summary": "FERC's December 17 order largely sustained its earlier decisions on large electricity users that locate next to power plants. It also accepted PJM's third compliance filing. Grid service and potential curtailment remain relevant when assessing construction schedules and power contracts for these projects.",
+        "tickers": [],
+        "sectors": [
+          "Utilities",
+          "Data-center power"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Docket",
+            "value": "EL25-49-003 and related dockets."
+          },
+          {
+            "label": "Next check",
+            "value": "PJM implementation filings and changes to individual project schedules or power contracts."
+          }
+        ],
+        "key_finding": "Power contracts and connection terms remain material to project economics and timing.",
+        "sources": [
+          {
+            "title": "FERC | December 17 PJM order",
+            "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+          },
+          {
+            "title": "TMC Insight | Independent coverage of the PJM order",
+            "url": "https://insight.tmcnet.com/insight/ferc-upholds-pjm-interconnection-data-center-rules-908841"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261220-0930-fda-clinical-trial-proposal",
+        "observed_at": "2026-12-20T09:53:52-05:00",
+        "title": "FDA proposes clinical trial rule changes and names nine pilot pairs",
+        "summary": "The FDA proposed updates to its clinical trial regulations on December 18 and selected nine sponsor–research institution pairs for a pilot aimed at speeding first-in-human studies. The proposal and pilot are separate actions. Watch the final rule and published pilot results for evidence that study starts become faster.",
+        "tickers": [],
+        "sectors": [
+          "Biotechnology",
+          "Clinical research"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Rule status",
+            "value": "Proposed on December 18."
+          },
+          {
+            "label": "Pilot participation",
+            "value": "Nine sponsor–research institution pairs selected."
+          }
+        ],
+        "key_finding": "The financial implications for drug developers depend on the final rule and how much time the pilot saves.",
+        "sources": [
+          {
+            "title": "FDA | Operation TrialBlazer announcement",
+            "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer"
+          },
+          {
+            "title": "STAT | Clinical trial proposal and pilot",
+            "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261220-0930-boj-policy-rate",
+        "observed_at": "2026-12-20T09:53:52-05:00",
+        "title": "Bank of Japan raises its policy rate to around 1.5%",
+        "summary": "The Bank of Japan raised its benchmark rate by 25 basis points Friday to around 1.5%, the highest in about 31 years. Reuters reported the yen rebounded from a four-month low intraday but was still headed for a losing session. The yen's next move matters for Japanese exporters and unhedged Japan equity exposure.",
+        "tickers": [
+          "EWJ",
+          "TM"
+        ],
+        "sectors": [
+          "International markets",
+          "Currencies"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Policy rate",
+            "value": "Around 1.50%, up 25 basis points on December 18."
+          },
+          {
+            "label": "Yen response",
+            "value": "Reuters reported an intraday rebound from a four-month low, with the yen still headed for a daily loss in its midafternoon update."
+          }
+        ],
+        "key_finding": "Watch the yen and Japanese yields when Asia opens to see how markets absorb the rate increase.",
+        "sources": [
+          {
+            "title": "Bank of Japan | December monetary policy decision",
+            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+          },
+          {
+            "title": "Associated Press | Japan's benchmark rate increase",
+            "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c"
+          },
+          {
+            "title": "Reuters | Friday currency markets",
+            "url": "https://www.fidelity.com/news/article/international/202612181536RTRSNEWSCOMBINED_L2N47T0UU_1"
           }
         ],
         "status": "new",
