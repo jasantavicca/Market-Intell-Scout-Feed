@@ -1,8 +1,119 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-20T07:56:44-05:00",
-  "as_of_et": "December 20, 2026 at 7:56 AM UTC-05:00",
+  "generated_at": "2026-12-20T08:55:53-05:00",
+  "as_of_et": "December 20, 2026 at 08:55 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261220-0830-brent-weekly-rally",
+      "observed_at": "2026-12-20T08:55:53-05:00",
+      "title": "Brent gained 6.2% last week as Gulf shipping risk rose",
+      "summary": "Brent settled Friday at $90.02 a barrel and WTI at $81.25, up 6.2% and 5.2% for the week, respectively. Friday itself was mixed, with Brent up about 0.4% and WTI down about 0.3%. The weekly move shows a repricing of supply risk as attacks on Gulf shipping intensified. Confirmed transit and export data are needed to gauge any lasting loss of supply.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Brent Friday settlement",
+          "value": "$90.02 per barrel, up 6.2% for the week."
+        },
+        {
+          "label": "WTI Friday settlement",
+          "value": "$81.25 per barrel, up 5.2% for the week."
+        }
+      ],
+      "key_finding": "Watch Sunday evening futures and updated transit counts for evidence that shipping risk is translating into a sustained supply disruption.",
+      "sources": [
+        {
+          "title": "The Wall Street Journal | Friday crude settlements",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4"
+        },
+        {
+          "title": "TankerBrief | Hormuz maritime reporting",
+          "url": "https://tankerbrief.com/strait-of-hormuz-status"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261220-0830-micron-memory-demand",
+      "observed_at": "2026-12-20T08:55:53-05:00",
+      "title": "Micron slid Friday despite record quarterly results",
+      "summary": "Micron reported $63.6 billion in quarterly revenue and guided to another record quarter. Reuters reported that the shares fell 7.5% in Friday morning trading after management flagged weaker consumer demand, financing constraints, export-license requirements and possible effects from tighter data-center regulations. The next check is whether weaker consumer memory demand affects pricing and margins while AI memory demand holds.",
+      "tickers": [
+        "MU"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Fiscal Q1 revenue",
+          "value": "$63.6 billion, per Micron's December 17 release."
+        },
+        {
+          "label": "Friday morning move",
+          "value": "Down 7.5% in Reuters' 10 a.m. ET update."
+        }
+      ],
+      "key_finding": "Micron's report points to different demand trends in consumer memory and AI memory. Watch pricing and margins for evidence that the split persists.",
+      "sources": [
+        {
+          "title": "Micron | Fiscal Q1 2027 earnings release",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "title": "Reuters | Micron shares and outlook",
+          "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261220-0830-bis-entity-list-expansion",
+      "observed_at": "2026-12-20T08:55:53-05:00",
+      "title": "U.S. adds 47 entities to export-control list",
+      "summary": "The Bureau of Industry and Security added 47 entities to its Entity List and revised three entries in a rule effective December 18. BIS cited advanced-computing diversion concerns among several grounds for the additions. Licenses for the new entries generally face a presumption of denial. Watch for company disclosures about affected customers and orders.",
+      "tickers": [],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Cloud computing"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Rule effective",
+          "value": "December 18, 2026."
+        },
+        {
+          "label": "Scope",
+          "value": "47 additions and three revised entries."
+        }
+      ],
+      "key_finding": "The rule adds compliance risk for affected counterparties in advanced computing supply chains. Company disclosures will help establish the effect on sales.",
+      "sources": [
+        {
+          "title": "Federal Register public inspection | Additions and Revisions to the Entity List",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+        },
+        {
+          "title": "KPMG | BIS Entity List additions and revisions",
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-entity-list-additions-revisions.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261220-0730-rubio-hormuz-flows-80-percent",
       "observed_at": "2026-12-20T07:56:44-05:00",
@@ -94,146 +205,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261219-1830-hormuz-traffic-ban-storms"
-    },
-    {
-      "id": "scout-20261219-1730-hormuz-tanker-explosions-four",
-      "observed_at": "2026-12-19T17:33:37-05:00",
-      "title": "Iran's Guards say Hormuz tanker explosions today rise to four",
-      "summary": "Iran's Revolutionary Guards said Saturday afternoon that explosions hit two more tankers conducting ship-to-ship crude transfers east of the Strait of Hormuz, bringing the total hit today to four. The Guards said the first two struck naval mines on routes they call unauthorized and were abandoned ablaze. No vessel names, flags or casualties were reported, the claim has not been independently confirmed, and an AFP review of about 200 attack reports found none mentioning a mine strike.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Total today",
-          "value": "Four tankers, per the Guards' second statement Saturday: two in the strait and two more during ship-to-ship transfers east of it."
-        },
-        {
-          "label": "Mine claim disputed",
-          "value": "The Guards attribute the first two to naval mines; AFP's review of about 200 incident reports found none mentioning a mine strike, with experts pointing instead to drone or missile attacks."
-        },
-        {
-          "label": "Unconfirmed",
-          "value": "No vessel names, flags, crew status or casualties reported, and no independent confirmation as of this check."
-        }
-      ],
-      "key_finding": "The claimed count of tankers hit in Hormuz today has doubled to four, keeping transit risk elevated even though the mine explanation and the damage itself remain unconfirmed.",
-      "sources": [
-        {
-          "title": "Minuta Prima — Revolutionary Guards: Tankers Hit by Explosions in Strait of Hormuz Today Rise to Four",
-          "url": "https://minutaprima.com/en/news/2026-12-19-site-dunya-3-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak"
-        },
-        {
-          "title": "Dossier — Two tankers burn in Hormuz; mine claim disputed",
-          "url": "https://dossier.themuslim.company/article/two-tankers-burn-in-hormuz-mine-claim-disputed/"
-        },
-        {
-          "title": "Hamer Intel — Multiple Tanker Explosions Escalate Strait of Hormuz Risk",
-          "url": "https://hamerintel.com/data/alerts/34124"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261219-1630-houthis-red-sea-ports-warning",
-      "observed_at": "2026-12-19T16:52:25-05:00",
-      "title": "Houthis tell Saudi Red Sea ports to evacuate after claimed power-station strikes",
-      "summary": "Yemen's Houthis said Saturday they struck three power stations in Saudi Arabia's Jazan region and called for the evacuation of all Saudi Red Sea ports, including Jeddah, the kingdom's largest commercial port. Saudi Arabia confirmed Friday's hit on the al-Madaya station but has not confirmed Saturday's claimed damage. The warning followed Saudi-led coalition strikes on vessels accused of smuggling supplies into the Houthi-held port of Ras Isa.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Claimed strikes",
-          "value": "Three Jazan power stations, including al-Madaya for a second day; claimed damage and outages not confirmed by Riyadh."
-        },
-        {
-          "label": "Confirmed",
-          "value": "Friday's al-Madaya hit set a transformer on fire and cut power briefly to a small number of customers, no injuries (Saudi Energy Ministry)."
-        },
-        {
-          "label": "Escalation",
-          "value": "Evacuation call covers every Saudi Red Sea port including Jeddah; followed coalition action against three vessels at Ras Isa."
-        }
-      ],
-      "key_finding": "The Red Sea route that bypasses Hormuz is now under an explicit port-evacuation threat, widening the shipping-risk map to both Saudi coasts at once.",
-      "sources": [
-        {
-          "title": "PolicyQuant — Houthis claim 3 Saudi power station strikes, tell Red Sea ports to evacuate",
-          "url": "https://policyquant.com/news/houthis-claim-saudi-power-station-strikes-red-sea-ports-evacuation-2026/"
-        },
-        {
-          "title": "Equator Post — Houthis say they hit 3 Saudi power stations and tell Red Sea ports to evacuate",
-          "url": "https://equatorpost.com/article/houthis-say-they-hit-3-saudi-power-stations-and-tell-red-sea-ports-to-evacuate"
-        },
-        {
-          "title": "Zot News — Houthis claim strikes on three Saudi power stations, urge Red Sea port evacuations",
-          "url": "https://zot.news/article/houthis-claim-strikes-three-saudi-power-stations-urge-red-9pw8j"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261219-1530-hormuz-war-risk-premiums",
-      "observed_at": "2026-12-19T15:53:03-05:00",
-      "title": "Hormuz war-risk premiums rise to about 7% of ship value",
-      "summary": "War-risk premiums for transiting the Strait of Hormuz have risen to about 7 percent of a vessel's value, from about 5 percent in recent weeks, according to insurance broker McGill and Partners via Bloomberg, as attacks on Gulf shipping widen. Insuring a $100 million tanker now costs about $7 million for one transit. No-claims bonuses have also fallen, from about 50 percent to about 25 percent, while Gulf export volumes held near pre-war levels in early December.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premium",
-          "value": "About 7% of hull value per Hormuz transit, up from about 5% in recent weeks (McGill and Partners via Bloomberg)."
-        },
-        {
-          "label": "Cost example",
-          "value": "About $7 million to insure a $100 million tanker for one transit; rates have touched 10% during the war."
-        },
-        {
-          "label": "Volumes",
-          "value": "Gulf shipments held near 23 million barrels a day in early December (Kpler), close to pre-war levels."
-        }
-      ],
-      "key_finding": "The price of moving oil through Hormuz has risen to about 7 percent of ship value per transit even as export volumes hold, so the cost lands in freight and crude pricing rather than lost supply so far.",
-      "sources": [
-        {
-          "title": "Bloomberg via The Hindu BusinessLine — Hormuz war insurance costs rise after latest wave of attacks",
-          "url": "https://www.thehindubusinessline.com/news/world/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/article71834028.ece"
-        },
-        {
-          "title": "Hormuz war insurance premiums rise to 7 percent of ship value",
-          "url": "https://news.kilambi.com/stories/2026-12-19-hormuz-war-insurance-premiums-rise-7-percent/"
-        },
-        {
-          "title": "Vessels — Hormuz war-risk premiums push toward 7%",
-          "url": "https://vessels.news/articles/iran-strikes-hit-wartime-high-as-hormuz-war-premiums-push-toward-7"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261219-1030-hormuz-tankers-mine-claim"
     }
   ],
-  "last_checked_at": "2026-12-20T07:56:44-05:00",
+  "last_checked_at": "2026-12-20T08:55:53-05:00",
   "last_check_status": "new_findings"
 }

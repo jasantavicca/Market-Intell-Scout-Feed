@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "slot": "2026-12-20T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "600dbcb6c5c54ebf82bad8bf4e9bbc21",
+  "started_at": "2026-12-20T08:54:57-05:00",
+  "completed_at": "2026-12-20T08:55:53-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "cedab1084261b30d3d8aac9282623cdb63eadfa8",
+  "feed_blob_sha": "e09ad641e6c7bfa897d03e68f11a5361b5775857",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261220-0830-brent-weekly-rally",
+      "url": "https://tankerbrief.com/strait-of-hormuz-status",
+      "final_url": "https://tankerbrief.com/strait-of-hormuz-status",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261220-0830-micron-memory-demand",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "final_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261220-0830-bis-entity-list-expansion",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "final_url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
