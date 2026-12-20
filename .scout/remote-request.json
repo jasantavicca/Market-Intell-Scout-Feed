@@ -1,26 +1,26 @@
 {
-  "base": "4de52d64e5e489a0b11e1a362bc7389383b04405",
+  "base": "cedab1084261b30d3d8aac9282623cdb63eadfa8",
   "sweep": {
-    "slot": "2026-12-19T09:30:00-05:00",
+    "slot": "2026-12-20T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-19T09:32:23-05:00",
-    "completed_at": "2026-12-19T09:33:05-05:00",
+    "started_at": "2026-12-20T08:54:57-05:00",
+    "completed_at": "2026-12-20T08:55:53-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed BIS final rule and Reuters on Entity List additions, DigiTimes Taiwan AI server coverage and Micron earnings/China demand context.",
-      "software_networking": "Reviewed SANS December 18 and CERT-EU/Cisco security advisories, Friday software and cybersecurity sector rotation and existing Reddit licensing finding. No new separately material company catalyst established.",
-      "power_grid": "Reviewed TD World, NBC and Houston Chronicle on Texas large-load cost allocation and prior FERC pipeline authorization.",
-      "healthcare": "Reviewed FDA novel approval list, Hansa and Camurus regulatory releases, Reuters and Medical Daily; considered pending decision calendar.",
-      "international": "Reviewed BOJ and ECB statements, Reuters regional market and yen coverage and AP Friday global markets context.",
-      "oil_shipping": "Reviewed current MARAD and UKMTO advisories, OFAC December 18, Reuters freight forecast, EnergyNow and WSJ settlements, EIA inventory/spot price and SPR reporting, recent rig figures and IEA December report. Prior XLE/XOP relative strength remains Friday context. No reliable new confirmed physical flow count, API reading or CFTC figure found; no new OPEC report identified.",
-      "macro_markets": "Reviewed Reuters and AP Friday index and weekly results, Wells Fargo and Saxo market commentary, central bank decisions and AP next-week macro calendar. Saturday US equity markets closed."
+      "semiconductors_ai": "Reviewed Micron fiscal Q1 results and prepared remarks, Friday market reporting and the BIS Entity List rule.",
+      "software_networking": "Reviewed Oracle's cloud and software segment earnings and reporting on AI software, networking and export exposure. No new standalone company finding selected.",
+      "power_grid": "Checked reporting on FERC's PJM co-location decision and PJM's summer reliability warning, including the scope of potential emergency curtailments.",
+      "healthcare": "Checked FDA novel-drug and TrialBlazer notices plus the Friday biotech catalyst recap and independent reporting on the proposed trial rule.",
+      "international": "Reviewed the Bank of Japan decision and Friday Reuters and BNY market recaps for yen, European and Asian equities and Asian ADR exposure.",
+      "oil_shipping": "Checked MARAD advisories, UKMTO/JMIC transit reporting, Hormuz and Red Sea claims, tanker freight, EIA commercial and SPR stocks, futures and energy ETF moves, and searched for updates to OFAC, DOE, API, CFTC, rig counts, IEA and OPEC. No verified fresh physical-flow change selected.",
+      "macro_markets": "Reviewed Friday index closes, small-cap participation, volatility and Treasury yields, and next week's short holiday trading calendar."
     },
     "items": [
       {
-        "id": "scout-20261219-0930-iran-petroleum-sanctions",
-        "observed_at": "2026-12-19T09:33:05-05:00",
-        "title": "New Iran petroleum sanctions add to tanker-cost pressure",
-        "summary": "OFAC announced new Iran petroleum and petrochemical trade measures Friday, including a wind-down license. Reuters separately reported Goldman Sachs expects elevated freight costs until the regional conflict ends, citing constrained tanker availability. These are policy and cost signals, not proof of an incremental physical supply loss.",
+        "id": "scout-20261220-0830-brent-weekly-rally",
+        "observed_at": "2026-12-20T08:55:53-05:00",
+        "title": "Brent gained 6.2% last week as Gulf shipping risk rose",
+        "summary": "Brent settled Friday at $90.02 a barrel and WTI at $81.25, up 6.2% and 5.2% for the week, respectively. Friday itself was mixed, with Brent up about 0.4% and WTI down about 0.3%. The weekly move shows a repricing of supply risk as attacks on Gulf shipping intensified. Confirmed transit and export data are needed to gauge any lasting loss of supply.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,47 +32,35 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Policy",
-            "value": "December 18 OFAC designations and wind-down license."
+            "label": "Brent Friday settlement",
+            "value": "$90.02 per barrel, up 6.2% for the week."
           },
           {
-            "label": "Market context",
-            "value": "Friday WTI settled near $81.25 and Brent near $90; both gained more than 5% on the week."
-          },
-          {
-            "label": "Next checks",
-            "value": "Cargo departures, tanker availability, freight and insurance, and implementation of sanctions."
+            "label": "WTI Friday settlement",
+            "value": "$81.25 per barrel, up 5.2% for the week."
           }
         ],
-        "key_finding": "Sanctions and freight constraints reinforce supply-risk monitoring, while actual cargo flows remain the decisive confirmation.",
+        "key_finding": "Watch Sunday evening futures and updated transit counts for evidence that shipping risk is translating into a sustained supply disruption.",
         "sources": [
           {
-            "title": "OFAC actions",
-            "url": "https://ofac.treasury.gov/recent-actions/20261218/"
+            "title": "The Wall Street Journal | Friday crude settlements",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4"
           },
           {
-            "title": "Reuters freight outlook",
-            "url": "https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139"
-          },
-          {
-            "title": "EnergyNow closing prices",
-            "url": "https://energynow.ca/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
-          },
-          {
-            "title": "MARAD advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "TankerBrief | Hormuz maritime reporting",
+            "url": "https://tankerbrief.com/strait-of-hormuz-status"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261219-0930-bis-entity-list",
-        "observed_at": "2026-12-19T09:33:05-05:00",
-        "title": "US expands export blacklist by 47 entities across 12 destinations",
-        "summary": "A BIS final rule effective December 18 adds 47 entities across 12 jurisdictions to the Entity List and modifies three existing entries. Reuters reports the additions include Megaspeed Indonesia amid chip-diversion concerns. The action heightens compliance exposure for AI server supply chains; financial impacts are not yet quantified.",
+        "id": "scout-20261220-0830-micron-memory-demand",
+        "observed_at": "2026-12-20T08:55:53-05:00",
+        "title": "Micron slid Friday despite record quarterly results",
+        "summary": "Micron reported $63.6 billion in quarterly revenue and guided to another record quarter. Reuters reported that the shares fell 7.5% in Friday morning trading after management flagged weaker consumer demand, financing constraints, export-license requirements and possible effects from tighter data-center regulations. The next check is whether weaker consumer memory demand affects pricing and margins while AI memory demand holds.",
         "tickers": [
-          "NVDA"
+          "MU"
         ],
         "sectors": [
           "Semiconductors",
@@ -81,152 +69,59 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Scope",
-            "value": "47 added entities, three modified entries."
+            "label": "Fiscal Q1 revenue",
+            "value": "$63.6 billion, per Micron's December 17 release."
           },
           {
-            "label": "Next checks",
-            "value": "Supplier compliance disclosures, licensing and regional server orders."
+            "label": "Friday morning move",
+            "value": "Down 7.5% in Reuters' 10 a.m. ET update."
           }
         ],
-        "key_finding": "Export compliance now merits closer monitoring across Asian AI hardware distribution.",
+        "key_finding": "Micron's report points to different demand trends in consumer memory and AI memory. Watch pricing and margins for evidence that the split persists.",
         "sources": [
           {
-            "title": "Federal Register public inspection rule",
+            "title": "Micron | Fiscal Q1 2027 earnings release",
+            "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+          },
+          {
+            "title": "Reuters | Micron shares and outlook",
+            "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261220-0830-bis-entity-list-expansion",
+        "observed_at": "2026-12-20T08:55:53-05:00",
+        "title": "U.S. adds 47 entities to export-control list",
+        "summary": "The Bureau of Industry and Security added 47 entities to its Entity List and revised three entries in a rule effective December 18. BIS cited advanced-computing diversion concerns among several grounds for the additions. Licenses for the new entries generally face a presumption of denial. Watch for company disclosures about affected customers and orders.",
+        "tickers": [],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure",
+          "Cloud computing"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Rule effective",
+            "value": "December 18, 2026."
+          },
+          {
+            "label": "Scope",
+            "value": "47 additions and three revised entries."
+          }
+        ],
+        "key_finding": "The rule adds compliance risk for affected counterparties in advanced computing supply chains. Company disclosures will help establish the effect on sales.",
+        "sources": [
+          {
+            "title": "Federal Register public inspection | Additions and Revisions to the Entity List",
             "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
           },
           {
-            "title": "Reuters",
-            "url": "https://www.marketscreener.com/news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-ce7850d2da8bf121"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261219-0930-texas-grid-costs",
-        "observed_at": "2026-12-19T09:33:05-05:00",
-        "title": "Texas shifts transmission cost allocation toward large power users",
-        "summary": "Texas utility regulators approved changes shifting more grid expansion costs toward large industrial users including data centers. Independent trade and local reporting highlight the potential impact on demand flexibility and behind-the-meter development. The ultimate project-level costs will depend on implementation and load profiles.",
-        "tickers": [],
-        "sectors": [
-          "Data-center power",
-          "Utilities",
-          "Grid"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Regulatory change",
-            "value": "Large-load transmission cost allocation revised."
-          },
-          {
-            "label": "Next checks",
-            "value": "Final tariffs, implementation timing and customer siting decisions."
-          }
-        ],
-        "key_finding": "Power procurement economics and flexible-load capabilities become more important to Texas AI projects.",
-        "sources": [
-          {
-            "title": "TD World",
-            "url": "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-of-2028-demand-surge"
-          },
-          {
-            "title": "NBC Dallas Fort Worth",
-            "url": "https://www.nbcdfw.com/investigations/texas-puc-approves-plan-to-shift-more-power-grid-costs-to-data-centers/4119557/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261219-0930-biotech-manufacturing-crls",
-        "observed_at": "2026-12-19T09:33:05-05:00",
-        "title": "Hansa and Camurus disclose FDA manufacturing-related setbacks",
-        "summary": "Hansa Biopharma and Camurus reported complete response letters for imlifidase and CAM2029 respectively, citing manufacturing inspection deficiencies. Camurus said its proposed switch to a US manufacturer was not reviewed in this cycle. Hansa separately reported EMA validation of its European full-authorization application. Weekend announcements may affect the next trading session; no price reaction is yet established.",
-        "tickers": [
-          "HNSA",
-          "CAMX"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Biotechnology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "US approvals",
-            "value": "Both applications declined in current form."
-          },
-          {
-            "label": "Next checks",
-            "value": "Remediation, resubmission acceptance and revised review deadlines."
-          }
-        ],
-        "key_finding": "Contract manufacturing compliance is a material launch-timing risk even where companies report no new clinical concerns.",
-        "sources": [
-          {
-            "title": "Hansa announcement",
-            "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/"
-          },
-          {
-            "title": "Camurus announcement",
-            "url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/"
-          },
-          {
-            "title": "Reuters on Camurus",
-            "url": "https://y94.com/2026/12/18/us-fda-declines-to-approve-camurus-hormone-disorder-drug-again/"
-          },
-          {
-            "title": "Medical Daily on Hansa",
-            "url": "https://www.medicaldaily.com/imlifidase-fda-manufacturing-deficiencies-approval-delay-482595"
-          },
-          {
-            "title": "Hansa EU update",
-            "url": "https://www.hansabiopharma.com/media/press-releases/?year=2026"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261219-0930-boj-ecb-rates",
-        "observed_at": "2026-12-19T09:33:05-05:00",
-        "title": "BOJ and ECB tighten while Friday stock rally broadens",
-        "summary": "The Bank of Japan voted to raise its overnight rate target to 1.5% effective Monday, following the ECB's Thursday 25-basis-point rate increase. Reuters reported the yen pared early gains Friday even as major equity indexes advanced. Higher policy rates may constrain valuations, but the currency response remains inconclusive.",
-        "tickers": [],
-        "sectors": [
-          "International markets",
-          "Macro"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Japan",
-            "value": "1.5% target effective December 21."
-          },
-          {
-            "label": "Euro area",
-            "value": "25 basis point hike December 17."
-          },
-          {
-            "label": "Next checks",
-            "value": "Yen and euro performance, sovereign yields and next-week US inflation data."
-          }
-        ],
-        "key_finding": "Global monetary tightening remains a counterweight to the equity rebound.",
-        "sources": [
-          {
-            "title": "Bank of Japan",
-            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-          },
-          {
-            "title": "ECB",
-            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-          },
-          {
-            "title": "Reuters",
-            "url": "https://live.euronext.com/en/financial-news/stocks-jump-more-1-yen-briefly-strengthens-after-boj-hike"
+            "title": "KPMG | BIS Entity List additions and revisions",
+            "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-entity-list-additions-revisions.html"
           }
         ],
         "status": "new",
