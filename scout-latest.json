@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-19T18:32:45-05:00",
-  "as_of_et": "December 19, 2026 at 6:32 PM UTC-05:00",
+  "generated_at": "2026-12-20T07:56:44-05:00",
+  "as_of_et": "December 20, 2026 at 7:56 AM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261219-1830-hormuz-traffic-ban-storms",
-      "observed_at": "2026-12-19T18:32:45-05:00",
-      "title": "Iran bans Hormuz ship traffic until Sunday morning over storms",
-      "summary": "Iran's Hormozgan province has banned vessel traffic through the Strait of Hormuz from Saturday evening until Sunday morning, citing severe storms, high waves and red and orange marine warnings. Port arrivals and departures are also suspended. Authorities are expected to review the closure Sunday morning as conditions ease. The pause adds a formal halt to a day when Iran's Revolutionary Guards said four tankers caught fire in the strait.",
+      "id": "scout-20261220-0730-rubio-hormuz-flows-80-percent",
+      "observed_at": "2026-12-20T07:56:44-05:00",
+      "title": "Rubio says Hormuz energy flows back near 80%; trackers count far fewer ships",
+      "summary": "US Secretary of State Marco Rubio said on Fox News that energy flows through the Strait of Hormuz have recovered to about 80 percent, with 20 to 30 energy ships leaving the Gulf nightly and only Iranian oil blocked. Ship trackers paint a thinner picture: Kpler counted five commodity vessels through the strait on Saturday, and estimated flows of 9.9 million barrels a day for December 10 to 16, about 58 percent of pre-war levels. Rubio said Washington is no closer to resolving the conflict.",
       "tickers": [
         "XLE",
         "XOP"
@@ -19,31 +19,81 @@
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Closure window",
-          "value": "Ship traffic banned from Saturday evening until Sunday morning, December 20, with port arrivals and departures suspended."
+          "label": "US claim",
+          "value": "About 80% of Hormuz energy flows restored, 20 to 30 energy ships leaving nightly, only Iranian oil blocked (Rubio, Fox News interview)."
         },
         {
-          "label": "Weather",
-          "value": "Winds near 60 kilometres per hour and waves above 2.5 metres forecast; red-level warnings cover Bandar Abbas, Qeshm, Hormuz and nearby islands."
+          "label": "Tracker count",
+          "value": "Kpler counted five commodity vessels through the strait on Saturday, December 19."
         },
         {
-          "label": "Context",
-          "value": "Closure follows the Guards' claim that four tankers caught fire in the strait on Saturday; the mine explanation for the fires remains unverified."
+          "label": "Weekly flows",
+          "value": "Kpler estimated 9.9 million barrels a day for December 10 to 16, about 58% of pre-war levels."
         }
       ],
-      "key_finding": "Hormuz transit is now formally halted until Sunday morning on weather grounds, on top of the day's tanker fires, so any backlog or delay will first show when crude trading resumes.",
+      "key_finding": "Washington's 80 percent figure and independent ship counts disagree, so how much crude is actually moving through Hormuz, and how much war premium belongs in Monday's open, remains unresolved.",
       "sources": [
         {
-          "title": "DeskTerminal — Iran Closes Strait of Hormuz Until Sunday as Four Tankers Burn",
-          "url": "https://deskterminal.com/news/iran-closes-strait-of-hormuz-until-sunday-as-four-tankers-burn-691ji"
+          "title": "PolicyQuant — US Sees Strait of Hormuz Oil Flows Recover to 80% With Nightly Convoys",
+          "url": "https://policyquant.com/news/rubio-strait-of-hormuz-oil-flows-recover-80-percent-nightly-convoys-2026/"
         },
         {
-          "title": "NaboraJS — Two Oil Tankers Ablaze in Strait of Hormuz as Iran Blames Naval Mines",
-          "url": "https://blog.naborajs.me/articles/two-oil-tankers-ablaze-in-strait-of-hormuz-as-iran-blames-naval-mines-6c0ff322fd"
+          "title": "WiseWallet — Rubio says Hormuz energy flows are back to 80%; ship trackers count far fewer",
+          "url": "https://wisewallet.eu/news/rubio-hormuz-flows-80-percent-kpler-counts-five-ships-dec-2026"
+        },
+        {
+          "title": "DeskTerminal — Rubio Says Iran War No Closer to Ending as Hormuz Oil Flows Recover to 80%",
+          "url": "https://deskterminal.com/news/rubio-says-iran-war-no-closer-to-ending-as-hormuz-oil-flows-recover-to-z4s3p"
         }
       ],
       "status": "new",
       "supersedes": null
+    },
+    {
+      "id": "scout-20261220-0730-hormuz-weather-warning-extended",
+      "observed_at": "2026-12-20T07:56:44-05:00",
+      "title": "Hormuz storm warning extended: orange alert runs to noon Monday",
+      "summary": "Iran's overnight ban on vessel traffic through the Strait of Hormuz, imposed Saturday evening over severe storms, was due to lift Sunday morning. The weather is not clearing fully: a further orange alert runs from Sunday evening to noon on Monday, December 21, with winds around 11 metres per second and waves up to 2 metres, and ferry links between Bandar Abbas and Qeshm Island may be disrupted. No official confirmation of resumed transits had been published by this check.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Original ban",
+          "value": "Vessel traffic halted Saturday evening to Sunday morning; winds near 60 kilometres per hour and waves over 2.5 metres."
+        },
+        {
+          "label": "New warning",
+          "value": "Orange alert from Sunday evening to noon Monday, December 21: winds around 11 metres per second, waves up to 2 metres."
+        },
+        {
+          "label": "Unconfirmed",
+          "value": "No official confirmation of resumed Hormuz transits had been published by this check; Bandar Abbas to Qeshm ferry links may be disrupted."
+        }
+      ],
+      "key_finding": "Even as the overnight Hormuz halt expires, a second weather warning through Monday noon means vessel and ferry movements may stay disrupted into the first trading day of the week.",
+      "sources": [
+        {
+          "title": "CargoCompass — Iran calls for overnight halt to Hormuz shipping as storm hits, with new warning to Monday",
+          "url": "https://www.cargocompass.eu/news/iran-calls-hormuz-shipping-halt-storm-weather-warning-december-21/"
+        },
+        {
+          "title": "Tehran Telegraph — Strait of Hormuz tanker fires and weather ban follow AFP report disputing Iran's mine claims",
+          "url": "https://tehrantelegraph.com/strait-of-hormuz-tanker-fires-and-weather-ban-follow-afp-mine-report/"
+        },
+        {
+          "title": "UAE Times (Anadolu) — Iran temporarily closes Strait of Hormuz to maritime traffic",
+          "url": "https://www.uaetimes.news/news/iran-temporarily-closes-strait-of-hormuz-to-maritime-traffic202612201308550009/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261219-1830-hormuz-traffic-ban-storms"
     },
     {
       "id": "scout-20261219-1730-hormuz-tanker-explosions-four",
@@ -182,50 +232,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261219-1030-hormuz-tankers-mine-claim"
-    },
-    {
-      "id": "scout-20261219-1030-bitcoin-above-47000",
-      "observed_at": "2026-12-19T10:56:13-05:00",
-      "title": "Bitcoin tops $47,000 Saturday as short positions are liquidated",
-      "summary": "Bitcoin rose more than 6% over 24 hours to above $47,000 on Saturday, while ether gained about 8.5% to near $1,565. CoinGlass data reported by multiple outlets put liquidated short positions at about $171.6 million for bitcoin and $141.8 million for ether. US spot bitcoin funds recorded about $12.6 million of inflows on Friday, ending a six-session outflow streak.",
-      "tickers": [
-        "BTC",
-        "ETH"
-      ],
-      "sectors": [
-        "Crypto markets",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Bitcoin",
-          "value": "Above $47,000, up more than 6% over 24 hours."
-        },
-        {
-          "label": "Liquidations",
-          "value": "About $313 million in bitcoin and ether short positions liquidated."
-        },
-        {
-          "label": "Fund flows",
-          "value": "US spot bitcoin funds took in about $12.6 million Friday after six outflow sessions."
-        }
-      ],
-      "key_finding": "Weekend crypto prices moved sharply higher alongside heavy short liquidations, while fund flows only modestly turned positive.",
-      "sources": [
-        {
-          "title": "Bitcoin.com News",
-          "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
-        },
-        {
-          "title": "PlainBTC",
-          "url": "https://plainbtc.com/articles/bitcoin-tops-47000-313m-short-liquidations-etf-inflows-return-dec-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-19T18:32:45-05:00",
+  "last_checked_at": "2026-12-20T07:56:44-05:00",
   "last_check_status": "new_findings"
 }
