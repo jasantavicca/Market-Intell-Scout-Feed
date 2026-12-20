@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "slot": "2026-12-20T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "8a61c73ce87041d180725f6550e3d302",
+  "started_at": "2026-12-20T12:52:21-05:00",
+  "completed_at": "2026-12-20T12:54:19-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d",
+  "base_commit_sha": "aac7ca1f90db5df6a3700ca97311de705b23e3ba",
+  "feed_blob_sha": "4208498a6fa3f73b4721faacecf03233c1921182",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261220-1230-hormuz-verified-transits",
+      "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+      "final_url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261220-1230-senate-ai-chip-export-bill",
+      "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+      "final_url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: HTTPS transport failed (curl exit 92)",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261220-1230-project-jupiter-pipeline-delay",
+      "url": "https://news.bloomberglaw.com/environment-and-energy/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+      "final_url": "https://news.bloomberglaw.com/environment-and-energy/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261220-1230-france-sfr-binding-deal",
+      "url": "https://newsroom.orange.com/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions/?lang=eng",
+      "final_url": "https://newsroom.orange.com/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions/?lang=eng",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261220-1230-novo-glemway-approval",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+      "final_url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 404"
+      ]
+    }
+  ]
+}

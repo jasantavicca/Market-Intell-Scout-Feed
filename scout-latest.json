@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-20T09:53:52-05:00",
-  "as_of_et": "December 20, 2026 at 09:53 AM UTC-05:00",
+  "generated_at": "2026-12-20T12:54:19-05:00",
+  "as_of_et": "December 20, 2026 at 12:54 PM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261220-0930-iran-petroleum-sanctions",
-      "observed_at": "2026-12-20T09:53:52-05:00",
-      "title": "U.S. sanctions widen to Iranian petroleum trade intermediaries",
-      "summary": "The December 18 sanctions targeted businesses and individuals involved in trading Iranian petroleum and petrochemicals, including a customs broker, a shipping agent and vessel managers. The action increases compliance risk for counterparties. Export, loading and insurance data are needed to gauge any effect on physical supply.",
+      "id": "scout-20261220-1230-hormuz-verified-transits",
+      "observed_at": "2026-12-20T12:54:19-05:00",
+      "title": "UKMTO corroborates 174 Hormuz transits in a week",
+      "summary": "UK Maritime Trade Operations matched 174 of 209 U.S.-reported facilitated transits to ship tracking or vessel reports in the seven days through December 16. It estimated traffic was about 80% below pre-conflict levels. The figures are a minimum count of vessel movements and measure a different quantity from the oil volumes cited in recent U.S. remarks.",
       "tickers": [
         "XLE",
         "XOP"
@@ -16,182 +16,192 @@
         "Oil and energy",
         "Shipping"
       ],
-      "evidence_grade": "corroborated",
+      "evidence_grade": "single-source",
       "observations": [
         {
-          "label": "Action date",
-          "value": "December 18, 2026."
+          "label": "Corroborated traffic",
+          "value": "174 transits, including 93 outbound and 81 inbound."
         },
         {
-          "label": "Affected services",
-          "value": "Customs brokerage, shipping agency and vessel management were among the services cited."
+          "label": "Coverage",
+          "value": "35 of the 209 U.S.-reported facilitated transits were outside UKMTO’s corroborated count."
         }
       ],
-      "key_finding": "Track subsequent loading and export figures for a measurable impact on supply.",
+      "key_finding": "Compare subsequent verified tanker traffic and crude loadings with Sunday evening Brent and WTI trading to gauge whether transport disruptions are affecting supply.",
       "sources": [
         {
-          "title": "U.S. Treasury OFAC | December 18 actions",
-          "url": "https://ofac.treasury.gov/recent-actions/20261218/"
+          "title": "UKMTO | December 18 weekly overview",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf"
         },
         {
-          "title": "Reuters | U.S. sanctions on Iran petroleum trade",
-          "url": "https://www.investing.com/news/world-news/us-issues-iranrelated-sanctions-targeting-petroleum-and-petrochemical-products-trade-5095447"
+          "title": "gCaptain | December 18 shipping and attack risk report",
+          "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20261220-0930-pjm-colocation-order",
-      "observed_at": "2026-12-20T09:53:52-05:00",
-      "title": "FERC keeps PJM's core rules for data centers built next to generators",
-      "summary": "FERC's December 17 order largely sustained its earlier decisions on large electricity users that locate next to power plants. It also accepted PJM's third compliance filing. Grid service and potential curtailment remain relevant when assessing construction schedules and power contracts for these projects.",
-      "tickers": [],
-      "sectors": [
-        "Utilities",
-        "Data-center power"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Docket",
-          "value": "EL25-49-003 and related dockets."
-        },
-        {
-          "label": "Next check",
-          "value": "PJM implementation filings and changes to individual project schedules or power contracts."
-        }
-      ],
-      "key_finding": "Power contracts and connection terms remain material to project economics and timing.",
-      "sources": [
-        {
-          "title": "FERC | December 17 PJM order",
-          "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
-        },
-        {
-          "title": "TMC Insight | Independent coverage of the PJM order",
-          "url": "https://insight.tmcnet.com/insight/ferc-upholds-pjm-interconnection-data-center-rules-908841"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261220-0930-fda-clinical-trial-proposal",
-      "observed_at": "2026-12-20T09:53:52-05:00",
-      "title": "FDA proposes clinical trial rule changes and names nine pilot pairs",
-      "summary": "The FDA proposed updates to its clinical trial regulations on December 18 and selected nine sponsor–research institution pairs for a pilot aimed at speeding first-in-human studies. The proposal and pilot are separate actions. Watch the final rule and published pilot results for evidence that study starts become faster.",
-      "tickers": [],
-      "sectors": [
-        "Biotechnology",
-        "Clinical research"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Rule status",
-          "value": "Proposed on December 18."
-        },
-        {
-          "label": "Pilot participation",
-          "value": "Nine sponsor–research institution pairs selected."
-        }
-      ],
-      "key_finding": "The financial implications for drug developers depend on the final rule and how much time the pilot saves.",
-      "sources": [
-        {
-          "title": "FDA | Operation TrialBlazer announcement",
-          "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer"
-        },
-        {
-          "title": "STAT | Clinical trial proposal and pilot",
-          "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261220-0930-boj-policy-rate",
-      "observed_at": "2026-12-20T09:53:52-05:00",
-      "title": "Bank of Japan raises its policy rate to around 1.5%",
-      "summary": "The Bank of Japan raised its benchmark rate by 25 basis points Friday to around 1.5%, the highest in about 31 years. Reuters reported the yen rebounded from a four-month low intraday but was still headed for a losing session. The yen's next move matters for Japanese exporters and unhedged Japan equity exposure.",
+      "id": "scout-20261220-1230-senate-ai-chip-export-bill",
+      "observed_at": "2026-12-20T12:54:19-05:00",
+      "title": "Senate passes standalone AI chip export package",
+      "summary": "The Senate passed a package Sunday aimed at restricting advanced AI chip exports to China and other countries of concern, reducing diversion and tightening access to some chipmaking equipment. The House still needs to act. The final text and licensing provisions will determine the impact on shipments.",
       "tickers": [
-        "EWJ",
-        "TM"
+        "NVDA",
+        "AMD",
+        "AMAT"
       ],
       "sectors": [
-        "International markets",
-        "Currencies"
+        "Semiconductors",
+        "AI infrastructure"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Policy rate",
-          "value": "Around 1.50%, up 25 basis points on December 18."
-        },
-        {
-          "label": "Yen response",
-          "value": "Reuters reported an intraday rebound from a four-month low, with the yen still headed for a daily loss in its midafternoon update."
+          "label": "Legislative stage",
+          "value": "Senate passage reported December 20. House action is pending."
         }
       ],
-      "key_finding": "Watch the yen and Japanese yields when Asia opens to see how markets absorb the rate increase.",
+      "key_finding": "Watch the House calendar and final bill text for changes to licensing and equipment coverage.",
       "sources": [
         {
-          "title": "Bank of Japan | December monetary policy decision",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+          "title": "The Washington Post | Senate passage",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
         },
         {
-          "title": "Associated Press | Japan's benchmark rate increase",
-          "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c"
+          "title": "Politico | Senate chip export package",
+          "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
         },
         {
-          "title": "Reuters | Friday currency markets",
-          "url": "https://www.fidelity.com/news/article/international/202612181536RTRSNEWSCOMBINED_L2N47T0UU_1"
+          "title": "Fox Business | Export provisions and House outlook",
+          "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20261220-0830-brent-weekly-rally",
-      "observed_at": "2026-12-20T08:55:53-05:00",
-      "title": "Brent gained 6.2% last week as Gulf shipping risk rose",
-      "summary": "Brent settled Friday at $90.02 a barrel and WTI at $81.25, up 6.2% and 5.2% for the week, respectively. Friday itself was mixed, with Brent up about 0.4% and WTI down about 0.3%. The weekly move shows a repricing of supply risk as attacks on Gulf shipping intensified. Confirmed transit and export data are needed to gauge any lasting loss of supply.",
+      "id": "scout-20261220-1230-project-jupiter-pipeline-delay",
+      "observed_at": "2026-12-20T12:54:19-05:00",
+      "title": "Project Jupiter gas pipeline target moves to May",
+      "summary": "Federal regulators authorized the Green Chile gas pipeline for a New Mexico data center on Thursday. Bloomberg reported that a Friday filing from developer Energy Transfer moved the pipeline’s target in-service date from February 1 to May 17, 2027. The new date puts the campus’s power schedule back in focus.",
       "tickers": [
-        "XLE",
-        "XOP"
+        "ORCL",
+        "ET"
       ],
       "sectors": [
-        "Oil and energy",
-        "Shipping"
+        "Data-center power",
+        "Cloud computing"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Brent Friday settlement",
-          "value": "$90.02 per barrel, up 6.2% for the week."
+          "label": "Federal authorization",
+          "value": "FERC announced approval December 17."
         },
         {
-          "label": "WTI Friday settlement",
-          "value": "$81.25 per barrel, up 5.2% for the week."
+          "label": "Target in-service date",
+          "value": "May 17, 2027, per Bloomberg’s reporting on the developer filing."
         }
       ],
-      "key_finding": "Watch Sunday evening futures and updated transit counts for evidence that shipping risk is translating into a sustained supply disruption.",
+      "key_finding": "Watch construction milestones and Oracle’s disclosures for evidence of a change to the campus commissioning schedule.",
       "sources": [
         {
-          "title": "The Wall Street Journal | Friday crude settlements",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4"
+          "title": "Bloomberg | Revised pipeline date",
+          "url": "https://news.bloomberglaw.com/environment-and-energy/oracle-openai-data-center-gas-pipeline-delayed-for-three-months"
         },
         {
-          "title": "TankerBrief | Hormuz maritime reporting",
-          "url": "https://tankerbrief.com/strait-of-hormuz-status"
+          "title": "FERC | Pipeline authorization",
+          "url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
+        },
+        {
+          "title": "Investing.com | Revised in-service date",
+          "url": "https://www.investing.com/news/company-news/oracleopenai-data-center-faces-fresh-setback-as-gas-pipeline-delayed-5095995"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261220-1230-france-sfr-binding-deal",
+      "observed_at": "2026-12-20T12:54:19-05:00",
+      "title": "French telecom operators sign binding €20.35 billion SFR deal",
+      "summary": "Bouygues Telecom, Free–iliad and Orange signed a binding agreement with Altice France on Saturday to acquire SFR. The buyers put the enterprise value of the affected assets at €20.35 billion. The acquisition remains subject to regulatory approval, which could affect closing timing and deal terms.",
+      "tickers": [
+        "ORAN"
+      ],
+      "sectors": [
+        "Telecommunications",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Enterprise value",
+          "value": "€20.35 billion for the assets covered by the deal."
+        },
+        {
+          "label": "Approval status",
+          "value": "Regulatory approvals are pending."
+        }
+      ],
+      "key_finding": "Track competition review and any conditions on how the buyers divide SFR’s assets.",
+      "sources": [
+        {
+          "title": "Orange | Binding agreement announcement",
+          "url": "https://newsroom.orange.com/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions/?lang=eng"
+        },
+        {
+          "title": "Reuters via Euronext | SFR deal",
+          "url": "https://live.euronext.com/en/financial-news/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261220-1230-novo-glemway-approval",
+      "observed_at": "2026-12-20T12:54:19-05:00",
+      "title": "FDA approves Novo Nordisk’s Glemway for weight management",
+      "summary": "The FDA approved Novo Nordisk’s once-weekly semaglutide and cagrilintide combination on December 17 for weight management in eligible adults. The approval adds an option to Novo’s obesity portfolio as it competes with Eli Lilly. Launch timing, payer coverage and uptake will help establish its commercial effect.",
+      "tickers": [
+        "NVO",
+        "LLY"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biopharma"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "FDA action",
+          "value": "Approved December 17."
+        },
+        {
+          "label": "Product",
+          "value": "Once-weekly semaglutide and cagrilintide combination."
+        }
+      ],
+      "key_finding": "Watch formulary coverage, availability and prescription volumes after launch.",
+      "sources": [
+        {
+          "title": "FDA | 2026 novel drug approvals",
+          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+        },
+        {
+          "title": "Novo Nordisk | Approval announcement",
+          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643"
+        },
+        {
+          "title": "Reuters via MarketScreener | Competitive implications",
+          "url": "https://www.marketscreener.com/news/novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly-ce7850dddc8cff2c"
         }
       ],
       "status": "new",
       "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-20T09:53:52-05:00",
+  "last_checked_at": "2026-12-20T12:54:19-05:00",
   "last_check_status": "new_findings"
 }
