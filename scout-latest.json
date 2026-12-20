@@ -1,8 +1,87 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-20T12:54:19-05:00",
-  "as_of_et": "December 20, 2026 at 12:54 PM UTC-05:00",
+  "generated_at": "2026-12-20T13:47:35-05:00",
+  "as_of_et": "December 20, 2026 at 01:47 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261220-1330-gulf-oil-transfer-risk",
+      "observed_at": "2026-12-20T13:47:35-05:00",
+      "title": "Iran steps up pressure on Gulf crude-transfer operations",
+      "summary": "Iran’s Revolutionary Guard announced tighter surveillance of crude transfers it regards as unauthorized. Independent reporting identified rising attacks near transfer anchorages used to move Gulf cargoes onward. Claims of additional mine strikes remain unverified. The transfer risk is a leading signal for shipping while changes in delivered crude still need verification.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "New development",
+          "value": "The announced surveillance targets certain ship-to-ship crude transfers."
+        },
+        {
+          "label": "Evidence to watch",
+          "value": "Confirmed tanker incidents, export loadings, onward arrivals and oil prices at the Sunday futures reopen."
+        }
+      ],
+      "key_finding": "A disruption at the transfer stage can delay onward shipment even when the initial passage succeeds. Monitor verified delivery and loading data for signs of a sustained disruption.",
+      "sources": [
+        {
+          "title": "The National | Gulf crude transfer threat",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+        },
+        {
+          "title": "Investing.com | Reported incidents and escalation",
+          "url": "https://au.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-4845162"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261220-1330-micron-post-earnings-divergence",
+      "observed_at": "2026-12-20T13:47:35-05:00",
+      "title": "Micron fell 6.2% Friday despite record quarterly results",
+      "summary": "Micron fell 6.2% at Friday’s close as the S&P 500 gained 1.5%, despite record fiscal first-quarter revenue and earnings per share. Management flagged pressure on NAND demand from export licensing, data-center rules and financing, and consumer-market weakness. The next test is whether these pressures show up in shipments or margins.",
+      "tickers": [
+        "MU"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Friday close",
+          "value": "$806.37, down 6.2% on December 18."
+        },
+        {
+          "label": "Company results",
+          "value": "Fiscal first-quarter revenue and earnings per share exceeded the high end of company guidance."
+        }
+      ],
+      "key_finding": "Watch memory shipments, pricing and margins for evidence that NAND demand pressures are affecting performance. The reported quarter and next-quarter outlook still point to record results.",
+      "sources": [
+        {
+          "title": "Micron | Record fiscal first-quarter results",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "title": "Associated Press | Friday market close",
+          "url": "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7"
+        },
+        {
+          "title": "Nasdaq | Micron's Friday closing move",
+          "url": "https://www.nasdaq.com/articles/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261220-1230-hormuz-verified-transits",
       "observed_at": "2026-12-20T12:54:19-05:00",
@@ -121,87 +200,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1230-france-sfr-binding-deal",
-      "observed_at": "2026-12-20T12:54:19-05:00",
-      "title": "French telecom operators sign binding €20.35 billion SFR deal",
-      "summary": "Bouygues Telecom, Free–iliad and Orange signed a binding agreement with Altice France on Saturday to acquire SFR. The buyers put the enterprise value of the affected assets at €20.35 billion. The acquisition remains subject to regulatory approval, which could affect closing timing and deal terms.",
-      "tickers": [
-        "ORAN"
-      ],
-      "sectors": [
-        "Telecommunications",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Enterprise value",
-          "value": "€20.35 billion for the assets covered by the deal."
-        },
-        {
-          "label": "Approval status",
-          "value": "Regulatory approvals are pending."
-        }
-      ],
-      "key_finding": "Track competition review and any conditions on how the buyers divide SFR’s assets.",
-      "sources": [
-        {
-          "title": "Orange | Binding agreement announcement",
-          "url": "https://newsroom.orange.com/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions/?lang=eng"
-        },
-        {
-          "title": "Reuters via Euronext | SFR deal",
-          "url": "https://live.euronext.com/en/financial-news/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1230-novo-glemway-approval",
-      "observed_at": "2026-12-20T12:54:19-05:00",
-      "title": "FDA approves Novo Nordisk’s Glemway for weight management",
-      "summary": "The FDA approved Novo Nordisk’s once-weekly semaglutide and cagrilintide combination on December 17 for weight management in eligible adults. The approval adds an option to Novo’s obesity portfolio as it competes with Eli Lilly. Launch timing, payer coverage and uptake will help establish its commercial effect.",
-      "tickers": [
-        "NVO",
-        "LLY"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biopharma"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "FDA action",
-          "value": "Approved December 17."
-        },
-        {
-          "label": "Product",
-          "value": "Once-weekly semaglutide and cagrilintide combination."
-        }
-      ],
-      "key_finding": "Watch formulary coverage, availability and prescription volumes after launch.",
-      "sources": [
-        {
-          "title": "FDA | 2026 novel drug approvals",
-          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
-        },
-        {
-          "title": "Novo Nordisk | Approval announcement",
-          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643"
-        },
-        {
-          "title": "Reuters via MarketScreener | Competitive implications",
-          "url": "https://www.marketscreener.com/news/novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly-ce7850dddc8cff2c"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-20T12:54:19-05:00",
+  "last_checked_at": "2026-12-20T13:47:35-05:00",
   "last_check_status": "new_findings"
 }
