@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-20T13:47:35-05:00",
-  "as_of_et": "December 20, 2026 at 01:47 PM UTC-05:00",
+  "generated_at": "2026-12-20T15:29:04-05:00",
+  "as_of_et": "2026-12-20T15:29:04-05:00",
   "items": [
+    {
+      "id": "scout-20261220-1430-jeddah-gas-facility-drone",
+      "observed_at": "2026-12-20T15:29:04-05:00",
+      "title": "Houthi drone strikes Jeddah gas facility, coalition says",
+      "summary": "The Saudi-led coalition said a Houthi drone struck Khazeen Gas Co, a liquefied petroleum gas storage and filling company, in Jeddah on Sunday, hours after the Houthis ordered ships out of Saudi Red Sea ports. Authorities were responding at the site; no casualty or damage figures were released, and the Houthis had not claimed the strike. The coalition vowed a firm response to attacks on civilian sites.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Target",
+          "value": "Khazeen Gas Co in Jeddah, a liquefied petroleum gas storage and filling company owned by Saudi Arabia's National Gas and Industrialization Company."
+        },
+        {
+          "label": "Response",
+          "value": "Coalition spokesman Turki al-Malki said authorities were responding at the site and vowed a firm response; no casualties or damage extent were reported."
+        },
+        {
+          "label": "Sequence",
+          "value": "The strike followed Saturday's Houthi order for ships and workers to evacuate Saudi Red Sea ports after coalition action against three vessels at Ras Isa."
+        }
+      ],
+      "key_finding": "Saturday's evacuation warning was followed within a day by a drone hit on a gas facility in Jeddah itself, moving the Red Sea threat from warning to a strike on Saudi energy infrastructure.",
+      "sources": [
+        {
+          "title": "Reuters via WNCY — Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+          "url": "https://wncy.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah/"
+        },
+        {
+          "title": "MarineLink — Houthi drone hits Khazeen gas site in Jeddah, coalition says",
+          "url": "https://www.marinelink.com/blogs/blog/houthi-drone-hits-khazeen-gas-site-in-jeddah-coalition-says-105720"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261220-1330-gulf-oil-transfer-risk",
       "observed_at": "2026-12-20T13:47:35-05:00",
@@ -158,50 +200,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1230-project-jupiter-pipeline-delay",
-      "observed_at": "2026-12-20T12:54:19-05:00",
-      "title": "Project Jupiter gas pipeline target moves to May",
-      "summary": "Federal regulators authorized the Green Chile gas pipeline for a New Mexico data center on Thursday. Bloomberg reported that a Friday filing from developer Energy Transfer moved the pipeline’s target in-service date from February 1 to May 17, 2027. The new date puts the campus’s power schedule back in focus.",
-      "tickers": [
-        "ORCL",
-        "ET"
-      ],
-      "sectors": [
-        "Data-center power",
-        "Cloud computing"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Federal authorization",
-          "value": "FERC announced approval December 17."
-        },
-        {
-          "label": "Target in-service date",
-          "value": "May 17, 2027, per Bloomberg’s reporting on the developer filing."
-        }
-      ],
-      "key_finding": "Watch construction milestones and Oracle’s disclosures for evidence of a change to the campus commissioning schedule.",
-      "sources": [
-        {
-          "title": "Bloomberg | Revised pipeline date",
-          "url": "https://news.bloomberglaw.com/environment-and-energy/oracle-openai-data-center-gas-pipeline-delayed-for-three-months"
-        },
-        {
-          "title": "FERC | Pipeline authorization",
-          "url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
-        },
-        {
-          "title": "Investing.com | Revised in-service date",
-          "url": "https://www.investing.com/news/company-news/oracleopenai-data-center-faces-fresh-setback-as-gas-pipeline-delayed-5095995"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-20T13:47:35-05:00",
+  "last_checked_at": "2026-12-20T15:29:04-05:00",
   "last_check_status": "new_findings"
 }
