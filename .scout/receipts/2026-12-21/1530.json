@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "1ef254805842418589d3702cde48261a",
+  "started_at": "2026-12-21T15:33:24-05:00",
+  "completed_at": "2026-12-21T15:33:54-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "c28a3dcdd3c055335194a326ebe7800ad82bdda3",
+  "feed_blob_sha": "24c29966818829cfa975c720c8a02c092e7a73a0",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1530-saudi-october-exports",
+      "url": "https://www.brecorder.com/news/amp/40454646",
+      "final_url": "https://www.brecorder.com/news/amp/40454646",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-1530-csbr-ipsen-license",
+      "url": "https://www.ipsen.com/press-release/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug-conjugate-3424868/",
+      "final_url": "https://www.ipsen.com/press-release/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug-conjugate-3424868/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1530-chip-equipment-selloff",
+      "url": "https://techcortex.net/stocks-midday-top-gainers-losers-december-21-2026",
+      "final_url": "https://techcortex.net/stocks-midday-top-gainers-losers-december-21-2026",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-1530-pjm-reliability",
+      "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
+      "final_url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

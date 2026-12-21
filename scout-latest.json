@@ -1,8 +1,174 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T14:30:37-05:00",
-  "as_of_et": "December 21, 2026 at 02:30 PM UTC-05:00",
+  "generated_at": "2026-12-21T15:33:54-05:00",
+  "as_of_et": "December 21, 2026 at 03:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-1530-saudi-october-exports",
+      "observed_at": "2026-12-21T15:33:54-05:00",
+      "title": "Saudi October crude exports rebound to eight-month high",
+      "summary": "Newly released JODI data show Saudi crude exports increased 16.5% from September to 6.27 million barrels per day in October. Production rose to 10.56 million barrels per day. Reuters cited the East-West pipeline restart as one contributor. The historical recovery does not establish current December flows amid ongoing shipping disruption.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "October exports",
+          "value": "6.27 million barrels/day, up approximately 16.5% month over month"
+        },
+        {
+          "label": "October production",
+          "value": "10.56 million barrels/day versus 8.37 million in September"
+        }
+      ],
+      "key_finding": "Watch November and December loadings, pipeline availability and tanker insurance to distinguish temporary recovery from sustained supply.",
+      "sources": [
+        {
+          "title": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/amp/40454646"
+        },
+        {
+          "title": "CapitalSA independent JODI analysis",
+          "url": "https://www.thecapitalsa.com/p/saudi-crude-output-october-jodi-china-imports-november-60-percent"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-1530-csbr-ipsen-license",
+      "observed_at": "2026-12-21T15:33:54-05:00",
+      "title": "Champions Oncology surges on contingent $880 million Ipsen license",
+      "summary": "Champions Oncology shares gained about 130% in RTTNews' 1:40 p.m. ET report after its Corellia subsidiary licensed a preclinical cancer drug program to Ipsen. The SEC filing specifies $45 million combined upfront and initial milestone payments if the milestone is achieved; the $880 million headline includes contingent future payments, not guaranteed revenue.",
+      "tickers": [
+        "CSBR",
+        "IPSEY"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "AI drug discovery"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "CSBR +130.07% in RTTNews 1:40 p.m. ET report"
+        },
+        {
+          "label": "Potential deal value",
+          "value": "Up to $880 million plus royalties; $45 million upfront plus initial milestone conditional on achievement"
+        }
+      ],
+      "key_finding": "Monitor actual upfront cash, initial milestone completion and clinical development; the asset remains preclinical.",
+      "sources": [
+        {
+          "title": "Champions SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/csbr-20261218.htm"
+        },
+        {
+          "title": "Ipsen announcement",
+          "url": "https://www.ipsen.com/press-release/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug-conjugate-3424868/"
+        },
+        {
+          "title": "Stock Titan filing",
+          "url": "https://www.stocktitan.net/sec-filings/CSBR/8-k-champions-oncology-inc-reports-material-event-7474bb2e4c8c.html"
+        },
+        {
+          "title": "RTTNews afternoon market report",
+          "url": "https://www.rttnews.com/3724785/monday-s-biotech-stock-movers-csbr-130-jagx-38-sana-30-xrtx-19-kala-17.aspx?type=bdc"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-1530-chip-equipment-selloff",
+      "observed_at": "2026-12-21T15:33:54-05:00",
+      "title": "Chip equipment makers slide ahead of House export-control vote",
+      "summary": "Midday market data show KLA, Applied Materials and Lam Research down roughly 5% or more. Reuters reported broader semiconductor weakness despite megacap gains. The House is scheduled to consider the Senate-passed export-control package, with potential implications for equipment sales and servicing in China. Passage and implementation remain uncertain.",
+      "tickers": [
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "ASML"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Chip equipment"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Midday snapshot",
+          "value": "KLAC -5.78%, AMAT -5.09%, LRCX -5.06% per TechCortex"
+        },
+        {
+          "label": "Policy catalyst",
+          "value": "House consideration pending"
+        }
+      ],
+      "key_finding": "Watch vote outcome, final licensing provisions and company revenue exposure; price declines do not quantify earnings impact.",
+      "sources": [
+        {
+          "title": "TechCortex midday market data",
+          "url": "https://techcortex.net/stocks-midday-top-gainers-losers-december-21-2026"
+        },
+        {
+          "title": "Reuters market coverage",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-rises-megacaps-extend-rally-offset-chip-weakness"
+        },
+        {
+          "title": "House floor schedule",
+          "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-1530-pjm-reliability",
+      "observed_at": "2026-12-21T15:33:54-05:00",
+      "title": "PJM warns constrained areas could face outages as early as summer 2027",
+      "summary": "PJM warned December 16 that electricity supply and transmission constraints could necessitate controlled outages in parts of its region by summer 2027. December 21 T&D World coverage highlighted the projected 6.5 GW capacity shortfall for 2027–28. This is a reliability risk, not a prediction that outages will necessarily occur.",
+      "tickers": [
+        "CEG",
+        "VST"
+      ],
+      "sectors": [
+        "Power and utilities",
+        "Data center infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Projected capacity gap",
+          "value": "6.5 GW for 2027–28 per T&D World"
+        },
+        {
+          "label": "Risk horizon",
+          "value": "Summer 2027 in most constrained areas per PJM"
+        }
+      ],
+      "key_finding": "Watch capacity auction results, generation additions, transmission completion and large-load connection rules.",
+      "sources": [
+        {
+          "title": "PJM primary notice",
+          "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+        },
+        {
+          "title": "T&D World December 21",
+          "url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-1430-alphabet-helium-efficiency",
       "observed_at": "2026-12-21T14:30:37-05:00",
@@ -48,185 +214,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1430-rdy-biosimilar-delay",
-      "observed_at": "2026-12-21T14:30:37-05:00",
-      "title": "Dr. Reddy's India shares fall 3.89% following FDA biosimilar setback",
-      "summary": "Dr. Reddy's Laboratories disclosed that FDA issued a complete response letter for its intravenous abatacept biosimilar on December 18. Business Standard reported its Indian shares closed Monday down 3.89% at INR 1,332. The company says the setback does not affect development or manufacturing of other approved or pipeline products. The specific remediation requirements and revised launch date remain uncertain.",
-      "tickers": [
-        "RDY"
-      ],
-      "sectors": [
-        "Biopharma",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "India-listed shares",
-          "value": "INR 1,332, down 3.89% on December 21 per Business Standard; not an ADR quote."
-        },
-        {
-          "label": "Regulatory milestone",
-          "value": "Complete response letter dated December 18, disclosed December 19."
-        }
-      ],
-      "key_finding": "Monitor remediation, resubmission timing and earnings guidance to assess whether the delayed launch changes the broader business outlook.",
-      "sources": [
-        {
-          "title": "Company SEC disclosure",
-          "url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000841/rdy0972_ex99-1.htm"
-        },
-        {
-          "title": "Company filing via Stock Titan",
-          "url": "https://www.stocktitan.net/sec-filings/RDY/6-k-dr-reddys-laboratories-ltd-current-report-foreign-issuer-590ee0a12227.html"
-        },
-        {
-          "title": "Business Standard closing market report",
-          "url": "https://www.business-standard.com/amp/markets/news/biosimilar-approval-delay-could-weigh-on-dr-reddy-s-earnings-trajectory-126122100935_1.html"
-        },
-        {
-          "title": "NDTV Profit independent coverage",
-          "url": "https://www.ndtvprofit.com/business/dr-reddys-shares-fall-over-4-after-usfda-delays-approval-for-arthritis-drug-12492333"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1330-zealand-fda-resubmission",
-      "observed_at": "2026-12-21T13:31:56-05:00",
-      "title": "Zealand Pharma reports FDA acceptance of dasiglucagon resubmission",
-      "summary": "Zealand Pharma said the FDA accepted its resubmitted application for dasiglucagon for pediatric congenital hyperinsulinism and assigned a target decision at the end of Q2 2027. The candidate is intended for delivery using a wearable infusion pump. Acceptance is a regulatory milestone, not approval; commercialization partnership discussions remain underway.",
-      "tickers": [
-        "ZEAL"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Regulatory milestone",
-          "value": "Application resubmission accepted, according to company."
-        },
-        {
-          "label": "Target decision",
-          "value": "End of Q2 2027."
-        }
-      ],
-      "key_finding": "Watch manufacturing readiness, FDA review and partnership disclosures; approval and commercialization remain uncertain.",
-      "sources": [
-        {
-          "title": "Zealand company release via Yahoo Finance",
-          "url": "https://finance.yahoo.com/healthcare/articles/zealand-pharma-announces-us-fda-160000549.html"
-        },
-        {
-          "title": "Investing.com regulatory coverage",
-          "url": "https://ca.investing.com/news/stock-market-news/zealand-pharma-gets-fda-acceptance-for-dasiglucagon-nda-resubmission-93CH-5024344"
-        },
-        {
-          "title": "Company release via GlobeNewswire syndication",
-          "url": "https://myanmarbusinessdaily.com/article/964095230-zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1230-los-bronces-copper",
-      "observed_at": "2026-12-21T12:33:07-05:00",
-      "title": "Chile mine halt adds copper supply risk as Anglo American shares fall",
-      "summary": "Anglo American confirmed a 10-day suspension at Chile's Los Bronces mine beginning December 19 after repeated water discharges. Reuters reported LME three-month copper up 1.41% to $12,125 per tonne at 02:30 GMT Monday, and the Guardian reported Anglo shares down 4.7% during its Monday coverage. The company has not quantified lost production.",
-      "tickers": [
-        "NGLOY",
-        "CPER"
-      ],
-      "sectors": [
-        "Copper",
-        "Mining",
-        "Industrial supply chains"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Suspension",
-          "value": "10 days from December 19; regulatory action."
-        },
-        {
-          "label": "Copper",
-          "value": "$12,125/t, +1.41% at 02:30 GMT December 21."
-        },
-        {
-          "label": "Anglo American shares",
-          "value": "Down 4.7% in Guardian Monday market coverage."
-        }
-      ],
-      "key_finding": "Watch regulator clearance, restart timing and revised copper output guidance; a temporary halt does not establish a lasting global shortage.",
-      "sources": [
-        {
-          "title": "Anglo American December 21 statement",
-          "url": "https://www.angloamerican.com/media/press-releases/2026/21-12-2026"
-        },
-        {
-          "title": "Chile mining authority",
-          "url": "https://www.sernageomin.cl/con-equipos-permanentes-en-los-bronces-ministerio-de-mineria-y-sernageomin-dan-plazo-hasta-el-22-de-diciembre-para-cumplir-medidas/"
-        },
-        {
-          "title": "Reuters copper market report",
-          "url": "https://www.brecorder.com/news/40454604/"
-        },
-        {
-          "title": "Guardian market coverage",
-          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1230-eu-uk-ev-tariffs",
-      "observed_at": "2026-12-21T12:33:07-05:00",
-      "title": "EU and UK defer stricter EV origin rules through 2028",
-      "summary": "Reuters and the Financial Times reported agreement to defer tighter UK-EU electric vehicle and battery origin requirements by two years, avoiding 10% tariffs that otherwise could apply from January 2027. Manufacturers can use 2026 supplier declarations through 2028. The extension buys time for regional battery capacity but does not solve underlying cost or sourcing constraints.",
-      "tickers": [],
-      "sectors": [
-        "Automotive",
-        "Batteries",
-        "International trade"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Tariff exposure",
-          "value": "10% on vehicles failing applicable origin requirements."
-        },
-        {
-          "label": "Extension",
-          "value": "Existing supplier declarations through end-2028."
-        }
-      ],
-      "key_finding": "Monitor formal implementing text and battery investment decisions; tariff relief does not guarantee demand recovery.",
-      "sources": [
-        {
-          "title": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/eu-and-britain-delay-ev-trade-rules-to-avoid-10-tariffs-ce7850d3db88f420"
-        },
-        {
-          "title": "Financial Times",
-          "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246"
-        },
-        {
-          "title": "SMMT December 18 context",
-          "url": "https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T14:30:37-05:00",
+  "last_checked_at": "2026-12-21T15:33:54-05:00",
   "last_check_status": "new_findings"
 }
