@@ -1,107 +1,182 @@
 {
-  "base": "57aa4df0009b3b414ee6c68b6eafc1a3aa80ee0a",
+  "base": "c28a3dcdd3c055335194a326ebe7800ad82bdda3",
   "sweep": {
-    "slot": "2026-12-21T14:30:00-05:00",
+    "slot": "2026-12-21T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T14:30:02-05:00",
-    "completed_at": "2026-12-21T14:30:37-05:00",
+    "started_at": "2026-12-21T15:33:24-05:00",
+    "completed_at": "2026-12-21T15:33:54-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters midday semiconductor weakness and pending House chip-export vote; checked Micron demand and Alphabet model efficiency.",
-      "software_networking": "Reviewed Google Gemini Helium release, benchmark coverage, Reuters and Nasdaq midday reports and software/networking market commentary.",
-      "power_grid": "Reviewed AP Vistra market move, existing Beaver Valley item and PJM scheduled data maintenance; no materially new capacity commitment found.",
-      "healthcare": "Reviewed FDA catalyst feed, existing Zealand, Mineralys and Sana coverage, Dr. Reddy's filing and Monday Indian market response.",
-      "international": "Reviewed Reuters Asian equities and currency reports, Korea market rebound and Dr. Reddy's India-listed stock reaction.",
-      "oil_shipping": "Checked MARAD active advisories, UKMTO reports via Gulf News and TradeWinds, tanker risk and Reuters Brent/WTI updates, XLE/XOP snapshots, December 18 OFAC actions, EIA and API inventories, SPR data and refinery utilization, CFTC petroleum positions, rig count and IEA outlook; searched OPEC and pipeline news without finding newer verified data. ETF snapshots not synchronized; no new confirmed physical-flow loss.",
-      "macro_markets": "Reviewed Reuters midday index and sector moves, AP stock market coverage, Treasury yields and Wednesday GDP/PCE calendar."
+      "semiconductors_ai": "Reviewed Reuters semiconductor weakness, equipment-stock declines and pending House vote; no vote result yet.",
+      "software_networking": "Reviewed Reuters megacap and software moves, Oxford Intelligence networking/security and software snapshots; Alphabet already covered.",
+      "power_grid": "Reviewed PJM December 16 notice and December 21 T&D World coverage, Vistra and data-center power market moves.",
+      "healthcare": "Reviewed afternoon RTTNews biotech movers, SEC Champions Oncology filing, Ipsen release, and prior Sana and Zealand developments.",
+      "international": "Reviewed European session, yen and Treasury yield commentary, international mining and Saudi export data.",
+      "oil_shipping": "Checked MARAD active advisories, UKMTO-derived reports, tanker risk, Reuters Brent/WTI, Saudi JODI production and refinery data, XLE/XOP snapshots, OFAC December 18, EIA inventory/SPR and refinery data, rig counts, IEA supply outlook; searched API, CFTC and OPEC updates without newer verified figures. ETF snapshots not synchronized.",
+      "macro_markets": "Reviewed Reuters US equities and sector divergence, European session and Treasury yields; no new confirmed major macro release beyond earlier coverage."
     },
     "items": [
       {
-        "id": "scout-20261221-1430-alphabet-helium-efficiency",
-        "observed_at": "2026-12-21T14:30:37-05:00",
-        "title": "Alphabet leads megacap gains as lower-cost Gemini Helium draws attention",
-        "summary": "Alphabet rose 3.2% in Reuters' midday report. Google released Gemini Helium Friday at $1.50 per million input tokens and $7.50 per million output tokens, claiming lower coding costs than its predecessor. Independent benchmark coverage reported comparable intelligence to a competing frontier model at lower task cost. The market reaction highlights AI efficiency competition, not proof of higher cloud margins.",
+        "id": "scout-20261221-1530-saudi-october-exports",
+        "observed_at": "2026-12-21T15:33:54-05:00",
+        "title": "Saudi October crude exports rebound to eight-month high",
+        "summary": "Newly released JODI data show Saudi crude exports increased 16.5% from September to 6.27 million barrels per day in October. Production rose to 10.56 million barrels per day. Reuters cited the East-West pipeline restart as one contributor. The historical recovery does not establish current December flows amid ongoing shipping disruption.",
         "tickers": [
-          "GOOG",
-          "GOOGL"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "AI software",
-          "Cloud infrastructure"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Midday market move",
-            "value": "Alphabet +3.2% in Reuters' 12:04 PM ET report."
+            "label": "October exports",
+            "value": "6.27 million barrels/day, up approximately 16.5% month over month"
           },
           {
-            "label": "API pricing",
-            "value": "$1.50/M input and $7.50/M output tokens, per Google."
+            "label": "October production",
+            "value": "10.56 million barrels/day versus 8.37 million in September"
           }
         ],
-        "key_finding": "Track paid API usage, workload mix and realized serving costs; benchmark results alone do not establish profitability.",
+        "key_finding": "Watch November and December loadings, pipeline availability and tanker insurance to distinguish temporary recovery from sustained supply.",
         "sources": [
           {
-            "title": "Google official model announcement",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            "title": "Reuters via Business Recorder",
+            "url": "https://www.brecorder.com/news/amp/40454646"
           },
           {
-            "title": "Reuters midday market report",
-            "url": "https://www.marketscreener.com/news/wall-st-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness-ce7850d3da88f222"
-          },
-          {
-            "title": "Investing.com independent benchmark coverage",
-            "url": "https://ca.investing.com/news/stock-market-news/alphabet-jumps-as-googles-gemini-helium-wins-praise-for-lower-costs-5024108"
-          },
-          {
-            "title": "Motley Fool via Nasdaq",
-            "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-21-markets-edge-higher-googles-gemini-helium-lifts-alphabet"
+            "title": "CapitalSA independent JODI analysis",
+            "url": "https://www.thecapitalsa.com/p/saudi-crude-output-october-jodi-china-imports-november-60-percent"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-1430-rdy-biosimilar-delay",
-        "observed_at": "2026-12-21T14:30:37-05:00",
-        "title": "Dr. Reddy's India shares fall 3.89% following FDA biosimilar setback",
-        "summary": "Dr. Reddy's Laboratories disclosed that FDA issued a complete response letter for its intravenous abatacept biosimilar on December 18. Business Standard reported its Indian shares closed Monday down 3.89% at INR 1,332. The company says the setback does not affect development or manufacturing of other approved or pipeline products. The specific remediation requirements and revised launch date remain uncertain.",
+        "id": "scout-20261221-1530-csbr-ipsen-license",
+        "observed_at": "2026-12-21T15:33:54-05:00",
+        "title": "Champions Oncology surges on contingent $880 million Ipsen license",
+        "summary": "Champions Oncology shares gained about 130% in RTTNews' 1:40 p.m. ET report after its Corellia subsidiary licensed a preclinical cancer drug program to Ipsen. The SEC filing specifies $45 million combined upfront and initial milestone payments if the milestone is achieved; the $880 million headline includes contingent future payments, not guaranteed revenue.",
         "tickers": [
-          "RDY"
+          "CSBR",
+          "IPSEY"
         ],
         "sectors": [
-          "Biopharma",
-          "International markets"
+          "Biotechnology",
+          "AI drug discovery"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "India-listed shares",
-            "value": "INR 1,332, down 3.89% on December 21 per Business Standard; not an ADR quote."
+            "label": "Intraday move",
+            "value": "CSBR +130.07% in RTTNews 1:40 p.m. ET report"
           },
           {
-            "label": "Regulatory milestone",
-            "value": "Complete response letter dated December 18, disclosed December 19."
+            "label": "Potential deal value",
+            "value": "Up to $880 million plus royalties; $45 million upfront plus initial milestone conditional on achievement"
           }
         ],
-        "key_finding": "Monitor remediation, resubmission timing and earnings guidance to assess whether the delayed launch changes the broader business outlook.",
+        "key_finding": "Monitor actual upfront cash, initial milestone completion and clinical development; the asset remains preclinical.",
         "sources": [
           {
-            "title": "Company SEC disclosure",
-            "url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000841/rdy0972_ex99-1.htm"
+            "title": "Champions SEC filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/csbr-20261218.htm"
           },
           {
-            "title": "Company filing via Stock Titan",
-            "url": "https://www.stocktitan.net/sec-filings/RDY/6-k-dr-reddys-laboratories-ltd-current-report-foreign-issuer-590ee0a12227.html"
+            "title": "Ipsen announcement",
+            "url": "https://www.ipsen.com/press-release/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug-conjugate-3424868/"
           },
           {
-            "title": "Business Standard closing market report",
-            "url": "https://www.business-standard.com/amp/markets/news/biosimilar-approval-delay-could-weigh-on-dr-reddy-s-earnings-trajectory-126122100935_1.html"
+            "title": "Stock Titan filing",
+            "url": "https://www.stocktitan.net/sec-filings/CSBR/8-k-champions-oncology-inc-reports-material-event-7474bb2e4c8c.html"
           },
           {
-            "title": "NDTV Profit independent coverage",
-            "url": "https://www.ndtvprofit.com/business/dr-reddys-shares-fall-over-4-after-usfda-delays-approval-for-arthritis-drug-12492333"
+            "title": "RTTNews afternoon market report",
+            "url": "https://www.rttnews.com/3724785/monday-s-biotech-stock-movers-csbr-130-jagx-38-sana-30-xrtx-19-kala-17.aspx?type=bdc"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-1530-chip-equipment-selloff",
+        "observed_at": "2026-12-21T15:33:54-05:00",
+        "title": "Chip equipment makers slide ahead of House export-control vote",
+        "summary": "Midday market data show KLA, Applied Materials and Lam Research down roughly 5% or more. Reuters reported broader semiconductor weakness despite megacap gains. The House is scheduled to consider the Senate-passed export-control package, with potential implications for equipment sales and servicing in China. Passage and implementation remain uncertain.",
+        "tickers": [
+          "KLAC",
+          "AMAT",
+          "LRCX",
+          "ASML"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "Chip equipment"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Midday snapshot",
+            "value": "KLAC -5.78%, AMAT -5.09%, LRCX -5.06% per TechCortex"
+          },
+          {
+            "label": "Policy catalyst",
+            "value": "House consideration pending"
+          }
+        ],
+        "key_finding": "Watch vote outcome, final licensing provisions and company revenue exposure; price declines do not quantify earnings impact.",
+        "sources": [
+          {
+            "title": "TechCortex midday market data",
+            "url": "https://techcortex.net/stocks-midday-top-gainers-losers-december-21-2026"
+          },
+          {
+            "title": "Reuters market coverage",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-rises-megacaps-extend-rally-offset-chip-weakness"
+          },
+          {
+            "title": "House floor schedule",
+            "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-1530-pjm-reliability",
+        "observed_at": "2026-12-21T15:33:54-05:00",
+        "title": "PJM warns constrained areas could face outages as early as summer 2027",
+        "summary": "PJM warned December 16 that electricity supply and transmission constraints could necessitate controlled outages in parts of its region by summer 2027. December 21 T&D World coverage highlighted the projected 6.5 GW capacity shortfall for 2027–28. This is a reliability risk, not a prediction that outages will necessarily occur.",
+        "tickers": [
+          "CEG",
+          "VST"
+        ],
+        "sectors": [
+          "Power and utilities",
+          "Data center infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Projected capacity gap",
+            "value": "6.5 GW for 2027–28 per T&D World"
+          },
+          {
+            "label": "Risk horizon",
+            "value": "Summer 2027 in most constrained areas per PJM"
+          }
+        ],
+        "key_finding": "Watch capacity auction results, generation additions, transmission completion and large-load connection rules.",
+        "sources": [
+          {
+            "title": "PJM primary notice",
+            "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+          },
+          {
+            "title": "T&D World December 21",
+            "url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control"
           }
         ],
         "status": "new",
