@@ -1,8 +1,49 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T12:33:07-05:00",
-  "as_of_et": "December 21, 2026 at 12:33 PM UTC-05:00",
+  "generated_at": "2026-12-21T13:31:56-05:00",
+  "as_of_et": "December 21, 2026 at 01:31 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-1330-zealand-fda-resubmission",
+      "observed_at": "2026-12-21T13:31:56-05:00",
+      "title": "Zealand Pharma reports FDA acceptance of dasiglucagon resubmission",
+      "summary": "Zealand Pharma said the FDA accepted its resubmitted application for dasiglucagon for pediatric congenital hyperinsulinism and assigned a target decision at the end of Q2 2027. The candidate is intended for delivery using a wearable infusion pump. Acceptance is a regulatory milestone, not approval; commercialization partnership discussions remain underway.",
+      "tickers": [
+        "ZEAL"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Regulatory milestone",
+          "value": "Application resubmission accepted, according to company."
+        },
+        {
+          "label": "Target decision",
+          "value": "End of Q2 2027."
+        }
+      ],
+      "key_finding": "Watch manufacturing readiness, FDA review and partnership disclosures; approval and commercialization remain uncertain.",
+      "sources": [
+        {
+          "title": "Zealand company release via Yahoo Finance",
+          "url": "https://finance.yahoo.com/healthcare/articles/zealand-pharma-announces-us-fda-160000549.html"
+        },
+        {
+          "title": "Investing.com regulatory coverage",
+          "url": "https://ca.investing.com/news/stock-market-news/zealand-pharma-gets-fda-acceptance-for-dasiglucagon-nda-resubmission-93CH-5024344"
+        },
+        {
+          "title": "Company release via GlobeNewswire syndication",
+          "url": "https://myanmarbusinessdaily.com/article/964095230-zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-1230-los-bronces-copper",
       "observed_at": "2026-12-21T12:33:07-05:00",
@@ -182,56 +223,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1130-anthropic-index-reversal",
-      "observed_at": "2026-12-21T12:12:24-05:00",
-      "title": "Anthropic reverses sharply on first Nasdaq-100 session",
-      "summary": "Anthropic shares fell more than 10% in Monday morning trading after joining the Nasdaq-100, following a steep Friday rally. Nasdaq confirmed inclusion effective before Monday's open. The decline demonstrates that mechanical index demand does not guarantee price support; the cause of the full intraday move is not established.",
-      "tickers": [
-        "ANT",
-        "QQQ",
-        "NDAQ"
-      ],
-      "sectors": [
-        "AI",
-        "Software",
-        "Markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Index event",
-          "value": "Nasdaq-100 inclusion effective before December 21 market open"
-        },
-        {
-          "label": "Morning trading",
-          "value": "Down more than 10%, reported at 10:33 a.m. ET by MarketWatch"
-        }
-      ],
-      "key_finding": "Monitor whether selling persists beyond the reconstitution session; distinguish index flows from operating fundamentals.",
-      "sources": [
-        {
-          "title": "Nasdaq announcement",
-          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
-        },
-        {
-          "title": "MarketWatch morning report",
-          "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85"
-        },
-        {
-          "title": "Investor's Business Daily morning report",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/"
-        },
-        {
-          "title": "Economic Times market report",
-          "url": "https://m.economictimes.com/world/business/anthropic-ant-stock-today-falls-sharply-after-nasdaq-100-entry-why-claude-makers-record-rally-suddenly-reversed/articleshow/136927039.cms"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T12:33:07-05:00",
+  "last_checked_at": "2026-12-21T13:31:56-05:00",
   "last_check_status": "new_findings"
 }
