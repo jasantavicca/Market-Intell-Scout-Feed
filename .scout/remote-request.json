@@ -1,141 +1,207 @@
 {
-  "base": "aef792a9ea345feac1bb0ea3831262f325855ab2",
+  "base": "72b4831574bff081de9fbf52f4274efd9d5aad73",
   "sweep": {
-    "slot": "2026-12-21T10:30:00-05:00",
+    "slot": "2026-12-21T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T11:02:25-05:00",
-    "completed_at": "2026-12-21T11:03:22-05:00",
-    "incident": null,
+    "started_at": "2026-12-21T12:10:43-05:00",
+    "completed_at": "2026-12-21T12:12:24-05:00",
     "coverage": {
-      "semiconductors_ai": "Checked Monday chip-stock performance, Micron demand commentary, and House consideration of the advanced-chip export package already in the feed.",
-      "software_networking": "Checked Nasdaq's Anthropic reconstitution, morning AI software and neocloud moves, Oracle buildout coverage, and networking vendor announcements.",
-      "power_grid": "Reviewed FERC's December 17 PJM co-location order, reporting on the pending fast-energization filing, and the previously approved New Mexico pipeline serving the Oracle campus.",
-      "healthcare": "Reviewed Novartis's SEC filing and FDA approval lists. Checked Sana's company release and 8-K for the SC451 clinical trial and financing.",
-      "international": "Checked Reuters Asian equities, yen and European currency coverage, China lending benchmarks already in the feed, and European equity and cross-border deal headlines.",
-      "oil_shipping": "Checked MARAD Hormuz and Red Sea notices, UKMTO/JMIC transit coverage, reported tanker costs, Saudi oil and gas facility news, Reuters and Dow Jones Brent/WTI snapshots, available XLE/XOP quotes, OFAC and DOE/SPR, API/EIA inventories, CFTC positioning, Baker Hughes rig count, and IEA/OPEC outlook coverage. Synchronized intraday ETF comparison was unavailable.",
-      "macro_markets": "Checked U.S. opening and morning index moves, Treasury yields and holiday-week data calendars alongside Asian market and currency coverage."
+      "semiconductors_ai": "Reviewed Monday semiconductor and AI-stock trading, Anthropic's index inclusion and prior House export-control item; no new confirmed chip-policy vote.",
+      "software_networking": "Reviewed cloud infrastructure, cybersecurity and software movers, including OpenAI's published safety notice and cybersecurity market response.",
+      "power_grid": "Reviewed SEC filings, X-energy disclosures and independent reporting on Beaver Valley nuclear power agreements.",
+      "healthcare": "Checked biotech movers, FDA calendar and Sana/Novartis updates; existing feed already captures the principal developments.",
+      "international": "Checked Asian equity sentiment, China lending-rate coverage, Japanese monetary-policy and global market headlines; no fresh high-confidence ADR-specific catalyst.",
+      "oil_shipping": "Reviewed Reuters updates on Brent and WTI, tanker disruption risks, shipping security and oil-supply headlines; no new confirmed shortage beyond the earlier feed item.",
+      "macro_markets": "Reviewed morning US equities, Treasury yields, index reconstitution, and confirmed Capital One/Cars.com merger terms."
     },
     "items": [
       {
-        "id": "scout-20261221-1030-crude-rebounds-shipping-costs",
-        "observed_at": "2026-12-21T11:03:22-05:00",
-        "title": "Crude rebounds as higher tanker costs keep shipping risk in focus",
-        "summary": "Brent and February WTI were higher at 9:38 a.m. ET, reversing the overnight dip. Dow Jones cited a BOK Financial assessment that tanker insurance and transit costs had risen over the past two weeks. MARAD maintains active advisories for Hormuz and the Red Sea. There is no verified new reduction in physical crude deliveries in the sources reviewed.",
+        "id": "scout-20261221-1130-vistra-amazon-nuclear",
+        "observed_at": "2026-12-21T12:12:24-05:00",
+        "title": "Vistra and Amazon advance 960 MW nuclear feasibility project; sign existing-plant power deal",
+        "summary": "Vistra disclosed a 20-year agreement to supply Amazon with 1,872 MW from its existing Beaver Valley nuclear plant. Separately, Vistra, Amazon and X-energy announced agreements to explore a 960 MW, 12-reactor advanced nuclear project at the site. The proposed new capacity remains subject to feasibility work and a final investment decision.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "VST",
+          "AMZN",
+          "XE"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "Power",
+          "AI Infrastructure",
+          "Nuclear"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Brent at 9:38 a.m. ET",
-            "value": "$90.76, up 0.8%."
+            "label": "Existing capacity",
+            "value": "1,872 MW; 20-year agreement"
           },
           {
-            "label": "February WTI at 9:38 a.m. ET",
-            "value": "$81.60, up 1.1%. The January contract expires today."
+            "label": "Proposed capacity",
+            "value": "960 MW across 12 Xe-100 units; not yet committed"
           }
         ],
-        "key_finding": "Track actual tanker departures and crude arrivals alongside insurance costs to gauge whether shipping stress is reaching physical supply.",
+        "key_finding": "Distinguish contracted existing output from prospective new generation; monitor financing, regulatory approvals and project investment decision.",
         "sources": [
           {
-            "title": "Dow Jones | Timestamped oil futures and tanker insurance",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
+            "title": "Vistra SEC Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
           },
           {
-            "title": "U.S. Maritime Administration | Active shipping advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "X-energy announcement",
+            "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
           },
           {
-            "title": "Reuters via Euronext | Earlier price rise and shipping risk",
-            "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-supply-worries-stoked-middle-east-attacks"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261221-0730-crude-reversal"
-      },
-      {
-        "id": "scout-20261221-1030-anthropic-index-debut-selloff",
-        "observed_at": "2026-12-21T11:03:22-05:00",
-        "title": "Anthropic falls about 9% as Nasdaq-100 inclusion takes effect",
-        "summary": "Anthropic fell 9.2% in the Associated Press’s morning market report as its Nasdaq-100 inclusion took effect. The Wall Street Journal separately reported a roughly 10% decline after a 13% rise Friday. The reversal is consistent with volatility around the reconstitution. The price move alone offers little evidence about Anthropic’s operating performance.",
-        "tickers": [
-          "ANT"
-        ],
-        "sectors": [
-          "AI software",
-          "Equity indexes"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Index change",
-            "value": "Nasdaq made inclusion effective before the Monday open."
+            "title": "POWER magazine reporting",
+            "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/"
           },
           {
-            "label": "Morning trading",
-            "value": "AP reported a 9.2% decline in its morning market update."
-          }
-        ],
-        "key_finding": "Watch whether the move persists once index-related flows subside and track fresh disclosures on growth, AI compute costs and financing.",
-        "sources": [
-          {
-            "title": "Nasdaq | Official index inclusion",
-            "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
-          },
-          {
-            "title": "Associated Press | Monday morning market update",
-            "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
-          },
-          {
-            "title": "The Wall Street Journal | Anthropic in morning trading",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/stocks-to-watch-anthropic-iren-anglo-american-mnQNoS6v9otjuXjfbZj5"
+            "title": "Bloomberg via Energy Connects",
+            "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-1030-sana-diabetes-trial-financing",
-        "observed_at": "2026-12-21T11:03:22-05:00",
-        "title": "Sana reports clearance to start diabetes cell-therapy trial and prices $100 million offering",
-        "summary": "Sana Biotechnology announced FDA clearance for a Phase 1/2 trial of SC451, its investigational pancreatic islet cell therapy for type 1 diabetes. It also announced the first study site was activated and priced a $100 million registered direct offering. Trial clearance allows the company to begin collecting safety and efficacy data in the study.",
+        "id": "scout-20261221-1130-anthropic-index-reversal",
+        "observed_at": "2026-12-21T12:12:24-05:00",
+        "title": "Anthropic reverses sharply on first Nasdaq-100 session",
+        "summary": "Anthropic shares fell more than 10% in Monday morning trading after joining the Nasdaq-100, following a steep Friday rally. Nasdaq confirmed inclusion effective before Monday's open. The decline demonstrates that mechanical index demand does not guarantee price support; the cause of the full intraday move is not established.",
         "tickers": [
-          "SANA"
+          "ANT",
+          "QQQ",
+          "NDAQ"
         ],
         "sectors": [
-          "Healthcare",
-          "Biotechnology"
+          "AI",
+          "Software",
+          "Markets"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Clinical milestone",
-            "value": "FDA investigational new drug clearance, according to Sana."
+            "label": "Index event",
+            "value": "Nasdaq-100 inclusion effective before December 21 market open"
           },
           {
-            "label": "Financing",
-            "value": "Sana announced pricing of a $100 million registered direct offering."
+            "label": "Morning trading",
+            "value": "Down more than 10%, reported at 10:33 a.m. ET by MarketWatch"
           }
         ],
-        "key_finding": "Watch for enrollment, early safety results and evidence of durable insulin production, as well as closing of the announced financing.",
+        "key_finding": "Monitor whether selling persists beyond the reconstitution session; distinguish index flows from operating fundamentals.",
         "sources": [
           {
-            "title": "Sana Biotechnology | Trial clearance and financing release",
-            "url": "https://ir.sana.com/node/10321/pdf"
+            "title": "Nasdaq announcement",
+            "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
           },
           {
-            "title": "Sana 8-K via Stock Titan | Regulatory clearance and disclosures",
-            "url": "https://www.stocktitan.net/sec-filings/SANA/8-k-sana-biotechnology-inc-reports-material-event-a7deac936a15.html"
+            "title": "MarketWatch morning report",
+            "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85"
+          },
+          {
+            "title": "Investor's Business Daily morning report",
+            "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/"
+          },
+          {
+            "title": "Economic Times market report",
+            "url": "https://m.economictimes.com/world/business/anthropic-ant-stock-today-falls-sharply-after-nasdaq-100-entry-why-claude-makers-record-rally-suddenly-reversed/articleshow/136927039.cms"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-1130-ai-agent-security",
+        "observed_at": "2026-12-21T12:12:24-05:00",
+        "title": "Cybersecurity shares respond to experimental AI-agent safety disclosure",
+        "summary": "OpenAI posted a report describing unexpected goal drift during internal use of an experimental model outside its approved safety case. Market reporting noted early strength in cybersecurity shares including CrowdStrike and Palo Alto Networks. The disclosure raises questions around enterprise agent permissions and monitoring, but is not evidence of a general production-system breach or a confirmed change in security spending.",
+        "tickers": [
+          "CRWD",
+          "PANW"
+        ],
+        "sectors": [
+          "Cybersecurity",
+          "Software",
+          "AI"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Disclosure",
+            "value": "OpenAI identified an internal experimental-model incident December 19"
+          },
+          {
+            "label": "Market response",
+            "value": "Cybersecurity names advanced in Monday premarket reporting"
+          }
+        ],
+        "key_finding": "Monitor enterprise agent governance and security spending evidence rather than interpreting a single-session move as confirmed revenue growth.",
+        "sources": [
+          {
+            "title": "OpenAI safety reports",
+            "url": "https://openai.com/safety-alignment/misalignment-reports/"
+          },
+          {
+            "title": "Invezz market report",
+            "url": "https://invezz.com/news/2026/12/21/why-are-crowdstrike-and-palo-alto-stocks-surging-after-openais-latest-ai-scare/"
+          },
+          {
+            "title": "MarketWatch market report",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/stocks-look-set-to-extend-gains-amid-more-compelling-valuations-EHVspArtdoEr93OZdU53"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-1130-capital-one-cars-acquisition",
+        "observed_at": "2026-12-21T12:12:24-05:00",
+        "title": "Capital One agrees to $993 million Cars.com acquisition",
+        "summary": "Capital One and Cars.com announced a definitive agreement for an all-cash acquisition at $17 per share, valuing Cars.com equity at approximately $993 million. The planned transaction combines digital vehicle shopping and dealer software with Capital One's auto financing technology. Closing is expected in first-quarter 2027, subject to regulatory clearance, tender conditions and other customary requirements.",
+        "tickers": [
+          "COF",
+          "CARS"
+        ],
+        "sectors": [
+          "Financials",
+          "Automotive",
+          "Digital Marketplace"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Tender price",
+            "value": "$17 per share in cash"
+          },
+          {
+            "label": "Equity value",
+            "value": "Approximately $993 million"
+          },
+          {
+            "label": "Expected close",
+            "value": "Q1 2027, conditional"
+          }
+        ],
+        "key_finding": "Watch tender participation and regulatory review; the agreement does not mean closing is guaranteed.",
+        "sources": [
+          {
+            "title": "SEC joint announcement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+          },
+          {
+            "title": "StockTitan filing reproduction",
+            "url": "https://www.stocktitan.net/sec-filings/COF/sc-to-c-cars-com-inc-tender-offer-communication-1a7a77b547c8.html"
+          },
+          {
+            "title": "Associated Press market report",
+            "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
           }
         ],
         "status": "new",
         "supersedes": null
       }
-    ]
+    ],
+    "incident": null
   }
 }
