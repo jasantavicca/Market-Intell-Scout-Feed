@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "bd37067e8c8a447cb17f053043e09381",
+  "started_at": "2026-12-21T18:30:04-05:00",
+  "completed_at": "2026-12-21T18:30:30-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "e1910ddccf33ef24369fa759db339972b00c517d",
+  "feed_blob_sha": "77c5d73b03c8fe602b6ae419187a17e22da4e7ff",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1830-viking-abbvie-obesity",
+      "url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html",
+      "final_url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1830-oil-shipping-settlement",
+      "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+      "final_url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: HTTPS transport failed (curl exit 28)"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1830-uranium-fund-combination",
+      "url": "https://www.stocktitan.net/sec-filings/SII/6-k-sprott-inc-current-report-foreign-issuer-797fd2e980e3.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/SII/6-k-sprott-inc-current-report-foreign-issuer-797fd2e980e3.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    }
+  ]
+}
