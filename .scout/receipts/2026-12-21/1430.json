@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "150b60e868cc41aa88b93e45aea63373",
+  "started_at": "2026-12-21T14:30:02-05:00",
+  "completed_at": "2026-12-21T14:30:37-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "57aa4df0009b3b414ee6c68b6eafc1a3aa80ee0a",
+  "feed_blob_sha": "20f6cba9785022983cda40bf76bc8a0fd2be8a1b",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1430-alphabet-helium-efficiency",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-1430-rdy-biosimilar-delay",
+      "url": "https://www.stocktitan.net/sec-filings/RDY/6-k-dr-reddys-laboratories-ltd-current-report-foreign-issuer-590ee0a12227.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/RDY/6-k-dr-reddys-laboratories-ltd-current-report-foreign-issuer-590ee0a12227.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

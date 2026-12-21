@@ -1,8 +1,99 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T13:31:56-05:00",
-  "as_of_et": "December 21, 2026 at 01:31 PM UTC-05:00",
+  "generated_at": "2026-12-21T14:30:37-05:00",
+  "as_of_et": "December 21, 2026 at 02:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-1430-alphabet-helium-efficiency",
+      "observed_at": "2026-12-21T14:30:37-05:00",
+      "title": "Alphabet leads megacap gains as lower-cost Gemini Helium draws attention",
+      "summary": "Alphabet rose 3.2% in Reuters' midday report. Google released Gemini Helium Friday at $1.50 per million input tokens and $7.50 per million output tokens, claiming lower coding costs than its predecessor. Independent benchmark coverage reported comparable intelligence to a competing frontier model at lower task cost. The market reaction highlights AI efficiency competition, not proof of higher cloud margins.",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "sectors": [
+        "AI software",
+        "Cloud infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Midday market move",
+          "value": "Alphabet +3.2% in Reuters' 12:04 PM ET report."
+        },
+        {
+          "label": "API pricing",
+          "value": "$1.50/M input and $7.50/M output tokens, per Google."
+        }
+      ],
+      "key_finding": "Track paid API usage, workload mix and realized serving costs; benchmark results alone do not establish profitability.",
+      "sources": [
+        {
+          "title": "Google official model announcement",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "title": "Reuters midday market report",
+          "url": "https://www.marketscreener.com/news/wall-st-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness-ce7850d3da88f222"
+        },
+        {
+          "title": "Investing.com independent benchmark coverage",
+          "url": "https://ca.investing.com/news/stock-market-news/alphabet-jumps-as-googles-gemini-helium-wins-praise-for-lower-costs-5024108"
+        },
+        {
+          "title": "Motley Fool via Nasdaq",
+          "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-21-markets-edge-higher-googles-gemini-helium-lifts-alphabet"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-1430-rdy-biosimilar-delay",
+      "observed_at": "2026-12-21T14:30:37-05:00",
+      "title": "Dr. Reddy's India shares fall 3.89% following FDA biosimilar setback",
+      "summary": "Dr. Reddy's Laboratories disclosed that FDA issued a complete response letter for its intravenous abatacept biosimilar on December 18. Business Standard reported its Indian shares closed Monday down 3.89% at INR 1,332. The company says the setback does not affect development or manufacturing of other approved or pipeline products. The specific remediation requirements and revised launch date remain uncertain.",
+      "tickers": [
+        "RDY"
+      ],
+      "sectors": [
+        "Biopharma",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "India-listed shares",
+          "value": "INR 1,332, down 3.89% on December 21 per Business Standard; not an ADR quote."
+        },
+        {
+          "label": "Regulatory milestone",
+          "value": "Complete response letter dated December 18, disclosed December 19."
+        }
+      ],
+      "key_finding": "Monitor remediation, resubmission timing and earnings guidance to assess whether the delayed launch changes the broader business outlook.",
+      "sources": [
+        {
+          "title": "Company SEC disclosure",
+          "url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000841/rdy0972_ex99-1.htm"
+        },
+        {
+          "title": "Company filing via Stock Titan",
+          "url": "https://www.stocktitan.net/sec-filings/RDY/6-k-dr-reddys-laboratories-ltd-current-report-foreign-issuer-590ee0a12227.html"
+        },
+        {
+          "title": "Business Standard closing market report",
+          "url": "https://www.business-standard.com/amp/markets/news/biosimilar-approval-delay-could-weigh-on-dr-reddy-s-earnings-trajectory-126122100935_1.html"
+        },
+        {
+          "title": "NDTV Profit independent coverage",
+          "url": "https://www.ndtvprofit.com/business/dr-reddys-shares-fall-over-4-after-usfda-delays-approval-for-arthritis-drug-12492333"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-1330-zealand-fda-resubmission",
       "observed_at": "2026-12-21T13:31:56-05:00",
@@ -134,97 +225,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1230-mineralys-first-approval",
-      "observed_at": "2026-12-21T12:33:07-05:00",
-      "title": "Mineralys announces FDA approval of first commercial hypertension drug",
-      "summary": "Mineralys said FDA approved lorundrostat (Lohypto) as add-on treatment for adults with inadequately controlled hypertension. Its SEC filing discloses a $900 wholesale acquisition cost per 30-tablet bottle, and the company expects US commercial availability in early January 2027. Approval shifts the company's principal execution risk toward launch, reimbursement and adoption.",
-      "tickers": [
-        "MLYS"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biopharma"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Regulatory milestone",
-          "value": "Company announced FDA approval December 21, ahead of December 22 target date."
-        },
-        {
-          "label": "Launch",
-          "value": "Early January 2027 expected; $900 wholesale acquisition cost per 30 tablets."
-        }
-      ],
-      "key_finding": "Watch launch execution, payer coverage, prescriptions and competition; company disclosures do not establish commercial success.",
-      "sources": [
-        {
-          "title": "Mineralys investor release",
-          "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
-        },
-        {
-          "title": "Mineralys Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm"
-        },
-        {
-          "title": "RTTNews biotech roundup",
-          "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1130-vistra-amazon-nuclear",
-      "observed_at": "2026-12-21T12:12:24-05:00",
-      "title": "Vistra and Amazon advance 960 MW nuclear feasibility project; sign existing-plant power deal",
-      "summary": "Vistra disclosed a 20-year agreement to supply Amazon with 1,872 MW from its existing Beaver Valley nuclear plant. Separately, Vistra, Amazon and X-energy announced agreements to explore a 960 MW, 12-reactor advanced nuclear project at the site. The proposed new capacity remains subject to feasibility work and a final investment decision.",
-      "tickers": [
-        "VST",
-        "AMZN",
-        "XE"
-      ],
-      "sectors": [
-        "Power",
-        "AI Infrastructure",
-        "Nuclear"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Existing capacity",
-          "value": "1,872 MW; 20-year agreement"
-        },
-        {
-          "label": "Proposed capacity",
-          "value": "960 MW across 12 Xe-100 units; not yet committed"
-        }
-      ],
-      "key_finding": "Distinguish contracted existing output from prospective new generation; monitor financing, regulatory approvals and project investment decision.",
-      "sources": [
-        {
-          "title": "Vistra SEC Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
-        },
-        {
-          "title": "X-energy announcement",
-          "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/"
-        },
-        {
-          "title": "POWER magazine reporting",
-          "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/"
-        },
-        {
-          "title": "Bloomberg via Energy Connects",
-          "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T13:31:56-05:00",
+  "last_checked_at": "2026-12-21T14:30:37-05:00",
   "last_check_status": "new_findings"
 }
