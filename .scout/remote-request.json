@@ -1,134 +1,107 @@
 {
-  "base": "5a03e484b029b940dbbc3e8b4df1acd6d8dc0af6",
+  "base": "57aa4df0009b3b414ee6c68b6eafc1a3aa80ee0a",
   "sweep": {
-    "slot": "2026-12-21T13:30:00-05:00",
+    "slot": "2026-12-21T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T13:31:17-05:00",
-    "completed_at": "2026-12-21T13:31:56-05:00",
+    "started_at": "2026-12-21T14:30:02-05:00",
+    "completed_at": "2026-12-21T14:30:37-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters semiconductor and House export-control coverage and AP updated intraday Nvidia and chip performance; no new confirmed vote.",
-      "software_networking": "Reviewed cybersecurity premarket moves, IBD OneSpan and megacap software coverage, and updated Anthropic trading; prior items already capture main catalysts.",
-      "power_grid": "Reviewed PJM reliability warning, Vistra nuclear agreement already in feed, Mesa generator capacity expansion and FERC permitting implementation coverage.",
-      "healthcare": "Reviewed Zealand FDA acceptance, Mineralys approval already in feed and Dow Jones clinical and regulatory roundup.",
-      "international": "Reviewed Reuters European defense and semiconductor rotation, Asian markets, MTU/Melrose possible bid and prior EV origin rule changes.",
-      "oil_shipping": "Reviewed Reuters and Dow Jones Brent/WTI snapshots, MARAD Red Sea advisory, UKMTO December 14 report, tanker insurance and physical supply coverage, EIA commercial and SPR stocks, December 18 rig count, IEA December outlook, State Department December 18 sanctions, XLE/XOP quotes; searched CFTC, OPEC, DOE, refinery and pipeline developments. No synchronized ETF comparison or new verified physical-flow reduction obtained.",
-      "macro_markets": "Reviewed FRED November CFNAI, Dow Jones release analysis, AP intraday indices and Treasury yields, upcoming PCE and GDP."
+      "semiconductors_ai": "Reviewed Reuters midday semiconductor weakness and pending House chip-export vote; checked Micron demand and Alphabet model efficiency.",
+      "software_networking": "Reviewed Google Gemini Helium release, benchmark coverage, Reuters and Nasdaq midday reports and software/networking market commentary.",
+      "power_grid": "Reviewed AP Vistra market move, existing Beaver Valley item and PJM scheduled data maintenance; no materially new capacity commitment found.",
+      "healthcare": "Reviewed FDA catalyst feed, existing Zealand, Mineralys and Sana coverage, Dr. Reddy's filing and Monday Indian market response.",
+      "international": "Reviewed Reuters Asian equities and currency reports, Korea market rebound and Dr. Reddy's India-listed stock reaction.",
+      "oil_shipping": "Checked MARAD active advisories, UKMTO reports via Gulf News and TradeWinds, tanker risk and Reuters Brent/WTI updates, XLE/XOP snapshots, December 18 OFAC actions, EIA and API inventories, SPR data and refinery utilization, CFTC petroleum positions, rig count and IEA outlook; searched OPEC and pipeline news without finding newer verified data. ETF snapshots not synchronized; no new confirmed physical-flow loss.",
+      "macro_markets": "Reviewed Reuters midday index and sector moves, AP stock market coverage, Treasury yields and Wednesday GDP/PCE calendar."
     },
     "items": [
       {
-        "id": "scout-20261221-1330-oil-balance-uncertainty",
-        "observed_at": "2026-12-21T13:31:56-05:00",
-        "title": "Oil surplus assumptions face scrutiny as shipping risk persists",
-        "summary": "New reporting highlights disagreement over the extent of excess supply. Rystad estimates Gulf crude exports needed for 2027 balance at 12.8 million barrels per day, versus roughly 15 million shipped in September-November. Goldman Sachs estimates December global surplus at 0.8 million barrels per day, with significant uncertainty. These are forecasts and estimates, not verified current flow losses.",
+        "id": "scout-20261221-1430-alphabet-helium-efficiency",
+        "observed_at": "2026-12-21T14:30:37-05:00",
+        "title": "Alphabet leads megacap gains as lower-cost Gemini Helium draws attention",
+        "summary": "Alphabet rose 3.2% in Reuters' midday report. Google released Gemini Helium Friday at $1.50 per million input tokens and $7.50 per million output tokens, claiming lower coding costs than its predecessor. Independent benchmark coverage reported comparable intelligence to a competing frontier model at lower task cost. The market reaction highlights AI efficiency competition, not proof of higher cloud margins.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "GOOG",
+          "GOOGL"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "AI software",
+          "Cloud infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Gulf export requirement",
-            "value": "Rystad forecast: 12.8 million barrels/day in 2027."
+            "label": "Midday market move",
+            "value": "Alphabet +3.2% in Reuters' 12:04 PM ET report."
           },
           {
-            "label": "Global balance",
-            "value": "Goldman estimate: December surplus 0.8 million barrels/day; uncertain."
+            "label": "API pricing",
+            "value": "$1.50/M input and $7.50/M output tokens, per Google."
           }
         ],
-        "key_finding": "Track realized loadings, inventories and freight costs; a forecast surplus is not protection against a sustained supply disruption.",
+        "key_finding": "Track paid API usage, workload mix and realized serving costs; benchmark results alone do not establish profitability.",
         "sources": [
           {
-            "title": "Axios December 21 oil outlook",
-            "url": "https://www.axios.com/2026/12/21/holiday-oil-surplus"
+            "title": "Google official model announcement",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
           },
           {
-            "title": "Dow Jones Goldman balance estimates",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
+            "title": "Reuters midday market report",
+            "url": "https://www.marketscreener.com/news/wall-st-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness-ce7850d3da88f222"
           },
           {
-            "title": "WSJ Gulf export context",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/an-abundance-of-oil-keeps-a-lid-on-prices-despite-attacks-on-ships-Cy7z1W9uyBLofMhHy0QE"
+            "title": "Investing.com independent benchmark coverage",
+            "url": "https://ca.investing.com/news/stock-market-news/alphabet-jumps-as-googles-gemini-helium-wins-praise-for-lower-costs-5024108"
+          },
+          {
+            "title": "Motley Fool via Nasdaq",
+            "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-21-markets-edge-higher-googles-gemini-helium-lifts-alphabet"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-1330-zealand-fda-resubmission",
-        "observed_at": "2026-12-21T13:31:56-05:00",
-        "title": "Zealand Pharma reports FDA acceptance of dasiglucagon resubmission",
-        "summary": "Zealand Pharma said the FDA accepted its resubmitted application for dasiglucagon for pediatric congenital hyperinsulinism and assigned a target decision at the end of Q2 2027. The candidate is intended for delivery using a wearable infusion pump. Acceptance is a regulatory milestone, not approval; commercialization partnership discussions remain underway.",
+        "id": "scout-20261221-1430-rdy-biosimilar-delay",
+        "observed_at": "2026-12-21T14:30:37-05:00",
+        "title": "Dr. Reddy's India shares fall 3.89% following FDA biosimilar setback",
+        "summary": "Dr. Reddy's Laboratories disclosed that FDA issued a complete response letter for its intravenous abatacept biosimilar on December 18. Business Standard reported its Indian shares closed Monday down 3.89% at INR 1,332. The company says the setback does not affect development or manufacturing of other approved or pipeline products. The specific remediation requirements and revised launch date remain uncertain.",
         "tickers": [
-          "ZEAL"
+          "RDY"
         ],
         "sectors": [
-          "Healthcare",
-          "Biotechnology"
+          "Biopharma",
+          "International markets"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
+          {
+            "label": "India-listed shares",
+            "value": "INR 1,332, down 3.89% on December 21 per Business Standard; not an ADR quote."
+          },
           {
             "label": "Regulatory milestone",
-            "value": "Application resubmission accepted, according to company."
-          },
-          {
-            "label": "Target decision",
-            "value": "End of Q2 2027."
+            "value": "Complete response letter dated December 18, disclosed December 19."
           }
         ],
-        "key_finding": "Watch manufacturing readiness, FDA review and partnership disclosures; approval and commercialization remain uncertain.",
+        "key_finding": "Monitor remediation, resubmission timing and earnings guidance to assess whether the delayed launch changes the broader business outlook.",
         "sources": [
           {
-            "title": "Zealand company release via Yahoo Finance",
-            "url": "https://finance.yahoo.com/healthcare/articles/zealand-pharma-announces-us-fda-160000549.html"
+            "title": "Company SEC disclosure",
+            "url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000841/rdy0972_ex99-1.htm"
           },
           {
-            "title": "Investing.com regulatory coverage",
-            "url": "https://ca.investing.com/news/stock-market-news/zealand-pharma-gets-fda-acceptance-for-dasiglucagon-nda-resubmission-93CH-5024344"
+            "title": "Company filing via Stock Titan",
+            "url": "https://www.stocktitan.net/sec-filings/RDY/6-k-dr-reddys-laboratories-ltd-current-report-foreign-issuer-590ee0a12227.html"
           },
           {
-            "title": "Company release via GlobeNewswire syndication",
-            "url": "https://myanmarbusinessdaily.com/article/964095230-zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-1330-chicago-fed-activity",
-        "observed_at": "2026-12-21T13:31:56-05:00",
-        "title": "Chicago Fed activity index slips below trend in November",
-        "summary": "The Chicago Fed National Activity Index declined to minus 0.15 in November from a revised zero in October. Dow Jones reported production indicators contributed minus 0.12, compared with minus 0.05 in October. The index indicates below-trend growth rather than necessarily contracting output. Wednesday's GDP and inflation releases provide the next macroeconomic cross-check.",
-        "tickers": [],
-        "sectors": [
-          "Macro",
-          "Industrial activity"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "November CFNAI",
-            "value": "-0.15, versus October 0.00."
+            "title": "Business Standard closing market report",
+            "url": "https://www.business-standard.com/amp/markets/news/biosimilar-approval-delay-could-weigh-on-dr-reddy-s-earnings-trajectory-126122100935_1.html"
           },
           {
-            "label": "Production contribution",
-            "value": "-0.12, versus -0.05 in October."
-          }
-        ],
-        "key_finding": "Monitor production, employment and consumption releases for evidence of broadening weakness; a single monthly indicator does not establish recession.",
-        "sources": [
-          {
-            "title": "Federal Reserve FRED CFNAI",
-            "url": "https://fred.stlouisfed.org/series/CFNAI"
-          },
-          {
-            "title": "Dow Jones release analysis",
-            "url": "https://hk.marketscreener.com/news/chicago-fed-index-shows-economic-growth-receding-in-november-ce7850d3d88efe22"
+            "title": "NDTV Profit independent coverage",
+            "url": "https://www.ndtvprofit.com/business/dr-reddys-shares-fall-over-4-after-usfda-delays-approval-for-arthritis-drug-12492333"
           }
         ],
         "status": "new",
