@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "1d4943b116314f05841cfb849bf050e5",
+  "started_at": "2026-12-21T11:02:25-05:00",
+  "completed_at": "2026-12-21T11:03:22-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "aef792a9ea345feac1bb0ea3831262f325855ab2",
+  "feed_blob_sha": "b1a396f9108bd9987f2af0639533a8ce8c516ddd",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1030-sana-diabetes-trial-financing",
+      "url": "https://www.stocktitan.net/sec-filings/SANA/8-k-sana-biotechnology-inc-reports-material-event-a7deac936a15.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/SANA/8-k-sana-biotechnology-inc-reports-material-event-a7deac936a15.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261221-1030-crude-rebounds-shipping-costs",
+      "prior_failures": [
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403",
+        "OSError: Source redirect limit exceeded"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1030-anthropic-index-debut-selloff",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    }
+  ]
+}
