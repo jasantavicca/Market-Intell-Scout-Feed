@@ -1,148 +1,134 @@
 {
-  "base": "d727f0591671699831e1a35678767b99eee05abb",
+  "base": "5a03e484b029b940dbbc3e8b4df1acd6d8dc0af6",
   "sweep": {
-    "slot": "2026-12-21T12:30:00-05:00",
+    "slot": "2026-12-21T13:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T12:32:35-05:00",
-    "completed_at": "2026-12-21T12:33:07-05:00",
+    "started_at": "2026-12-21T13:31:17-05:00",
+    "completed_at": "2026-12-21T13:31:56-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Reuters premarket chips, AP morning mixed chip trading, Micron demand warning and pending export-control legislation; no new vote verified.",
-      "software_networking": "Checked AP AI-stock trading and Tiger Brokers premarket cybersecurity breadth; no material change to prior Anthropic and agent-security findings.",
-      "power_grid": "Checked WSJ Vistra/Amazon project and PJM Data Miner maintenance notice; no new committed capacity beyond prior feed.",
-      "healthcare": "Reviewed company releases and SEC filings for Mineralys, Altimmune, Definitive Healthcare and Sana; checked RTTNews biotech roundup.",
-      "international": "Checked Reuters currency and Asian markets, Chile copper mine regulator and company statements, EU-UK EV trade policy Reuters and FT.",
-      "oil_shipping": "Checked MARAD active Hormuz and Red Sea notices, UKMTO reports via MarineLink and Gulf News, Reuters and AP Brent/WTI, tanker cost and flows coverage, XOP delayed quote, EIA inventories and schedule, CFTC petroleum positions, Baker Hughes rig count, IEA report, and searched OFAC, SPR, API, OPEC, refinery and pipeline developments. No synchronized XLE/XOP snapshot or new verified physical shortage; no fresh OFAC/SPR/API/OPEC result established.",
-      "macro_markets": "Checked AP US indexes and yields, Reuters Asian markets, Dow Jones Treasury commentary, Wells Fargo opening update and Wednesday PCE/GDP calendar."
+      "semiconductors_ai": "Reviewed Reuters semiconductor and House export-control coverage and AP updated intraday Nvidia and chip performance; no new confirmed vote.",
+      "software_networking": "Reviewed cybersecurity premarket moves, IBD OneSpan and megacap software coverage, and updated Anthropic trading; prior items already capture main catalysts.",
+      "power_grid": "Reviewed PJM reliability warning, Vistra nuclear agreement already in feed, Mesa generator capacity expansion and FERC permitting implementation coverage.",
+      "healthcare": "Reviewed Zealand FDA acceptance, Mineralys approval already in feed and Dow Jones clinical and regulatory roundup.",
+      "international": "Reviewed Reuters European defense and semiconductor rotation, Asian markets, MTU/Melrose possible bid and prior EV origin rule changes.",
+      "oil_shipping": "Reviewed Reuters and Dow Jones Brent/WTI snapshots, MARAD Red Sea advisory, UKMTO December 14 report, tanker insurance and physical supply coverage, EIA commercial and SPR stocks, December 18 rig count, IEA December outlook, State Department December 18 sanctions, XLE/XOP quotes; searched CFTC, OPEC, DOE, refinery and pipeline developments. No synchronized ETF comparison or new verified physical-flow reduction obtained.",
+      "macro_markets": "Reviewed FRED November CFNAI, Dow Jones release analysis, AP intraday indices and Treasury yields, upcoming PCE and GDP."
     },
     "items": [
       {
-        "id": "scout-20261221-1230-los-bronces-copper",
-        "observed_at": "2026-12-21T12:33:07-05:00",
-        "title": "Chile mine halt adds copper supply risk as Anglo American shares fall",
-        "summary": "Anglo American confirmed a 10-day suspension at Chile's Los Bronces mine beginning December 19 after repeated water discharges. Reuters reported LME three-month copper up 1.41% to $12,125 per tonne at 02:30 GMT Monday, and the Guardian reported Anglo shares down 4.7% during its Monday coverage. The company has not quantified lost production.",
+        "id": "scout-20261221-1330-oil-balance-uncertainty",
+        "observed_at": "2026-12-21T13:31:56-05:00",
+        "title": "Oil surplus assumptions face scrutiny as shipping risk persists",
+        "summary": "New reporting highlights disagreement over the extent of excess supply. Rystad estimates Gulf crude exports needed for 2027 balance at 12.8 million barrels per day, versus roughly 15 million shipped in September-November. Goldman Sachs estimates December global surplus at 0.8 million barrels per day, with significant uncertainty. These are forecasts and estimates, not verified current flow losses.",
         "tickers": [
-          "NGLOY",
-          "CPER"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Copper",
-          "Mining",
-          "Industrial supply chains"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Suspension",
-            "value": "10 days from December 19; regulatory action."
+            "label": "Gulf export requirement",
+            "value": "Rystad forecast: 12.8 million barrels/day in 2027."
           },
           {
-            "label": "Copper",
-            "value": "$12,125/t, +1.41% at 02:30 GMT December 21."
-          },
-          {
-            "label": "Anglo American shares",
-            "value": "Down 4.7% in Guardian Monday market coverage."
+            "label": "Global balance",
+            "value": "Goldman estimate: December surplus 0.8 million barrels/day; uncertain."
           }
         ],
-        "key_finding": "Watch regulator clearance, restart timing and revised copper output guidance; a temporary halt does not establish a lasting global shortage.",
+        "key_finding": "Track realized loadings, inventories and freight costs; a forecast surplus is not protection against a sustained supply disruption.",
         "sources": [
           {
-            "title": "Anglo American December 21 statement",
-            "url": "https://www.angloamerican.com/media/press-releases/2026/21-12-2026"
+            "title": "Axios December 21 oil outlook",
+            "url": "https://www.axios.com/2026/12/21/holiday-oil-surplus"
           },
           {
-            "title": "Chile mining authority",
-            "url": "https://www.sernageomin.cl/con-equipos-permanentes-en-los-bronces-ministerio-de-mineria-y-sernageomin-dan-plazo-hasta-el-22-de-diciembre-para-cumplir-medidas/"
+            "title": "Dow Jones Goldman balance estimates",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
           },
           {
-            "title": "Reuters copper market report",
-            "url": "https://www.brecorder.com/news/40454604/"
-          },
-          {
-            "title": "Guardian market coverage",
-            "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+            "title": "WSJ Gulf export context",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/an-abundance-of-oil-keeps-a-lid-on-prices-despite-attacks-on-ships-Cy7z1W9uyBLofMhHy0QE"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-1230-eu-uk-ev-tariffs",
-        "observed_at": "2026-12-21T12:33:07-05:00",
-        "title": "EU and UK defer stricter EV origin rules through 2028",
-        "summary": "Reuters and the Financial Times reported agreement to defer tighter UK-EU electric vehicle and battery origin requirements by two years, avoiding 10% tariffs that otherwise could apply from January 2027. Manufacturers can use 2026 supplier declarations through 2028. The extension buys time for regional battery capacity but does not solve underlying cost or sourcing constraints.",
-        "tickers": [],
-        "sectors": [
-          "Automotive",
-          "Batteries",
-          "International trade"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Tariff exposure",
-            "value": "10% on vehicles failing applicable origin requirements."
-          },
-          {
-            "label": "Extension",
-            "value": "Existing supplier declarations through end-2028."
-          }
-        ],
-        "key_finding": "Monitor formal implementing text and battery investment decisions; tariff relief does not guarantee demand recovery.",
-        "sources": [
-          {
-            "title": "Reuters via MarketScreener",
-            "url": "https://www.marketscreener.com/news/eu-and-britain-delay-ev-trade-rules-to-avoid-10-tariffs-ce7850d3db88f420"
-          },
-          {
-            "title": "Financial Times",
-            "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246"
-          },
-          {
-            "title": "SMMT December 18 context",
-            "url": "https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-1230-mineralys-first-approval",
-        "observed_at": "2026-12-21T12:33:07-05:00",
-        "title": "Mineralys announces FDA approval of first commercial hypertension drug",
-        "summary": "Mineralys said FDA approved lorundrostat (Lohypto) as add-on treatment for adults with inadequately controlled hypertension. Its SEC filing discloses a $900 wholesale acquisition cost per 30-tablet bottle, and the company expects US commercial availability in early January 2027. Approval shifts the company's principal execution risk toward launch, reimbursement and adoption.",
+        "id": "scout-20261221-1330-zealand-fda-resubmission",
+        "observed_at": "2026-12-21T13:31:56-05:00",
+        "title": "Zealand Pharma reports FDA acceptance of dasiglucagon resubmission",
+        "summary": "Zealand Pharma said the FDA accepted its resubmitted application for dasiglucagon for pediatric congenital hyperinsulinism and assigned a target decision at the end of Q2 2027. The candidate is intended for delivery using a wearable infusion pump. Acceptance is a regulatory milestone, not approval; commercialization partnership discussions remain underway.",
         "tickers": [
-          "MLYS"
+          "ZEAL"
         ],
         "sectors": [
           "Healthcare",
-          "Biopharma"
+          "Biotechnology"
         ],
         "evidence_grade": "single-source",
         "observations": [
           {
             "label": "Regulatory milestone",
-            "value": "Company announced FDA approval December 21, ahead of December 22 target date."
+            "value": "Application resubmission accepted, according to company."
           },
           {
-            "label": "Launch",
-            "value": "Early January 2027 expected; $900 wholesale acquisition cost per 30 tablets."
+            "label": "Target decision",
+            "value": "End of Q2 2027."
           }
         ],
-        "key_finding": "Watch launch execution, payer coverage, prescriptions and competition; company disclosures do not establish commercial success.",
+        "key_finding": "Watch manufacturing readiness, FDA review and partnership disclosures; approval and commercialization remain uncertain.",
         "sources": [
           {
-            "title": "Mineralys investor release",
-            "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
+            "title": "Zealand company release via Yahoo Finance",
+            "url": "https://finance.yahoo.com/healthcare/articles/zealand-pharma-announces-us-fda-160000549.html"
           },
           {
-            "title": "Mineralys Form 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm"
+            "title": "Investing.com regulatory coverage",
+            "url": "https://ca.investing.com/news/stock-market-news/zealand-pharma-gets-fda-acceptance-for-dasiglucagon-nda-resubmission-93CH-5024344"
           },
           {
-            "title": "RTTNews biotech roundup",
-            "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx"
+            "title": "Company release via GlobeNewswire syndication",
+            "url": "https://myanmarbusinessdaily.com/article/964095230-zealand-pharma-announces-us-fda-acceptance-of-new-drug-application-resubmission-for-dasiglucagon-in-congenital-hyperinsulinism"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-1330-chicago-fed-activity",
+        "observed_at": "2026-12-21T13:31:56-05:00",
+        "title": "Chicago Fed activity index slips below trend in November",
+        "summary": "The Chicago Fed National Activity Index declined to minus 0.15 in November from a revised zero in October. Dow Jones reported production indicators contributed minus 0.12, compared with minus 0.05 in October. The index indicates below-trend growth rather than necessarily contracting output. Wednesday's GDP and inflation releases provide the next macroeconomic cross-check.",
+        "tickers": [],
+        "sectors": [
+          "Macro",
+          "Industrial activity"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "November CFNAI",
+            "value": "-0.15, versus October 0.00."
+          },
+          {
+            "label": "Production contribution",
+            "value": "-0.12, versus -0.05 in October."
+          }
+        ],
+        "key_finding": "Monitor production, employment and consumption releases for evidence of broadening weakness; a single monthly indicator does not establish recession.",
+        "sources": [
+          {
+            "title": "Federal Reserve FRED CFNAI",
+            "url": "https://fred.stlouisfed.org/series/CFNAI"
+          },
+          {
+            "title": "Dow Jones release analysis",
+            "url": "https://hk.marketscreener.com/news/chicago-fed-index-shows-economic-growth-receding-in-november-ce7850d3d88efe22"
           }
         ],
         "status": "new",
