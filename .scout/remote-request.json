@@ -1,26 +1,27 @@
 {
-  "base": "2ca09d6a880ba58f1e7dd03e27f86ed5ac878c4b",
+  "base": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
   "sweep": {
-    "slot": "2026-12-20T13:30:00-05:00",
+    "slot": "2026-12-20T23:05:00-05:00",
+    "manual": true,
     "operator": "chatgpt",
-    "started_at": "2026-12-20T13:46:09-05:00",
-    "completed_at": "2026-12-20T13:47:35-05:00",
     "incident": null,
+    "started_at": "2026-12-20T23:05:11-05:00",
+    "completed_at": "2026-12-20T23:10:19-05:00",
     "coverage": {
-      "semiconductors_ai": "Reviewed Micron's fiscal first-quarter release, call coverage and Friday closing performance against the wider market, and checked Sunday's Senate AI chip-export vote against the existing feed.",
-      "software_networking": "Checked Oracle's cloud revenue, backlog and capital-spending disclosures and Reuters coverage, Friday Cisco and Arista market coverage, and the binding SFR transaction already in the feed.",
-      "power_grid": "Reviewed PJM's proposed capacity-market roadmap and the co-location order, plus the reported Green Chile pipeline schedule already covered in the feed.",
-      "healthcare": "Checked the FDA approvals list and fresh decision reporting, including the Alpha DaRT trial authorization and the Japanese Dupixent label expansion. Novo's Glemway approval was already in the feed.",
-      "international": "Reviewed the Bank of Japan policy statement, Reuters coverage of the yen and Friday global equities after the Japanese and European rate decisions, and SFR's binding agreement already in the feed.",
-      "oil_shipping": "Prioritized Hormuz transfer-anchorages and Red Sea developments. Reviewed UKMTO/JMIC and MARAD advisories, tanker and insurance reporting, pipeline and refinery supply indicators, Treasury sanctions, Friday Brent and WTI and XLE/XOP context, EIA stocks and SPR, the API release calendar, rig-count and CFTC positioning data, and December IEA/OPEC outlook context. Distinguished reports about transfer risk from evidence of oil-flow changes.",
-      "macro_markets": "Reviewed Friday's AP closing index and Treasury-yield data, Reuters sector breadth and holiday-week outlook, volatility context and BEA's Wednesday GDP and personal income and outlays schedule."
+      "semiconductors_ai": "Checked the Senate's standalone AI chip export package and pending House action, Micron's results and Friday decline, and early reporting on Asian technology shares.",
+      "software_networking": "Checked recent Oracle cloud and backlog disclosures, Cisco announcements and weekend reporting for major new software, cloud or network supplier developments.",
+      "power_grid": "Reviewed PJM's reliability warning and confirmed the scheduled release of its 2029/2030 capacity auction results.",
+      "healthcare": "Checked weekend biotech coverage, recent FDA developments, Novo's Glemway approval and AstraZeneca's already announced Rhythm deal for fresh market catalysts.",
+      "international": "Checked Japan and South Korea's opening trading, early yen coverage, Asian holiday-week central-bank calendar and expectations for China's loan prime rates.",
+      "oil_shipping": "Reviewed UKMTO reports via Reuters and AFP, active advisory context, tanker and Red Sea developments, early Brent/WTI futures, Friday settlements, and the EIA December oil supply outlook. Compared with prior Scout coverage of Basra and Jeddah.",
+      "macro_markets": "Checked early U.S. stock futures, Friday market context and the BEA calendar for GDP, income, spending and PCE."
     },
     "items": [
       {
-        "id": "scout-20261220-1330-gulf-oil-transfer-risk",
-        "observed_at": "2026-12-20T13:47:35-05:00",
-        "title": "Iran steps up pressure on Gulf crude-transfer operations",
-        "summary": "Iran’s Revolutionary Guard announced tighter surveillance of crude transfers it regards as unauthorized. Independent reporting identified rising attacks near transfer anchorages used to move Gulf cargoes onward. Claims of additional mine strikes remain unverified. The transfer risk is a leading signal for shipping while changes in delivered crude still need verification.",
+        "id": "scout-20261220-2305-hormuz-two-vessel-fire-reports",
+        "observed_at": "2026-12-20T23:10:19-05:00",
+        "title": "UKMTO reports two vessels struck in the Strait of Hormuz",
+        "summary": "UK Maritime Trade Operations relayed reports that unknown projectiles struck a bulk carrier and a tanker in separate incidents in the Strait of Hormuz. Fires were reported aboard both. The tanker’s fire was extinguished. In early Asian trading, Brent and WTI were up less than 1%. The incidents add to shipping risk while their effect on crude deliveries remains unclear.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,64 +33,78 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "New development",
-            "value": "The announced surveillance targets certain ship-to-ship crude transfers."
+            "label": "Reported incidents",
+            "value": "UKMTO relayed reports from both vessels. It gave no indication that the tanker strike caused casualties or environmental damage."
           },
           {
-            "label": "Evidence to watch",
-            "value": "Confirmed tanker incidents, export loadings, onward arrivals and oil prices at the Sunday futures reopen."
+            "label": "Early futures snapshot",
+            "value": "At 7:03 p.m. ET on Dec. 20, Brent was $90.64 (+0.7%) and WTI was $81.74 (+0.6%)."
           }
         ],
-        "key_finding": "A disruption at the transfer stage can delay onward shipment even when the initial passage succeeds. Monitor verified delivery and loading data for signs of a sustained disruption.",
+        "key_finding": "Watch tanker loadings and arrivals for evidence the strikes are delaying physical deliveries.",
         "sources": [
           {
-            "title": "The National | Gulf crude transfer threat",
-            "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+            "title": "AFP via Arab News | Two separate strike reports",
+            "url": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218"
           },
           {
-            "title": "Investing.com | Reported incidents and escalation",
-            "url": "https://au.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-4845162"
+            "title": "Reuters via The Star | Bulk carrier report",
+            "url": "https://www.thestar.com.my/news/world/2026/12/21/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says"
+          },
+          {
+            "title": "Dow Jones | Early oil futures",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261220-1330-micron-post-earnings-divergence",
-        "observed_at": "2026-12-20T13:47:35-05:00",
-        "title": "Micron fell 6.2% Friday despite record quarterly results",
-        "summary": "Micron fell 6.2% at Friday’s close as the S&P 500 gained 1.5%, despite record fiscal first-quarter revenue and earnings per share. Management flagged pressure on NAND demand from export licensing, data-center rules and financing, and consumer-market weakness. The next test is whether these pressures show up in shipments or margins.",
+        "id": "scout-20261220-2305-holiday-week-futures-and-catalysts",
+        "observed_at": "2026-12-20T23:10:19-05:00",
+        "title": "U.S. equity futures edge higher to start the holiday week",
+        "summary": "S&P 500 futures rose 0.1% and Nasdaq-100 futures rose 0.2% in early Sunday evening trading. Japan’s Nikkei advanced in early Monday trading. The next scheduled U.S. catalysts include PJM’s capacity auction results on Tuesday and GDP and PCE inflation data on Wednesday.",
         "tickers": [
-          "MU"
+          "SPY",
+          "QQQ"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Macro and markets",
+          "International markets",
+          "Power grid"
         ],
-        "evidence_grade": "confirmed",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Friday close",
-            "value": "$806.37, down 6.2% on December 18."
+            "label": "Equity futures snapshot",
+            "value": "The U.S. futures figures were reported at 7:19 p.m. ET on Dec. 20."
           },
           {
-            "label": "Company results",
-            "value": "Fiscal first-quarter revenue and earnings per share exceeded the high end of company guidance."
+            "label": "PJM capacity auction",
+            "value": "2029/2030 delivery-year results are due Dec. 22 after 4 p.m. ET."
+          },
+          {
+            "label": "U.S. data",
+            "value": "Third-quarter GDP and November personal income, spending and PCE are due Dec. 23 at 8:30 a.m. ET."
           }
         ],
-        "key_finding": "Watch memory shipments, pricing and margins for evidence that NAND demand pressures are affecting performance. The reported quarter and next-quarter outlook still point to record results.",
+        "key_finding": "Watch the PJM results for capacity pricing and Wednesday’s PCE data for inflation ahead of the holiday.",
         "sources": [
           {
-            "title": "Micron | Record fiscal first-quarter results",
-            "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+            "title": "Investing.com | U.S. equity futures snapshot",
+            "url": "https://ph.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-2762773"
           },
           {
-            "title": "Associated Press | Friday market close",
-            "url": "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7"
+            "title": "Financial Express | U.S. futures and early Asia trading",
+            "url": "https://www.financialexpress.com/market/global-markets/us-futures-gain-asian-stocks-open-higher-with-kospi-up-1-as-chip-curbs-loom/4415545/"
           },
           {
-            "title": "Nasdaq | Micron's Friday closing move",
-            "url": "https://www.nasdaq.com/articles/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge"
+            "title": "PJM | Capacity-auction release timing",
+            "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
+          },
+          {
+            "title": "BEA | December release schedule",
+            "url": "https://www.bea.gov/news/schedule"
           }
         ],
         "status": "new",

@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: d88dd73c500428a9efeb7e16ec7f5bbfc4635e2d
+          ref: db411bd1146443190bbc22f22a2cdebbd21e79cc
           persist-credentials: false
       - name: Test hosted source connectivity
         run: |
