@@ -1,8 +1,113 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-20T20:52:39-05:00",
-  "as_of_et": "2026-12-20T20:52:39-05:00",
+  "generated_at": "2026-12-20T23:10:19-05:00",
+  "as_of_et": "December 20, 2026 at 11:10 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261220-2305-hormuz-two-vessel-fire-reports",
+      "observed_at": "2026-12-20T23:10:19-05:00",
+      "title": "UKMTO reports two vessels struck in the Strait of Hormuz",
+      "summary": "UK Maritime Trade Operations relayed reports that unknown projectiles struck a bulk carrier and a tanker in separate incidents in the Strait of Hormuz. Fires were reported aboard both. The tanker’s fire was extinguished. In early Asian trading, Brent and WTI were up less than 1%. The incidents add to shipping risk while their effect on crude deliveries remains unclear.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported incidents",
+          "value": "UKMTO relayed reports from both vessels. It gave no indication that the tanker strike caused casualties or environmental damage."
+        },
+        {
+          "label": "Early futures snapshot",
+          "value": "At 7:03 p.m. ET on Dec. 20, Brent was $90.64 (+0.7%) and WTI was $81.74 (+0.6%)."
+        }
+      ],
+      "key_finding": "Watch tanker loadings and arrivals for evidence the strikes are delaying physical deliveries.",
+      "sources": [
+        {
+          "title": "Anadolu Agency | UKMTO tanker and bulk carrier reports",
+          "url": "https://f.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4165471"
+        },
+        {
+          "title": "AFP via Arab News | Two separate strike reports",
+          "url": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218"
+        },
+        {
+          "title": "Reuters via The Star | Bulk carrier report",
+          "url": "https://www.thestar.com.my/news/world/2026/12/21/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says"
+        },
+        {
+          "title": "Dow Jones | Early oil futures",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261220-2305-holiday-week-futures-and-catalysts",
+      "observed_at": "2026-12-20T23:10:19-05:00",
+      "title": "U.S. equity futures edge higher to start the holiday week",
+      "summary": "S&P 500 futures rose 0.1% and Nasdaq-100 futures rose 0.2% in early Sunday evening trading. Japan’s Nikkei advanced in early Monday trading. The next scheduled U.S. catalysts include PJM’s capacity auction results on Tuesday and GDP and PCE inflation data on Wednesday.",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "International markets",
+        "Power grid"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Equity futures snapshot",
+          "value": "The U.S. futures figures were reported at 7:19 p.m. ET on Dec. 20."
+        },
+        {
+          "label": "PJM capacity auction",
+          "value": "2029/2030 delivery-year results are due Dec. 22 after 4 p.m. ET."
+        },
+        {
+          "label": "U.S. data",
+          "value": "Third-quarter GDP and November personal income, spending and PCE are due Dec. 23 at 8:30 a.m. ET."
+        }
+      ],
+      "key_finding": "Watch the PJM results for capacity pricing and Wednesday’s PCE data for inflation ahead of the holiday.",
+      "sources": [
+        {
+          "title": "Investing.com via Yahoo Finance | Sunday U.S. futures",
+          "url": "https://ca.finance.yahoo.com/news/wall-st-futures-steady-investors-005812332.html"
+        },
+        {
+          "title": "Asset Market News | Sunday stock futures",
+          "url": "https://www.assetmarketnews.com/forex/stock-futures-are-flat-as-investors-grapple-with-higher-yields-await-fed-minutes-live-updates/"
+        },
+        {
+          "title": "Investing.com | U.S. equity futures snapshot",
+          "url": "https://ph.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-2762773"
+        },
+        {
+          "title": "Financial Express | U.S. futures and early Asia trading",
+          "url": "https://www.financialexpress.com/market/global-markets/us-futures-gain-asian-stocks-open-higher-with-kospi-up-1-as-chip-curbs-loom/4415545/"
+        },
+        {
+          "title": "PJM | Capacity-auction release timing",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
+        },
+        {
+          "title": "BEA | December release schedule",
+          "url": "https://www.bea.gov/news/schedule"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261220-2030-basra-drone-strikes-tankers",
       "observed_at": "2026-12-20T20:52:39-05:00",
@@ -124,87 +229,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1330-micron-post-earnings-divergence",
-      "observed_at": "2026-12-20T13:47:35-05:00",
-      "title": "Micron fell 6.2% Friday despite record quarterly results",
-      "summary": "Micron fell 6.2% at Friday’s close as the S&P 500 gained 1.5%, despite record fiscal first-quarter revenue and earnings per share. Management flagged pressure on NAND demand from export licensing, data-center rules and financing, and consumer-market weakness. The next test is whether these pressures show up in shipments or margins.",
-      "tickers": [
-        "MU"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Friday close",
-          "value": "$806.37, down 6.2% on December 18."
-        },
-        {
-          "label": "Company results",
-          "value": "Fiscal first-quarter revenue and earnings per share exceeded the high end of company guidance."
-        }
-      ],
-      "key_finding": "Watch memory shipments, pricing and margins for evidence that NAND demand pressures are affecting performance. The reported quarter and next-quarter outlook still point to record results.",
-      "sources": [
-        {
-          "title": "Micron | Record fiscal first-quarter results",
-          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
-        },
-        {
-          "title": "Associated Press | Friday market close",
-          "url": "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7"
-        },
-        {
-          "title": "Nasdaq | Micron's Friday closing move",
-          "url": "https://www.nasdaq.com/articles/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1230-hormuz-verified-transits",
-      "observed_at": "2026-12-20T12:54:19-05:00",
-      "title": "UKMTO corroborates 174 Hormuz transits in a week",
-      "summary": "UK Maritime Trade Operations matched 174 of 209 U.S.-reported facilitated transits to ship tracking or vessel reports in the seven days through December 16. It estimated traffic was about 80% below pre-conflict levels. The figures are a minimum count of vessel movements and measure a different quantity from the oil volumes cited in recent U.S. remarks.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Corroborated traffic",
-          "value": "174 transits, including 93 outbound and 81 inbound."
-        },
-        {
-          "label": "Coverage",
-          "value": "35 of the 209 U.S.-reported facilitated transits were outside UKMTO’s corroborated count."
-        }
-      ],
-      "key_finding": "Compare subsequent verified tanker traffic and crude loadings with Sunday evening Brent and WTI trading to gauge whether transport disruptions are affecting supply.",
-      "sources": [
-        {
-          "title": "UKMTO | December 18 weekly overview",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261218-ukmto_vra_overview_u.pdf"
-        },
-        {
-          "title": "gCaptain | December 18 shipping and attack risk report",
-          "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-20T20:52:39-05:00",
+  "last_checked_at": "2026-12-20T23:10:19-05:00",
   "last_check_status": "new_findings"
 }

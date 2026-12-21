@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-20T23:05:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "1fd267cfcb5c4b6da9bd201bc05ab7fe",
+  "started_at": "2026-12-20T23:05:11-05:00",
+  "completed_at": "2026-12-20T23:10:19-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "manual",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "feed_blob_sha": "bec22bfb89344af9f23dc135f064f9e6cbf2b498",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261220-2305-hormuz-two-vessel-fire-reports",
+      "url": "https://f.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4165471",
+      "final_url": "https://f.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4165471",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261220-2305-holiday-week-futures-and-catalysts",
+      "url": "https://ca.finance.yahoo.com/news/wall-st-futures-steady-investors-005812332.html",
+      "final_url": "https://ca.finance.yahoo.com/news/wall-st-futures-steady-investors-005812332.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
