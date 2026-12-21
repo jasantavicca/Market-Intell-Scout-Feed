@@ -1,72 +1,30 @@
 {
-  "base": "860c2e82e4e5d6b4c831cfbc297327ab261c29f8",
+  "base": "2892707d0346954697f8d3ca851fd62ddffa2b66",
   "sweep": {
-    "slot": "2026-12-21T07:30:00-05:00",
+    "slot": "2026-12-21T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T07:47:50-05:00",
-    "completed_at": "2026-12-21T07:48:29-05:00",
+    "started_at": "2026-12-21T08:39:17-05:00",
+    "completed_at": "2026-12-21T08:39:59-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters 5:54 a.m. premarket chip moves, AP and Politico on pending House export legislation, and Broadcom premarket prices.",
-      "software_networking": "Checked Oracle and Broadcom premarket quotes, Reuters megacap moves, Dow Jones neocloud coverage, and recent Data Storage SEC acquisition release and CoreWeave financing.",
-      "power_grid": "Checked PJM auction announcement and independent capacity-cap coverage, plus current PJM data maintenance notices; no auction results yet.",
-      "healthcare": "Checked Novartis primary announcement, Dow Jones and Investing.com on first-line ITP trial, and prior FDA approval announcement for separate indication.",
-      "international": "Checked Reuters Asia and currency reports, AP world markets, and Reuters and Yonhap on China lending rates.",
-      "oil_shipping": "Checked Reuters overnight oil updates, CME February WTI, MARAD active advisories, UKMTO/JMIC search, freight and supply reporting, EIA inventory and SPR/refinery data via Dow Jones, OFAC, IEA December outlook, OPEC summary, CFTC December 14 data, Baker Hughes rig counts and Friday XLE/XOP closes. Searched API and pipeline/refinery news; no fresh independently verified API figure or additional outage established.",
-      "macro_markets": "Reviewed Reuters premarket futures and megacap moves, AP international equity breadth, Dow Jones Treasury yields and holiday inflation calendar; no regular-session US prices yet."
+      "semiconductors_ai": "Checked House leadership's official floor calendar and AP reporting on chip export controls, plus Reuters premarket semiconductor performance and Nvidia governance reporting.",
+      "software_networking": "Reviewed Oracle cloud and data-center reporting, recent Cisco announcements, and coverage of software and networking transactions for new material disclosures.",
+      "power_grid": "Checked PJM's reliability and capacity-auction schedule against the primary schedule, plus reporting on federal permitting and transmission policy.",
+      "healthcare": "Reviewed Novartis's VAYHIT1 release and independent coverage, recent FDA developments and biotech merger or trial headlines.",
+      "international": "Reviewed China lending benchmarks already in the feed, the yen and Japan policy context, and early Asian and European equity coverage.",
+      "oil_shipping": "Checked JMIC Update 124 and MARAD advisories for Hormuz and the Red Sea/Gulf of Aden, crude futures against the 7:30 feed, tanker and loadings risk, recent inventory and SPR context, OFAC, positioning and IEA/OPEC outlook coverage. Distinguish shipping risk from observed prices and actual flow changes.",
+      "macro_markets": "Checked U.S. futures and premarket leadership, rates and holiday liquidity, and BEA Wednesday data timing."
     },
     "items": [
       {
-        "id": "scout-20261221-0730-crude-reversal",
-        "observed_at": "2026-12-21T07:48:29-05:00",
-        "title": "Oil surrenders early gains despite persistent shipping risk",
-        "summary": "Reuters reported Brent at $89.87 and February WTI at $80.65 at 2:37 a.m. ET, reversing earlier gains. CME later showed February WTI at $80.31. The shipping risk remains material, but the price reversal does not confirm a new physical supply shortage.",
-        "tickers": [
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Early snapshot",
-            "value": "Brent $90.50 and February WTI $81.19 at 8:16 p.m. ET December 20."
-          },
-          {
-            "label": "Later snapshot",
-            "value": "Brent $89.87 and February WTI $80.65 at 2:37 a.m. ET December 21; CME February WTI $80.31 at 5:12 a.m. ET (delayed)."
-          }
-        ],
-        "key_finding": "Monitor confirmed loadings, deliveries and freight costs; the early futures premium has not held.",
-        "sources": [
-          {
-            "title": "Reuters via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/oil-stable-caution-remains-over-middle-east-backdrop"
-          },
-          {
-            "title": "CME WTI futures",
-            "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes?videoId=6368768882112"
-          },
-          {
-            "title": "Reuters early snapshot",
-            "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-0730-chips-premarket-rebound",
-        "observed_at": "2026-12-21T07:48:29-05:00",
-        "title": "Chip shares rebound premarket ahead of House export-control decision",
-        "summary": "Reuters reported Nvidia up 3.1%, Micron up 1.4% and AMD up 0.7% in its 5:54 a.m. ET Monday update despite the Senate's weekend export-control package. The House still needs to act. The rebound reflects market sentiment, not resolution of licensing or AI financing risks.",
+        "id": "scout-20261221-0830-house-ai-chip-export-vote",
+        "observed_at": "2026-12-21T08:39:59-05:00",
+        "title": "House lists AI chip export bill for Monday votes",
+        "summary": "House leadership listed the Senate-passed Export Controls Modernization Act for consideration under suspension of the rules on Monday, with votes expected around 4 p.m. ET. The package addresses advanced-chip exports and diversion and seeks closer coordination with allies on chipmaking equipment. House action is still pending.",
         "tickers": [
           "NVDA",
-          "MU",
-          "AMD"
+          "AMD",
+          "AMAT"
         ],
         "sectors": [
           "Semiconductors",
@@ -75,33 +33,37 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket",
-            "value": "NVDA +3.1%, MU +1.4%, AMD +0.7% in Reuters 5:54 a.m. ET report."
+            "label": "House agenda",
+            "value": "S. 6088 is on the Monday suspension calendar. House leadership expects votes around 4 p.m. ET."
           },
           {
-            "label": "Legislation",
-            "value": "House consideration expected Monday; final text and implementation pending."
+            "label": "Market context",
+            "value": "Nvidia was higher in early premarket reporting. The move reflects an early snapshot."
           }
         ],
-        "key_finding": "Watch House action, licensing disclosures and whether the rebound persists in regular trading.",
+        "key_finding": "Watch the House vote and the final text for how licensing and equipment restrictions will apply.",
         "sources": [
           {
-            "title": "Reuters via StreetInsider",
-            "url": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips%2C%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
+            "title": "House Majority Leader | Monday floor schedule",
+            "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
           },
           {
-            "title": "Associated Press",
+            "title": "Associated Press | House consideration and bill scope",
             "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+          },
+          {
+            "title": "Reuters via StreetInsider | Premarket and chip-export agenda",
+            "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips,%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-0730-novartis-itp-miss",
-        "observed_at": "2026-12-21T07:48:29-05:00",
-        "title": "Novartis first-line ITP Phase III study misses primary endpoint",
-        "summary": "Novartis announced that ianalumab's VAYHIT1 trial did not achieve a statistically significant sustained response off treatment at 12 months in newly diagnosed immune thrombocytopenia. The safety profile was consistent with prior studies. A separate second-line study was positive, and the drug already has FDA approval for severe Sjogren's disease.",
+        "id": "scout-20261221-0830-novartis-vayhit1-endpoint",
+        "observed_at": "2026-12-21T08:39:59-05:00",
+        "title": "Novartis says first-line ianalumab trial missed its primary endpoint",
+        "summary": "Novartis said its Phase III VAYHIT1 trial of ianalumab in first-line immune thrombocytopenia missed its primary endpoint. The result narrows the evidence for first-line use. Novartis said it will review the full dataset, including a separate positive study in patients whose first-line steroid treatment had failed.",
         "tickers": [
           "NVS"
         ],
@@ -112,62 +74,27 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Endpoint",
-            "value": "First-line VAYHIT1 missed its primary endpoint."
+            "label": "First-line study",
+            "value": "VAYHIT1 did not meet its primary endpoint."
           },
           {
-            "label": "Market context",
-            "value": "Dow Jones reported the trial setback; separate approved indication is unaffected by the announcement."
+            "label": "Separate study",
+            "value": "VAYHIT2 met its primary endpoint in a different treatment setting."
           }
         ],
-        "key_finding": "Watch full data and regulatory discussions; the first-line expansion is less certain but the broader program remains active.",
+        "key_finding": "Watch for the full data and any change to Novartis’s plans for the first-line indication.",
         "sources": [
           {
-            "title": "Novartis announcement",
-            "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia"
+            "title": "Novartis via GlobeNewswire | Phase III results",
+            "url": "https://www.globenewswire.com/de/news-release/2026/12/21/3424864/0/en/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia.html"
           },
           {
-            "title": "Dow Jones via MarketScreener",
-            "url": "https://www.marketscreener.com/news/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-ce7850d2d18df720"
+            "title": "Novartis via NTB | Phase III results and next steps",
+            "url": "https://kommunikasjon.ntb.no/pressemelding/19183946/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia?lang=en&publisherId=4954260"
           },
           {
-            "title": "Investing.com via StreetInsider",
-            "url": "https://www.streetinsider.com/Investing/Novartis%E2%80%99%2Bianalumab%2Bmisses%2Bmain%2Bgoal%2Bin%2BPhase%2BIII%2Bimmune%2Bthrombocytopenia%2Btrial/27498524.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-0730-china-lpr-hold",
-        "observed_at": "2026-12-21T07:48:29-05:00",
-        "title": "China holds lending benchmarks for 19th consecutive month",
-        "summary": "China maintained its one-year and five-year loan prime rates at 3.00% and 3.50% Monday, in line with expectations. Reuters reported that overseas monetary tightening limits room for easing despite weak domestic demand. The decision is not a new stimulus measure.",
-        "tickers": [],
-        "sectors": [
-          "International markets",
-          "Macro"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "One-year LPR",
-            "value": "3.00%"
-          },
-          {
-            "label": "Five-year LPR",
-            "value": "3.50%"
-          }
-        ],
-        "key_finding": "Watch domestic demand indicators and actual credit growth for evidence of renewed stimulus.",
-        "sources": [
-          {
-            "title": "Reuters via Yahoo Finance",
-            "url": "https://finance.yahoo.com/economy/policy/articles/china-holds-lending-benchmarks-december-015236643.html"
-          },
-          {
-            "title": "Yonhap Infomax",
-            "url": "https://en.infomaxai.com/news/articleView.html?idxno=154034"
+            "title": "The Wall Street Journal | Trial endpoint miss",
+            "url": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868"
           }
         ],
         "status": "new",
