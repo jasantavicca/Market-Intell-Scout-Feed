@@ -1,100 +1,136 @@
 {
-  "base": "2892707d0346954697f8d3ca851fd62ddffa2b66",
+  "base": "aef792a9ea345feac1bb0ea3831262f325855ab2",
   "sweep": {
-    "slot": "2026-12-21T08:30:00-05:00",
+    "slot": "2026-12-21T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T08:39:17-05:00",
-    "completed_at": "2026-12-21T08:39:59-05:00",
+    "started_at": "2026-12-21T11:02:25-05:00",
+    "completed_at": "2026-12-21T11:03:22-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked House leadership's official floor calendar and AP reporting on chip export controls, plus Reuters premarket semiconductor performance and Nvidia governance reporting.",
-      "software_networking": "Reviewed Oracle cloud and data-center reporting, recent Cisco announcements, and coverage of software and networking transactions for new material disclosures.",
-      "power_grid": "Checked PJM's reliability and capacity-auction schedule against the primary schedule, plus reporting on federal permitting and transmission policy.",
-      "healthcare": "Reviewed Novartis's VAYHIT1 release and independent coverage, recent FDA developments and biotech merger or trial headlines.",
-      "international": "Reviewed China lending benchmarks already in the feed, the yen and Japan policy context, and early Asian and European equity coverage.",
-      "oil_shipping": "Checked JMIC Update 124 and MARAD advisories for Hormuz and the Red Sea/Gulf of Aden, crude futures against the 7:30 feed, tanker and loadings risk, recent inventory and SPR context, OFAC, positioning and IEA/OPEC outlook coverage. Distinguish shipping risk from observed prices and actual flow changes.",
-      "macro_markets": "Checked U.S. futures and premarket leadership, rates and holiday liquidity, and BEA Wednesday data timing."
+      "semiconductors_ai": "Checked Monday chip-stock performance, Micron demand commentary, and House consideration of the advanced-chip export package already in the feed.",
+      "software_networking": "Checked Nasdaq's Anthropic reconstitution, morning AI software and neocloud moves, Oracle buildout coverage, and networking vendor announcements.",
+      "power_grid": "Reviewed FERC's December 17 PJM co-location order, reporting on the pending fast-energization filing, and the previously approved New Mexico pipeline serving the Oracle campus.",
+      "healthcare": "Reviewed Novartis's SEC filing and FDA approval lists. Checked Sana's company release and 8-K for the SC451 clinical trial and financing.",
+      "international": "Checked Reuters Asian equities, yen and European currency coverage, China lending benchmarks already in the feed, and European equity and cross-border deal headlines.",
+      "oil_shipping": "Checked MARAD Hormuz and Red Sea notices, UKMTO/JMIC transit coverage, reported tanker costs, Saudi oil and gas facility news, Reuters and Dow Jones Brent/WTI snapshots, available XLE/XOP quotes, OFAC and DOE/SPR, API/EIA inventories, CFTC positioning, Baker Hughes rig count, and IEA/OPEC outlook coverage. Synchronized intraday ETF comparison was unavailable.",
+      "macro_markets": "Checked U.S. opening and morning index moves, Treasury yields and holiday-week data calendars alongside Asian market and currency coverage."
     },
     "items": [
       {
-        "id": "scout-20261221-0830-house-ai-chip-export-vote",
-        "observed_at": "2026-12-21T08:39:59-05:00",
-        "title": "House lists AI chip export bill for Monday votes",
-        "summary": "House leadership listed the Senate-passed Export Controls Modernization Act for consideration under suspension of the rules on Monday, with votes expected around 4 p.m. ET. The package addresses advanced-chip exports and diversion and seeks closer coordination with allies on chipmaking equipment. House action is still pending.",
+        "id": "scout-20261221-1030-crude-rebounds-shipping-costs",
+        "observed_at": "2026-12-21T11:03:22-05:00",
+        "title": "Crude rebounds as higher tanker costs keep shipping risk in focus",
+        "summary": "Brent and February WTI were higher at 9:38 a.m. ET, reversing the overnight dip. Dow Jones cited a BOK Financial assessment that tanker insurance and transit costs had risen over the past two weeks. MARAD maintains active advisories for Hormuz and the Red Sea. There is no verified new reduction in physical crude deliveries in the sources reviewed.",
         "tickers": [
-          "NVDA",
-          "AMD",
-          "AMAT"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "House agenda",
-            "value": "S. 6088 is on the Monday suspension calendar. House leadership expects votes around 4 p.m. ET."
+            "label": "Brent at 9:38 a.m. ET",
+            "value": "$90.76, up 0.8%."
           },
           {
-            "label": "Market context",
-            "value": "Nvidia was higher in early premarket reporting. The move reflects an early snapshot."
+            "label": "February WTI at 9:38 a.m. ET",
+            "value": "$81.60, up 1.1%. The January contract expires today."
           }
         ],
-        "key_finding": "Watch the House vote and the final text for how licensing and equipment restrictions will apply.",
+        "key_finding": "Track actual tanker departures and crude arrivals alongside insurance costs to gauge whether shipping stress is reaching physical supply.",
         "sources": [
           {
-            "title": "House Majority Leader | Monday floor schedule",
-            "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
+            "title": "Dow Jones | Timestamped oil futures and tanker insurance",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
           },
           {
-            "title": "Associated Press | House consideration and bill scope",
-            "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+            "title": "U.S. Maritime Administration | Active shipping advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           },
           {
-            "title": "Reuters via StreetInsider | Premarket and chip-export agenda",
-            "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips,%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
+            "title": "Reuters via Euronext | Earlier price rise and shipping risk",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-supply-worries-stoked-middle-east-attacks"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261221-0730-crude-reversal"
+      },
+      {
+        "id": "scout-20261221-1030-anthropic-index-debut-selloff",
+        "observed_at": "2026-12-21T11:03:22-05:00",
+        "title": "Anthropic falls about 9% as Nasdaq-100 inclusion takes effect",
+        "summary": "Anthropic fell 9.2% in the Associated Press’s morning market report as its Nasdaq-100 inclusion took effect. The Wall Street Journal separately reported a roughly 10% decline after a 13% rise Friday. The reversal is consistent with volatility around the reconstitution. The price move alone offers little evidence about Anthropic’s operating performance.",
+        "tickers": [
+          "ANT"
+        ],
+        "sectors": [
+          "AI software",
+          "Equity indexes"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Index change",
+            "value": "Nasdaq made inclusion effective before the Monday open."
+          },
+          {
+            "label": "Morning trading",
+            "value": "AP reported a 9.2% decline in its morning market update."
+          }
+        ],
+        "key_finding": "Watch whether the move persists once index-related flows subside and track fresh disclosures on growth, AI compute costs and financing.",
+        "sources": [
+          {
+            "title": "Nasdaq | Official index inclusion",
+            "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+          },
+          {
+            "title": "Associated Press | Monday morning market update",
+            "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
+          },
+          {
+            "title": "The Wall Street Journal | Anthropic in morning trading",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/stocks-to-watch-anthropic-iren-anglo-american-mnQNoS6v9otjuXjfbZj5"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-0830-novartis-vayhit1-endpoint",
-        "observed_at": "2026-12-21T08:39:59-05:00",
-        "title": "Novartis says first-line ianalumab trial missed its primary endpoint",
-        "summary": "Novartis said its Phase III VAYHIT1 trial of ianalumab in first-line immune thrombocytopenia missed its primary endpoint. The result narrows the evidence for first-line use. Novartis said it will review the full dataset, including a separate positive study in patients whose first-line steroid treatment had failed.",
+        "id": "scout-20261221-1030-sana-diabetes-trial-financing",
+        "observed_at": "2026-12-21T11:03:22-05:00",
+        "title": "Sana reports clearance to start diabetes cell-therapy trial and prices $100 million offering",
+        "summary": "Sana Biotechnology announced FDA clearance for a Phase 1/2 trial of SC451, its investigational pancreatic islet cell therapy for type 1 diabetes. It also announced the first study site was activated and priced a $100 million registered direct offering. Trial clearance allows the company to begin collecting safety and efficacy data in the study.",
         "tickers": [
-          "NVS"
+          "SANA"
         ],
         "sectors": [
           "Healthcare",
-          "Biopharma"
+          "Biotechnology"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "First-line study",
-            "value": "VAYHIT1 did not meet its primary endpoint."
+            "label": "Clinical milestone",
+            "value": "FDA investigational new drug clearance, according to Sana."
           },
           {
-            "label": "Separate study",
-            "value": "VAYHIT2 met its primary endpoint in a different treatment setting."
+            "label": "Financing",
+            "value": "Sana announced pricing of a $100 million registered direct offering."
           }
         ],
-        "key_finding": "Watch for the full data and any change to Novartis’s plans for the first-line indication.",
+        "key_finding": "Watch for enrollment, early safety results and evidence of durable insulin production, as well as closing of the announced financing.",
         "sources": [
           {
-            "title": "Novartis via GlobeNewswire | Phase III results",
-            "url": "https://www.globenewswire.com/de/news-release/2026/12/21/3424864/0/en/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia.html"
+            "title": "Sana Biotechnology | Trial clearance and financing release",
+            "url": "https://ir.sana.com/node/10321/pdf"
           },
           {
-            "title": "Novartis via NTB | Phase III results and next steps",
-            "url": "https://kommunikasjon.ntb.no/pressemelding/19183946/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia?lang=en&publisherId=4954260"
-          },
-          {
-            "title": "The Wall Street Journal | Trial endpoint miss",
-            "url": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868"
+            "title": "Sana 8-K via Stock Titan | Regulatory clearance and disclosures",
+            "url": "https://www.stocktitan.net/sec-filings/SANA/8-k-sana-biotechnology-inc-reports-material-event-a7deac936a15.html"
           }
         ],
         "status": "new",
