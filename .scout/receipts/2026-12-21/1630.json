@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T16:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "835250ead4bf493a83278c8c0ec2172c",
+  "started_at": "2026-12-21T16:33:16-05:00",
+  "completed_at": "2026-12-21T16:33:37-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "7ec247d8cf986b465df20bc8b1a6eeb8ff611152",
+  "feed_blob_sha": "c77262c6cf6c4c5b724a3fc6ef97dcba6148de4f",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1630-vrxa-jnj-reversal",
+      "url": "https://www.rttnews.com/3724771/veraxa-biotech-shares-decline-23-on-strategic-collaboration-with-johnson-johnson.aspx?type=corp",
+      "final_url": "https://www.rttnews.com/3724771/veraxa-biotech-shares-decline-23-on-strategic-collaboration-with-johnson-johnson.aspx?type=corp",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261221-1630-oil-choppy-afternoon",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1630-sp500-fourth-gain",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

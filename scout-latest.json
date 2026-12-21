@@ -1,8 +1,62 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T15:33:54-05:00",
-  "as_of_et": "December 21, 2026 at 03:33 PM UTC-05:00",
+  "generated_at": "2026-12-21T16:33:37-05:00",
+  "as_of_et": "December 21, 2026 at 04:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-1630-vrxa-jnj-reversal",
+      "observed_at": "2026-12-21T16:33:37-05:00",
+      "title": "Veraxa reverses premarket gains despite Janssen research agreement",
+      "summary": "Veraxa disclosed a collaboration with Johnson & Johnson's Janssen unit for cancer therapeutics, with $35 million upfront including research funding and up to $1.112 billion in contingent milestones. Dow Jones reported a 13% premarket rise, but RTTNews reported a 22.99% decline at 11:56 a.m. ET. The reversal does not establish why investors sold.",
+      "tickers": [
+        "VRXA",
+        "JNJ"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket",
+          "value": "Up 13% per Dow Jones at 8:24 a.m. ET"
+        },
+        {
+          "label": "Intraday",
+          "value": "Down 22.99% at $2.1872 per RTTNews at 11:56 a.m. ET"
+        },
+        {
+          "label": "Deal",
+          "value": "$35 million upfront including research funding; $1.112 billion potential milestones"
+        }
+      ],
+      "key_finding": "Track cash runway, research progress and milestone realization; the headline potential value is not guaranteed revenue.",
+      "sources": [
+        {
+          "title": "SEC Form 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013635/veraxabiotechag_6k.htm"
+        },
+        {
+          "title": "RTTNews intraday report",
+          "url": "https://www.rttnews.com/3724771/veraxa-biotech-shares-decline-23-on-strategic-collaboration-with-johnson-johnson.aspx?type=corp"
+        },
+        {
+          "title": "Fierce Biotech",
+          "url": "https://www.fiercebiotech.com/biotech/jj-taps-antibody-biotech-veraxa-11b-deal-develop-differentiated-tces"
+        },
+        {
+          "title": "Dow Jones premarket report",
+          "url": "https://uk.marketscreener.com/news/veraxa-biotech-shares-jump-premarket-with-johnson-johnson-collaboration-ce7850d3d88ff72d"
+        },
+        {
+          "title": "Company filing via Stock Titan",
+          "url": "https://www.stocktitan.net/sec-filings/VRXA/6-k-veraxa-biotech-ag-post-de-spac-current-report-foreign-issuer-2173c251735a.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-1530-saudi-october-exports",
       "observed_at": "2026-12-21T15:33:54-05:00",
@@ -168,54 +222,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1430-alphabet-helium-efficiency",
-      "observed_at": "2026-12-21T14:30:37-05:00",
-      "title": "Alphabet leads megacap gains as lower-cost Gemini Helium draws attention",
-      "summary": "Alphabet rose 3.2% in Reuters' midday report. Google released Gemini Helium Friday at $1.50 per million input tokens and $7.50 per million output tokens, claiming lower coding costs than its predecessor. Independent benchmark coverage reported comparable intelligence to a competing frontier model at lower task cost. The market reaction highlights AI efficiency competition, not proof of higher cloud margins.",
-      "tickers": [
-        "GOOG",
-        "GOOGL"
-      ],
-      "sectors": [
-        "AI software",
-        "Cloud infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Midday market move",
-          "value": "Alphabet +3.2% in Reuters' 12:04 PM ET report."
-        },
-        {
-          "label": "API pricing",
-          "value": "$1.50/M input and $7.50/M output tokens, per Google."
-        }
-      ],
-      "key_finding": "Track paid API usage, workload mix and realized serving costs; benchmark results alone do not establish profitability.",
-      "sources": [
-        {
-          "title": "Google official model announcement",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-        },
-        {
-          "title": "Reuters midday market report",
-          "url": "https://www.marketscreener.com/news/wall-st-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness-ce7850d3da88f222"
-        },
-        {
-          "title": "Investing.com independent benchmark coverage",
-          "url": "https://ca.investing.com/news/stock-market-news/alphabet-jumps-as-googles-gemini-helium-wins-praise-for-lower-costs-5024108"
-        },
-        {
-          "title": "Motley Fool via Nasdaq",
-          "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-21-markets-edge-higher-googles-gemini-helium-lifts-alphabet"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T15:33:54-05:00",
+  "last_checked_at": "2026-12-21T16:33:37-05:00",
   "last_check_status": "new_findings"
 }
