@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "1fab98deb6bb4fbc976ca2cc49fee31e",
+  "started_at": "2026-12-21T12:10:43-05:00",
+  "completed_at": "2026-12-21T12:12:24-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "72b4831574bff081de9fbf52f4274efd9d5aad73",
+  "feed_blob_sha": "77d73f782a4b8ed4d0331e867a32435629ad60e6",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1130-vistra-amazon-nuclear",
+      "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+      "final_url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1130-anthropic-index-reversal",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/",
+      "final_url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1130-ai-agent-security",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/",
+      "final_url": "https://openai.com/safety-alignment/misalignment-reports/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-1130-capital-one-cars-acquisition",
+      "url": "https://www.stocktitan.net/sec-filings/COF/sc-to-c-cars-com-inc-tender-offer-communication-1a7a77b547c8.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/COF/sc-to-c-cars-com-inc-tender-offer-communication-1a7a77b547c8.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
