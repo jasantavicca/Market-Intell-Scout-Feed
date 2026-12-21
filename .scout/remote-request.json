@@ -1,26 +1,72 @@
 {
-  "base": "7ec247d8cf986b465df20bc8b1a6eeb8ff611152",
+  "base": "8e0077f27380c61dd319f1d9404746f14867762b",
   "sweep": {
-    "slot": "2026-12-21T16:30:00-05:00",
+    "slot": "2026-12-21T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T16:33:16-05:00",
-    "completed_at": "2026-12-21T16:33:37-05:00",
+    "started_at": "2026-12-21T17:30:02-05:00",
+    "completed_at": "2026-12-21T17:30:36-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and Investing.com chip equipment coverage and House clerk record; debate concluded but a final vote was not located.",
-      "software_networking": "Reviewed Reuters, WSJ and Investing.com reports on megacap, cloud, Anthropic and cybersecurity performance; no separate new material catalyst identified.",
-      "power_grid": "Reviewed Vistra's filed nuclear partnership announcement and T&D World PJM reliability coverage; these developments were reported earlier.",
-      "healthcare": "Reviewed RTTNews biotech movers, Veraxa SEC 6-K, Fierce Biotech and Dow Jones coverage of Janssen collaboration and intraday reversal.",
-      "international": "Reviewed Reuters dollar/yen and European market reports, AP global equity context, and Swiss biotech ADR-related coverage.",
-      "oil_shipping": "Reviewed Reuters and Dow Jones afternoon crude snapshots, MARAD active advisories, UKMTO-derived incident and transit reporting, JMIC Dec 20 advisory, EIA STEO and inventory data, IEA December outlook, Baker Hughes Dec 18 rig count, and available XLE/XOP quotes; searched API, CFTC, OPEC, DOE/SPR, OFAC and pipeline/refinery developments without a new verified release. ETF observations were not synchronized; AIS-only estimates do not establish physical flows.",
-      "macro_markets": "Reviewed AP closing index figures, Reuters midday sector divergence, Dow Jones Treasury and upcoming inflation/GDP calendar; independent matching final index quotes not located."
+      "semiconductors_ai": "Checked AP and FT reports of House passage, Senate bill text, and Reuters semiconductor market weakness; updated the prior pending-vote finding.",
+      "software_networking": "Checked Reuters megacap and software market updates and MarketWatch cybersecurity premarket coverage; no sufficiently distinct new catalyst identified.",
+      "power_grid": "Checked Vistra SEC exhibit, Reuters and Axios coverage of the previously reported nuclear development and existing plant agreement.",
+      "healthcare": "Checked Sana SEC filing and RTTNews/Benzinga biotech movers; principal clinical and licensing catalysts had already been covered.",
+      "international": "Checked Reuters Asian equities, China rates and currency reports plus AP closing-market international context.",
+      "oil_shipping": "Checked DTN and Dow Jones settlement reporting, Reuters shipping and refinery coverage, active MARAD and JMIC notices, XLE/XOP intraday quotes, OFAC sanctions coverage, DOE SPR awards, December 16 EIA stocks, December 18 rig count and December IEA outlook; searched API, CFTC and OPEC updates without a fresh independently verified result. ETF snapshots not synchronized.",
+      "macro_markets": "Checked AP closing indexes and Reuters intraday breadth, Treasury yield reporting and upcoming PCE/GDP calendar; closing rally had already been reported in the previous sweep."
     },
     "items": [
       {
-        "id": "scout-20261221-1630-oil-choppy-afternoon",
-        "observed_at": "2026-12-21T16:33:37-05:00",
-        "title": "Oil remains range-bound as shipping risk competes with surplus expectations",
-        "summary": "Reuters reported Brent at $90.29 and February WTI at $81.37 at 1:29 p.m. ET. Dow Jones separately reported Brent near $90 earlier in the session. Analysts remain divided over the balance between persistent transport costs and prospective 2027 surplus. The afternoon prices do not establish a new physical supply shortfall.",
+        "id": "scout-20261221-1730-house-passes-chip-export-controls",
+        "observed_at": "2026-12-21T17:30:36-05:00",
+        "title": "House passes advanced-chip export controls 331-0",
+        "summary": "AP and the Financial Times reported that the House passed S. 6088 by 331–0, following unanimous Senate passage. The bill would tighten licensing, chip-diversion safeguards and coordination with allies on chipmaking equipment. This resolves the pending House vote noted earlier today, but presidential action and implementation remain outstanding.",
+        "tickers": [
+          "NVDA",
+          "AMD",
+          "KLAC",
+          "AMAT",
+          "LRCX",
+          "ASML"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "House vote",
+            "value": "331–0, reported by AP and FT on December 21."
+          },
+          {
+            "label": "Status",
+            "value": "Passed both chambers; presidential action pending."
+          }
+        ],
+        "key_finding": "Watch presidential action, final licensing rules and company disclosures about China exposure; passage alone does not quantify lost revenue.",
+        "sources": [
+          {
+            "title": "Associated Press | House passage",
+            "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+          },
+          {
+            "title": "Financial Times | House vote",
+            "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
+          },
+          {
+            "title": "GovInfo | Senate-passed bill text",
+            "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261221-1530-chip-equipment-selloff"
+      },
+      {
+        "id": "scout-20261221-1730-oil-january-settlement",
+        "observed_at": "2026-12-21T17:30:36-05:00",
+        "title": "WTI January contract expires higher amid shipping risk",
+        "summary": "DTN and Dow Jones reported that expiring January WTI settled at $81.94, up about 0.8%. DTN reported February WTI settling at $81.67, up 1.21%. The rebound reflects continued shipping uncertainty alongside concerns over future surplus. Active MARAD advisories remain in place; the price gain does not establish a new physical shortage.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,120 +78,27 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Brent, 1:29 p.m. ET",
-            "value": "$90.29, +0.3%"
+            "label": "January WTI settlement",
+            "value": "$81.94, +$0.69; confirmed by two independently originating reports."
           },
           {
-            "label": "February WTI, 1:29 p.m. ET",
-            "value": "$81.37, up $0.68"
+            "label": "February WTI settlement",
+            "value": "$81.67, +1.21%, reported by DTN; single-source figure."
           }
         ],
-        "key_finding": "Monitor actual loadings, freight and insurance, and the next inventory report rather than treating a modest price move as proof of supply loss.",
+        "key_finding": "Monitor the more active February contract, actual crude shipments and insurance costs rather than extrapolating from the expiring contract.",
         "sources": [
           {
-            "title": "Reuters via GV Wire",
+            "title": "DTN | Crude settlement report",
+            "url": "https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/21/oil-futures-tanker-strikes-offset"
+          },
+          {
+            "title": "Dow Jones | Energy and utilities roundup",
+            "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-02ebc4c7"
+          },
+          {
+            "title": "Reuters via GV Wire | Afternoon oil market",
             "url": "https://gvwire.com/2026/12/21/oil-prices-choppy-as-market-assesses-middle-east-attacks-and-supply-expectations/"
-          },
-          {
-            "title": "Dow Jones via MarketScreener",
-            "url": "https://uk.marketscreener.com/news/oil-prices-caught-between-resilient-middle-east-flows-escalating-shipping-threats-2nd-update-ce7850d3da8af223"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-1630-vrxa-jnj-reversal",
-        "observed_at": "2026-12-21T16:33:37-05:00",
-        "title": "Veraxa reverses premarket gains despite Janssen research agreement",
-        "summary": "Veraxa disclosed a collaboration with Johnson & Johnson's Janssen unit for cancer therapeutics, with $35 million upfront including research funding and up to $1.112 billion in contingent milestones. Dow Jones reported a 13% premarket rise, but RTTNews reported a 22.99% decline at 11:56 a.m. ET. The reversal does not establish why investors sold.",
-        "tickers": [
-          "VRXA",
-          "JNJ"
-        ],
-        "sectors": [
-          "Biotechnology",
-          "Healthcare"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Premarket",
-            "value": "Up 13% per Dow Jones at 8:24 a.m. ET"
-          },
-          {
-            "label": "Intraday",
-            "value": "Down 22.99% at $2.1872 per RTTNews at 11:56 a.m. ET"
-          },
-          {
-            "label": "Deal",
-            "value": "$35 million upfront including research funding; $1.112 billion potential milestones"
-          }
-        ],
-        "key_finding": "Track cash runway, research progress and milestone realization; the headline potential value is not guaranteed revenue.",
-        "sources": [
-          {
-            "title": "SEC Form 6-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013635/veraxabiotechag_6k.htm"
-          },
-          {
-            "title": "RTTNews intraday report",
-            "url": "https://www.rttnews.com/3724771/veraxa-biotech-shares-decline-23-on-strategic-collaboration-with-johnson-johnson.aspx?type=corp"
-          },
-          {
-            "title": "Fierce Biotech",
-            "url": "https://www.fiercebiotech.com/biotech/jj-taps-antibody-biotech-veraxa-11b-deal-develop-differentiated-tces"
-          },
-          {
-            "title": "Dow Jones premarket report",
-            "url": "https://uk.marketscreener.com/news/veraxa-biotech-shares-jump-premarket-with-johnson-johnson-collaboration-ce7850d3d88ff72d"
-          },
-          {
-            "title": "Company filing via Stock Titan",
-            "url": "https://www.stocktitan.net/sec-filings/VRXA/6-k-veraxa-biotech-ag-post-de-spac-current-report-foreign-issuer-2173c251735a.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-1630-sp500-fourth-gain",
-        "observed_at": "2026-12-21T16:33:37-05:00",
-        "title": "S&P 500 extends rebound to four consecutive sessions",
-        "summary": "Associated Press reported the S&P 500 closed at 7,349.16, up 0.7%, its fourth consecutive gain. The Dow and Nasdaq rose about 0.5% each, while the Russell 2000 advanced 0.3%. Earlier Reuters coverage showed megacap gains offsetting semiconductor weakness. The rebound is not evidence that earnings or inflation risks have disappeared.",
-        "tickers": [
-          "SPY",
-          "QQQ",
-          "IWM"
-        ],
-        "sectors": [
-          "Macro",
-          "Equity markets"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "S&P 500 close, AP",
-            "value": "7,349.16; +0.7%"
-          },
-          {
-            "label": "Nasdaq composite close, AP",
-            "value": "25,017.28; +0.5%"
-          },
-          {
-            "label": "Russell 2000 close, AP",
-            "value": "2,695.66; +0.3%"
-          }
-        ],
-        "key_finding": "Watch whether participation broadens and how Wednesday's inflation and GDP reports affect rates; exact closing levels are attributed to AP.",
-        "sources": [
-          {
-            "title": "AP closing report",
-            "url": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18"
-          },
-          {
-            "title": "Reuters midday context",
-            "url": "https://www.marketscreener.com/news/wall-st-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness-ce7850d3da88f222"
           }
         ],
         "status": "new",
