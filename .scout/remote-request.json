@@ -1,72 +1,74 @@
 {
-  "base": "8e0077f27380c61dd319f1d9404746f14867762b",
+  "base": "e1910ddccf33ef24369fa759db339972b00c517d",
   "sweep": {
-    "slot": "2026-12-21T17:30:00-05:00",
+    "slot": "2026-12-21T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T17:30:02-05:00",
-    "completed_at": "2026-12-21T17:30:36-05:00",
+    "started_at": "2026-12-21T18:30:04-05:00",
+    "completed_at": "2026-12-21T18:30:30-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP and FT reports of House passage, Senate bill text, and Reuters semiconductor market weakness; updated the prior pending-vote finding.",
-      "software_networking": "Checked Reuters megacap and software market updates and MarketWatch cybersecurity premarket coverage; no sufficiently distinct new catalyst identified.",
-      "power_grid": "Checked Vistra SEC exhibit, Reuters and Axios coverage of the previously reported nuclear development and existing plant agreement.",
-      "healthcare": "Checked Sana SEC filing and RTTNews/Benzinga biotech movers; principal clinical and licensing catalysts had already been covered.",
-      "international": "Checked Reuters Asian equities, China rates and currency reports plus AP closing-market international context.",
-      "oil_shipping": "Checked DTN and Dow Jones settlement reporting, Reuters shipping and refinery coverage, active MARAD and JMIC notices, XLE/XOP intraday quotes, OFAC sanctions coverage, DOE SPR awards, December 16 EIA stocks, December 18 rig count and December IEA outlook; searched API, CFTC and OPEC updates without a fresh independently verified result. ETF snapshots not synchronized.",
-      "macro_markets": "Checked AP closing indexes and Reuters intraday breadth, Treasury yield reporting and upcoming PCE/GDP calendar; closing rally had already been reported in the previous sweep."
+      "semiconductors_ai": "Reviewed Reuters and IBD reports of chip trading, Nvidia closing move and leadership commentary; House passage is already in the feed.",
+      "software_networking": "Reviewed cybersecurity, Anthropic closing reversal, cloud and networking movers and after-hours screens; no new independently supported after-hours catalyst.",
+      "power_grid": "Reviewed Amazon/Vistra feasibility coverage, Ohio consumer counsel's PJM auction concerns and Sprott/Yellow Cake combination reports.",
+      "healthcare": "Reviewed FDA releases, AbbVie licensing, Viking closing dislocation, Altimmune designation and other biotech catalysts.",
+      "international": "Reviewed AP and Reuters Asian/European market reports, Japan and SoftBank, and GM Brazil plant investment with local government confirmation.",
+      "oil_shipping": "Reviewed UKMTO incident reporting via Gulf News, MARAD Red Sea advisory, JMIC search, DTN and Dow Jones oil settlement reports, XLE/XOP intraday snapshots, December 16 EIA stocks, December 18 rig count, IEA outlook; searched OFAC, DOE/SPR, API, CFTC, OPEC and pipeline/refinery updates but did not obtain fresh specific readings for all. ETF quotes not synchronized.",
+      "macro_markets": "Reviewed AP and IBD closing index reports, Treasury yields, breadth and holiday data schedule; no distinct new macro catalyst."
     },
     "items": [
       {
-        "id": "scout-20261221-1730-house-passes-chip-export-controls",
-        "observed_at": "2026-12-21T17:30:36-05:00",
-        "title": "House passes advanced-chip export controls 331-0",
-        "summary": "AP and the Financial Times reported that the House passed S. 6088 by 331–0, following unanimous Senate passage. The bill would tighten licensing, chip-diversion safeguards and coordination with allies on chipmaking equipment. This resolves the pending House vote noted earlier today, but presidential action and implementation remain outstanding.",
+        "id": "scout-20261221-1830-viking-abbvie-obesity",
+        "observed_at": "2026-12-21T18:30:30-05:00",
+        "title": "Viking falls roughly 27% after AbbVie licenses rival obesity candidate",
+        "summary": "Viking shares closed about 27% lower after AbbVie announced licensing rights outside Greater China to Raynovent's experimental GLP-1/GIP candidates, including RAY1225. AbbVie will pay $150 million upfront and up to $2.05 billion in milestones. The move is consistent with reduced takeover expectations and increased competitive pressure; Viking's clinical development remains the key independent test.",
         "tickers": [
-          "NVDA",
-          "AMD",
-          "KLAC",
-          "AMAT",
-          "LRCX",
-          "ASML"
+          "VKTX",
+          "ABBV",
+          "LLY",
+          "NVO"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Biotechnology",
+          "Obesity therapeutics"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "House vote",
-            "value": "331–0, reported by AP and FT on December 21."
+            "label": "December 21 closing move",
+            "value": "Approximately -27%; Investing.com history reports $28.255, -27.14%."
           },
           {
-            "label": "Status",
-            "value": "Passed both chambers; presidential action pending."
+            "label": "AbbVie agreement",
+            "value": "$150 million upfront; up to $2.05 billion in contingent milestones plus royalties."
           }
         ],
-        "key_finding": "Watch presidential action, final licensing rules and company disclosures about China exposure; passage alone does not quantify lost revenue.",
+        "key_finding": "Monitor Viking's late-stage VK2735 trial results, financing needs and any actual partnership disclosures; takeover speculation is not a confirmed asset value.",
         "sources": [
           {
-            "title": "Associated Press | House passage",
-            "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+            "title": "AbbVie announcement",
+            "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR"
           },
           {
-            "title": "Financial Times | House vote",
-            "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
+            "title": "Investing.com historical quotes",
+            "url": "https://www.investing.com/equities/viking-therapeutics-inc-historical-data"
           },
           {
-            "title": "GovInfo | Senate-passed bill text",
-            "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+            "title": "Yahoo Finance reporting",
+            "url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html"
+          },
+          {
+            "title": "IBD closing market report",
+            "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261221-1530-chip-equipment-selloff"
+        "status": "new",
+        "supersedes": null
       },
       {
-        "id": "scout-20261221-1730-oil-january-settlement",
-        "observed_at": "2026-12-21T17:30:36-05:00",
-        "title": "WTI January contract expires higher amid shipping risk",
-        "summary": "DTN and Dow Jones reported that expiring January WTI settled at $81.94, up about 0.8%. DTN reported February WTI settling at $81.67, up 1.21%. The rebound reflects continued shipping uncertainty alongside concerns over future surplus. Active MARAD advisories remain in place; the price gain does not establish a new physical shortage.",
+        "id": "scout-20261221-1830-oil-shipping-settlement",
+        "observed_at": "2026-12-21T18:30:30-05:00",
+        "title": "Crude settles higher as renewed shipping risk offsets surplus concerns",
+        "summary": "January WTI expired at $81.94 and DTN reported February WTI settling at $81.67. Dow Jones reported February Brent at $90.61. Gulf News reported a UKMTO warning following a December 20 bulk-carrier incident in Hormuz. These are evidence of transit risk and market response, not proof of a new physical oil shortfall.",
         "tickers": [
           "XLE",
           "XOP"
@@ -79,26 +81,85 @@
         "observations": [
           {
             "label": "January WTI settlement",
-            "value": "$81.94, +$0.69; confirmed by two independently originating reports."
+            "value": "$81.94, approximately +0.85%; expiring contract."
           },
           {
-            "label": "February WTI settlement",
-            "value": "$81.67, +1.21%, reported by DTN; single-source figure."
+            "label": "February WTI",
+            "value": "DTN reports $81.67, +1.21%; Dow Jones reports a different February snapshot."
+          },
+          {
+            "label": "Shipping signal",
+            "value": "UKMTO warning 256-26 following reported December 20 incident."
           }
         ],
-        "key_finding": "Monitor the more active February contract, actual crude shipments and insurance costs rather than extrapolating from the expiring contract.",
+        "key_finding": "Track actual oil loadings, arrivals, freight and insurance, and February WTI rather than the expired January contract.",
         "sources": [
           {
-            "title": "DTN | Crude settlement report",
+            "title": "DTN settlement report",
             "url": "https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/21/oil-futures-tanker-strikes-offset"
           },
           {
-            "title": "Dow Jones | Energy and utilities roundup",
+            "title": "Gulf News on UKMTO warning",
+            "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
+          },
+          {
+            "title": "Dow Jones settlement report",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
+          },
+          {
+            "title": "Reuters oil market coverage",
+            "url": "https://ca.marketscreener.com/news/oil-stable-as-caution-remains-over-middle-east-backdrop-ce7850d2de81f422"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-1830-uranium-fund-combination",
+        "observed_at": "2026-12-21T18:30:30-05:00",
+        "title": "Uranium funds' proposed combination highlights discount to asset values",
+        "summary": "Sprott and Yellow Cake confirmed advanced discussions on December 18 over a possible all-share combination that could create a roughly $10 billion physical uranium vehicle. December 21 Dow Jones coverage highlighted Jefferies' observation of a discount to underlying uranium prices. The combination is not a firm offer, and the discount may persist.",
+        "tickers": [
+          "SII",
+          "SRUUF",
+          "YCA"
+        ],
+        "sectors": [
+          "Uranium",
+          "Nuclear power"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Illustrative assets",
+            "value": "Approximately $10 billion combined."
+          },
+          {
+            "label": "Illustrative Yellow Cake value",
+            "value": "£5.81 per share versus £5.25 on December 17."
+          },
+          {
+            "label": "Decision deadline",
+            "value": "January 15, 2027, absent an extension."
+          }
+        ],
+        "key_finding": "Monitor firm offer terms, NAV discounts, shareholder approvals and actual uranium supply-demand data; consolidation alone does not establish a rise in uranium prices.",
+        "sources": [
+          {
+            "title": "Sprott announcement",
+            "url": "https://www.globenewswire.com/news-release/2026/12/18/3424284/0/en/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination.html"
+          },
+          {
+            "title": "Reuters via LSE",
+            "url": "https://www.lse.co.uk/news/yellow-cake-and-sput-in-talks-to-create-10-billion-uranium-fund-ekpv99vrpzjsifo.html"
+          },
+          {
+            "title": "Dow Jones December 21 market talk",
             "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-02ebc4c7"
           },
           {
-            "title": "Reuters via GV Wire | Afternoon oil market",
-            "url": "https://gvwire.com/2026/12/21/oil-prices-choppy-as-market-assesses-middle-east-attacks-and-supply-expectations/"
+            "title": "Sprott filing via Stock Titan",
+            "url": "https://www.stocktitan.net/sec-filings/SII/6-k-sprott-inc-current-report-foreign-issuer-797fd2e980e3.html"
           }
         ],
         "status": "new",
