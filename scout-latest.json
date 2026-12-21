@@ -1,8 +1,85 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-20T23:10:19-05:00",
-  "as_of_et": "December 20, 2026 at 11:10 PM UTC-05:00",
+  "generated_at": "2026-12-21T07:48:29-05:00",
+  "as_of_et": "December 21, 2026 at 07:48 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-0730-crude-reversal",
+      "observed_at": "2026-12-21T07:48:29-05:00",
+      "title": "Oil surrenders early gains despite persistent shipping risk",
+      "summary": "Reuters reported Brent at $89.87 and February WTI at $80.65 at 2:37 a.m. ET, reversing earlier gains. CME later showed February WTI at $80.31. The shipping risk remains material, but the price reversal does not confirm a new physical supply shortage.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Early snapshot",
+          "value": "Brent $90.50 and February WTI $81.19 at 8:16 p.m. ET December 20."
+        },
+        {
+          "label": "Later snapshot",
+          "value": "Brent $89.87 and February WTI $80.65 at 2:37 a.m. ET December 21; CME February WTI $80.31 at 5:12 a.m. ET (delayed)."
+        }
+      ],
+      "key_finding": "Monitor confirmed loadings, deliveries and freight costs; the early futures premium has not held.",
+      "sources": [
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-stable-caution-remains-over-middle-east-backdrop"
+        },
+        {
+          "title": "CME WTI futures",
+          "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes?videoId=6368768882112"
+        },
+        {
+          "title": "Reuters early snapshot",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-0730-china-lpr-hold",
+      "observed_at": "2026-12-21T07:48:29-05:00",
+      "title": "China holds lending benchmarks for 19th consecutive month",
+      "summary": "China maintained its one-year and five-year loan prime rates at 3.00% and 3.50% Monday, in line with expectations. Reuters reported that overseas monetary tightening limits room for easing despite weak domestic demand. The decision is not a new stimulus measure.",
+      "tickers": [],
+      "sectors": [
+        "International markets",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "One-year LPR",
+          "value": "3.00%"
+        },
+        {
+          "label": "Five-year LPR",
+          "value": "3.50%"
+        }
+      ],
+      "key_finding": "Watch domestic demand indicators and actual credit growth for evidence of renewed stimulus.",
+      "sources": [
+        {
+          "title": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/china-holds-lending-benchmarks-december-015236643.html"
+        },
+        {
+          "title": "Yonhap Infomax",
+          "url": "https://en.infomaxai.com/news/articleView.html?idxno=154034"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261220-2305-hormuz-two-vessel-fire-reports",
       "observed_at": "2026-12-20T23:10:19-05:00",
@@ -149,88 +226,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1430-jeddah-gas-facility-drone",
-      "observed_at": "2026-12-20T15:29:04-05:00",
-      "title": "Houthi drone strikes Jeddah gas facility, coalition says",
-      "summary": "The Saudi-led coalition said a Houthi drone struck Khazeen Gas Co, a liquefied petroleum gas storage and filling company, in Jeddah on Sunday, hours after the Houthis ordered ships out of Saudi Red Sea ports. Authorities were responding at the site; no casualty or damage figures were released, and the Houthis had not claimed the strike. The coalition vowed a firm response to attacks on civilian sites.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Target",
-          "value": "Khazeen Gas Co in Jeddah, a liquefied petroleum gas storage and filling company owned by Saudi Arabia's National Gas and Industrialization Company."
-        },
-        {
-          "label": "Response",
-          "value": "Coalition spokesman Turki al-Malki said authorities were responding at the site and vowed a firm response; no casualties or damage extent were reported."
-        },
-        {
-          "label": "Sequence",
-          "value": "The strike followed Saturday's Houthi order for ships and workers to evacuate Saudi Red Sea ports after coalition action against three vessels at Ras Isa."
-        }
-      ],
-      "key_finding": "Saturday's evacuation warning was followed within a day by a drone hit on a gas facility in Jeddah itself, moving the Red Sea threat from warning to a strike on Saudi energy infrastructure.",
-      "sources": [
-        {
-          "title": "Reuters via WNCY — Saudi-led coalition says Houthi drone struck gas company in Jeddah",
-          "url": "https://wncy.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah/"
-        },
-        {
-          "title": "MarineLink — Houthi drone hits Khazeen gas site in Jeddah, coalition says",
-          "url": "https://www.marinelink.com/blogs/blog/houthi-drone-hits-khazeen-gas-site-in-jeddah-coalition-says-105720"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1330-gulf-oil-transfer-risk",
-      "observed_at": "2026-12-20T13:47:35-05:00",
-      "title": "Iran steps up pressure on Gulf crude-transfer operations",
-      "summary": "Iran’s Revolutionary Guard announced tighter surveillance of crude transfers it regards as unauthorized. Independent reporting identified rising attacks near transfer anchorages used to move Gulf cargoes onward. Claims of additional mine strikes remain unverified. The transfer risk is a leading signal for shipping while changes in delivered crude still need verification.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "New development",
-          "value": "The announced surveillance targets certain ship-to-ship crude transfers."
-        },
-        {
-          "label": "Evidence to watch",
-          "value": "Confirmed tanker incidents, export loadings, onward arrivals and oil prices at the Sunday futures reopen."
-        }
-      ],
-      "key_finding": "A disruption at the transfer stage can delay onward shipment even when the initial passage succeeds. Monitor verified delivery and loading data for signs of a sustained disruption.",
-      "sources": [
-        {
-          "title": "The National | Gulf crude transfer threat",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
-        },
-        {
-          "title": "Investing.com | Reported incidents and escalation",
-          "url": "https://au.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-4845162"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-20T23:10:19-05:00",
+  "last_checked_at": "2026-12-21T07:48:29-05:00",
   "last_check_status": "new_findings"
 }

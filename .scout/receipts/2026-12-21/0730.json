@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "cdb65b4b9789439d8ea4f6f112144572",
+  "started_at": "2026-12-21T07:47:50-05:00",
+  "completed_at": "2026-12-21T07:48:29-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "860c2e82e4e5d6b4c831cfbc297327ab261c29f8",
+  "feed_blob_sha": "398c5ef6a4a0cda81416094b23525d397b6e59ca",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-0730-crude-reversal",
+      "url": "https://live.euronext.com/en/financial-news/oil-stable-caution-remains-over-middle-east-backdrop",
+      "final_url": "https://live.euronext.com/en/financial-news/oil-stable-caution-remains-over-middle-east-backdrop",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-0730-china-lpr-hold",
+      "url": "https://finance.yahoo.com/economy/policy/articles/china-holds-lending-benchmarks-december-015236643.html",
+      "final_url": "https://finance.yahoo.com/economy/policy/articles/china-holds-lending-benchmarks-december-015236643.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261221-0730-chips-premarket-rebound",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-0730-novartis-itp-miss",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
