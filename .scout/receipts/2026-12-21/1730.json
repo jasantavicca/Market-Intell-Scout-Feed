@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "891b9525b61345289f4f183f01e39fd1",
+  "started_at": "2026-12-21T17:30:02-05:00",
+  "completed_at": "2026-12-21T17:30:36-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "8e0077f27380c61dd319f1d9404746f14867762b",
+  "feed_blob_sha": "4299432a7ca86a7c48b7205e12bebe7f75d10506",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1730-house-passes-chip-export-controls",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+      "final_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261221-1730-oil-january-settlement",
+      "prior_failures": [
+        "OSError: HTTPS transport failed (curl exit 28)",
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

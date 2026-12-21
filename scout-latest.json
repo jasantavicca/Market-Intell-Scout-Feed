@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T16:33:37-05:00",
-  "as_of_et": "December 21, 2026 at 04:33 PM UTC-05:00",
+  "generated_at": "2026-12-21T17:30:36-05:00",
+  "as_of_et": "December 21, 2026 at 05:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-1730-house-passes-chip-export-controls",
+      "observed_at": "2026-12-21T17:30:36-05:00",
+      "title": "House passes advanced-chip export controls 331-0",
+      "summary": "AP and the Financial Times reported that the House passed S. 6088 by 331–0, following unanimous Senate passage. The bill would tighten licensing, chip-diversion safeguards and coordination with allies on chipmaking equipment. This resolves the pending House vote noted earlier today, but presidential action and implementation remain outstanding.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "ASML"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "House vote",
+          "value": "331–0, reported by AP and FT on December 21."
+        },
+        {
+          "label": "Status",
+          "value": "Passed both chambers; presidential action pending."
+        }
+      ],
+      "key_finding": "Watch presidential action, final licensing rules and company disclosures about China exposure; passage alone does not quantify lost revenue.",
+      "sources": [
+        {
+          "title": "Associated Press | House passage",
+          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
+        },
+        {
+          "title": "Financial Times | House vote",
+          "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
+        },
+        {
+          "title": "GovInfo | Senate-passed bill text",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261221-1530-chip-equipment-selloff"
+    },
     {
       "id": "scout-20261221-1630-vrxa-jnj-reversal",
       "observed_at": "2026-12-21T16:33:37-05:00",
@@ -184,46 +230,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1530-pjm-reliability",
-      "observed_at": "2026-12-21T15:33:54-05:00",
-      "title": "PJM warns constrained areas could face outages as early as summer 2027",
-      "summary": "PJM warned December 16 that electricity supply and transmission constraints could necessitate controlled outages in parts of its region by summer 2027. December 21 T&D World coverage highlighted the projected 6.5 GW capacity shortfall for 2027–28. This is a reliability risk, not a prediction that outages will necessarily occur.",
-      "tickers": [
-        "CEG",
-        "VST"
-      ],
-      "sectors": [
-        "Power and utilities",
-        "Data center infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Projected capacity gap",
-          "value": "6.5 GW for 2027–28 per T&D World"
-        },
-        {
-          "label": "Risk horizon",
-          "value": "Summer 2027 in most constrained areas per PJM"
-        }
-      ],
-      "key_finding": "Watch capacity auction results, generation additions, transmission completion and large-load connection rules.",
-      "sources": [
-        {
-          "title": "PJM primary notice",
-          "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
-        },
-        {
-          "title": "T&D World December 21",
-          "url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T16:33:37-05:00",
+  "last_checked_at": "2026-12-21T17:30:36-05:00",
   "last_check_status": "new_findings"
 }
