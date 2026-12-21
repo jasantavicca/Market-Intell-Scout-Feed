@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-20T19:32:11-05:00",
-  "as_of_et": "2026-12-20T19:32:11-05:00",
+  "generated_at": "2026-12-20T20:52:39-05:00",
+  "as_of_et": "2026-12-20T20:52:39-05:00",
   "items": [
+    {
+      "id": "scout-20261220-2030-basra-drone-strikes-tankers",
+      "observed_at": "2026-12-20T20:52:39-05:00",
+      "title": "Drone strikes two tankers in Basra ship-to-ship loading area",
+      "summary": "An unidentified drone hit the Marshall Islands-flagged tanker SHT2 in the ship-to-ship loading area at Iraq's Basra ports on Sunday, knocking its funnel into the sea; debris fell on the Panama-flagged OPHELIA1 anchored nearby. Iraqi authorities reported no casualties and no loading halt. UKMTO separately reported a projectile strike on a tanker south of Al Faw. It was the third drone incident off the Basra coast since December 15.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Target",
+          "value": "SHT2, struck in its funnel in a ship-to-ship transfer area in Iraqi territorial waters; debris fell on the anchored OPHELIA1."
+        },
+        {
+          "label": "Pattern",
+          "value": "Third drone incident off the Basra coast since December 15, per a security source cited by Shafaq News; no group has claimed responsibility."
+        },
+        {
+          "label": "Evidence to watch",
+          "value": "Any halt to Basra loadings, UKMTO confirmation whether its Al Faw report is the same incident, and crude prices at Monday's session."
+        }
+      ],
+      "key_finding": "The attacks have reached the Basra transfer anchorages repeatedly, putting the workaround loading areas themselves at risk; a loading halt there would be the escalation that matters most.",
+      "sources": [
+        {
+          "title": "Reuters via gCaptain — Two oil tankers struck by drone at Iraq's Basra ports",
+          "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+        },
+        {
+          "title": "Reuters via WNCY — Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+          "url": "https://wncy.com/2026/12/20/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261220-1430-jeddah-gas-facility-drone",
       "observed_at": "2026-12-20T15:29:04-05:00",
@@ -161,47 +203,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261220-1230-senate-ai-chip-export-bill",
-      "observed_at": "2026-12-20T12:54:19-05:00",
-      "title": "Senate passes standalone AI chip export package",
-      "summary": "The Senate passed a package Sunday aimed at restricting advanced AI chip exports to China and other countries of concern, reducing diversion and tightening access to some chipmaking equipment. The House still needs to act. The final text and licensing provisions will determine the impact on shipments.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AMAT"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Legislative stage",
-          "value": "Senate passage reported December 20. House action is pending."
-        }
-      ],
-      "key_finding": "Watch the House calendar and final bill text for changes to licensing and equipment coverage.",
-      "sources": [
-        {
-          "title": "The Washington Post | Senate passage",
-          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
-        },
-        {
-          "title": "Politico | Senate chip export package",
-          "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
-        },
-        {
-          "title": "Fox Business | Export provisions and House outlook",
-          "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-20T19:32:11-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-20T20:52:39-05:00",
+  "last_check_status": "new_findings"
 }

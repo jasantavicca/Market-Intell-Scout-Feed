@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "slot": "2026-12-20T20:30:00-05:00",
+  "operator": "claude-fallback",
+  "attempt_id": "055aacf2e6cb4ad9aedd897f2209f59d",
+  "started_at": "2026-12-20T20:52:39-05:00",
+  "completed_at": "2026-12-20T20:52:39-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "repair",
+  "incident": "INC-2026-12-20-04",
+  "feed_blob_sha": "95898e53324018972affba45c06974256d017f6f",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261220-2030-basra-drone-strikes-tankers",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+      "final_url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261220-2030-basra-drone-strikes-tankers",
+      "url": "https://wncy.com/2026/12/20/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources/",
+      "final_url": "https://wncy.com/2026/12/20/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
