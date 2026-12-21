@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "2e45803057c3437f9a5712da2e6b8d7c",
+  "started_at": "2026-12-21T12:32:35-05:00",
+  "completed_at": "2026-12-21T12:33:07-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "d727f0591671699831e1a35678767b99eee05abb",
+  "feed_blob_sha": "70572b5545bfc8e548859cdfbdd7b4818fa777c0",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-1230-los-bronces-copper",
+      "url": "https://www.angloamerican.com/media/press-releases/2026/21-12-2026",
+      "final_url": "https://www.angloamerican.com/media/press-releases/2026/21-12-2026",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-1230-eu-uk-ev-tariffs",
+      "url": "https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/",
+      "final_url": "https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261221-1230-mineralys-first-approval",
+      "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto",
+      "final_url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

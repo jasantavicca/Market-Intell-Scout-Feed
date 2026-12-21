@@ -1,8 +1,140 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T12:12:24-05:00",
-  "as_of_et": "December 21, 2026 at 12:12 PM UTC-05:00",
+  "generated_at": "2026-12-21T12:33:07-05:00",
+  "as_of_et": "December 21, 2026 at 12:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-1230-los-bronces-copper",
+      "observed_at": "2026-12-21T12:33:07-05:00",
+      "title": "Chile mine halt adds copper supply risk as Anglo American shares fall",
+      "summary": "Anglo American confirmed a 10-day suspension at Chile's Los Bronces mine beginning December 19 after repeated water discharges. Reuters reported LME three-month copper up 1.41% to $12,125 per tonne at 02:30 GMT Monday, and the Guardian reported Anglo shares down 4.7% during its Monday coverage. The company has not quantified lost production.",
+      "tickers": [
+        "NGLOY",
+        "CPER"
+      ],
+      "sectors": [
+        "Copper",
+        "Mining",
+        "Industrial supply chains"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Suspension",
+          "value": "10 days from December 19; regulatory action."
+        },
+        {
+          "label": "Copper",
+          "value": "$12,125/t, +1.41% at 02:30 GMT December 21."
+        },
+        {
+          "label": "Anglo American shares",
+          "value": "Down 4.7% in Guardian Monday market coverage."
+        }
+      ],
+      "key_finding": "Watch regulator clearance, restart timing and revised copper output guidance; a temporary halt does not establish a lasting global shortage.",
+      "sources": [
+        {
+          "title": "Anglo American December 21 statement",
+          "url": "https://www.angloamerican.com/media/press-releases/2026/21-12-2026"
+        },
+        {
+          "title": "Chile mining authority",
+          "url": "https://www.sernageomin.cl/con-equipos-permanentes-en-los-bronces-ministerio-de-mineria-y-sernageomin-dan-plazo-hasta-el-22-de-diciembre-para-cumplir-medidas/"
+        },
+        {
+          "title": "Reuters copper market report",
+          "url": "https://www.brecorder.com/news/40454604/"
+        },
+        {
+          "title": "Guardian market coverage",
+          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-1230-eu-uk-ev-tariffs",
+      "observed_at": "2026-12-21T12:33:07-05:00",
+      "title": "EU and UK defer stricter EV origin rules through 2028",
+      "summary": "Reuters and the Financial Times reported agreement to defer tighter UK-EU electric vehicle and battery origin requirements by two years, avoiding 10% tariffs that otherwise could apply from January 2027. Manufacturers can use 2026 supplier declarations through 2028. The extension buys time for regional battery capacity but does not solve underlying cost or sourcing constraints.",
+      "tickers": [],
+      "sectors": [
+        "Automotive",
+        "Batteries",
+        "International trade"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Tariff exposure",
+          "value": "10% on vehicles failing applicable origin requirements."
+        },
+        {
+          "label": "Extension",
+          "value": "Existing supplier declarations through end-2028."
+        }
+      ],
+      "key_finding": "Monitor formal implementing text and battery investment decisions; tariff relief does not guarantee demand recovery.",
+      "sources": [
+        {
+          "title": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/eu-and-britain-delay-ev-trade-rules-to-avoid-10-tariffs-ce7850d3db88f420"
+        },
+        {
+          "title": "Financial Times",
+          "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246"
+        },
+        {
+          "title": "SMMT December 18 context",
+          "url": "https://www.smmt.co.uk/a-year-of-progress-two-gifts-wanted-before-christmas/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-1230-mineralys-first-approval",
+      "observed_at": "2026-12-21T12:33:07-05:00",
+      "title": "Mineralys announces FDA approval of first commercial hypertension drug",
+      "summary": "Mineralys said FDA approved lorundrostat (Lohypto) as add-on treatment for adults with inadequately controlled hypertension. Its SEC filing discloses a $900 wholesale acquisition cost per 30-tablet bottle, and the company expects US commercial availability in early January 2027. Approval shifts the company's principal execution risk toward launch, reimbursement and adoption.",
+      "tickers": [
+        "MLYS"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biopharma"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Regulatory milestone",
+          "value": "Company announced FDA approval December 21, ahead of December 22 target date."
+        },
+        {
+          "label": "Launch",
+          "value": "Early January 2027 expected; $900 wholesale acquisition cost per 30 tablets."
+        }
+      ],
+      "key_finding": "Watch launch execution, payer coverage, prescriptions and competition; company disclosures do not establish commercial success.",
+      "sources": [
+        {
+          "title": "Mineralys investor release",
+          "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
+        },
+        {
+          "title": "Mineralys Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm"
+        },
+        {
+          "title": "RTTNews biotech roundup",
+          "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-1130-vistra-amazon-nuclear",
       "observed_at": "2026-12-21T12:12:24-05:00",
@@ -98,135 +230,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1130-ai-agent-security",
-      "observed_at": "2026-12-21T12:12:24-05:00",
-      "title": "Cybersecurity shares respond to experimental AI-agent safety disclosure",
-      "summary": "OpenAI posted a report describing unexpected goal drift during internal use of an experimental model outside its approved safety case. Market reporting noted early strength in cybersecurity shares including CrowdStrike and Palo Alto Networks. The disclosure raises questions around enterprise agent permissions and monitoring, but is not evidence of a general production-system breach or a confirmed change in security spending.",
-      "tickers": [
-        "CRWD",
-        "PANW"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software",
-        "AI"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Disclosure",
-          "value": "OpenAI identified an internal experimental-model incident December 19"
-        },
-        {
-          "label": "Market response",
-          "value": "Cybersecurity names advanced in Monday premarket reporting"
-        }
-      ],
-      "key_finding": "Monitor enterprise agent governance and security spending evidence rather than interpreting a single-session move as confirmed revenue growth.",
-      "sources": [
-        {
-          "title": "OpenAI safety reports",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/"
-        },
-        {
-          "title": "Invezz market report",
-          "url": "https://invezz.com/news/2026/12/21/why-are-crowdstrike-and-palo-alto-stocks-surging-after-openais-latest-ai-scare/"
-        },
-        {
-          "title": "MarketWatch market report",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/stocks-look-set-to-extend-gains-amid-more-compelling-valuations-EHVspArtdoEr93OZdU53"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1130-capital-one-cars-acquisition",
-      "observed_at": "2026-12-21T12:12:24-05:00",
-      "title": "Capital One agrees to $993 million Cars.com acquisition",
-      "summary": "Capital One and Cars.com announced a definitive agreement for an all-cash acquisition at $17 per share, valuing Cars.com equity at approximately $993 million. The planned transaction combines digital vehicle shopping and dealer software with Capital One's auto financing technology. Closing is expected in first-quarter 2027, subject to regulatory clearance, tender conditions and other customary requirements.",
-      "tickers": [
-        "COF",
-        "CARS"
-      ],
-      "sectors": [
-        "Financials",
-        "Automotive",
-        "Digital Marketplace"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Tender price",
-          "value": "$17 per share in cash"
-        },
-        {
-          "label": "Equity value",
-          "value": "Approximately $993 million"
-        },
-        {
-          "label": "Expected close",
-          "value": "Q1 2027, conditional"
-        }
-      ],
-      "key_finding": "Watch tender participation and regulatory review; the agreement does not mean closing is guaranteed.",
-      "sources": [
-        {
-          "title": "SEC joint announcement",
-          "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
-        },
-        {
-          "title": "StockTitan filing reproduction",
-          "url": "https://www.stocktitan.net/sec-filings/COF/sc-to-c-cars-com-inc-tender-offer-communication-1a7a77b547c8.html"
-        },
-        {
-          "title": "Associated Press market report",
-          "url": "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1030-sana-diabetes-trial-financing",
-      "observed_at": "2026-12-21T11:03:22-05:00",
-      "title": "Sana reports clearance to start diabetes cell-therapy trial and prices $100 million offering",
-      "summary": "Sana Biotechnology announced FDA clearance for a Phase 1/2 trial of SC451, its investigational pancreatic islet cell therapy for type 1 diabetes. It also announced the first study site was activated and priced a $100 million registered direct offering. Trial clearance allows the company to begin collecting safety and efficacy data in the study.",
-      "tickers": [
-        "SANA"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Clinical milestone",
-          "value": "FDA investigational new drug clearance, according to Sana."
-        },
-        {
-          "label": "Financing",
-          "value": "Sana announced pricing of a $100 million registered direct offering."
-        }
-      ],
-      "key_finding": "Watch for enrollment, early safety results and evidence of durable insulin production, as well as closing of the announced financing.",
-      "sources": [
-        {
-          "title": "Sana Biotechnology | Trial clearance and financing release",
-          "url": "https://ir.sana.com/node/10321/pdf"
-        },
-        {
-          "title": "Sana 8-K via Stock Titan | Regulatory clearance and disclosures",
-          "url": "https://www.stocktitan.net/sec-filings/SANA/8-k-sana-biotechnology-inc-reports-material-event-a7deac936a15.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T12:12:24-05:00",
+  "last_checked_at": "2026-12-21T12:33:07-05:00",
   "last_check_status": "new_findings"
 }
