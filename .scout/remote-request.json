@@ -1,26 +1,26 @@
 {
-  "base": "c28a3dcdd3c055335194a326ebe7800ad82bdda3",
+  "base": "7ec247d8cf986b465df20bc8b1a6eeb8ff611152",
   "sweep": {
-    "slot": "2026-12-21T15:30:00-05:00",
+    "slot": "2026-12-21T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T15:33:24-05:00",
-    "completed_at": "2026-12-21T15:33:54-05:00",
+    "started_at": "2026-12-21T16:33:16-05:00",
+    "completed_at": "2026-12-21T16:33:37-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters semiconductor weakness, equipment-stock declines and pending House vote; no vote result yet.",
-      "software_networking": "Reviewed Reuters megacap and software moves, Oxford Intelligence networking/security and software snapshots; Alphabet already covered.",
-      "power_grid": "Reviewed PJM December 16 notice and December 21 T&D World coverage, Vistra and data-center power market moves.",
-      "healthcare": "Reviewed afternoon RTTNews biotech movers, SEC Champions Oncology filing, Ipsen release, and prior Sana and Zealand developments.",
-      "international": "Reviewed European session, yen and Treasury yield commentary, international mining and Saudi export data.",
-      "oil_shipping": "Checked MARAD active advisories, UKMTO-derived reports, tanker risk, Reuters Brent/WTI, Saudi JODI production and refinery data, XLE/XOP snapshots, OFAC December 18, EIA inventory/SPR and refinery data, rig counts, IEA supply outlook; searched API, CFTC and OPEC updates without newer verified figures. ETF snapshots not synchronized.",
-      "macro_markets": "Reviewed Reuters US equities and sector divergence, European session and Treasury yields; no new confirmed major macro release beyond earlier coverage."
+      "semiconductors_ai": "Reviewed Reuters and Investing.com chip equipment coverage and House clerk record; debate concluded but a final vote was not located.",
+      "software_networking": "Reviewed Reuters, WSJ and Investing.com reports on megacap, cloud, Anthropic and cybersecurity performance; no separate new material catalyst identified.",
+      "power_grid": "Reviewed Vistra's filed nuclear partnership announcement and T&D World PJM reliability coverage; these developments were reported earlier.",
+      "healthcare": "Reviewed RTTNews biotech movers, Veraxa SEC 6-K, Fierce Biotech and Dow Jones coverage of Janssen collaboration and intraday reversal.",
+      "international": "Reviewed Reuters dollar/yen and European market reports, AP global equity context, and Swiss biotech ADR-related coverage.",
+      "oil_shipping": "Reviewed Reuters and Dow Jones afternoon crude snapshots, MARAD active advisories, UKMTO-derived incident and transit reporting, JMIC Dec 20 advisory, EIA STEO and inventory data, IEA December outlook, Baker Hughes Dec 18 rig count, and available XLE/XOP quotes; searched API, CFTC, OPEC, DOE/SPR, OFAC and pipeline/refinery developments without a new verified release. ETF observations were not synchronized; AIS-only estimates do not establish physical flows.",
+      "macro_markets": "Reviewed AP closing index figures, Reuters midday sector divergence, Dow Jones Treasury and upcoming inflation/GDP calendar; independent matching final index quotes not located."
     },
     "items": [
       {
-        "id": "scout-20261221-1530-saudi-october-exports",
-        "observed_at": "2026-12-21T15:33:54-05:00",
-        "title": "Saudi October crude exports rebound to eight-month high",
-        "summary": "Newly released JODI data show Saudi crude exports increased 16.5% from September to 6.27 million barrels per day in October. Production rose to 10.56 million barrels per day. Reuters cited the East-West pipeline restart as one contributor. The historical recovery does not establish current December flows amid ongoing shipping disruption.",
+        "id": "scout-20261221-1630-oil-choppy-afternoon",
+        "observed_at": "2026-12-21T16:33:37-05:00",
+        "title": "Oil remains range-bound as shipping risk competes with surplus expectations",
+        "summary": "Reuters reported Brent at $90.29 and February WTI at $81.37 at 1:29 p.m. ET. Dow Jones separately reported Brent near $90 earlier in the session. Analysts remain divided over the balance between persistent transport costs and prospective 2027 surplus. The afternoon prices do not establish a new physical supply shortfall.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,151 +32,120 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "October exports",
-            "value": "6.27 million barrels/day, up approximately 16.5% month over month"
+            "label": "Brent, 1:29 p.m. ET",
+            "value": "$90.29, +0.3%"
           },
           {
-            "label": "October production",
-            "value": "10.56 million barrels/day versus 8.37 million in September"
+            "label": "February WTI, 1:29 p.m. ET",
+            "value": "$81.37, up $0.68"
           }
         ],
-        "key_finding": "Watch November and December loadings, pipeline availability and tanker insurance to distinguish temporary recovery from sustained supply.",
+        "key_finding": "Monitor actual loadings, freight and insurance, and the next inventory report rather than treating a modest price move as proof of supply loss.",
         "sources": [
           {
-            "title": "Reuters via Business Recorder",
-            "url": "https://www.brecorder.com/news/amp/40454646"
+            "title": "Reuters via GV Wire",
+            "url": "https://gvwire.com/2026/12/21/oil-prices-choppy-as-market-assesses-middle-east-attacks-and-supply-expectations/"
           },
           {
-            "title": "CapitalSA independent JODI analysis",
-            "url": "https://www.thecapitalsa.com/p/saudi-crude-output-october-jodi-china-imports-november-60-percent"
+            "title": "Dow Jones via MarketScreener",
+            "url": "https://uk.marketscreener.com/news/oil-prices-caught-between-resilient-middle-east-flows-escalating-shipping-threats-2nd-update-ce7850d3da8af223"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-1530-csbr-ipsen-license",
-        "observed_at": "2026-12-21T15:33:54-05:00",
-        "title": "Champions Oncology surges on contingent $880 million Ipsen license",
-        "summary": "Champions Oncology shares gained about 130% in RTTNews' 1:40 p.m. ET report after its Corellia subsidiary licensed a preclinical cancer drug program to Ipsen. The SEC filing specifies $45 million combined upfront and initial milestone payments if the milestone is achieved; the $880 million headline includes contingent future payments, not guaranteed revenue.",
+        "id": "scout-20261221-1630-vrxa-jnj-reversal",
+        "observed_at": "2026-12-21T16:33:37-05:00",
+        "title": "Veraxa reverses premarket gains despite Janssen research agreement",
+        "summary": "Veraxa disclosed a collaboration with Johnson & Johnson's Janssen unit for cancer therapeutics, with $35 million upfront including research funding and up to $1.112 billion in contingent milestones. Dow Jones reported a 13% premarket rise, but RTTNews reported a 22.99% decline at 11:56 a.m. ET. The reversal does not establish why investors sold.",
         "tickers": [
-          "CSBR",
-          "IPSEY"
+          "VRXA",
+          "JNJ"
         ],
         "sectors": [
           "Biotechnology",
-          "AI drug discovery"
+          "Healthcare"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Intraday move",
-            "value": "CSBR +130.07% in RTTNews 1:40 p.m. ET report"
+            "label": "Premarket",
+            "value": "Up 13% per Dow Jones at 8:24 a.m. ET"
           },
           {
-            "label": "Potential deal value",
-            "value": "Up to $880 million plus royalties; $45 million upfront plus initial milestone conditional on achievement"
+            "label": "Intraday",
+            "value": "Down 22.99% at $2.1872 per RTTNews at 11:56 a.m. ET"
+          },
+          {
+            "label": "Deal",
+            "value": "$35 million upfront including research funding; $1.112 billion potential milestones"
           }
         ],
-        "key_finding": "Monitor actual upfront cash, initial milestone completion and clinical development; the asset remains preclinical.",
+        "key_finding": "Track cash runway, research progress and milestone realization; the headline potential value is not guaranteed revenue.",
         "sources": [
           {
-            "title": "Champions SEC filing",
-            "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/csbr-20261218.htm"
+            "title": "SEC Form 6-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013635/veraxabiotechag_6k.htm"
           },
           {
-            "title": "Ipsen announcement",
-            "url": "https://www.ipsen.com/press-release/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug-conjugate-3424868/"
+            "title": "RTTNews intraday report",
+            "url": "https://www.rttnews.com/3724771/veraxa-biotech-shares-decline-23-on-strategic-collaboration-with-johnson-johnson.aspx?type=corp"
           },
           {
-            "title": "Stock Titan filing",
-            "url": "https://www.stocktitan.net/sec-filings/CSBR/8-k-champions-oncology-inc-reports-material-event-7474bb2e4c8c.html"
+            "title": "Fierce Biotech",
+            "url": "https://www.fiercebiotech.com/biotech/jj-taps-antibody-biotech-veraxa-11b-deal-develop-differentiated-tces"
           },
           {
-            "title": "RTTNews afternoon market report",
-            "url": "https://www.rttnews.com/3724785/monday-s-biotech-stock-movers-csbr-130-jagx-38-sana-30-xrtx-19-kala-17.aspx?type=bdc"
+            "title": "Dow Jones premarket report",
+            "url": "https://uk.marketscreener.com/news/veraxa-biotech-shares-jump-premarket-with-johnson-johnson-collaboration-ce7850d3d88ff72d"
+          },
+          {
+            "title": "Company filing via Stock Titan",
+            "url": "https://www.stocktitan.net/sec-filings/VRXA/6-k-veraxa-biotech-ag-post-de-spac-current-report-foreign-issuer-2173c251735a.html"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261221-1530-chip-equipment-selloff",
-        "observed_at": "2026-12-21T15:33:54-05:00",
-        "title": "Chip equipment makers slide ahead of House export-control vote",
-        "summary": "Midday market data show KLA, Applied Materials and Lam Research down roughly 5% or more. Reuters reported broader semiconductor weakness despite megacap gains. The House is scheduled to consider the Senate-passed export-control package, with potential implications for equipment sales and servicing in China. Passage and implementation remain uncertain.",
+        "id": "scout-20261221-1630-sp500-fourth-gain",
+        "observed_at": "2026-12-21T16:33:37-05:00",
+        "title": "S&P 500 extends rebound to four consecutive sessions",
+        "summary": "Associated Press reported the S&P 500 closed at 7,349.16, up 0.7%, its fourth consecutive gain. The Dow and Nasdaq rose about 0.5% each, while the Russell 2000 advanced 0.3%. Earlier Reuters coverage showed megacap gains offsetting semiconductor weakness. The rebound is not evidence that earnings or inflation risks have disappeared.",
         "tickers": [
-          "KLAC",
-          "AMAT",
-          "LRCX",
-          "ASML"
+          "SPY",
+          "QQQ",
+          "IWM"
         ],
         "sectors": [
-          "Semiconductors",
-          "Chip equipment"
+          "Macro",
+          "Equity markets"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Midday snapshot",
-            "value": "KLAC -5.78%, AMAT -5.09%, LRCX -5.06% per TechCortex"
+            "label": "S&P 500 close, AP",
+            "value": "7,349.16; +0.7%"
           },
           {
-            "label": "Policy catalyst",
-            "value": "House consideration pending"
+            "label": "Nasdaq composite close, AP",
+            "value": "25,017.28; +0.5%"
+          },
+          {
+            "label": "Russell 2000 close, AP",
+            "value": "2,695.66; +0.3%"
           }
         ],
-        "key_finding": "Watch vote outcome, final licensing provisions and company revenue exposure; price declines do not quantify earnings impact.",
+        "key_finding": "Watch whether participation broadens and how Wednesday's inflation and GDP reports affect rates; exact closing levels are attributed to AP.",
         "sources": [
           {
-            "title": "TechCortex midday market data",
-            "url": "https://techcortex.net/stocks-midday-top-gainers-losers-december-21-2026"
+            "title": "AP closing report",
+            "url": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18"
           },
           {
-            "title": "Reuters market coverage",
-            "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-rises-megacaps-extend-rally-offset-chip-weakness"
-          },
-          {
-            "title": "House floor schedule",
-            "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-1530-pjm-reliability",
-        "observed_at": "2026-12-21T15:33:54-05:00",
-        "title": "PJM warns constrained areas could face outages as early as summer 2027",
-        "summary": "PJM warned December 16 that electricity supply and transmission constraints could necessitate controlled outages in parts of its region by summer 2027. December 21 T&D World coverage highlighted the projected 6.5 GW capacity shortfall for 2027–28. This is a reliability risk, not a prediction that outages will necessarily occur.",
-        "tickers": [
-          "CEG",
-          "VST"
-        ],
-        "sectors": [
-          "Power and utilities",
-          "Data center infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Projected capacity gap",
-            "value": "6.5 GW for 2027–28 per T&D World"
-          },
-          {
-            "label": "Risk horizon",
-            "value": "Summer 2027 in most constrained areas per PJM"
-          }
-        ],
-        "key_finding": "Watch capacity auction results, generation additions, transmission completion and large-load connection rules.",
-        "sources": [
-          {
-            "title": "PJM primary notice",
-            "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
-          },
-          {
-            "title": "T&D World December 21",
-            "url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control"
+            "title": "Reuters midday context",
+            "url": "https://www.marketscreener.com/news/wall-st-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness-ce7850d3da88f222"
           }
         ],
         "status": "new",
