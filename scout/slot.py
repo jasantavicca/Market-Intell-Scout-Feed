@@ -36,11 +36,24 @@ def blob_sha(value):
     return hashlib.sha1(f'blob {len(raw)}\0'.encode() + raw).hexdigest()
 
 
-def parse_slot(value):
+def after_hours(moment):
+    return not dt.time(7, 30) <= moment.time() < dt.time(21, 30)
+
+
+def parse_slot(value, *, manual=False):
     slot = timestamp(value, 'slot').astimezone(ET)
-    if not (7 <= slot.hour <= 20 and slot.minute == 30 and slot.second == slot.microsecond == 0):
+    if slot.second or slot.microsecond:
+        raise ValueError('Slot must start on a whole minute')
+    if manual:
+        if not after_hours(slot):
+            raise ValueError('Manual publication requires an after-hours slot')
+    elif not (7 <= slot.hour <= 20 and slot.minute == 30):
         raise ValueError('Slot is outside the 07:30–20:30 Detroit schedule')
     return slot
+
+
+def sweep_slot(sweep):
+    return parse_slot(sweep['slot'], manual=sweep.get('manual') is True)
 
 
 def receipt_path(slot):
@@ -49,13 +62,18 @@ def receipt_path(slot):
 
 def check_inputs(sweep, slot, clock):
     expected = {'slot', 'operator', 'started_at', 'completed_at', 'coverage', 'items', 'incident'}
-    if set(sweep) != expected or parse_slot(sweep['slot']) != slot:
-        raise ValueError('Sweep keys or slot do not match')
+    manual = sweep.get('manual') is True
+    if manual:
+        expected.add('manual')
+    if set(sweep) != expected:
+        raise ValueError('Sweep keys do not match')
     started = timestamp(sweep['started_at'], 'started_at')
     ended = timestamp(sweep['completed_at'], 'completed_at')
     if not slot <= started <= ended <= clock or clock >= slot + SLOT_LENGTH:
         raise ValueError('Sweep must complete in its active slot using actual Detroit times')
     operator = sweep['operator']
+    if manual and (operator != 'chatgpt' or not after_hours(ended)):
+        raise ValueError('Manual publication requires a ChatGPT sweep completed after hours')
     if operator == 'muse':
         if started < slot + GRACE or not isinstance(sweep['incident'], str) or not re.fullmatch(
                 r'INC-[A-Za-z0-9-]{1,64}', sweep['incident']):
@@ -70,7 +88,7 @@ def prepare(current, sweep, base, revision, clock, attempt_id):
     if not HASH.fullmatch(base) or not HASH.fullmatch(revision):
         raise ValueError('Expected full Git SHAs for base and validation revision')
     validate_feed(current)
-    slot = parse_slot(sweep['slot'])
+    slot = sweep_slot(sweep)
     started, ended = check_inputs(sweep, slot, clock)
     research = {'coverage': sweep['coverage'], 'items': sweep['items']}
     updated = compose(current, research, ended, check_sources=False)
@@ -92,6 +110,8 @@ def prepare(current, sweep, base, revision, clock, attempt_id):
         'feed_blob_sha': blob_sha(feed), 'feed_status': feed['last_check_status'],
         'source_checks': evidence,
     }
+    if sweep.get('manual') is True:
+        receipt['outcome'] = 'manual'
     if skipped:
         receipt['source_skips'] = skipped
     return {FEED: feed, receipt_path(slot): receipt}
@@ -132,7 +152,8 @@ class Publisher(GitHub):
         receipt = self.read(path, commit)
         feed = validate_feed(self.read(FEED, commit))
         base, = self.call('/git/commits/' + commit)['parents']
-        if (base['sha'] != receipt['base_commit_sha'] or receipt_path(parse_slot(receipt['slot'])) != path
+        published_slot = parse_slot(receipt['slot'], manual=receipt['outcome'] == 'manual')
+        if (base['sha'] != receipt['base_commit_sha'] or receipt_path(published_slot) != path
                 or self.feed_object(commit)['sha'] != receipt['feed_blob_sha']
                 or blob_sha(feed) != receipt['feed_blob_sha']
                 or feed['last_check_status'] != receipt['feed_status']
@@ -180,7 +201,7 @@ class Publisher(GitHub):
 
 def publish(publisher, sweep, revision, clock=now):
     """Refetch and reconcile each retry. Recover already published attempts without rewriting."""
-    slot = parse_slot(sweep['slot'])
+    slot = sweep_slot(sweep)
     path = receipt_path(slot)
     attempt = uuid.uuid4().hex
     for retry in range(3):
@@ -239,6 +260,7 @@ def main():
     verify_cmd.add_argument('--file-sha', required=True)
     inspect_cmd = sub.add_parser('inspect')
     inspect_cmd.add_argument('slot')
+    inspect_cmd.add_argument('--manual', action='store_true')
     monitor_cmd = sub.add_parser('monitor')
     monitor_cmd.add_argument('slot')
     monitor_cmd.add_argument('--recovery-exhausted', action='store_true')
@@ -246,14 +268,14 @@ def main():
     if args.command == 'prepare':
         sweep = json.loads(args.sweep.read_bytes())
         current = json.loads(args.current_feed.read_bytes())
-        if timestamp(current['last_checked_at'], 'last_checked_at') >= parse_slot(sweep['slot']):
+        if timestamp(current['last_checked_at'], 'last_checked_at') >= sweep_slot(sweep):
             raise VerificationFailed('Feed covers the slot window; verify the receipt before any write')
         output = prepare(current, sweep, args.base, args.revision, now(), uuid.uuid4().hex)
     elif args.command == 'verify':
         output = verify_readback(json.loads(args.intended.read_bytes()), json.loads(args.readback.read_bytes()),
                                  args.file_sha, args.commit)
     elif args.command == 'inspect':
-        output = Publisher(args.branch).inspect(receipt_path(parse_slot(args.slot)))
+        output = Publisher(args.branch).inspect(receipt_path(parse_slot(args.slot, manual=args.manual)))
     elif args.command == 'monitor':
         output = monitor(Publisher(args.branch), parse_slot(args.slot), now(), args.recovery_exhausted)
     else:

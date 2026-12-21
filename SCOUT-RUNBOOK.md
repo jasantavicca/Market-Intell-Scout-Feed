@@ -1,6 +1,6 @@
 # Tactical Scout governance (v1.0)
 
-Updated December 16, 2026.
+Updated December 20, 2026.
 
 [RUNNER.md](RUNNER.md) is the operating procedure for the scheduled
 ChatGPT primary and Muse's independent monitoring and recovery. This
@@ -128,4 +128,6 @@ source is available.
 
 An incomplete sweep or an unexpected failure in preparation leaves the public
 feed untouched. The public timestamp shows freshness. The exact-slot receipt
-establishes coverage.
+establishes coverage. An owner-authorized after-hours publication uses
+a manual receipt and the same source validation and feed contract. See
+the [manual entry point](RUNNER.md#manual-after-hours-entry-point).

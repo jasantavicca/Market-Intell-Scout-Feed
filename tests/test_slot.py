@@ -30,6 +30,30 @@ class SlotTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 slot.parse_slot(CLOCK.replace(hour=hour, minute=minute).isoformat())
 
+    def test_manual_after_hours_candidate_has_a_distinct_receipt(self):
+        start = CLOCK.replace(hour=23, minute=5)
+        end = start + dt.timedelta(minutes=8)
+        data = dict(sweep(), manual=True, slot=start.isoformat(), started_at=start.isoformat(),
+                    completed_at=end.isoformat())
+        path = slot.receipt_path(start)
+        files = slot.prepare(CURRENT, data, BASE, REVISION, end, 'attempt')
+        self.assertEqual(set(files), {slot.FEED, path})
+        self.assertEqual(files[path]['outcome'], 'manual')
+        self.assertEqual(files[path]['feed_blob_sha'], slot.blob_sha(files[slot.FEED]))
+        with self.assertRaises(ValueError):
+            slot.parse_slot(start.isoformat())
+        with self.assertRaises(ValueError):
+            slot.prepare(CURRENT, dict(sweep(), manual=True), BASE, REVISION, ENDED, 'attempt')
+        with self.assertRaises(ValueError):
+            slot.prepare(CURRENT, dict(data, operator='muse', incident='INC-example'),
+                         BASE, REVISION, end, 'attempt')
+        before_open = start.replace(hour=7, minute=29)
+        opening = before_open + dt.timedelta(minutes=1)
+        with self.assertRaises(ValueError):
+            slot.prepare(CURRENT, dict(data, slot=before_open.isoformat(),
+                         started_at=before_open.isoformat(), completed_at=opening.isoformat()),
+                         BASE, REVISION, opening, 'attempt')
+
     def test_quiet_candidate_keeps_items_and_has_both_completion_timestamps(self):
         files = slot.prepare(CURRENT, sweep(), BASE, REVISION, ENDED, 'attempt')
         feed = files[slot.FEED]

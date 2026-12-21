@@ -1,6 +1,6 @@
 # Tactical Scout v1.0 operations
 
-Updated December 16, 2026.
+Updated December 20, 2026.
 
 Use this procedure for scheduled publication, manual recovery, and
 independent verification. Follow [SCOUT-RUNBOOK.md](SCOUT-RUNBOOK.md)
@@ -22,6 +22,20 @@ eligible slot if its start is within five minutes, otherwise use the
 currently active eligible slot. Stand down if there is no eligible slot.
 Use actual Detroit-offset times throughout. A slot ends one hour after
 it starts. Prepare its sweep before that deadline.
+
+## Manual after-hours entry point
+
+When the owner explicitly requests immediate publication outside the
+scheduled window, ChatGPT may run a manual sweep. Use the start of the
+actual Detroit minute when research began as the slot and add
+`"manual": true` to the sweep. The supported window is 9:30 PM through
+7:29 AM ET. Complete research before the next scheduled window opens and
+prepare it within one hour of its start. Use the same hosted preparation,
+atomic publication, source checks, and readback as a scheduled run.
+
+A manual receipt uses the actual date and minute and has outcome
+`manual`. Use `slot.py inspect <slot> --manual` to verify it. Scheduled
+monitoring, recovery, and counts continue to use the scheduled slots.
 
 ## Publication flow
 
