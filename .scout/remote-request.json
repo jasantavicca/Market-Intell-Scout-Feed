@@ -1,27 +1,26 @@
 {
-  "base": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base": "860c2e82e4e5d6b4c831cfbc297327ab261c29f8",
   "sweep": {
-    "slot": "2026-12-20T23:05:00-05:00",
-    "manual": true,
+    "slot": "2026-12-21T07:30:00-05:00",
     "operator": "chatgpt",
+    "started_at": "2026-12-21T07:47:50-05:00",
+    "completed_at": "2026-12-21T07:48:29-05:00",
     "incident": null,
-    "started_at": "2026-12-20T23:05:11-05:00",
-    "completed_at": "2026-12-20T23:10:19-05:00",
     "coverage": {
-      "semiconductors_ai": "Checked the Senate's standalone AI chip export package and pending House action, Micron's results and Friday decline, and early reporting on Asian technology shares.",
-      "software_networking": "Checked recent Oracle cloud and backlog disclosures, Cisco announcements and weekend reporting for major new software, cloud or network supplier developments.",
-      "power_grid": "Reviewed PJM's reliability warning and confirmed the scheduled release of its 2029/2030 capacity auction results.",
-      "healthcare": "Checked weekend biotech coverage, recent FDA developments, Novo's Glemway approval and AstraZeneca's already announced Rhythm deal for fresh market catalysts.",
-      "international": "Checked Japan and South Korea's opening trading, early yen coverage, Asian holiday-week central-bank calendar and expectations for China's loan prime rates.",
-      "oil_shipping": "Reviewed UKMTO reports via Reuters and AFP, active advisory context, tanker and Red Sea developments, early Brent/WTI futures, Friday settlements, and the EIA December oil supply outlook. Compared with prior Scout coverage of Basra and Jeddah.",
-      "macro_markets": "Checked early U.S. stock futures, Friday market context and the BEA calendar for GDP, income, spending and PCE."
+      "semiconductors_ai": "Reviewed Reuters 5:54 a.m. premarket chip moves, AP and Politico on pending House export legislation, and Broadcom premarket prices.",
+      "software_networking": "Checked Oracle and Broadcom premarket quotes, Reuters megacap moves, Dow Jones neocloud coverage, and recent Data Storage SEC acquisition release and CoreWeave financing.",
+      "power_grid": "Checked PJM auction announcement and independent capacity-cap coverage, plus current PJM data maintenance notices; no auction results yet.",
+      "healthcare": "Checked Novartis primary announcement, Dow Jones and Investing.com on first-line ITP trial, and prior FDA approval announcement for separate indication.",
+      "international": "Checked Reuters Asia and currency reports, AP world markets, and Reuters and Yonhap on China lending rates.",
+      "oil_shipping": "Checked Reuters overnight oil updates, CME February WTI, MARAD active advisories, UKMTO/JMIC search, freight and supply reporting, EIA inventory and SPR/refinery data via Dow Jones, OFAC, IEA December outlook, OPEC summary, CFTC December 14 data, Baker Hughes rig counts and Friday XLE/XOP closes. Searched API and pipeline/refinery news; no fresh independently verified API figure or additional outage established.",
+      "macro_markets": "Reviewed Reuters premarket futures and megacap moves, AP international equity breadth, Dow Jones Treasury yields and holiday inflation calendar; no regular-session US prices yet."
     },
     "items": [
       {
-        "id": "scout-20261220-2305-hormuz-two-vessel-fire-reports",
-        "observed_at": "2026-12-20T23:10:19-05:00",
-        "title": "UKMTO reports two vessels struck in the Strait of Hormuz",
-        "summary": "UK Maritime Trade Operations relayed reports that unknown projectiles struck a bulk carrier and a tanker in separate incidents in the Strait of Hormuz. Fires were reported aboard both. The tanker’s fire was extinguished. In early Asian trading, Brent and WTI were up less than 1%. The incidents add to shipping risk while their effect on crude deliveries remains unclear.",
+        "id": "scout-20261221-0730-crude-reversal",
+        "observed_at": "2026-12-21T07:48:29-05:00",
+        "title": "Oil surrenders early gains despite persistent shipping risk",
+        "summary": "Reuters reported Brent at $89.87 and February WTI at $80.65 at 2:37 a.m. ET, reversing earlier gains. CME later showed February WTI at $80.31. The shipping risk remains material, but the price reversal does not confirm a new physical supply shortage.",
         "tickers": [
           "XLE",
           "XOP"
@@ -33,90 +32,142 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Reported incidents",
-            "value": "UKMTO relayed reports from both vessels. It gave no indication that the tanker strike caused casualties or environmental damage."
+            "label": "Early snapshot",
+            "value": "Brent $90.50 and February WTI $81.19 at 8:16 p.m. ET December 20."
           },
           {
-            "label": "Early futures snapshot",
-            "value": "At 7:03 p.m. ET on Dec. 20, Brent was $90.64 (+0.7%) and WTI was $81.74 (+0.6%)."
+            "label": "Later snapshot",
+            "value": "Brent $89.87 and February WTI $80.65 at 2:37 a.m. ET December 21; CME February WTI $80.31 at 5:12 a.m. ET (delayed)."
           }
         ],
-        "key_finding": "Watch tanker loadings and arrivals for evidence the strikes are delaying physical deliveries.",
+        "key_finding": "Monitor confirmed loadings, deliveries and freight costs; the early futures premium has not held.",
         "sources": [
           {
-            "title": "Anadolu Agency | UKMTO tanker and bulk carrier reports",
-            "url": "https://f.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4165471"
+            "title": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/oil-stable-caution-remains-over-middle-east-backdrop"
           },
           {
-            "title": "AFP via Arab News | Two separate strike reports",
-            "url": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218"
+            "title": "CME WTI futures",
+            "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes?videoId=6368768882112"
           },
           {
-            "title": "Reuters via The Star | Bulk carrier report",
-            "url": "https://www.thestar.com.my/news/world/2026/12/21/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says"
-          },
-          {
-            "title": "Dow Jones | Early oil futures",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
+            "title": "Reuters early snapshot",
+            "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261220-2305-holiday-week-futures-and-catalysts",
-        "observed_at": "2026-12-20T23:10:19-05:00",
-        "title": "U.S. equity futures edge higher to start the holiday week",
-        "summary": "S&P 500 futures rose 0.1% and Nasdaq-100 futures rose 0.2% in early Sunday evening trading. Japan’s Nikkei advanced in early Monday trading. The next scheduled U.S. catalysts include PJM’s capacity auction results on Tuesday and GDP and PCE inflation data on Wednesday.",
+        "id": "scout-20261221-0730-chips-premarket-rebound",
+        "observed_at": "2026-12-21T07:48:29-05:00",
+        "title": "Chip shares rebound premarket ahead of House export-control decision",
+        "summary": "Reuters reported Nvidia up 3.1%, Micron up 1.4% and AMD up 0.7% in its 5:54 a.m. ET Monday update despite the Senate's weekend export-control package. The House still needs to act. The rebound reflects market sentiment, not resolution of licensing or AI financing risks.",
         "tickers": [
-          "SPY",
-          "QQQ"
+          "NVDA",
+          "MU",
+          "AMD"
         ],
         "sectors": [
-          "Macro and markets",
-          "International markets",
-          "Power grid"
+          "Semiconductors",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Equity futures snapshot",
-            "value": "The U.S. futures figures were reported at 7:19 p.m. ET on Dec. 20."
+            "label": "Premarket",
+            "value": "NVDA +3.1%, MU +1.4%, AMD +0.7% in Reuters 5:54 a.m. ET report."
           },
           {
-            "label": "PJM capacity auction",
-            "value": "2029/2030 delivery-year results are due Dec. 22 after 4 p.m. ET."
-          },
-          {
-            "label": "U.S. data",
-            "value": "Third-quarter GDP and November personal income, spending and PCE are due Dec. 23 at 8:30 a.m. ET."
+            "label": "Legislation",
+            "value": "House consideration expected Monday; final text and implementation pending."
           }
         ],
-        "key_finding": "Watch the PJM results for capacity pricing and Wednesday’s PCE data for inflation ahead of the holiday.",
+        "key_finding": "Watch House action, licensing disclosures and whether the rebound persists in regular trading.",
         "sources": [
           {
-            "title": "Investing.com via Yahoo Finance | Sunday U.S. futures",
-            "url": "https://ca.finance.yahoo.com/news/wall-st-futures-steady-investors-005812332.html"
+            "title": "Reuters via StreetInsider",
+            "url": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips%2C%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
           },
           {
-            "title": "Asset Market News | Sunday stock futures",
-            "url": "https://www.assetmarketnews.com/forex/stock-futures-are-flat-as-investors-grapple-with-higher-yields-await-fed-minutes-live-updates/"
+            "title": "Associated Press",
+            "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-0730-novartis-itp-miss",
+        "observed_at": "2026-12-21T07:48:29-05:00",
+        "title": "Novartis first-line ITP Phase III study misses primary endpoint",
+        "summary": "Novartis announced that ianalumab's VAYHIT1 trial did not achieve a statistically significant sustained response off treatment at 12 months in newly diagnosed immune thrombocytopenia. The safety profile was consistent with prior studies. A separate second-line study was positive, and the drug already has FDA approval for severe Sjogren's disease.",
+        "tickers": [
+          "NVS"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biopharma"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Endpoint",
+            "value": "First-line VAYHIT1 missed its primary endpoint."
           },
           {
-            "title": "Investing.com | U.S. equity futures snapshot",
-            "url": "https://ph.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-2762773"
+            "label": "Market context",
+            "value": "Dow Jones reported the trial setback; separate approved indication is unaffected by the announcement."
+          }
+        ],
+        "key_finding": "Watch full data and regulatory discussions; the first-line expansion is less certain but the broader program remains active.",
+        "sources": [
+          {
+            "title": "Novartis announcement",
+            "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia"
           },
           {
-            "title": "Financial Express | U.S. futures and early Asia trading",
-            "url": "https://www.financialexpress.com/market/global-markets/us-futures-gain-asian-stocks-open-higher-with-kospi-up-1-as-chip-curbs-loom/4415545/"
+            "title": "Dow Jones via MarketScreener",
+            "url": "https://www.marketscreener.com/news/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-ce7850d2d18df720"
           },
           {
-            "title": "PJM | Capacity-auction release timing",
-            "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
+            "title": "Investing.com via StreetInsider",
+            "url": "https://www.streetinsider.com/Investing/Novartis%E2%80%99%2Bianalumab%2Bmisses%2Bmain%2Bgoal%2Bin%2BPhase%2BIII%2Bimmune%2Bthrombocytopenia%2Btrial/27498524.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-0730-china-lpr-hold",
+        "observed_at": "2026-12-21T07:48:29-05:00",
+        "title": "China holds lending benchmarks for 19th consecutive month",
+        "summary": "China maintained its one-year and five-year loan prime rates at 3.00% and 3.50% Monday, in line with expectations. Reuters reported that overseas monetary tightening limits room for easing despite weak domestic demand. The decision is not a new stimulus measure.",
+        "tickers": [],
+        "sectors": [
+          "International markets",
+          "Macro"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "One-year LPR",
+            "value": "3.00%"
           },
           {
-            "title": "BEA | December release schedule",
-            "url": "https://www.bea.gov/news/schedule"
+            "label": "Five-year LPR",
+            "value": "3.50%"
+          }
+        ],
+        "key_finding": "Watch domestic demand indicators and actual credit growth for evidence of renewed stimulus.",
+        "sources": [
+          {
+            "title": "Reuters via Yahoo Finance",
+            "url": "https://finance.yahoo.com/economy/policy/articles/china-holds-lending-benchmarks-december-015236643.html"
+          },
+          {
+            "title": "Yonhap Infomax",
+            "url": "https://en.infomaxai.com/news/articleView.html?idxno=154034"
           }
         ],
         "status": "new",
