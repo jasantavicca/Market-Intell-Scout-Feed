@@ -1,8 +1,92 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T07:48:29-05:00",
-  "as_of_et": "December 21, 2026 at 07:48 AM UTC-05:00",
+  "generated_at": "2026-12-21T08:39:59-05:00",
+  "as_of_et": "December 21, 2026 at 08:39 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-0830-house-ai-chip-export-vote",
+      "observed_at": "2026-12-21T08:39:59-05:00",
+      "title": "House lists AI chip export bill for Monday votes",
+      "summary": "House leadership listed the Senate-passed Export Controls Modernization Act for consideration under suspension of the rules on Monday, with votes expected around 4 p.m. ET. The package addresses advanced-chip exports and diversion and seeks closer coordination with allies on chipmaking equipment. House action is still pending.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AMAT"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "House agenda",
+          "value": "S. 6088 is on the Monday suspension calendar. House leadership expects votes around 4 p.m. ET."
+        },
+        {
+          "label": "Market context",
+          "value": "Nvidia was higher in early premarket reporting. The move reflects an early snapshot."
+        }
+      ],
+      "key_finding": "Watch the House vote and the final text for how licensing and equipment restrictions will apply.",
+      "sources": [
+        {
+          "title": "House Majority Leader | Monday floor schedule",
+          "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm"
+        },
+        {
+          "title": "Associated Press | House consideration and bill scope",
+          "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+        },
+        {
+          "title": "Reuters via StreetInsider | Premarket and chip-export agenda",
+          "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bedge%2Bup%2Bas%2Bchips,%2Bmegacaps%2Bfuel%2Byear-end%2Brally%2Bhopes/27498252.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261221-0830-novartis-vayhit1-endpoint",
+      "observed_at": "2026-12-21T08:39:59-05:00",
+      "title": "Novartis says first-line ianalumab trial missed its primary endpoint",
+      "summary": "Novartis said its Phase III VAYHIT1 trial of ianalumab in first-line immune thrombocytopenia missed its primary endpoint. The result narrows the evidence for first-line use. Novartis said it will review the full dataset, including a separate positive study in patients whose first-line steroid treatment had failed.",
+      "tickers": [
+        "NVS"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biopharma"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "First-line study",
+          "value": "VAYHIT1 did not meet its primary endpoint."
+        },
+        {
+          "label": "Separate study",
+          "value": "VAYHIT2 met its primary endpoint in a different treatment setting."
+        }
+      ],
+      "key_finding": "Watch for the full data and any change to Novartis’s plans for the first-line indication.",
+      "sources": [
+        {
+          "title": "Novartis via GlobeNewswire | Phase III results",
+          "url": "https://www.globenewswire.com/de/news-release/2026/12/21/3424864/0/en/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia.html"
+        },
+        {
+          "title": "Novartis via NTB | Phase III results and next steps",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19183946/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia?lang=en&publisherId=4954260"
+        },
+        {
+          "title": "The Wall Street Journal | Trial endpoint miss",
+          "url": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-0730-crude-reversal",
       "observed_at": "2026-12-21T07:48:29-05:00",
@@ -125,109 +209,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261220-2305-holiday-week-futures-and-catalysts",
-      "observed_at": "2026-12-20T23:10:19-05:00",
-      "title": "U.S. equity futures edge higher to start the holiday week",
-      "summary": "S&P 500 futures rose 0.1% and Nasdaq-100 futures rose 0.2% in early Sunday evening trading. Japan’s Nikkei advanced in early Monday trading. The next scheduled U.S. catalysts include PJM’s capacity auction results on Tuesday and GDP and PCE inflation data on Wednesday.",
-      "tickers": [
-        "SPY",
-        "QQQ"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "International markets",
-        "Power grid"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Equity futures snapshot",
-          "value": "The U.S. futures figures were reported at 7:19 p.m. ET on Dec. 20."
-        },
-        {
-          "label": "PJM capacity auction",
-          "value": "2029/2030 delivery-year results are due Dec. 22 after 4 p.m. ET."
-        },
-        {
-          "label": "U.S. data",
-          "value": "Third-quarter GDP and November personal income, spending and PCE are due Dec. 23 at 8:30 a.m. ET."
-        }
-      ],
-      "key_finding": "Watch the PJM results for capacity pricing and Wednesday’s PCE data for inflation ahead of the holiday.",
-      "sources": [
-        {
-          "title": "Investing.com via Yahoo Finance | Sunday U.S. futures",
-          "url": "https://ca.finance.yahoo.com/news/wall-st-futures-steady-investors-005812332.html"
-        },
-        {
-          "title": "Asset Market News | Sunday stock futures",
-          "url": "https://www.assetmarketnews.com/forex/stock-futures-are-flat-as-investors-grapple-with-higher-yields-await-fed-minutes-live-updates/"
-        },
-        {
-          "title": "Investing.com | U.S. equity futures snapshot",
-          "url": "https://ph.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-2762773"
-        },
-        {
-          "title": "Financial Express | U.S. futures and early Asia trading",
-          "url": "https://www.financialexpress.com/market/global-markets/us-futures-gain-asian-stocks-open-higher-with-kospi-up-1-as-chip-curbs-loom/4415545/"
-        },
-        {
-          "title": "PJM | Capacity-auction release timing",
-          "url": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/"
-        },
-        {
-          "title": "BEA | December release schedule",
-          "url": "https://www.bea.gov/news/schedule"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261220-2030-basra-drone-strikes-tankers",
-      "observed_at": "2026-12-20T20:52:39-05:00",
-      "title": "Drone strikes two tankers in Basra ship-to-ship loading area",
-      "summary": "An unidentified drone hit the Marshall Islands-flagged tanker SHT2 in the ship-to-ship loading area at Iraq's Basra ports on Sunday, knocking its funnel into the sea; debris fell on the Panama-flagged OPHELIA1 anchored nearby. Iraqi authorities reported no casualties and no loading halt. UKMTO separately reported a projectile strike on a tanker south of Al Faw. It was the third drone incident off the Basra coast since December 15.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Target",
-          "value": "SHT2, struck in its funnel in a ship-to-ship transfer area in Iraqi territorial waters; debris fell on the anchored OPHELIA1."
-        },
-        {
-          "label": "Pattern",
-          "value": "Third drone incident off the Basra coast since December 15, per a security source cited by Shafaq News; no group has claimed responsibility."
-        },
-        {
-          "label": "Evidence to watch",
-          "value": "Any halt to Basra loadings, UKMTO confirmation whether its Al Faw report is the same incident, and crude prices at Monday's session."
-        }
-      ],
-      "key_finding": "The attacks have reached the Basra transfer anchorages repeatedly, putting the workaround loading areas themselves at risk; a loading halt there would be the escalation that matters most.",
-      "sources": [
-        {
-          "title": "Reuters via gCaptain — Two oil tankers struck by drone at Iraq's Basra ports",
-          "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
-        },
-        {
-          "title": "Reuters via WNCY — Two oil tankers struck by drone at Iraq's Basra ports, say sources",
-          "url": "https://wncy.com/2026/12/20/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T07:48:29-05:00",
+  "last_checked_at": "2026-12-21T08:39:59-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "95af0a694c6741bdac0172cab05196ed",
+  "started_at": "2026-12-21T08:39:17-05:00",
+  "completed_at": "2026-12-21T08:39:59-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "2892707d0346954697f8d3ca851fd62ddffa2b66",
+  "feed_blob_sha": "8cbc333ddb106a3008926d989d3ee28a6e712737",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-0830-house-ai-chip-export-vote",
+      "url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
+      "final_url": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-0830-novartis-vayhit1-endpoint",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19183946/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia?lang=en&publisherId=4954260",
+      "final_url": "https://kommunikasjon.ntb.no/pressemelding/19183946/novartis-provides-update-on-phase-iii-vayhit1-study-of-ianalumab-in-first-line-immune-thrombocytopenia?lang=en&publisherId=4954260",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
