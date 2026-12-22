@@ -1,118 +1,119 @@
 {
-  "base": "611c4f1f8be3623a44641c805b0263826b2c259d",
+  "base": "e8eeabb0733b607f2e4ba33ccbf9773e2ef25deb",
   "sweep": {
-    "slot": "2026-12-22T15:30:00-05:00",
+    "slot": "2026-12-22T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T15:34:48-05:00",
-    "completed_at": "2026-12-22T15:35:47-05:00",
+    "started_at": "2026-12-22T16:30:04-05:00",
+    "completed_at": "2026-12-22T16:30:29-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters Intel China commitments and export restrictions; existing Nvidia downgrade and chip selloff reviewed; no firm incremental orders established.",
-      "software_networking": "WidePoint re-award, Endava financing and audit, EDA and optical shares checked.",
-      "power_grid": "PJM auction results scheduled after 4 p.m. ET, Eos update retained; reviewed auction requirements and power market reform.",
-      "healthcare": "RTTNews 1:46 p.m. biotech movers, Gilead approval, MDxHealth and speculative movers reviewed; no additional sufficiently supported new finding selected.",
-      "international": "Reuters China indices, European midday indices and Endava ADR financing update checked.",
-      "oil_shipping": "Brent and WTI reports, MARAD and JMIC advisories, Saudi exports, sanctions, XLE and XOP snapshots, EIA outlook, IEA and API/EIA schedules reviewed; no new verified physical shortfall or comparable settlement identified.",
-      "macro_markets": "Reuters, TheStreet and MarketWatch breadth, rates, volatility and consumer confidence reviewed; existing breadth update retained."
+      "semiconductors_ai": "Reviewed Reuters Intel China commitments and chip-export restrictions, closing Nvidia and AI share moves.",
+      "software_networking": "Reviewed Stock Titan and MarketWatch optical and EDA selloff, IBD cybersecurity stocks, and previous WidePoint and Endava findings.",
+      "power_grid": "Checked PJM official auction calendar and capacity market page; new auction clearing results not yet verified.",
+      "healthcare": "Reviewed AP closing Gilead reaction, RTTNews biotech movers and MDxHealth study release; conflicting MDXH price snapshots omitted.",
+      "international": "Reviewed Reuters European closing autos and tech sector divergence and Asian market weakness.",
+      "oil_shipping": "Reviewed WSJ and AP settlements, Reuters Saudi exports, ENGINE transit risks, MARAD advisories, EIA schedule, SPR and API timing; no verified new physical delivery shortfall.",
+      "macro_markets": "Cross-checked AP and WSJ US closing index values and market breadth, IBD yields and upcoming inflation release."
     },
     "items": [
       {
-        "id": "scout-20261222-1530-widepoint-contract-reaward",
-        "observed_at": "2026-12-22T15:35:47-05:00",
-        "title": "WidePoint jumps on DHS wireless-management contract re-award",
-        "summary": "WidePoint was selected again following a procurement protest and corrective action. The ten-year contract has a $3.1 billion ceiling, not guaranteed sales; Washington Technology reported the incumbent program represented 77% of 2025 revenue. RTTNews reported shares at $10.85, up 24.18%, at 11:39 a.m. ET. The re-award reduces uncertainty around a concentrated revenue stream.",
+        "id": "scout-20261222-1630-oil-settlement-risk",
+        "observed_at": "2026-12-22T16:30:29-05:00",
+        "title": "Brent and WTI settle sharply higher as shipping risks persist",
+        "summary": "Brent closed at $93.90, up 3.6%, and WTI at $84.34, up 3.3%, according to Dow Jones. AP independently reported the Brent level and a 2.2% rise in ConocoPhillips. Renewed shipping disruption and thin holiday liquidity are lifting risk premiums, but actual new delivery losses remain unquantified.",
         "tickers": [
-          "WYY"
+          "XLE",
+          "XOP",
+          "COP"
         ],
         "sectors": [
-          "Networking",
-          "Managed services"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Morning price report",
-            "value": "$10.85, +24.18%, RTTNews 11:39 a.m. ET."
+            "label": "Brent settlement",
+            "value": "$93.90, +3.6%; Dow Jones and AP report $93.90."
           },
           {
-            "label": "Contract structure",
-            "value": "One base year plus nine one-year options; $3.1 billion ceiling."
+            "label": "WTI settlement",
+            "value": "$84.34, +3.3%, Dow Jones."
           },
           {
-            "label": "Customer concentration",
-            "value": "77% of $105.5 million fiscal 2025 revenue from incumbent program, Washington Technology."
+            "label": "Energy equity reaction",
+            "value": "COP +2.2% at close, AP."
           }
         ],
-        "key_finding": "Monitor actual task orders, option exercises, any renewed protest and margins; ceiling value is not backlog or guaranteed revenue.",
+        "key_finding": "Monitor revised laden-vessel arrivals, terminal loadings, API estimates and EIA December 23 inventories; a rising risk premium is not proof of lost physical supply.",
         "sources": [
           {
-            "title": "WidePoint company announcement",
-            "url": "https://www.globenewswire.com/news-release/2026/12/22/3425848/0/en/widepoint-selected-for-award-of-the-3-1-billion-dhs-cwms-3-0-contract-after-corrective-action-result-and-decision.html"
+            "title": "Associated Press closing report",
+            "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
           },
           {
-            "title": "Washington Technology independent report",
-            "url": "https://www.washingtontechnology.com/contracts/2026/12/dhs-sticks-widepoint-3b-mobility-re-award/417956/"
+            "title": "Dow Jones oil settlement",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f"
           },
           {
-            "title": "RTTNews intraday reports",
-            "url": "https://www.rttnews.com/list/quick-facts.aspx?Id=1497206&Node=B1"
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           },
           {
-            "title": "Investing.com market reaction",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561"
+            "title": "EIA release schedule",
+            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261222-1530-endava-credit-restatement",
-        "observed_at": "2026-12-22T15:35:47-05:00",
-        "title": "Endava rebounds on proposed debt extension and progress toward financial restatement",
-        "summary": "Endava secured lender commitments for a proposed £287.7 million credit facility through June 2028, down from £350 million. A 2:15 p.m. ET market snapshot put shares up 34.44% at $1.60. Its audit committee found accounting issues, management identified material control weaknesses, and the fiscal 2026 annual report is still pending. Financing relief remains conditional on definitive documentation.",
+        "id": "scout-20261222-1630-close-breadth-confirmation",
+        "observed_at": "2026-12-22T16:30:29-05:00",
+        "title": "Nasdaq closes down 1.08% while most S&P constituents advance",
+        "summary": "AP and the Wall Street Journal reported matching Tuesday closing levels: the S&P 500 fell to 7,318.07, Nasdaq to 24,745.98 and Dow to 49,781.23. AP reported most S&P 500 constituents gained despite the index decline. This confirms the earlier intraday breadth divergence, although it does not establish durable sector rotation.",
         "tickers": [
-          "DAVA"
+          "SPY",
+          "QQQ",
+          "NVDA"
         ],
         "sectors": [
-          "Software services",
-          "International markets"
+          "Macro",
+          "Market breadth",
+          "Technology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "2:15 p.m. ET price snapshot",
-            "value": "$1.60, +34.44%, WeeklyTrader."
+            "label": "S&P 500 close",
+            "value": "7,318.07, -0.42%."
           },
           {
-            "label": "Credit facility",
-            "value": "£287.7 million proposed; £223.5 million borrowed as of December 19, per 6-K."
+            "label": "Nasdaq Composite close",
+            "value": "24,745.98, -1.08%."
           },
           {
-            "label": "Restatement",
-            "value": "Expected fiscal 2026 revenue adjustments equivalent to 2–4% of fiscal 2025 revenue."
+            "label": "Dow close",
+            "value": "49,781.23, -0.04%."
           }
         ],
-        "key_finding": "Monitor execution of financing documents, audited annual report, liquidity covenants and remediation of accounting controls; a rebound does not establish business recovery.",
+        "key_finding": "Monitor equal-weight versus capitalization-weighted returns and December 23 spending and inflation data; concentrated selling can still broaden.",
         "sources": [
           {
-            "title": "Endava investor release",
-            "url": "https://investors.endava.com/news-events/press-releases/detail/129/endava-secures-lender-commitments-to-extend-revolving-credit-facility-and-provides-business-updates"
+            "title": "AP closing index report",
+            "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304"
           },
           {
-            "title": "SEC 6-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526506141/d67726d6k.htm"
+            "title": "Wall Street Journal closing market report",
+            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384"
           },
           {
-            "title": "WeeklyTrader 2:15 p.m. market snapshot",
-            "url": "https://weeklytrader.io/gainers.php"
-          },
-          {
-            "title": "Nasdaq / Fintel reporting",
-            "url": "https://www.nasdaq.com/articles/endava-plc-enters-commitment-letter-proposed-amended-revolving-credit-facility-and"
+            "title": "AP market breadth and closing report",
+            "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261222-1430-market-breadth-divergence"
       }
     ]
   }
