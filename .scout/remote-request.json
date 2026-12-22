@@ -1,26 +1,26 @@
 {
-  "base": "68e85ce66c96f9725d88f02bc7fccfc379220b4d",
+  "base": "a0f67476bf5bdf42c8bee8e384e99dfb2302b847",
   "sweep": {
-    "slot": "2026-12-22T08:30:00-05:00",
+    "slot": "2026-12-22T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T09:08:37-05:00",
-    "completed_at": "2026-12-22T09:09:23-05:00",
+    "started_at": "2026-12-22T09:30:01-05:00",
+    "completed_at": "2026-12-22T09:30:36-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked the official House vote and reporting on Nvidia, AMD, Broadcom, equipment names and SOXX. Compared the broad U.S. moves with the prior ASML operating update.",
-      "software_networking": "Reviewed Tuesday premarket AI software and infrastructure coverage, including Anthropic, Broadcom and chip restrictions on access to AI compute.",
-      "power_grid": "Checked PJM’s primary 2029/30 auction schedule, coverage of the applicable price cap and the pending results, and the Trane cooling deal already in the feed.",
-      "healthcare": "Reviewed Sana follow-through, Cullinan’s morning clinical update event and reported Hikma generic approval. No additional item selected.",
-      "international": "Reviewed Reuters and AP on Taiwan and Korea chip weakness, European bank and defense strength, and the Reckitt China guidance already published.",
-      "oil_shipping": "Checked current price reports, December 21–22 maritime advisories and transit monitoring for Gulf and Red Sea routes, Jazan and Iraqi tanker reports, Saudi pipeline and export data, older DOE/SPR and OFAC actions, IEA/OPEC outlook, CFTC and rig reads, and API/EIA holiday inventory timing. Comparable current XLE/XOP snapshots were unavailable.",
-      "macro_markets": "Checked U.S. premarket index divergence, Treasury yields above 5%, the consumer-confidence calendar and upcoming inflation data."
+      "semiconductors_ai": "Reviewed AP, MarketWatch and Investopedia premarket chip selloff, export control status and ASML capacity plan; no materially distinct new catalyst beyond current feed.",
+      "software_networking": "Reviewed Oracle AI financing coverage, recent Palo Alto/Clutch and Cloudflare announcements, Paychex investor calendar; no fresh software catalyst or Paychex results independently established.",
+      "power_grid": "Reviewed PJM official site, auction timing after 4 p.m., Vistra/Amazon/X-energy December 21 announcement and Reuters report; no fresh auction result yet.",
+      "healthcare": "Reviewed early mover snapshots, Cullinan 8-K Phase 1 results and safety, prior Mineralys approval, PepGen filings and upcoming readouts; no new verified PepGen catalyst.",
+      "international": "Reviewed Asia and Europe equity snapshots, China trade response, Stellantis December 17 statement and December 21 filing, and existing Reckitt guidance.",
+      "oil_shipping": "Reviewed MarineTraffic/Kpler and Windward transit reports, MARAD advisories, UKMTO-attributed reporting, Saudi exports and port operations, Brent/WTI snapshots, energy ETF snapshot with uncertain quote session, EIA inventories and SPR, ICE Brent positioning; searched DOE/OFAC, API, CFTC, rig counts, IEA/OPEC without establishing a new release.",
+      "macro_markets": "Reviewed futures, rates around 5%, holiday liquidity, upcoming consumer confidence at 10 a.m., PCE and Paychex calendar; no new macro release verified."
     },
     "items": [
       {
-        "id": "scout-20261222-0830-brent-spike-renewed-shipping-risk",
-        "observed_at": "2026-12-22T09:09:23-05:00",
-        "title": "Brent jumps above $93 as fresh Gulf shipping reports lift supply risk",
-        "summary": "Brent rose more than 3% in Tuesday morning trading after fresh reports of attacks on shipping and energy infrastructure in the Middle East. Reuters had earlier reported that Saudi crude exports reached 6.27 million barrels a day in October. The older export data give a physical-flow benchmark, while the morning price move reflects renewed disruption risk. The extent of any fresh delivery shortfall remains unclear.",
+        "id": "scout-20261222-0930-hormuz-transit-revision-risk",
+        "observed_at": "2026-12-22T09:30:36-05:00",
+        "title": "Hormuz shipping counts show disruption risk but remain subject to substantial revisions",
+        "summary": "MarineTraffic's December 21 monitor counted 126 crossings for December 14–20, up 5% from the comparable preliminary prior-week count of 120. The prior week was subsequently revised to 215. Windward independently reported that nine of eleven ships entering the Gulf on December 21 crossed without AIS. These observations complicate estimates of actual crude deliveries; they do not establish a new physical shortfall.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,75 +32,76 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Brent, 8:22 a.m. ET report",
-            "value": "Barron’s reported February Brent at $93.93, up 3.7%."
+            "label": "Comparable preliminary weekly count",
+            "value": "126 versus 120; previous week revised to 215 (MarineTraffic/Kpler)."
           },
           {
-            "label": "Saudi crude exports, October",
-            "value": "JODI data cited by Reuters showed 6.27 million barrels a day, up 16.5% from September."
+            "label": "Tracking limitations",
+            "value": "Windward reported nine of eleven Gulf entries on December 21 without AIS."
           }
         ],
-        "key_finding": "Watch current terminal loadings, vessel arrivals and war-risk costs to see whether the price spike tracks an actual reduction in deliveries.",
+        "key_finding": "Monitor revised laden-vessel counts, terminal loadings and arrivals rather than inferring oil supply from incomplete vessel tracking. Next EIA report is December 23.",
         "sources": [
           {
-            "title": "The Guardian | Morning Brent move and tanker report",
-            "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+            "title": "MarineTraffic/Kpler weekly transit monitor",
+            "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21"
           },
           {
-            "title": "Barron’s | Morning crude futures snapshot",
-            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/oil-prices-spike-on-reports-of-renewed-houthi-attacks-in-saudi-arabia-g6zxN4uLgefh6xecj0Gd"
+            "title": "Windward daily intelligence",
+            "url": "https://insights.windward.ai/"
           },
           {
-            "title": "Arab News / Reuters | JODI export figures",
-            "url": "https://www.arabnews.com/energy/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks-3017366"
+            "title": "ENGINE independent energy market coverage",
+            "url": "https://www.engine.online/news/brent-gains-as-attacks-on-tankers-and-saudi-ports-persist-85e5"
           },
           {
-            "title": "Associated Press | Jazan tanker report attributed to UKMTO",
-            "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
+            "title": "MARAD active maritime advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261222-0830-brent-spike-renewed-shipping-risk"
       },
       {
-        "id": "scout-20261222-0830-us-chip-licensing-vote-premarket",
-        "observed_at": "2026-12-22T09:09:23-05:00",
-        "title": "U.S. chip stocks slide premarket after House passes export bill 331–0",
-        "summary": "The House passed S. 6088 by 331–0 Monday. The bill would tighten licensing requirements for certain advanced chips if enacted. Reuters reported broad selling across semiconductor stocks Tuesday before the U.S. open. Investopedia later reported Nvidia and the semiconductor ETF SOXX down more than 5% premarket.",
+        "id": "scout-20261222-0930-cgem-autoimmune-phase1",
+        "observed_at": "2026-12-22T09:30:36-05:00",
+        "title": "Cullinan reports early autoimmune remission data after overnight share gain",
+        "summary": "Cullinan's December 22 filing reports updated Phase 1 CLN-978 results in lupus, rheumatoid arthritis and Sjogren's disease. Four of five rheumatoid arthritis patients and three of six lupus patients in small multiple-dose cohorts achieved remission by the respective trial measures. One grade 3 neurotoxicity event resolved; screening and supportive-care protocols were modified. The company plans Phase 2 expansion in 2027.",
         "tickers": [
-          "NVDA",
-          "AMD",
-          "AVGO",
-          "SOXX"
+          "CGEM"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Biotechnology",
+          "Autoimmune therapeutics"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "House result",
-            "value": "331–0 on December 21 for S. 6088."
+            "label": "Early premarket snapshot",
+            "value": "Market Chameleon reported $10.44, +17.8%, at 5:05 a.m. ET; before the webcast."
           },
           {
-            "label": "Premarket, 8:25 a.m. ET report",
-            "value": "Nvidia and SOXX each down more than 5%, per Investopedia."
+            "label": "Safety",
+            "value": "Company reported 63 patients in preliminary safety analysis; one grade 3 neurotoxicity event and one previously reported grade 3 cytokine release event."
           }
         ],
-        "key_finding": "Watch presidential action and the final licensing scope. Revenue exposure will depend on which products and customers the rules cover.",
+        "key_finding": "Watch larger controlled studies, durability off treatment, safety, and the Phase 2 design; small uncontrolled cohorts are not proof of efficacy.",
         "sources": [
           {
-            "title": "U.S. House Clerk | Official vote",
-            "url": "https://clerk.house.gov/Votes/2026382"
+            "title": "December 22 company 8-K and exhibit via ADVFN",
+            "url": "https://jp.advfn.com/exchanges/NASDAQ/CGEM/share-news/99951874/form-8-k-current-report"
           },
           {
-            "title": "Investopedia | Tuesday premarket snapshot",
-            "url": "https://www.investopedia.com/5-things-investors-need-to-know-about-stock-market-december-22-2026-12402346"
+            "title": "RTTNews pre-webcast coverage",
+            "url": "https://www.nasdaq.com/articles/cullinan-therapeutics-present-updated-cln-978-data-autoimmune-diseases-today-stock"
           },
           {
-            "title": "Reuters via MarketScreener | Premarket semiconductor selloff",
-            "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-futures-slip-as-chip-export-control-bill-rekindles-ai-jitters-ce7850d3de8cf420"
+            "title": "Market Chameleon premarket snapshot",
+            "url": "https://marketchameleon.com/Reports/PreMarketTrading"
+          },
+          {
+            "title": "Company webcast announcement",
+            "url": "https://www.globenewswire.com/news-release/2026/12/21/3425649/0/en/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-results-for-cln-978-a-cd19-t-cell-engager-in-systemic-lupus-erythematosus-rheumatoid-arthritis-and-sj%C3%B6grens-diseas.html"
           }
         ],
         "status": "new",
