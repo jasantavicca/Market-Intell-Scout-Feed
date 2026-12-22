@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-22T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "cdc3bc603bf94d35a0674e88a2dc58cb",
+  "started_at": "2026-12-22T09:08:37-05:00",
+  "completed_at": "2026-12-22T09:09:23-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "68e85ce66c96f9725d88f02bc7fccfc379220b4d",
+  "feed_blob_sha": "50137ffd88f7436646c8006ffff14c146d27b356",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261222-0830-brent-spike-renewed-shipping-risk",
+      "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+      "final_url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261222-0830-us-chip-licensing-vote-premarket",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "final_url": "https://clerk.house.gov/Votes/2026382",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

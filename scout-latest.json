@@ -1,8 +1,98 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T07:58:43-05:00",
-  "as_of_et": "December 22, 2026 at 07:58 AM UTC-05:00",
+  "generated_at": "2026-12-22T09:09:23-05:00",
+  "as_of_et": "December 22, 2026 at 09:09 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-0830-brent-spike-renewed-shipping-risk",
+      "observed_at": "2026-12-22T09:09:23-05:00",
+      "title": "Brent jumps above $93 as fresh Gulf shipping reports lift supply risk",
+      "summary": "Brent rose more than 3% in Tuesday morning trading after fresh reports of attacks on shipping and energy infrastructure in the Middle East. Reuters had earlier reported that Saudi crude exports reached 6.27 million barrels a day in October. The older export data give a physical-flow benchmark, while the morning price move reflects renewed disruption risk. The extent of any fresh delivery shortfall remains unclear.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Brent, 8:22 a.m. ET report",
+          "value": "Barron’s reported February Brent at $93.93, up 3.7%."
+        },
+        {
+          "label": "Saudi crude exports, October",
+          "value": "JODI data cited by Reuters showed 6.27 million barrels a day, up 16.5% from September."
+        }
+      ],
+      "key_finding": "Watch current terminal loadings, vessel arrivals and war-risk costs to see whether the price spike tracks an actual reduction in deliveries.",
+      "sources": [
+        {
+          "title": "The Guardian | Morning Brent move and tanker report",
+          "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
+        },
+        {
+          "title": "Barron’s | Morning crude futures snapshot",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/oil-prices-spike-on-reports-of-renewed-houthi-attacks-in-saudi-arabia-g6zxN4uLgefh6xecj0Gd"
+        },
+        {
+          "title": "Arab News / Reuters | JODI export figures",
+          "url": "https://www.arabnews.com/energy/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks-3017366"
+        },
+        {
+          "title": "Associated Press | Jazan tanker report attributed to UKMTO",
+          "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-0830-us-chip-licensing-vote-premarket",
+      "observed_at": "2026-12-22T09:09:23-05:00",
+      "title": "U.S. chip stocks slide premarket after House passes export bill 331–0",
+      "summary": "The House passed S. 6088 by 331–0 Monday. The bill would tighten licensing requirements for certain advanced chips if enacted. Reuters reported broad selling across semiconductor stocks Tuesday before the U.S. open. Investopedia later reported Nvidia and the semiconductor ETF SOXX down more than 5% premarket.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "SOXX"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "House result",
+          "value": "331–0 on December 21 for S. 6088."
+        },
+        {
+          "label": "Premarket, 8:25 a.m. ET report",
+          "value": "Nvidia and SOXX each down more than 5%, per Investopedia."
+        }
+      ],
+      "key_finding": "Watch presidential action and the final licensing scope. Revenue exposure will depend on which products and customers the rules cover.",
+      "sources": [
+        {
+          "title": "U.S. House Clerk | Official vote",
+          "url": "https://clerk.house.gov/Votes/2026382"
+        },
+        {
+          "title": "Investopedia | Tuesday premarket snapshot",
+          "url": "https://www.investopedia.com/5-things-investors-need-to-know-about-stock-market-december-22-2026-12402346"
+        },
+        {
+          "title": "Reuters via MarketScreener | Premarket semiconductor selloff",
+          "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-futures-slip-as-chip-export-control-bill-rekindles-ai-jitters-ce7850d3de8cf420"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261222-0730-asml-expansion-export-risk",
       "observed_at": "2026-12-22T07:58:43-05:00",
@@ -128,101 +218,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-2030-trane-cooling-acquisition",
-      "observed_at": "2026-12-21T20:30:29-05:00",
-      "title": "Trane's $6.75 billion Baltimore Aircoil deal expands data-center heat rejection capabilities",
-      "summary": "Trane announced a definitive agreement to buy Baltimore Aircoil for $6.75 billion, or $6.23 billion net of tax benefits. The acquisition adds heat rejection and hybrid cooling technology for industrial, commercial and data-center customers. Trane expects closing late in the second quarter of 2027, subject to approvals.",
-      "tickers": [
-        "TT"
-      ],
-      "sectors": [
-        "Data-center cooling",
-        "Industrial infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Net purchase multiple",
-          "value": "16.3 times estimated fiscal 2027 adjusted EBITDA, according to Trane."
-        },
-        {
-          "label": "Financing",
-          "value": "Cash on hand and debt financing; closing conditional."
-        }
-      ],
-      "key_finding": "Monitor approvals, integration and actual cooling demand; the deal price highlights strategic interest but also creates execution and financing risk.",
-      "sources": [
-        {
-          "title": "Trane investor release",
-          "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx"
-        },
-        {
-          "title": "SEC acquisition filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tt-20261219.htm"
-        },
-        {
-          "title": "MarketBeat via Nasdaq",
-          "url": "https://www.nasdaq.com/articles/trane-technologies-bets-675-billion-data-center-cooling-baltimore-aircoil-deal"
-        },
-        {
-          "title": "Wall Street Journal independent coverage",
-          "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1930-asts-carrier-partnership",
-      "observed_at": "2026-12-21T19:34:16-05:00",
-      "title": "AST SpaceMobile gains nearly 17% on US carrier satellite partnership",
-      "summary": "The AT&T, T-Mobile and Verizon joint venture selected AST SpaceMobile as its first direct-to-device satellite partner under an agreement in principle. Shares were reported at $32.83, up nearly 17% Monday. The deal is non-exclusive and requires definitive agreements; commercial service expected in 2027 depends on launches and regulatory approvals.",
-      "tickers": [
-        "ASTS",
-        "T",
-        "TMUS",
-        "VZ"
-      ],
-      "sectors": [
-        "Telecommunications",
-        "Satellite networking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Near-close quote",
-          "value": "$32.83, +16.75% at 3:59 p.m. ET per Twelve Data; MarketWatch reports nearly 17%."
-        },
-        {
-          "label": "Commercial status",
-          "value": "Agreement in principle; 13 satellites in orbit, according to carrier release."
-        }
-      ],
-      "key_finding": "Monitor definitive terms, launch cadence, coverage and funding needs; carrier selection is not guaranteed revenue.",
-      "sources": [
-        {
-          "title": "AT&T joint venture announcement",
-          "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
-        },
-        {
-          "title": "Via Satellite independent coverage",
-          "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
-        },
-        {
-          "title": "MarketWatch share-price report",
-          "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701"
-        },
-        {
-          "title": "Twelve Data near-close quote",
-          "url": "https://twelvedata.com/markets/366934/stock/nasdaq/asts/historical-data"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T07:58:43-05:00",
+  "last_checked_at": "2026-12-22T09:09:23-05:00",
   "last_check_status": "new_findings"
 }
