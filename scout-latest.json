@@ -1,8 +1,106 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T14:30:22-05:00",
-  "as_of_et": "December 22, 2026 at 02:30 PM UTC-05:00",
+  "generated_at": "2026-12-22T15:35:47-05:00",
+  "as_of_et": "December 22, 2026 at 03:35 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-1530-widepoint-contract-reaward",
+      "observed_at": "2026-12-22T15:35:47-05:00",
+      "title": "WidePoint jumps on DHS wireless-management contract re-award",
+      "summary": "WidePoint was selected again following a procurement protest and corrective action. The ten-year contract has a $3.1 billion ceiling, not guaranteed sales; Washington Technology reported the incumbent program represented 77% of 2025 revenue. RTTNews reported shares at $10.85, up 24.18%, at 11:39 a.m. ET. The re-award reduces uncertainty around a concentrated revenue stream.",
+      "tickers": [
+        "WYY"
+      ],
+      "sectors": [
+        "Networking",
+        "Managed services"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Morning price report",
+          "value": "$10.85, +24.18%, RTTNews 11:39 a.m. ET."
+        },
+        {
+          "label": "Contract structure",
+          "value": "One base year plus nine one-year options; $3.1 billion ceiling."
+        },
+        {
+          "label": "Customer concentration",
+          "value": "77% of $105.5 million fiscal 2025 revenue from incumbent program, Washington Technology."
+        }
+      ],
+      "key_finding": "Monitor actual task orders, option exercises, any renewed protest and margins; ceiling value is not backlog or guaranteed revenue.",
+      "sources": [
+        {
+          "title": "WidePoint company announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425848/0/en/widepoint-selected-for-award-of-the-3-1-billion-dhs-cwms-3-0-contract-after-corrective-action-result-and-decision.html"
+        },
+        {
+          "title": "Washington Technology independent report",
+          "url": "https://www.washingtontechnology.com/contracts/2026/12/dhs-sticks-widepoint-3b-mobility-re-award/417956/"
+        },
+        {
+          "title": "RTTNews intraday reports",
+          "url": "https://www.rttnews.com/list/quick-facts.aspx?Id=1497206&Node=B1"
+        },
+        {
+          "title": "Investing.com market reaction",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1530-endava-credit-restatement",
+      "observed_at": "2026-12-22T15:35:47-05:00",
+      "title": "Endava rebounds on proposed debt extension and progress toward financial restatement",
+      "summary": "Endava secured lender commitments for a proposed £287.7 million credit facility through June 2028, down from £350 million. A 2:15 p.m. ET market snapshot put shares up 34.44% at $1.60. Its audit committee found accounting issues, management identified material control weaknesses, and the fiscal 2026 annual report is still pending. Financing relief remains conditional on definitive documentation.",
+      "tickers": [
+        "DAVA"
+      ],
+      "sectors": [
+        "Software services",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "2:15 p.m. ET price snapshot",
+          "value": "$1.60, +34.44%, WeeklyTrader."
+        },
+        {
+          "label": "Credit facility",
+          "value": "£287.7 million proposed; £223.5 million borrowed as of December 19, per 6-K."
+        },
+        {
+          "label": "Restatement",
+          "value": "Expected fiscal 2026 revenue adjustments equivalent to 2–4% of fiscal 2025 revenue."
+        }
+      ],
+      "key_finding": "Monitor execution of financing documents, audited annual report, liquidity covenants and remediation of accounting controls; a rebound does not establish business recovery.",
+      "sources": [
+        {
+          "title": "Endava investor release",
+          "url": "https://investors.endava.com/news-events/press-releases/detail/129/endava-secures-lender-commitments-to-extend-revolving-credit-facility-and-provides-business-updates"
+        },
+        {
+          "title": "SEC 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526506141/d67726d6k.htm"
+        },
+        {
+          "title": "WeeklyTrader 2:15 p.m. market snapshot",
+          "url": "https://weeklytrader.io/gainers.php"
+        },
+        {
+          "title": "Nasdaq / Fintel reporting",
+          "url": "https://www.nasdaq.com/articles/endava-plc-enters-commitment-letter-proposed-amended-revolving-credit-facility-and"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261222-1430-eose-tax-credit-liquidity",
       "observed_at": "2026-12-22T14:30:22-05:00",
@@ -137,97 +235,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1330-eda-optical-selloff",
-      "observed_at": "2026-12-22T13:35:17-05:00",
-      "title": "AI selloff spreads to chip design software and optical networking suppliers",
-      "summary": "MarketWatch reported Coherent down nearly 15% and Cadence nearly 11% in regular trading. Stock Titan's 11:01 a.m. ET data showed Coherent down 13.66%, Cadence 10.31%, Synopsys 8.47% and Lumentum 9.70%. Export controls and potential restrictions on remote access to AI compute are weighing on expectations across the supply chain, not just GPU vendors.",
-      "tickers": [
-        "COHR",
-        "CDNS",
-        "SNPS",
-        "LITE",
-        "MRVL"
-      ],
-      "sectors": [
-        "Software",
-        "Networking",
-        "Semiconductors"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "11:01 a.m. ET regular session",
-          "value": "COHR -13.66%, CDNS -10.31%, SNPS -8.47%, LITE -9.70%, per Stock Titan."
-        },
-        {
-          "label": "Independent report",
-          "value": "MarketWatch reported COHR nearly -15% and CDNS nearly -11%; exact quote time unavailable."
-        }
-      ],
-      "key_finding": "Watch final rules, optical orders, EDA license renewals and customer concentration; equity declines do not quantify lost sales.",
-      "sources": [
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/cadence-heads-for-worst-day-since-2020-K3IA8pNyn9y4L2hYw7U0"
-        },
-        {
-          "title": "Stock Titan timestamped data",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-        },
-        {
-          "title": "Proactive regular-session coverage",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/markets-live-wall-street-futures-114700731.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1230-rare-earth-rotation",
-      "observed_at": "2026-12-22T12:31:37-05:00",
-      "title": "Rare-earth shares rally as chip export bill raises retaliation risk",
-      "summary": "MP Materials was reported up 7% to $38.32 in a 10:04 a.m. ET report, while other rare-earth shares also advanced. The move reflects expectations that China could retaliate against tighter US semiconductor export controls. New Chinese supply restrictions are not established by the equity rally.",
-      "tickers": [
-        "MP",
-        "USAR"
-      ],
-      "sectors": [
-        "Critical minerals",
-        "Semiconductors",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "MP morning snapshot",
-          "value": "$38.32, about +7%, in 10:04 a.m. ET 24/7 Wall St. report; exact quote time not given."
-        },
-        {
-          "label": "Other reporting",
-          "value": "Business Insider reported broader rare-earth gains; snapshots differ."
-        }
-      ],
-      "key_finding": "Watch actual Chinese export licensing changes, magnet deliveries, production ramp and contract economics; a policy-driven rally is not evidence of realized earnings.",
-      "sources": [
-        {
-          "title": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/"
-        },
-        {
-          "title": "Business Insider",
-          "url": "https://www.businessinsider.com/chip-stocks-fall-export-curbs-bill-ai-nvda-amd-asml-2026-12"
-        },
-        {
-          "title": "InvestorIdeas",
-          "url": "https://www.investorideas.com/news/2026/mining/12224-mp-materials-nyse-mp-jumps-8-as-china-vows-chip-bill.asp"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T14:30:22-05:00",
+  "last_checked_at": "2026-12-22T15:35:47-05:00",
   "last_check_status": "new_findings"
 }
