@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-22T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "0cd7e3d16bf4420ea69dcaa7e0d6dfb6",
+  "started_at": "2026-12-22T10:32:44-05:00",
+  "completed_at": "2026-12-22T10:33:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "7d479ef9fe8f44d1cd837a91a8fe507bc7eb8a8c",
+  "feed_blob_sha": "02ddce26f17c2405439c9731afc795e0c40c386b",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261222-1030-gilead-myeloma-approval",
+      "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+      "final_url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261222-1030-consumer-confidence-drop",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-22",
+      "final_url": "https://pro.thestreet.com/stock-market-today/2026-12-22",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
