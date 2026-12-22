@@ -1,8 +1,137 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T10:33:27-05:00",
-  "as_of_et": "December 22, 2026 at 10:33 AM UTC-05:00",
+  "generated_at": "2026-12-22T11:30:58-05:00",
+  "as_of_et": "December 22, 2026 at 11:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-1130-nebius-israel-compute",
+      "observed_at": "2026-12-22T11:30:58-05:00",
+      "title": "Nebius wins six-year Israeli AI compute agreement worth about $780 million",
+      "summary": "Israel's government announced a six-year agreement worth NIS 2.59 billion with Nebius for advanced Nvidia-based computing services. Service is expected from November 2027, with infrastructure abroad and an interim domestic option if necessary. The contract supports demand for rented AI compute, but the specific accelerator quantity and project margins were not disclosed.",
+      "tickers": [
+        "NBIS",
+        "NVDA"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Cloud computing"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Contract value",
+          "value": "NIS 2.59 billion, approximately $780 million, over six years."
+        },
+        {
+          "label": "Expected start",
+          "value": "November 2027; infrastructure location and accelerator quantity not disclosed."
+        }
+      ],
+      "key_finding": "Monitor capacity funding, installation, delivery dates and contract economics; total contract value is not immediate revenue.",
+      "sources": [
+        {
+          "title": "Israeli government announcement",
+          "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
+        },
+        {
+          "title": "Globes",
+          "url": "https://en.globes.co.il/en/article-israel-to-buy-nis-26b-of-ai-computing-power-from-nebius-1001568461"
+        },
+        {
+          "title": "CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1130-cgem-autoimmune-data",
+      "observed_at": "2026-12-22T11:30:58-05:00",
+      "title": "Cullinan reports preliminary autoimmune remission data across three indications",
+      "summary": "Cullinan released preliminary Phase 1 CLN-978 results covering lupus, rheumatoid arthritis and Sjogren's disease. In the single-dose lupus cohort 8 of 22 achieved remission; in the multi-dose rheumatoid arthritis cohort 4 of 5 achieved remission. A Grade 3 neurotoxicity event was reported and resolved. Small cohorts and variable follow-up limit conclusions; Phase 2 expansion is planned in 2027.",
+      "tickers": [
+        "CGEM"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Clinical data",
+          "value": "Company release at 7:00 a.m. ET; safety analysis included 63 patients."
+        },
+        {
+          "label": "Earlier premarket quote",
+          "value": "Yahoo Finance reported $10.40, +17.38% at 6:16:21 a.m. ET, before results release; current regular-session move not established."
+        }
+      ],
+      "key_finding": "Monitor larger controlled trials, durability, safety and protocol changes; the pre-release quote does not measure reaction to the results.",
+      "sources": [
+        {
+          "title": "Company release via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html"
+        },
+        {
+          "title": "8-K via Stock Titan",
+          "url": "https://www.stocktitan.net/sec-filings/CGEM/8-k-cullinan-therapeutics-inc-reports-material-event-ee3f1b77e767.html"
+        },
+        {
+          "title": "Company release via ADVFN",
+          "url": "https://uk.advfn.com/stock-market/NASDAQ/CGEM/share-news/Cullinan-Therapeutics-Showcases-Deep-and-Durable-Clinical-Responses-Across-Three/99951664"
+        },
+        {
+          "title": "Yahoo Finance premarket snapshot",
+          "url": "https://finance.yahoo.com/quote/CGEM/sec-filing/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1130-commerzbank-transition",
+      "observed_at": "2026-12-22T11:30:58-05:00",
+      "title": "Commerzbank leadership transition advances as UniCredit withdraws no-confidence motion",
+      "summary": "Commerzbank said its CEO, deputy CEO, CFO and HR chief offered binding termination agreements late December 21. UniCredit withdrew its proposed no-confidence vote. Executives remain until successors take office; agreements can be countersigned after the extraordinary general meeting. Reuters estimates a combined bank would have more than EUR1.3 trillion of assets.",
+      "tickers": [
+        "UNCRY",
+        "CRZBY"
+      ],
+      "sectors": [
+        "International markets",
+        "Banking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Leadership",
+          "value": "Four executives offered termination agreements; departures not yet effective."
+        },
+        {
+          "label": "Next step",
+          "value": "Extraordinary general meeting in February, Reuters reports."
+        }
+      ],
+      "key_finding": "Monitor new supervisory board, successor appointments, integration terms and regulatory approvals; combined asset scale does not establish merger returns.",
+      "sources": [
+        {
+          "title": "Commerzbank announcement",
+          "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html"
+        },
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/commerzbank-ceo-and-three-board-members-agree-step-down-unicredit-takes-control"
+        },
+        {
+          "title": "Reuters via MarketScreener",
+          "url": "https://uk.marketscreener.com/news/commerzbank-ceo-and-three-board-members-agree-to-step-down-as-unicredit-takes-control-ce7850d3dd8aff27"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261222-1030-gilead-myeloma-approval",
       "observed_at": "2026-12-22T10:33:27-05:00",
@@ -90,144 +219,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261222-0930-hormuz-transit-revision-risk",
-      "observed_at": "2026-12-22T09:30:36-05:00",
-      "title": "Hormuz shipping counts show disruption risk but remain subject to substantial revisions",
-      "summary": "MarineTraffic's December 21 monitor counted 126 crossings for December 14–20, up 5% from the comparable preliminary prior-week count of 120. The prior week was subsequently revised to 215. Windward independently reported that nine of eleven ships entering the Gulf on December 21 crossed without AIS. These observations complicate estimates of actual crude deliveries; they do not establish a new physical shortfall.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Comparable preliminary weekly count",
-          "value": "126 versus 120; previous week revised to 215 (MarineTraffic/Kpler)."
-        },
-        {
-          "label": "Tracking limitations",
-          "value": "Windward reported nine of eleven Gulf entries on December 21 without AIS."
-        }
-      ],
-      "key_finding": "Monitor revised laden-vessel counts, terminal loadings and arrivals rather than inferring oil supply from incomplete vessel tracking. Next EIA report is December 23.",
-      "sources": [
-        {
-          "title": "MarineTraffic/Kpler weekly transit monitor",
-          "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21"
-        },
-        {
-          "title": "Windward daily intelligence",
-          "url": "https://insights.windward.ai/"
-        },
-        {
-          "title": "ENGINE independent energy market coverage",
-          "url": "https://www.engine.online/news/brent-gains-as-attacks-on-tankers-and-saudi-ports-persist-85e5"
-        },
-        {
-          "title": "MARAD active maritime advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261222-0830-brent-spike-renewed-shipping-risk"
-    },
-    {
-      "id": "scout-20261222-0830-brent-spike-renewed-shipping-risk",
-      "observed_at": "2026-12-22T09:09:23-05:00",
-      "title": "Brent jumps above $93 as fresh Gulf shipping reports lift supply risk",
-      "summary": "Brent rose more than 3% in Tuesday morning trading after fresh reports of attacks on shipping and energy infrastructure in the Middle East. Reuters had earlier reported that Saudi crude exports reached 6.27 million barrels a day in October. The older export data give a physical-flow benchmark, while the morning price move reflects renewed disruption risk. The extent of any fresh delivery shortfall remains unclear.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Brent, 8:22 a.m. ET report",
-          "value": "Barron’s reported February Brent at $93.93, up 3.7%."
-        },
-        {
-          "label": "Saudi crude exports, October",
-          "value": "JODI data cited by Reuters showed 6.27 million barrels a day, up 16.5% from September."
-        }
-      ],
-      "key_finding": "Watch current terminal loadings, vessel arrivals and war-risk costs to see whether the price spike tracks an actual reduction in deliveries.",
-      "sources": [
-        {
-          "title": "The Guardian | Morning Brent move and tanker report",
-          "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
-        },
-        {
-          "title": "Barron’s | Morning crude futures snapshot",
-          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/oil-prices-spike-on-reports-of-renewed-houthi-attacks-in-saudi-arabia-g6zxN4uLgefh6xecj0Gd"
-        },
-        {
-          "title": "Arab News / Reuters | JODI export figures",
-          "url": "https://www.arabnews.com/energy/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks-3017366"
-        },
-        {
-          "title": "Associated Press | Jazan tanker report attributed to UKMTO",
-          "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-0830-us-chip-licensing-vote-premarket",
-      "observed_at": "2026-12-22T09:09:23-05:00",
-      "title": "U.S. chip stocks slide premarket after House passes export bill 331–0",
-      "summary": "The House passed S. 6088 by 331–0 Monday. The bill would tighten licensing requirements for certain advanced chips if enacted. Reuters reported broad selling across semiconductor stocks Tuesday before the U.S. open. Investopedia later reported Nvidia and the semiconductor ETF SOXX down more than 5% premarket.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "SOXX"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "House result",
-          "value": "331–0 on December 21 for S. 6088."
-        },
-        {
-          "label": "Premarket, 8:25 a.m. ET report",
-          "value": "Nvidia and SOXX each down more than 5%, per Investopedia."
-        }
-      ],
-      "key_finding": "Watch presidential action and the final licensing scope. Revenue exposure will depend on which products and customers the rules cover.",
-      "sources": [
-        {
-          "title": "U.S. House Clerk | Official vote",
-          "url": "https://clerk.house.gov/Votes/2026382"
-        },
-        {
-          "title": "Investopedia | Tuesday premarket snapshot",
-          "url": "https://www.investopedia.com/5-things-investors-need-to-know-about-stock-market-december-22-2026-12402346"
-        },
-        {
-          "title": "Reuters via MarketScreener | Premarket semiconductor selloff",
-          "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-futures-slip-as-chip-export-control-bill-rekindles-ai-jitters-ce7850d3de8cf420"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T10:33:27-05:00",
+  "last_checked_at": "2026-12-22T11:30:58-05:00",
   "last_check_status": "new_findings"
 }

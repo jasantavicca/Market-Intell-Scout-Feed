@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "slot": "2026-12-22T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "a120980098384e339f7f1e2f058c2731",
+  "started_at": "2026-12-22T11:30:10-05:00",
+  "completed_at": "2026-12-22T11:30:58-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "6568e733fd4f950c65885efb914079d0984ed77e",
+  "feed_blob_sha": "72e0158981aefad99f068c82f150360b450c8981",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261222-1130-nebius-israel-compute",
+      "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026",
+      "final_url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261222-1130-cgem-autoimmune-data",
+      "url": "https://www.stocktitan.net/sec-filings/CGEM/8-k-cullinan-therapeutics-inc-reports-material-event-ee3f1b77e767.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/CGEM/8-k-cullinan-therapeutics-inc-reports-material-event-ee3f1b77e767.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261222-1130-commerzbank-transition",
+      "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html",
+      "final_url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
