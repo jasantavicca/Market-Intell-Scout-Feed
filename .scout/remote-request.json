@@ -1,64 +1,107 @@
 {
-  "base": "7c540a666eb917588738e06b0f53ed2421785b48",
+  "base": "0cb4f59880c4ea5a6ca1bd2b27673cc07df606a4",
   "sweep": {
-    "slot": "2026-12-21T19:30:00-05:00",
+    "slot": "2026-12-21T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T19:33:34-05:00",
-    "completed_at": "2026-12-21T19:34:16-05:00",
+    "started_at": "2026-12-21T20:30:04-05:00",
+    "completed_at": "2026-12-21T20:30:29-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP and IBD closing chip performance, export bill already published, Nvidia leadership commentary and mixed semiconductor performance.",
-      "software_networking": "Checked closing AI software and cloud moves, AST SpaceMobile carrier partnership, and RF Industries earnings schedule; actual RFIL results not located.",
-      "power_grid": "Reviewed Amazon/Vistra nuclear feasibility coverage and PJM official December 22 capacity auction results schedule.",
-      "healthcare": "Reviewed SEC Sana filing, biotech catalyst and filings lists and Viking/AbbVie closing reports; principal material items already covered earlier.",
-      "international": "Reviewed BNY European and Asian market recaps, Reuters currency reporting, yen and China rate decisions.",
-      "oil_shipping": "Checked MARAD active Hormuz and Red Sea advisories, UKMTO/JMIC coverage, Bloomberg and Reuters oil transit and shipping risks, DTN settlements, refinery news, OFAC updated petroleum guidance, EIA inventory and SPR reports, CFTC positioning, Baker Hughes rig count and IEA outlook; searched API and OPEC without finding fresh figures. XLE and XOP quotes show gains but inconsistent timestamps and dividend-adjustment conventions prevent a firm relative-strength comparison.",
-      "macro_markets": "Reviewed AP and WSJ closing indexes, IBD breadth, Treasury yields, PCE and holiday earnings calendar; checked GM closing move and conflicting catalyst reports."
+      "semiconductors_ai": "Reviewed Reuters and IBD closing coverage of chip weakness and the previously published export bill, Nvidia and Anthropic; no additional policy milestone verified.",
+      "software_networking": "Checked closing cloud/software and satellite coverage, after-hours movers, and RF Industries' earnings filing and earnings-call reporting.",
+      "power_grid": "Reviewed PJM capacity-market schedule, previously reported nuclear developments, and Trane's acquisition announcement and SEC filing for cooling infrastructure.",
+      "healthcare": "Checked evening biotech movers and recent FDA and clinical announcements including Sana, Viking and PepGen; no new PepGen catalyst verified.",
+      "international": "Checked early Tuesday Asian market coverage, Monday Korea trading, currency and international market news; no fresh high-confidence ADR catalyst.",
+      "oil_shipping": "Checked Reuters crude updates, DTN, active MARAD advisories, UKMTO reporting, pipeline and refinery coverage, EIA December 16 inventory release, IEA outlook and Baker Hughes rig count; searched OFAC, DOE/SPR, API, CFTC and OPEC for newer changes. XLE closing quote and XOP intraday quotes were not synchronized; no additional physical crude-flow loss verified.",
+      "macro_markets": "Checked AP, Reuters, WSJ and Investing.com Monday closes, breadth, sector performance, yields and holiday-week data calendar; no new macro release since prior checks."
     },
     "items": [
       {
-        "id": "scout-20261221-1930-asts-carrier-partnership",
-        "observed_at": "2026-12-21T19:34:16-05:00",
-        "title": "AST SpaceMobile gains nearly 17% on US carrier satellite partnership",
-        "summary": "The AT&T, T-Mobile and Verizon joint venture selected AST SpaceMobile as its first direct-to-device satellite partner under an agreement in principle. Shares were reported at $32.83, up nearly 17% Monday. The deal is non-exclusive and requires definitive agreements; commercial service expected in 2027 depends on launches and regulatory approvals.",
+        "id": "scout-20261221-2030-rfil-earnings-cooling",
+        "observed_at": "2026-12-21T20:30:29-05:00",
+        "title": "RF Industries falls after hours despite record revenue and stronger annual earnings",
+        "summary": "RF Industries reported fiscal fourth-quarter revenue of $24.9 million, up 10%, and full-year operating income up 166%. Investing.com reported shares down 10.39% after hours to $8.02, citing weaker-than-expected revenue and quarterly gross margin pressure. Management said direct air cooling revenue exceeded its $10 million annual objective; future growth depends on customer deployment timing.",
         "tickers": [
-          "ASTS",
-          "T",
-          "TMUS",
-          "VZ"
+          "RFIL"
         ],
         "sectors": [
-          "Telecommunications",
-          "Satellite networking"
+          "Networking",
+          "Cooling infrastructure",
+          "Industrial technology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Near-close quote",
-            "value": "$32.83, +16.75% at 3:59 p.m. ET per Twelve Data; MarketWatch reports nearly 17%."
+            "label": "After-hours snapshot",
+            "value": "$8.02, down 10.39% from $8.95 regular close, per Investing.com; exact quote time not supplied."
           },
           {
-            "label": "Commercial status",
-            "value": "Agreement in principle; 13 satellites in orbit, according to carrier release."
+            "label": "Fiscal 2026 revenue",
+            "value": "$88.5 million, +10% year over year."
+          },
+          {
+            "label": "Q4 gross margin",
+            "value": "33.1%, versus 35.6% a year earlier."
           }
         ],
-        "key_finding": "Monitor definitive terms, launch cadence, coverage and funding needs; carrier selection is not guaranteed revenue.",
+        "key_finding": "Monitor cooling order conversion, margins and cash generation; annual GAAP net income benefited from a $3.7 million noncash tax benefit.",
         "sources": [
           {
-            "title": "AT&T joint venture announcement",
-            "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+            "title": "RF Industries filing via Stock Titan",
+            "url": "https://www.stocktitan.net/sec-filings/RFIL/8-k-r-f-industries-ltd-reports-material-event-a3af93ee2451.html"
           },
           {
-            "title": "Via Satellite independent coverage",
-            "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
+            "title": "Investing.com earnings-call coverage",
+            "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-rf-industries-posts-record-q4-2026-revenue-shares-fall-93CH-5099044"
           },
           {
-            "title": "MarketWatch share-price report",
-            "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701"
+            "title": "Company release via PublicNow",
+            "url": "https://www.publicnow.com/view/46ACF3330DBB29A62DBB56726B59158369013B43"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261221-2030-trane-cooling-acquisition",
+        "observed_at": "2026-12-21T20:30:29-05:00",
+        "title": "Trane's $6.75 billion Baltimore Aircoil deal expands data-center heat rejection capabilities",
+        "summary": "Trane announced a definitive agreement to buy Baltimore Aircoil for $6.75 billion, or $6.23 billion net of tax benefits. The acquisition adds heat rejection and hybrid cooling technology for industrial, commercial and data-center customers. Trane expects closing late in the second quarter of 2027, subject to approvals.",
+        "tickers": [
+          "TT"
+        ],
+        "sectors": [
+          "Data-center cooling",
+          "Industrial infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Net purchase multiple",
+            "value": "16.3 times estimated fiscal 2027 adjusted EBITDA, according to Trane."
           },
           {
-            "title": "Twelve Data near-close quote",
-            "url": "https://twelvedata.com/markets/366934/stock/nasdaq/asts/historical-data"
+            "label": "Financing",
+            "value": "Cash on hand and debt financing; closing conditional."
+          }
+        ],
+        "key_finding": "Monitor approvals, integration and actual cooling demand; the deal price highlights strategic interest but also creates execution and financing risk.",
+        "sources": [
+          {
+            "title": "Trane investor release",
+            "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx"
+          },
+          {
+            "title": "SEC acquisition filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tt-20261219.htm"
+          },
+          {
+            "title": "MarketBeat via Nasdaq",
+            "url": "https://www.nasdaq.com/articles/trane-technologies-bets-675-billion-data-center-cooling-baltimore-aircoil-deal"
+          },
+          {
+            "title": "Wall Street Journal independent coverage",
+            "url": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87"
           }
         ],
         "status": "new",
