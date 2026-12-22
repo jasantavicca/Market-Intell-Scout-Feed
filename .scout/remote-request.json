@@ -1,149 +1,150 @@
 {
-  "base": "6568e733fd4f950c65885efb914079d0984ed77e",
+  "base": "5d18aef30b6cb38a29f5b620fa9bf0cc05260e69",
   "sweep": {
-    "slot": "2026-12-22T11:30:00-05:00",
+    "slot": "2026-12-22T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T11:30:10-05:00",
-    "completed_at": "2026-12-22T11:30:58-05:00",
+    "started_at": "2026-12-22T12:30:45-05:00",
+    "completed_at": "2026-12-22T12:31:37-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP and MarketWatch regular-session semiconductor losses against earlier premarket feed; reviewed Israel government and independent reporting on Nebius contract.",
-      "software_networking": "Checked optical/networking selloff in StockTitan and Investopedia, Nebius cloud computing agreement and Paychex investor calendar; current Paychex results not located.",
-      "power_grid": "Checked PJM official maintenance notice for 2029/30 capacity auction posting this afternoon; no new auction results yet.",
-      "healthcare": "Reviewed RTT FDA decisions, AstraZeneca Phase III release and Cullinan Phase I release and 8-K, including early premarket quotes and safety limitations; Gilead already in feed.",
-      "international": "Reviewed Reuters and Sharecast European sector moves and Commerzbank official announcement and Reuters on leadership transition.",
-      "oil_shipping": "Reviewed MARAD active advisories, UKMTO reporting via ENGINE, AP and MarketWatch Brent/WTI updates, XLE/XOP stale or premarket quotes, EIA December 16 inventory and release schedule, December 18 rig count, IEA December report and ICE positioning via ENGINE; searched DOE/SPR, OFAC, API, CFTC and OPEC updates without finding fresh comparable data. No new physical shortfall verified.",
-      "macro_markets": "Reviewed AP regular-session breadth, yields and consumer confidence, MarketWatch Nasdaq decline, and TheStreet data calendar; consumer confidence already published."
+      "semiconductors_ai": "Reviewed regular-session chip losses in AP and Proactive coverage, congressional export-control implications and rare-earth rotation; exact new licensing effects remain uncertain.",
+      "software_networking": "Checked IBD Cloudflare and Appian moves, cybersecurity sector coverage and recent acquisition announcements; no distinct new company catalyst established.",
+      "power_grid": "Reviewed PJM auction timing after 4 p.m. ET, operator outage notices and prior grid adequacy warning; results not yet published.",
+      "healthcare": "Reviewed Gilead and Cullinan already in feed, BioAge Phase 2 SEC filing and RTT biotech headlines; no verified current BioAge quote.",
+      "international": "Reviewed Reuters European banking and defence gains versus chip weakness, Amrize activist disclosure and China retaliation expectations.",
+      "oil_shipping": "Checked Reuters, AP and MarketWatch oil snapshots, UKMTO reporting via Reuters, MARAD active Hormuz and Red Sea advisories, Saudi exports, refinery/port risks, EIA schedule, Baker Hughes rig count and ICE positioning; searched for fresh DOE/OFAC, API, CFTC, IEA/OPEC and XLE/XOP relative strength; no fresh comparable ETF quotes or new physical shortfall established.",
+      "macro_markets": "Reviewed US indexes and breadth, Treasury yields, official consumer confidence and Visa/Mastercard holiday spending, and next PCE release."
     },
     "items": [
       {
-        "id": "scout-20261222-1130-nebius-israel-compute",
-        "observed_at": "2026-12-22T11:30:58-05:00",
-        "title": "Nebius wins six-year Israeli AI compute agreement worth about $780 million",
-        "summary": "Israel's government announced a six-year agreement worth NIS 2.59 billion with Nebius for advanced Nvidia-based computing services. Service is expected from November 2027, with infrastructure abroad and an interim domestic option if necessary. The contract supports demand for rented AI compute, but the specific accelerator quantity and project margins were not disclosed.",
+        "id": "scout-20261222-1230-rare-earth-rotation",
+        "observed_at": "2026-12-22T12:31:37-05:00",
+        "title": "Rare-earth shares rally as chip export bill raises retaliation risk",
+        "summary": "MP Materials was reported up 7% to $38.32 in a 10:04 a.m. ET report, while other rare-earth shares also advanced. The move reflects expectations that China could retaliate against tighter US semiconductor export controls. New Chinese supply restrictions are not established by the equity rally.",
         "tickers": [
-          "NBIS",
-          "NVDA"
+          "MP",
+          "USAR"
         ],
         "sectors": [
-          "AI infrastructure",
-          "Cloud computing"
+          "Critical minerals",
+          "Semiconductors",
+          "International markets"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Contract value",
-            "value": "NIS 2.59 billion, approximately $780 million, over six years."
+            "label": "MP morning snapshot",
+            "value": "$38.32, about +7%, in 10:04 a.m. ET 24/7 Wall St. report; exact quote time not given."
           },
           {
-            "label": "Expected start",
-            "value": "November 2027; infrastructure location and accelerator quantity not disclosed."
+            "label": "Other reporting",
+            "value": "Business Insider reported broader rare-earth gains; snapshots differ."
           }
         ],
-        "key_finding": "Monitor capacity funding, installation, delivery dates and contract economics; total contract value is not immediate revenue.",
+        "key_finding": "Watch actual Chinese export licensing changes, magnet deliveries, production ramp and contract economics; a policy-driven rally is not evidence of realized earnings.",
         "sources": [
           {
-            "title": "Israeli government announcement",
-            "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
+            "title": "24/7 Wall St.",
+            "url": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/"
           },
           {
-            "title": "Globes",
-            "url": "https://en.globes.co.il/en/article-israel-to-buy-nis-26b-of-ai-computing-power-from-nebius-1001568461"
+            "title": "Business Insider",
+            "url": "https://www.businessinsider.com/chip-stocks-fall-export-curbs-bill-ai-nvda-amd-asml-2026-12"
           },
           {
-            "title": "CTech",
-            "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil"
+            "title": "InvestorIdeas",
+            "url": "https://www.investorideas.com/news/2026/mining/12224-mp-materials-nyse-mp-jumps-8-as-china-vows-chip-bill.asp"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261222-1130-cgem-autoimmune-data",
-        "observed_at": "2026-12-22T11:30:58-05:00",
-        "title": "Cullinan reports preliminary autoimmune remission data across three indications",
-        "summary": "Cullinan released preliminary Phase 1 CLN-978 results covering lupus, rheumatoid arthritis and Sjogren's disease. In the single-dose lupus cohort 8 of 22 achieved remission; in the multi-dose rheumatoid arthritis cohort 4 of 5 achieved remission. A Grade 3 neurotoxicity event was reported and resolved. Small cohorts and variable follow-up limit conclusions; Phase 2 expansion is planned in 2027.",
+        "id": "scout-20261222-1230-amrize-elliott",
+        "observed_at": "2026-12-22T12:31:37-05:00",
+        "title": "Elliott discloses 3.26% stake in North American cement supplier Amrize",
+        "summary": "Elliott says it intends to engage with Amrize's board and management on business focus and value creation. Reuters and Bloomberg report a 3.26% holding; Reuters reports US shares up more than 4% in extended trading after a decline of over 19% year to date. Amrize cut its annual guidance in October.",
         "tickers": [
-          "CGEM"
+          "AMRZ"
         ],
         "sectors": [
-          "Biotechnology",
-          "Healthcare"
+          "Industrial infrastructure",
+          "Building materials"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Clinical data",
-            "value": "Company release at 7:00 a.m. ET; safety analysis included 63 patients."
+            "label": "Stake",
+            "value": "3.26%, per Reuters and Bloomberg citing disclosure."
           },
           {
-            "label": "Earlier premarket quote",
-            "value": "Yahoo Finance reported $10.40, +17.38% at 6:16:21 a.m. ET, before results release; current regular-session move not established."
+            "label": "Earlier share reaction",
+            "value": "US extended trading +4% or more, Reuters 3:41 a.m. ET report; not a midday quote."
           }
         ],
-        "key_finding": "Monitor larger controlled trials, durability, safety and protocol changes; the pre-release quote does not measure reaction to the results.",
+        "key_finding": "Watch management's response, operating margins, construction demand and specific capital allocation proposals; no turnaround plan has been agreed.",
         "sources": [
           {
-            "title": "Company release via GlobeNewswire",
-            "url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html"
+            "title": "Elliott statement",
+            "url": "https://www.prnewswire.com/news-releases/elliott-management-statement-on-amrize-ltd-302973406.html"
           },
           {
-            "title": "8-K via Stock Titan",
-            "url": "https://www.stocktitan.net/sec-filings/CGEM/8-k-cullinan-therapeutics-inc-reports-material-event-ee3f1b77e767.html"
+            "title": "Reuters",
+            "url": "https://www.marketscreener.com/news/elliott-discloses-3-26-stake-in-amrize-says-shares-undervalued-ce7850d3de89f526"
           },
           {
-            "title": "Company release via ADVFN",
-            "url": "https://uk.advfn.com/stock-market/NASDAQ/CGEM/share-news/Cullinan-Therapeutics-Showcases-Deep-and-Durable-Clinical-Responses-Across-Three/99951664"
-          },
-          {
-            "title": "Yahoo Finance premarket snapshot",
-            "url": "https://finance.yahoo.com/quote/CGEM/sec-filing/"
+            "title": "Bloomberg",
+            "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/elliott-discloses-significant-stake-in-holcim-spinoff-amrize-1"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261222-1130-commerzbank-transition",
-        "observed_at": "2026-12-22T11:30:58-05:00",
-        "title": "Commerzbank leadership transition advances as UniCredit withdraws no-confidence motion",
-        "summary": "Commerzbank said its CEO, deputy CEO, CFO and HR chief offered binding termination agreements late December 21. UniCredit withdrew its proposed no-confidence vote. Executives remain until successors take office; agreements can be countersigned after the extraordinary general meeting. Reuters estimates a combined bank would have more than EUR1.3 trillion of assets.",
+        "id": "scout-20261222-1230-consumer-spending-divergence",
+        "observed_at": "2026-12-22T12:31:37-05:00",
+        "title": "Official confidence decline confirmed as holiday spending data show resilience",
+        "summary": "The Conference Board confirmed December confidence at 92.2, down 10.2 points. Visa's December 22 release reports holiday retail spending up 5% year over year, with online sales up 9.8%; AP reports Mastercard measured 5.7% growth. Nominal spending gains do not establish comparable real consumption growth.",
         "tickers": [
-          "UNCRY",
-          "CRZBY"
+          "V",
+          "MA"
         ],
         "sectors": [
-          "International markets",
-          "Banking"
+          "Macro",
+          "Consumer demand"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Leadership",
-            "value": "Four executives offered termination agreements; departures not yet effective."
+            "label": "Consumer confidence",
+            "value": "92.2 versus revised 102.4 in November, official release."
           },
           {
-            "label": "Next step",
-            "value": "Extraordinary general meeting in February, Reuters reports."
+            "label": "Holiday retail spending",
+            "value": "Visa +5.0% nominal, Mastercard +5.7% per AP; different methodologies."
           }
         ],
-        "key_finding": "Monitor new supervisory board, successor appointments, integration terms and regulatory approvals; combined asset scale does not establish merger returns.",
+        "key_finding": "Watch December 23 income and spending figures and real consumption; surveys and holiday sales capture different periods and measures.",
         "sources": [
           {
-            "title": "Commerzbank announcement",
-            "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html"
+            "title": "Conference Board",
+            "url": "https://www.conference-board.org/topics/consumer-confidence/?os=dioCDbCxO1a"
           },
           {
-            "title": "Reuters via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/commerzbank-ceo-and-three-board-members-agree-step-down-unicredit-takes-control"
+            "title": "Visa release",
+            "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/vca-2026-retail-spend-monitor.html"
           },
           {
-            "title": "Reuters via MarketScreener",
-            "url": "https://uk.marketscreener.com/news/commerzbank-ceo-and-three-board-members-agree-to-step-down-as-unicredit-takes-control-ce7850d3dd8aff27"
+            "title": "Associated Press",
+            "url": "https://apnews.com/article/92b5e74a89c5ac9f01c9c49f797cea67"
+          },
+          {
+            "title": "Reuters",
+            "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261222-1030-consumer-confidence-drop"
       }
     ]
   }
