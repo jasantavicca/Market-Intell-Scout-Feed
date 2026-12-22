@@ -1,8 +1,56 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T18:30:30-05:00",
-  "as_of_et": "December 21, 2026 at 06:30 PM UTC-05:00",
+  "generated_at": "2026-12-21T19:34:16-05:00",
+  "as_of_et": "December 21, 2026 at 07:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261221-1930-asts-carrier-partnership",
+      "observed_at": "2026-12-21T19:34:16-05:00",
+      "title": "AST SpaceMobile gains nearly 17% on US carrier satellite partnership",
+      "summary": "The AT&T, T-Mobile and Verizon joint venture selected AST SpaceMobile as its first direct-to-device satellite partner under an agreement in principle. Shares were reported at $32.83, up nearly 17% Monday. The deal is non-exclusive and requires definitive agreements; commercial service expected in 2027 depends on launches and regulatory approvals.",
+      "tickers": [
+        "ASTS",
+        "T",
+        "TMUS",
+        "VZ"
+      ],
+      "sectors": [
+        "Telecommunications",
+        "Satellite networking"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Near-close quote",
+          "value": "$32.83, +16.75% at 3:59 p.m. ET per Twelve Data; MarketWatch reports nearly 17%."
+        },
+        {
+          "label": "Commercial status",
+          "value": "Agreement in principle; 13 satellites in orbit, according to carrier release."
+        }
+      ],
+      "key_finding": "Monitor definitive terms, launch cadence, coverage and funding needs; carrier selection is not guaranteed revenue.",
+      "sources": [
+        {
+          "title": "AT&T joint venture announcement",
+          "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+        },
+        {
+          "title": "Via Satellite independent coverage",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
+        },
+        {
+          "title": "MarketWatch share-price report",
+          "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701"
+        },
+        {
+          "title": "Twelve Data near-close quote",
+          "url": "https://twelvedata.com/markets/366934/stock/nasdaq/asts/historical-data"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-1830-viking-abbvie-obesity",
       "observed_at": "2026-12-21T18:30:30-05:00",
@@ -197,62 +245,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261221-1530-chip-equipment-selloff"
-    },
-    {
-      "id": "scout-20261221-1630-vrxa-jnj-reversal",
-      "observed_at": "2026-12-21T16:33:37-05:00",
-      "title": "Veraxa reverses premarket gains despite Janssen research agreement",
-      "summary": "Veraxa disclosed a collaboration with Johnson & Johnson's Janssen unit for cancer therapeutics, with $35 million upfront including research funding and up to $1.112 billion in contingent milestones. Dow Jones reported a 13% premarket rise, but RTTNews reported a 22.99% decline at 11:56 a.m. ET. The reversal does not establish why investors sold.",
-      "tickers": [
-        "VRXA",
-        "JNJ"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Healthcare"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket",
-          "value": "Up 13% per Dow Jones at 8:24 a.m. ET"
-        },
-        {
-          "label": "Intraday",
-          "value": "Down 22.99% at $2.1872 per RTTNews at 11:56 a.m. ET"
-        },
-        {
-          "label": "Deal",
-          "value": "$35 million upfront including research funding; $1.112 billion potential milestones"
-        }
-      ],
-      "key_finding": "Track cash runway, research progress and milestone realization; the headline potential value is not guaranteed revenue.",
-      "sources": [
-        {
-          "title": "SEC Form 6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013635/veraxabiotechag_6k.htm"
-        },
-        {
-          "title": "RTTNews intraday report",
-          "url": "https://www.rttnews.com/3724771/veraxa-biotech-shares-decline-23-on-strategic-collaboration-with-johnson-johnson.aspx?type=corp"
-        },
-        {
-          "title": "Fierce Biotech",
-          "url": "https://www.fiercebiotech.com/biotech/jj-taps-antibody-biotech-veraxa-11b-deal-develop-differentiated-tces"
-        },
-        {
-          "title": "Dow Jones premarket report",
-          "url": "https://uk.marketscreener.com/news/veraxa-biotech-shares-jump-premarket-with-johnson-johnson-collaboration-ce7850d3d88ff72d"
-        },
-        {
-          "title": "Company filing via Stock Titan",
-          "url": "https://www.stocktitan.net/sec-filings/VRXA/6-k-veraxa-biotech-ag-post-de-spac-current-report-foreign-issuer-2173c251735a.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T18:30:30-05:00",
+  "last_checked_at": "2026-12-21T19:34:16-05:00",
   "last_check_status": "new_findings"
 }
