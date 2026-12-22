@@ -1,8 +1,100 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T12:31:37-05:00",
-  "as_of_et": "December 22, 2026 at 12:31 PM UTC-05:00",
+  "generated_at": "2026-12-22T13:35:17-05:00",
+  "as_of_et": "December 22, 2026 at 01:35 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-1330-nvda-credit-downgrade",
+      "observed_at": "2026-12-22T13:35:17-05:00",
+      "title": "Nvidia credit rating cut to AA- with negative outlook",
+      "summary": "S&P Global Ratings lowered Nvidia from AA to AA- at 12:02 p.m. ET, citing heightened management and governance risk. The Wall Street Journal reported shares down about 5% following the announcement, amid the broader chip export-control selloff. Internal-control weaknesses and ongoing investigations add a distinct company-specific risk; no financial misstatement or final finding of violations is established by the downgrade.",
+      "tickers": [
+        "NVDA"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Credit"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Rating",
+          "value": "AA- from AA; negative outlook, S&P action December 22."
+        },
+        {
+          "label": "Equity reaction",
+          "value": "WSJ reported about -5% after the announcement; exact quote time unavailable."
+        }
+      ],
+      "key_finding": "Monitor investigation outcomes, board oversight, remediation, credit spreads and actual order exposure; AA- remains investment grade.",
+      "sources": [
+        {
+          "title": "S&P Global Ratings actions",
+          "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/ratings-actions"
+        },
+        {
+          "title": "S&P press releases",
+          "url": "https://www.spglobal.com/ratings/en/regulatory/press-releases?Action=&Emails=&Forum="
+        },
+        {
+          "title": "Wall Street Journal",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/s-p-lowers-nvidia-credit-rating-to-aa--7VkLbKjZdoDseq1rS5sD"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://ng.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-2873433"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1330-eda-optical-selloff",
+      "observed_at": "2026-12-22T13:35:17-05:00",
+      "title": "AI selloff spreads to chip design software and optical networking suppliers",
+      "summary": "MarketWatch reported Coherent down nearly 15% and Cadence nearly 11% in regular trading. Stock Titan's 11:01 a.m. ET data showed Coherent down 13.66%, Cadence 10.31%, Synopsys 8.47% and Lumentum 9.70%. Export controls and potential restrictions on remote access to AI compute are weighing on expectations across the supply chain, not just GPU vendors.",
+      "tickers": [
+        "COHR",
+        "CDNS",
+        "SNPS",
+        "LITE",
+        "MRVL"
+      ],
+      "sectors": [
+        "Software",
+        "Networking",
+        "Semiconductors"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "11:01 a.m. ET regular session",
+          "value": "COHR -13.66%, CDNS -10.31%, SNPS -8.47%, LITE -9.70%, per Stock Titan."
+        },
+        {
+          "label": "Independent report",
+          "value": "MarketWatch reported COHR nearly -15% and CDNS nearly -11%; exact quote time unavailable."
+        }
+      ],
+      "key_finding": "Watch final rules, optical orders, EDA license renewals and customer concentration; equity declines do not quantify lost sales.",
+      "sources": [
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/cadence-heads-for-worst-day-since-2020-K3IA8pNyn9y4L2hYw7U0"
+        },
+        {
+          "title": "Stock Titan timestamped data",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+        },
+        {
+          "title": "Proactive regular-session coverage",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/markets-live-wall-street-futures-114700731.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261222-1230-rare-earth-rotation",
       "observed_at": "2026-12-22T12:31:37-05:00",
@@ -132,95 +224,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261222-1030-consumer-confidence-drop"
-    },
-    {
-      "id": "scout-20261222-1130-nebius-israel-compute",
-      "observed_at": "2026-12-22T11:30:58-05:00",
-      "title": "Nebius wins six-year Israeli AI compute agreement worth about $780 million",
-      "summary": "Israel's government announced a six-year agreement worth NIS 2.59 billion with Nebius for advanced Nvidia-based computing services. Service is expected from November 2027, with infrastructure abroad and an interim domestic option if necessary. The contract supports demand for rented AI compute, but the specific accelerator quantity and project margins were not disclosed.",
-      "tickers": [
-        "NBIS",
-        "NVDA"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Cloud computing"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Contract value",
-          "value": "NIS 2.59 billion, approximately $780 million, over six years."
-        },
-        {
-          "label": "Expected start",
-          "value": "November 2027; infrastructure location and accelerator quantity not disclosed."
-        }
-      ],
-      "key_finding": "Monitor capacity funding, installation, delivery dates and contract economics; total contract value is not immediate revenue.",
-      "sources": [
-        {
-          "title": "Israeli government announcement",
-          "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
-        },
-        {
-          "title": "Globes",
-          "url": "https://en.globes.co.il/en/article-israel-to-buy-nis-26b-of-ai-computing-power-from-nebius-1001568461"
-        },
-        {
-          "title": "CTech",
-          "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1130-cgem-autoimmune-data",
-      "observed_at": "2026-12-22T11:30:58-05:00",
-      "title": "Cullinan reports preliminary autoimmune remission data across three indications",
-      "summary": "Cullinan released preliminary Phase 1 CLN-978 results covering lupus, rheumatoid arthritis and Sjogren's disease. In the single-dose lupus cohort 8 of 22 achieved remission; in the multi-dose rheumatoid arthritis cohort 4 of 5 achieved remission. A Grade 3 neurotoxicity event was reported and resolved. Small cohorts and variable follow-up limit conclusions; Phase 2 expansion is planned in 2027.",
-      "tickers": [
-        "CGEM"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Healthcare"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Clinical data",
-          "value": "Company release at 7:00 a.m. ET; safety analysis included 63 patients."
-        },
-        {
-          "label": "Earlier premarket quote",
-          "value": "Yahoo Finance reported $10.40, +17.38% at 6:16:21 a.m. ET, before results release; current regular-session move not established."
-        }
-      ],
-      "key_finding": "Monitor larger controlled trials, durability, safety and protocol changes; the pre-release quote does not measure reaction to the results.",
-      "sources": [
-        {
-          "title": "Company release via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html"
-        },
-        {
-          "title": "8-K via Stock Titan",
-          "url": "https://www.stocktitan.net/sec-filings/CGEM/8-k-cullinan-therapeutics-inc-reports-material-event-ee3f1b77e767.html"
-        },
-        {
-          "title": "Company release via ADVFN",
-          "url": "https://uk.advfn.com/stock-market/NASDAQ/CGEM/share-news/Cullinan-Therapeutics-Showcases-Deep-and-Durable-Clinical-Responses-Across-Three/99951664"
-        },
-        {
-          "title": "Yahoo Finance premarket snapshot",
-          "url": "https://finance.yahoo.com/quote/CGEM/sec-filing/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T12:31:37-05:00",
+  "last_checked_at": "2026-12-22T13:35:17-05:00",
   "last_check_status": "new_findings"
 }
