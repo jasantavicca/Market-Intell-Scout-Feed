@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-22T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "25b58d366c6347ada5eaf2de279c2f82",
+  "started_at": "2026-12-22T17:30:05-05:00",
+  "completed_at": "2026-12-22T17:30:31-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "02f56be41ebe450c4937f25188dfca6dbfe61c96",
+  "feed_blob_sha": "de305f396ed042b587a24b45c23b9398dd1e4f6f",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261222-1730-pjm-capacity-shortfall",
+      "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+      "final_url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261222-1730-oil-settlement-energy-relative-strength",
+      "url": "https://themarkethour.com/commodities/oil-prices-jump-brent-93-90-wti-84-34-middle-east-attacks-dec-22-2026",
+      "final_url": "https://themarkethour.com/commodities/oil-prices-jump-brent-93-90-wti-84-34-middle-east-attacks-dec-22-2026",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

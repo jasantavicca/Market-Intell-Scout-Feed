@@ -1,8 +1,106 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T16:30:29-05:00",
-  "as_of_et": "December 22, 2026 at 04:30 PM UTC-05:00",
+  "generated_at": "2026-12-22T17:30:31-05:00",
+  "as_of_et": "December 22, 2026 at 05:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-1730-pjm-capacity-shortfall",
+      "observed_at": "2026-12-22T17:30:31-05:00",
+      "title": "PJM capacity auction shortfall more than doubles as price reaches cap again",
+      "summary": "PJM reported its 2029/2030 auction secured 131,466 MW of accredited capacity, with total commitments falling 16,313 MW short of its reliability requirement. Prices cleared at $337.83 per MW-day, the federally approved cap. PJM cited growing data-center demand, lower offered capacity and reduced accreditation. The shortfall is a forward reserve projection, not an immediate electricity deficit.",
+      "tickers": [],
+      "sectors": [
+        "Power infrastructure",
+        "Utilities",
+        "Data-center power"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "2029/30 reliability shortfall",
+          "value": "16,313 MW versus about 6,800 MW in the prior auction, PJM."
+        },
+        {
+          "label": "Capacity clearing price",
+          "value": "$337.83/MW-day UCAP; capped."
+        },
+        {
+          "label": "Total regional reserve margin",
+          "value": "8.0% versus 20.4% target; PJM reports 1,344 MW of new generation and uprates cleared."
+        }
+      ],
+      "key_finding": "Monitor FERC approval of the proposed March backstop procurement, generation interconnection and large-load supply arrangements. Capacity prices do not translate directly into retail bill increases.",
+      "sources": [
+        {
+          "title": "PJM official December 22 auction announcement",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        },
+        {
+          "title": "Independent pre-auction context",
+          "url": "https://www.tokenpost.com/news/business/80171"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1730-oil-settlement-energy-relative-strength",
+      "observed_at": "2026-12-22T17:30:31-05:00",
+      "title": "Crude settles over 3% higher while energy equities outperform",
+      "summary": "Dow Jones reported Brent settled at $93.90 and WTI at $84.34, both up more than 3%, amid renewed Middle East shipping and infrastructure risks. XOP and XLE gained roughly 2% and 1.5% respectively, contrasting with a declining S&P 500. Fresh physical supply losses remain unverified and the December 22 API inventory figure was not available in checked calendars.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported futures settlements",
+          "value": "Brent $93.90 (+3.6%); WTI $84.34 (+3.3%), Dow Jones; Market Hour reports matching figures."
+        },
+        {
+          "label": "Energy equities",
+          "value": "The Salient reports XLE +1.5%, XOP +2.0%; Investing.com reports XOP +2.11% at close."
+        },
+        {
+          "label": "Inventory",
+          "value": "December 22 API figure unavailable in checked calendars; next EIA report December 23."
+        }
+      ],
+      "key_finding": "Monitor actual crude loadings, arrivals, war-risk costs and inventory releases. Thin holiday liquidity and geopolitical risk premium may amplify price moves without a corresponding physical shortage.",
+      "sources": [
+        {
+          "title": "Market Hour settlement and energy coverage",
+          "url": "https://themarkethour.com/commodities/oil-prices-jump-brent-93-90-wti-84-34-middle-east-attacks-dec-22-2026"
+        },
+        {
+          "title": "Dow Jones settlement report",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f"
+        },
+        {
+          "title": "Energy sector closing comparison",
+          "url": "https://the-salient.com/markets?range=1M"
+        },
+        {
+          "title": "Investing.com XOP closing data",
+          "url": "https://ca.investing.com/etfs/spdr-s-p-oil--gas-explor---product-historical-data"
+        },
+        {
+          "title": "MARAD current advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        },
+        {
+          "title": "API calendar",
+          "url": "https://tradingeconomics.com/united-states/api-crude-oil-stock-change"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261222-1530-widepoint-contract-reaward",
       "observed_at": "2026-12-22T15:35:47-05:00",
@@ -150,93 +248,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1430-market-breadth-divergence",
-      "observed_at": "2026-12-22T14:30:22-05:00",
-      "title": "Positive S&P 500 breadth contrasts with concentrated AI selloff",
-      "summary": "TheStreet reported 56% of S&P 500 constituents advancing at about 12:25 p.m. ET, while Nasdaq decliners substantially outnumbered advancers. MarketWatch separately reported more than 300 S&P 500 stocks rising despite a 0.6% index decline in Tuesday afternoon trading. The divergence suggests concentrated technology weakness rather than universal selling; it does not establish a durable rotation.",
-      "tickers": [
-        "SPY",
-        "QQQ"
-      ],
-      "sectors": [
-        "Macro",
-        "Market breadth",
-        "Technology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "12:25 p.m. ET breadth",
-          "value": "56% of S&P 500 stocks higher; Nasdaq 62.9% declining versus 32.6% advancing, TheStreet citing StockCharts."
-        },
-        {
-          "label": "Afternoon independent report",
-          "value": "Over 300 S&P 500 stocks advancing while index down 0.6%, MarketWatch; precise time unavailable."
-        }
-      ],
-      "key_finding": "Watch equal-weight versus capitalization-weighted benchmarks, sector breadth and tomorrow's inflation and spending data to test whether the divergence persists.",
-      "sources": [
-        {
-          "title": "TheStreet intraday market coverage",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
-        },
-        {
-          "title": "MarketWatch breadth report",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/s-p-500-sees-strong-breadth-despite-falling-RslSaKcHYvrRviOZhhrC"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1330-nvda-credit-downgrade",
-      "observed_at": "2026-12-22T13:35:17-05:00",
-      "title": "Nvidia credit rating cut to AA- with negative outlook",
-      "summary": "S&P Global Ratings lowered Nvidia from AA to AA- at 12:02 p.m. ET, citing heightened management and governance risk. The Wall Street Journal reported shares down about 5% following the announcement, amid the broader chip export-control selloff. Internal-control weaknesses and ongoing investigations add a distinct company-specific risk; no financial misstatement or final finding of violations is established by the downgrade.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Credit"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Rating",
-          "value": "AA- from AA; negative outlook, S&P action December 22."
-        },
-        {
-          "label": "Equity reaction",
-          "value": "WSJ reported about -5% after the announcement; exact quote time unavailable."
-        }
-      ],
-      "key_finding": "Monitor investigation outcomes, board oversight, remediation, credit spreads and actual order exposure; AA- remains investment grade.",
-      "sources": [
-        {
-          "title": "S&P Global Ratings actions",
-          "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/ratings-actions"
-        },
-        {
-          "title": "S&P press releases",
-          "url": "https://www.spglobal.com/ratings/en/regulatory/press-releases?Action=&Emails=&Forum="
-        },
-        {
-          "title": "Wall Street Journal",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/s-p-lowers-nvidia-credit-rating-to-aa--7VkLbKjZdoDseq1rS5sD"
-        },
-        {
-          "title": "Investing.com",
-          "url": "https://ng.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-2873433"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T16:30:29-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-22T17:30:31-05:00",
+  "last_check_status": "new_findings"
 }
