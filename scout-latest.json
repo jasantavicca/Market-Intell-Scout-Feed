@@ -1,8 +1,97 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T13:35:17-05:00",
-  "as_of_et": "December 22, 2026 at 01:35 PM UTC-05:00",
+  "generated_at": "2026-12-22T14:30:22-05:00",
+  "as_of_et": "December 22, 2026 at 02:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-1430-eose-tax-credit-liquidity",
+      "observed_at": "2026-12-22T14:30:22-05:00",
+      "title": "Eos Energy tax-credit monetization adds liquidity but shares reverse early gain",
+      "summary": "Eos announced expected net proceeds of $135–148.5 million from selling production tax credits, with about $27 million already received and quarterly installments through May 2028. Raymond James/Barchart quoted shares at $1.335, down 3.96% at 12:40 p.m. ET, after early gains. Q3 gross margin remained negative 53%, so financing relief does not establish profitable production.",
+      "tickers": [
+        "EOSE"
+      ],
+      "sectors": [
+        "Grid storage",
+        "Manufacturing",
+        "Power infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Net proceeds",
+          "value": "$135–148.5 million conditional on qualifying credits; $27 million received, company announcement."
+        },
+        {
+          "label": "12:40 p.m. ET snapshot",
+          "value": "$1.335, -3.96%, Raymond James/Barchart."
+        },
+        {
+          "label": "Q3 gross margin",
+          "value": "-53%, company November 5 release."
+        }
+      ],
+      "key_finding": "Monitor production yields, credit generation, cash burn and gross margin improvement; cash proceeds are not product revenue.",
+      "sources": [
+        {
+          "title": "Eos investor release",
+          "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-receive-1485-million-net-proceeds-through-sale"
+        },
+        {
+          "title": "Raymond James/Barchart quote",
+          "url": "https://raymondjames.websol.barchart.com/?0=NEWS&1_selected=stockQuote&module=stockDetail&region=US&symbol=EOSE"
+        },
+        {
+          "title": "Eos Q3 results",
+          "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827"
+        },
+        {
+          "title": "GuruFocus premarket report",
+          "url": "https://www.gurufocus.com/news/9267706/eose-shares-rise-on-150m-fortune-500-tax-credit-deal"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1430-market-breadth-divergence",
+      "observed_at": "2026-12-22T14:30:22-05:00",
+      "title": "Positive S&P 500 breadth contrasts with concentrated AI selloff",
+      "summary": "TheStreet reported 56% of S&P 500 constituents advancing at about 12:25 p.m. ET, while Nasdaq decliners substantially outnumbered advancers. MarketWatch separately reported more than 300 S&P 500 stocks rising despite a 0.6% index decline in Tuesday afternoon trading. The divergence suggests concentrated technology weakness rather than universal selling; it does not establish a durable rotation.",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "sectors": [
+        "Macro",
+        "Market breadth",
+        "Technology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:25 p.m. ET breadth",
+          "value": "56% of S&P 500 stocks higher; Nasdaq 62.9% declining versus 32.6% advancing, TheStreet citing StockCharts."
+        },
+        {
+          "label": "Afternoon independent report",
+          "value": "Over 300 S&P 500 stocks advancing while index down 0.6%, MarketWatch; precise time unavailable."
+        }
+      ],
+      "key_finding": "Watch equal-weight versus capitalization-weighted benchmarks, sector breadth and tomorrow's inflation and spending data to test whether the divergence persists.",
+      "sources": [
+        {
+          "title": "TheStreet intraday market coverage",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        },
+        {
+          "title": "MarketWatch breadth report",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/s-p-500-sees-strong-breadth-despite-falling-RslSaKcHYvrRviOZhhrC"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261222-1330-nvda-credit-downgrade",
       "observed_at": "2026-12-22T13:35:17-05:00",
@@ -137,95 +226,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1230-amrize-elliott",
-      "observed_at": "2026-12-22T12:31:37-05:00",
-      "title": "Elliott discloses 3.26% stake in North American cement supplier Amrize",
-      "summary": "Elliott says it intends to engage with Amrize's board and management on business focus and value creation. Reuters and Bloomberg report a 3.26% holding; Reuters reports US shares up more than 4% in extended trading after a decline of over 19% year to date. Amrize cut its annual guidance in October.",
-      "tickers": [
-        "AMRZ"
-      ],
-      "sectors": [
-        "Industrial infrastructure",
-        "Building materials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Stake",
-          "value": "3.26%, per Reuters and Bloomberg citing disclosure."
-        },
-        {
-          "label": "Earlier share reaction",
-          "value": "US extended trading +4% or more, Reuters 3:41 a.m. ET report; not a midday quote."
-        }
-      ],
-      "key_finding": "Watch management's response, operating margins, construction demand and specific capital allocation proposals; no turnaround plan has been agreed.",
-      "sources": [
-        {
-          "title": "Elliott statement",
-          "url": "https://www.prnewswire.com/news-releases/elliott-management-statement-on-amrize-ltd-302973406.html"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.marketscreener.com/news/elliott-discloses-3-26-stake-in-amrize-says-shares-undervalued-ce7850d3de89f526"
-        },
-        {
-          "title": "Bloomberg",
-          "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/elliott-discloses-significant-stake-in-holcim-spinoff-amrize-1"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1230-consumer-spending-divergence",
-      "observed_at": "2026-12-22T12:31:37-05:00",
-      "title": "Official confidence decline confirmed as holiday spending data show resilience",
-      "summary": "The Conference Board confirmed December confidence at 92.2, down 10.2 points. Visa's December 22 release reports holiday retail spending up 5% year over year, with online sales up 9.8%; AP reports Mastercard measured 5.7% growth. Nominal spending gains do not establish comparable real consumption growth.",
-      "tickers": [
-        "V",
-        "MA"
-      ],
-      "sectors": [
-        "Macro",
-        "Consumer demand"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Consumer confidence",
-          "value": "92.2 versus revised 102.4 in November, official release."
-        },
-        {
-          "label": "Holiday retail spending",
-          "value": "Visa +5.0% nominal, Mastercard +5.7% per AP; different methodologies."
-        }
-      ],
-      "key_finding": "Watch December 23 income and spending figures and real consumption; surveys and holiday sales capture different periods and measures.",
-      "sources": [
-        {
-          "title": "Conference Board",
-          "url": "https://www.conference-board.org/topics/consumer-confidence/?os=dioCDbCxO1a"
-        },
-        {
-          "title": "Visa release",
-          "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/vca-2026-retail-spend-monitor.html"
-        },
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/92b5e74a89c5ac9f01c9c49f797cea67"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261222-1030-consumer-confidence-drop"
     }
   ],
-  "last_checked_at": "2026-12-22T13:35:17-05:00",
+  "last_checked_at": "2026-12-22T14:30:22-05:00",
   "last_check_status": "new_findings"
 }
