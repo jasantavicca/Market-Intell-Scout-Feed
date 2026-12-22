@@ -1,165 +1,64 @@
 {
-  "base": "e1910ddccf33ef24369fa759db339972b00c517d",
+  "base": "7c540a666eb917588738e06b0f53ed2421785b48",
   "sweep": {
-    "slot": "2026-12-21T18:30:00-05:00",
+    "slot": "2026-12-21T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-21T18:30:04-05:00",
-    "completed_at": "2026-12-21T18:30:30-05:00",
+    "started_at": "2026-12-21T19:33:34-05:00",
+    "completed_at": "2026-12-21T19:34:16-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and IBD reports of chip trading, Nvidia closing move and leadership commentary; House passage is already in the feed.",
-      "software_networking": "Reviewed cybersecurity, Anthropic closing reversal, cloud and networking movers and after-hours screens; no new independently supported after-hours catalyst.",
-      "power_grid": "Reviewed Amazon/Vistra feasibility coverage, Ohio consumer counsel's PJM auction concerns and Sprott/Yellow Cake combination reports.",
-      "healthcare": "Reviewed FDA releases, AbbVie licensing, Viking closing dislocation, Altimmune designation and other biotech catalysts.",
-      "international": "Reviewed AP and Reuters Asian/European market reports, Japan and SoftBank, and GM Brazil plant investment with local government confirmation.",
-      "oil_shipping": "Reviewed UKMTO incident reporting via Gulf News, MARAD Red Sea advisory, JMIC search, DTN and Dow Jones oil settlement reports, XLE/XOP intraday snapshots, December 16 EIA stocks, December 18 rig count, IEA outlook; searched OFAC, DOE/SPR, API, CFTC, OPEC and pipeline/refinery updates but did not obtain fresh specific readings for all. ETF quotes not synchronized.",
-      "macro_markets": "Reviewed AP and IBD closing index reports, Treasury yields, breadth and holiday data schedule; no distinct new macro catalyst."
+      "semiconductors_ai": "Reviewed AP and IBD closing chip performance, export bill already published, Nvidia leadership commentary and mixed semiconductor performance.",
+      "software_networking": "Checked closing AI software and cloud moves, AST SpaceMobile carrier partnership, and RF Industries earnings schedule; actual RFIL results not located.",
+      "power_grid": "Reviewed Amazon/Vistra nuclear feasibility coverage and PJM official December 22 capacity auction results schedule.",
+      "healthcare": "Reviewed SEC Sana filing, biotech catalyst and filings lists and Viking/AbbVie closing reports; principal material items already covered earlier.",
+      "international": "Reviewed BNY European and Asian market recaps, Reuters currency reporting, yen and China rate decisions.",
+      "oil_shipping": "Checked MARAD active Hormuz and Red Sea advisories, UKMTO/JMIC coverage, Bloomberg and Reuters oil transit and shipping risks, DTN settlements, refinery news, OFAC updated petroleum guidance, EIA inventory and SPR reports, CFTC positioning, Baker Hughes rig count and IEA outlook; searched API and OPEC without finding fresh figures. XLE and XOP quotes show gains but inconsistent timestamps and dividend-adjustment conventions prevent a firm relative-strength comparison.",
+      "macro_markets": "Reviewed AP and WSJ closing indexes, IBD breadth, Treasury yields, PCE and holiday earnings calendar; checked GM closing move and conflicting catalyst reports."
     },
     "items": [
       {
-        "id": "scout-20261221-1830-viking-abbvie-obesity",
-        "observed_at": "2026-12-21T18:30:30-05:00",
-        "title": "Viking falls roughly 27% after AbbVie licenses rival obesity candidate",
-        "summary": "Viking shares closed about 27% lower after AbbVie announced licensing rights outside Greater China to Raynovent's experimental GLP-1/GIP candidates, including RAY1225. AbbVie will pay $150 million upfront and up to $2.05 billion in milestones. The move is consistent with reduced takeover expectations and increased competitive pressure; Viking's clinical development remains the key independent test.",
+        "id": "scout-20261221-1930-asts-carrier-partnership",
+        "observed_at": "2026-12-21T19:34:16-05:00",
+        "title": "AST SpaceMobile gains nearly 17% on US carrier satellite partnership",
+        "summary": "The AT&T, T-Mobile and Verizon joint venture selected AST SpaceMobile as its first direct-to-device satellite partner under an agreement in principle. Shares were reported at $32.83, up nearly 17% Monday. The deal is non-exclusive and requires definitive agreements; commercial service expected in 2027 depends on launches and regulatory approvals.",
         "tickers": [
-          "VKTX",
-          "ABBV",
-          "LLY",
-          "NVO"
+          "ASTS",
+          "T",
+          "TMUS",
+          "VZ"
         ],
         "sectors": [
-          "Biotechnology",
-          "Obesity therapeutics"
+          "Telecommunications",
+          "Satellite networking"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "December 21 closing move",
-            "value": "Approximately -27%; Investing.com history reports $28.255, -27.14%."
+            "label": "Near-close quote",
+            "value": "$32.83, +16.75% at 3:59 p.m. ET per Twelve Data; MarketWatch reports nearly 17%."
           },
           {
-            "label": "AbbVie agreement",
-            "value": "$150 million upfront; up to $2.05 billion in contingent milestones plus royalties."
+            "label": "Commercial status",
+            "value": "Agreement in principle; 13 satellites in orbit, according to carrier release."
           }
         ],
-        "key_finding": "Monitor Viking's late-stage VK2735 trial results, financing needs and any actual partnership disclosures; takeover speculation is not a confirmed asset value.",
+        "key_finding": "Monitor definitive terms, launch cadence, coverage and funding needs; carrier selection is not guaranteed revenue.",
         "sources": [
           {
-            "title": "AbbVie announcement",
-            "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR"
+            "title": "AT&T joint venture announcement",
+            "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
           },
           {
-            "title": "Investing.com historical quotes",
-            "url": "https://www.investing.com/equities/viking-therapeutics-inc-historical-data"
+            "title": "Via Satellite independent coverage",
+            "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
           },
           {
-            "title": "Yahoo Finance reporting",
-            "url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html"
+            "title": "MarketWatch share-price report",
+            "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701"
           },
           {
-            "title": "IBD closing market report",
-            "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-1830-oil-shipping-settlement",
-        "observed_at": "2026-12-21T18:30:30-05:00",
-        "title": "Crude settles higher as renewed shipping risk offsets surplus concerns",
-        "summary": "January WTI expired at $81.94 and DTN reported February WTI settling at $81.67. Dow Jones reported February Brent at $90.61. Gulf News reported a UKMTO warning following a December 20 bulk-carrier incident in Hormuz. These are evidence of transit risk and market response, not proof of a new physical oil shortfall.",
-        "tickers": [
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "January WTI settlement",
-            "value": "$81.94, approximately +0.85%; expiring contract."
-          },
-          {
-            "label": "February WTI",
-            "value": "DTN reports $81.67, +1.21%; Dow Jones reports a different February snapshot."
-          },
-          {
-            "label": "Shipping signal",
-            "value": "UKMTO warning 256-26 following reported December 20 incident."
-          }
-        ],
-        "key_finding": "Track actual oil loadings, arrivals, freight and insurance, and February WTI rather than the expired January contract.",
-        "sources": [
-          {
-            "title": "DTN settlement report",
-            "url": "https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/21/oil-futures-tanker-strikes-offset"
-          },
-          {
-            "title": "Gulf News on UKMTO warning",
-            "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
-          },
-          {
-            "title": "Dow Jones settlement report",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
-          },
-          {
-            "title": "Reuters oil market coverage",
-            "url": "https://ca.marketscreener.com/news/oil-stable-as-caution-remains-over-middle-east-backdrop-ce7850d2de81f422"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261221-1830-uranium-fund-combination",
-        "observed_at": "2026-12-21T18:30:30-05:00",
-        "title": "Uranium funds' proposed combination highlights discount to asset values",
-        "summary": "Sprott and Yellow Cake confirmed advanced discussions on December 18 over a possible all-share combination that could create a roughly $10 billion physical uranium vehicle. December 21 Dow Jones coverage highlighted Jefferies' observation of a discount to underlying uranium prices. The combination is not a firm offer, and the discount may persist.",
-        "tickers": [
-          "SII",
-          "SRUUF",
-          "YCA"
-        ],
-        "sectors": [
-          "Uranium",
-          "Nuclear power"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Illustrative assets",
-            "value": "Approximately $10 billion combined."
-          },
-          {
-            "label": "Illustrative Yellow Cake value",
-            "value": "£5.81 per share versus £5.25 on December 17."
-          },
-          {
-            "label": "Decision deadline",
-            "value": "January 15, 2027, absent an extension."
-          }
-        ],
-        "key_finding": "Monitor firm offer terms, NAV discounts, shareholder approvals and actual uranium supply-demand data; consolidation alone does not establish a rise in uranium prices.",
-        "sources": [
-          {
-            "title": "Sprott announcement",
-            "url": "https://www.globenewswire.com/news-release/2026/12/18/3424284/0/en/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination.html"
-          },
-          {
-            "title": "Reuters via LSE",
-            "url": "https://www.lse.co.uk/news/yellow-cake-and-sput-in-talks-to-create-10-billion-uranium-fund-ekpv99vrpzjsifo.html"
-          },
-          {
-            "title": "Dow Jones December 21 market talk",
-            "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-02ebc4c7"
-          },
-          {
-            "title": "Sprott filing via Stock Titan",
-            "url": "https://www.stocktitan.net/sec-filings/SII/6-k-sprott-inc-current-report-foreign-issuer-797fd2e980e3.html"
+            "title": "Twelve Data near-close quote",
+            "url": "https://twelvedata.com/markets/366934/stock/nasdaq/asts/historical-data"
           }
         ],
         "status": "new",
