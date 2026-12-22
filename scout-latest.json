@@ -1,8 +1,138 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T11:30:58-05:00",
-  "as_of_et": "December 22, 2026 at 11:30 AM UTC-05:00",
+  "generated_at": "2026-12-22T12:31:37-05:00",
+  "as_of_et": "December 22, 2026 at 12:31 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-1230-rare-earth-rotation",
+      "observed_at": "2026-12-22T12:31:37-05:00",
+      "title": "Rare-earth shares rally as chip export bill raises retaliation risk",
+      "summary": "MP Materials was reported up 7% to $38.32 in a 10:04 a.m. ET report, while other rare-earth shares also advanced. The move reflects expectations that China could retaliate against tighter US semiconductor export controls. New Chinese supply restrictions are not established by the equity rally.",
+      "tickers": [
+        "MP",
+        "USAR"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "Semiconductors",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "MP morning snapshot",
+          "value": "$38.32, about +7%, in 10:04 a.m. ET 24/7 Wall St. report; exact quote time not given."
+        },
+        {
+          "label": "Other reporting",
+          "value": "Business Insider reported broader rare-earth gains; snapshots differ."
+        }
+      ],
+      "key_finding": "Watch actual Chinese export licensing changes, magnet deliveries, production ramp and contract economics; a policy-driven rally is not evidence of realized earnings.",
+      "sources": [
+        {
+          "title": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/"
+        },
+        {
+          "title": "Business Insider",
+          "url": "https://www.businessinsider.com/chip-stocks-fall-export-curbs-bill-ai-nvda-amd-asml-2026-12"
+        },
+        {
+          "title": "InvestorIdeas",
+          "url": "https://www.investorideas.com/news/2026/mining/12224-mp-materials-nyse-mp-jumps-8-as-china-vows-chip-bill.asp"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1230-amrize-elliott",
+      "observed_at": "2026-12-22T12:31:37-05:00",
+      "title": "Elliott discloses 3.26% stake in North American cement supplier Amrize",
+      "summary": "Elliott says it intends to engage with Amrize's board and management on business focus and value creation. Reuters and Bloomberg report a 3.26% holding; Reuters reports US shares up more than 4% in extended trading after a decline of over 19% year to date. Amrize cut its annual guidance in October.",
+      "tickers": [
+        "AMRZ"
+      ],
+      "sectors": [
+        "Industrial infrastructure",
+        "Building materials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Stake",
+          "value": "3.26%, per Reuters and Bloomberg citing disclosure."
+        },
+        {
+          "label": "Earlier share reaction",
+          "value": "US extended trading +4% or more, Reuters 3:41 a.m. ET report; not a midday quote."
+        }
+      ],
+      "key_finding": "Watch management's response, operating margins, construction demand and specific capital allocation proposals; no turnaround plan has been agreed.",
+      "sources": [
+        {
+          "title": "Elliott statement",
+          "url": "https://www.prnewswire.com/news-releases/elliott-management-statement-on-amrize-ltd-302973406.html"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.marketscreener.com/news/elliott-discloses-3-26-stake-in-amrize-says-shares-undervalued-ce7850d3de89f526"
+        },
+        {
+          "title": "Bloomberg",
+          "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/elliott-discloses-significant-stake-in-holcim-spinoff-amrize-1"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-1230-consumer-spending-divergence",
+      "observed_at": "2026-12-22T12:31:37-05:00",
+      "title": "Official confidence decline confirmed as holiday spending data show resilience",
+      "summary": "The Conference Board confirmed December confidence at 92.2, down 10.2 points. Visa's December 22 release reports holiday retail spending up 5% year over year, with online sales up 9.8%; AP reports Mastercard measured 5.7% growth. Nominal spending gains do not establish comparable real consumption growth.",
+      "tickers": [
+        "V",
+        "MA"
+      ],
+      "sectors": [
+        "Macro",
+        "Consumer demand"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Consumer confidence",
+          "value": "92.2 versus revised 102.4 in November, official release."
+        },
+        {
+          "label": "Holiday retail spending",
+          "value": "Visa +5.0% nominal, Mastercard +5.7% per AP; different methodologies."
+        }
+      ],
+      "key_finding": "Watch December 23 income and spending figures and real consumption; surveys and holiday sales capture different periods and measures.",
+      "sources": [
+        {
+          "title": "Conference Board",
+          "url": "https://www.conference-board.org/topics/consumer-confidence/?os=dioCDbCxO1a"
+        },
+        {
+          "title": "Visa release",
+          "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/vca-2026-retail-spend-monitor.html"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/92b5e74a89c5ac9f01c9c49f797cea67"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261222-1030-consumer-confidence-drop"
+    },
     {
       "id": "scout-20261222-1130-nebius-israel-compute",
       "observed_at": "2026-12-22T11:30:58-05:00",
@@ -89,138 +219,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1130-commerzbank-transition",
-      "observed_at": "2026-12-22T11:30:58-05:00",
-      "title": "Commerzbank leadership transition advances as UniCredit withdraws no-confidence motion",
-      "summary": "Commerzbank said its CEO, deputy CEO, CFO and HR chief offered binding termination agreements late December 21. UniCredit withdrew its proposed no-confidence vote. Executives remain until successors take office; agreements can be countersigned after the extraordinary general meeting. Reuters estimates a combined bank would have more than EUR1.3 trillion of assets.",
-      "tickers": [
-        "UNCRY",
-        "CRZBY"
-      ],
-      "sectors": [
-        "International markets",
-        "Banking"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Leadership",
-          "value": "Four executives offered termination agreements; departures not yet effective."
-        },
-        {
-          "label": "Next step",
-          "value": "Extraordinary general meeting in February, Reuters reports."
-        }
-      ],
-      "key_finding": "Monitor new supervisory board, successor appointments, integration terms and regulatory approvals; combined asset scale does not establish merger returns.",
-      "sources": [
-        {
-          "title": "Commerzbank announcement",
-          "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html"
-        },
-        {
-          "title": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/commerzbank-ceo-and-three-board-members-agree-step-down-unicredit-takes-control"
-        },
-        {
-          "title": "Reuters via MarketScreener",
-          "url": "https://uk.marketscreener.com/news/commerzbank-ceo-and-three-board-members-agree-to-step-down-as-unicredit-takes-control-ce7850d3dd8aff27"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1030-gilead-myeloma-approval",
-      "observed_at": "2026-12-22T10:33:27-05:00",
-      "title": "Gilead rises after accelerated FDA approval of acquired myeloma cell therapy",
-      "summary": "Gilead announced accelerated approval for Zenddmya, a single-infusion CAR T-cell therapy for adults with relapsed or refractory multiple myeloma after at least three prior treatment lines. AP reported shares up 4% in Tuesday trading; Reuters reported an earlier premarket gain above 2%. The therapy underpins Gilead's Arcellx acquisition, valued at up to $7.8 billion.",
-      "tickers": [
-        "GILD"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Market reaction",
-          "value": "AP Tuesday morning report: +4%; exact quote time not provided."
-        },
-        {
-          "label": "Regulatory status",
-          "value": "Accelerated approval, continued approval may depend on confirmatory trial."
-        }
-      ],
-      "key_finding": "Monitor commercial uptake, manufacturing capacity, safety and confirmatory study results; approval does not establish commercial return on the acquisition.",
-      "sources": [
-        {
-          "title": "Gilead primary release",
-          "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215"
-        },
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
-        },
-        {
-          "title": "Company release via Stock Titan",
-          "url": "https://www.stocktitan.net/news/GILD/fda-approves-zenddmyatm-anitocabtagene-autoleucel-or-anito-cel-a-nfbo1jgrljcu.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1030-consumer-confidence-drop",
-      "observed_at": "2026-12-22T10:33:27-05:00",
-      "title": "December US consumer confidence falls sharply to 92.2",
-      "summary": "AP reported the Conference Board's December consumer confidence index fell 10.2 points to 92.2 at the scheduled 10 a.m. release, with weaker views of current conditions and the outlook. TheStreet had reported consensus of 101.5 before release. The decline raises concern about demand but survey sentiment alone does not establish a contraction in spending.",
-      "tickers": [],
-      "sectors": [
-        "Macro",
-        "Consumer demand"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "December confidence",
-          "value": "92.2, down 10.2 points from revised November reading."
-        },
-        {
-          "label": "Expectations index",
-          "value": "73.8, down 9.2 points."
-        },
-        {
-          "label": "Present situation",
-          "value": "119.9, down 11.4 points."
-        }
-      ],
-      "key_finding": "Compare the sentiment decline with December 23 personal spending and income data, inflation and subsequent employment readings.",
-      "sources": [
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/e581fc0c4543d232c2475d5ab2a6a493"
-        },
-        {
-          "title": "TheStreet pre-release consensus",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
-        },
-        {
-          "title": "Conference Board release calendar and prior report",
-          "url": "https://www.conference-board.org/topics/consumer-confidence/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T11:30:58-05:00",
+  "last_checked_at": "2026-12-22T12:31:37-05:00",
   "last_check_status": "new_findings"
 }
