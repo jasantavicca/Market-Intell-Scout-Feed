@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "slot": "2026-12-22T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "706d8c0efc934833ab68612a4fc7249f",
+  "started_at": "2026-12-22T09:30:01-05:00",
+  "completed_at": "2026-12-22T09:30:36-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "a0f67476bf5bdf42c8bee8e384e99dfb2302b847",
+  "feed_blob_sha": "2316a7210b74c57f80a2c3f7f89299efa3ebafe6",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261222-0930-hormuz-transit-revision-risk",
+      "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21",
+      "final_url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261222-0930-cgem-autoimmune-phase1",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: HTTPS transport failed (curl exit 92)",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

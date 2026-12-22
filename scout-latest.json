@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T09:09:23-05:00",
-  "as_of_et": "December 22, 2026 at 09:09 AM UTC-05:00",
+  "generated_at": "2026-12-22T09:30:36-05:00",
+  "as_of_et": "December 22, 2026 at 09:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-0930-hormuz-transit-revision-risk",
+      "observed_at": "2026-12-22T09:30:36-05:00",
+      "title": "Hormuz shipping counts show disruption risk but remain subject to substantial revisions",
+      "summary": "MarineTraffic's December 21 monitor counted 126 crossings for December 14–20, up 5% from the comparable preliminary prior-week count of 120. The prior week was subsequently revised to 215. Windward independently reported that nine of eleven ships entering the Gulf on December 21 crossed without AIS. These observations complicate estimates of actual crude deliveries; they do not establish a new physical shortfall.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Comparable preliminary weekly count",
+          "value": "126 versus 120; previous week revised to 215 (MarineTraffic/Kpler)."
+        },
+        {
+          "label": "Tracking limitations",
+          "value": "Windward reported nine of eleven Gulf entries on December 21 without AIS."
+        }
+      ],
+      "key_finding": "Monitor revised laden-vessel counts, terminal loadings and arrivals rather than inferring oil supply from incomplete vessel tracking. Next EIA report is December 23.",
+      "sources": [
+        {
+          "title": "MarineTraffic/Kpler weekly transit monitor",
+          "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21"
+        },
+        {
+          "title": "Windward daily intelligence",
+          "url": "https://insights.windward.ai/"
+        },
+        {
+          "title": "ENGINE independent energy market coverage",
+          "url": "https://www.engine.online/news/brent-gains-as-attacks-on-tankers-and-saudi-ports-persist-85e5"
+        },
+        {
+          "title": "MARAD active maritime advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261222-0830-brent-spike-renewed-shipping-risk"
+    },
     {
       "id": "scout-20261222-0830-brent-spike-renewed-shipping-risk",
       "observed_at": "2026-12-22T09:09:23-05:00",
@@ -172,54 +218,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-2030-rfil-earnings-cooling",
-      "observed_at": "2026-12-21T20:30:29-05:00",
-      "title": "RF Industries falls after hours despite record revenue and stronger annual earnings",
-      "summary": "RF Industries reported fiscal fourth-quarter revenue of $24.9 million, up 10%, and full-year operating income up 166%. Investing.com reported shares down 10.39% after hours to $8.02, citing weaker-than-expected revenue and quarterly gross margin pressure. Management said direct air cooling revenue exceeded its $10 million annual objective; future growth depends on customer deployment timing.",
-      "tickers": [
-        "RFIL"
-      ],
-      "sectors": [
-        "Networking",
-        "Cooling infrastructure",
-        "Industrial technology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "After-hours snapshot",
-          "value": "$8.02, down 10.39% from $8.95 regular close, per Investing.com; exact quote time not supplied."
-        },
-        {
-          "label": "Fiscal 2026 revenue",
-          "value": "$88.5 million, +10% year over year."
-        },
-        {
-          "label": "Q4 gross margin",
-          "value": "33.1%, versus 35.6% a year earlier."
-        }
-      ],
-      "key_finding": "Monitor cooling order conversion, margins and cash generation; annual GAAP net income benefited from a $3.7 million noncash tax benefit.",
-      "sources": [
-        {
-          "title": "RF Industries filing via Stock Titan",
-          "url": "https://www.stocktitan.net/sec-filings/RFIL/8-k-r-f-industries-ltd-reports-material-event-a3af93ee2451.html"
-        },
-        {
-          "title": "Investing.com earnings-call coverage",
-          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-rf-industries-posts-record-q4-2026-revenue-shares-fall-93CH-5099044"
-        },
-        {
-          "title": "Company release via PublicNow",
-          "url": "https://www.publicnow.com/view/46ACF3330DBB29A62DBB56726B59158369013B43"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T09:09:23-05:00",
+  "last_checked_at": "2026-12-22T09:30:36-05:00",
   "last_check_status": "new_findings"
 }
