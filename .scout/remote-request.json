@@ -1,105 +1,114 @@
 {
-  "base": "d8f4c0d63a57f71a793ee888f0b7a194226028be",
+  "base": "611c4f1f8be3623a44641c805b0263826b2c259d",
   "sweep": {
-    "slot": "2026-12-22T14:30:00-05:00",
+    "slot": "2026-12-22T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T14:30:05-05:00",
-    "completed_at": "2026-12-22T14:30:22-05:00",
+    "started_at": "2026-12-22T15:34:48-05:00",
+    "completed_at": "2026-12-22T15:35:47-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters, Stock Titan and TheStreet on chip export controls and the ongoing equipment/AI selloff; no separate new verified catalyst beyond earlier Scout findings.",
-      "software_networking": "Checked TheStreet midday optical and EDA declines and market reports; earlier Scout already covered the selloff.",
-      "power_grid": "Reviewed Eos credit sale, Q3 operating results and intraday pricing; PJM official system notice confirms capacity auction results pending around 4 p.m.",
-      "healthcare": "Reviewed RTT biotech movers, MDxHealth company release and competing quote sources; excluded MDXH due to inconsistent price evidence; Gilead and Cullinan already covered earlier.",
-      "international": "Reviewed Reuters European banks and Asian semiconductor market weakness; no new material ADR catalyst beyond earlier findings.",
-      "oil_shipping": "Reviewed Reuters oil prices and shipping/terminal incident reporting, MARAD active advisories and alerts, UKMTO-related reporting, XLE/XOP snapshots at different times, latest EIA inventories, rig counts, IEA/OPEC comparison and sanctions searches; no new verified physical-flow loss or fresh API/SPR/CFTC release established.",
-      "macro_markets": "Reviewed TheStreet noon breadth, MarketWatch breadth report, yields, previously reported confidence and upcoming income/PCE data; breadth divergence selected."
+      "semiconductors_ai": "Reuters Intel China commitments and export restrictions; existing Nvidia downgrade and chip selloff reviewed; no firm incremental orders established.",
+      "software_networking": "WidePoint re-award, Endava financing and audit, EDA and optical shares checked.",
+      "power_grid": "PJM auction results scheduled after 4 p.m. ET, Eos update retained; reviewed auction requirements and power market reform.",
+      "healthcare": "RTTNews 1:46 p.m. biotech movers, Gilead approval, MDxHealth and speculative movers reviewed; no additional sufficiently supported new finding selected.",
+      "international": "Reuters China indices, European midday indices and Endava ADR financing update checked.",
+      "oil_shipping": "Brent and WTI reports, MARAD and JMIC advisories, Saudi exports, sanctions, XLE and XOP snapshots, EIA outlook, IEA and API/EIA schedules reviewed; no new verified physical shortfall or comparable settlement identified.",
+      "macro_markets": "Reuters, TheStreet and MarketWatch breadth, rates, volatility and consumer confidence reviewed; existing breadth update retained."
     },
     "items": [
       {
-        "id": "scout-20261222-1430-eose-tax-credit-liquidity",
-        "observed_at": "2026-12-22T14:30:22-05:00",
-        "title": "Eos Energy tax-credit monetization adds liquidity but shares reverse early gain",
-        "summary": "Eos announced expected net proceeds of $135–148.5 million from selling production tax credits, with about $27 million already received and quarterly installments through May 2028. Raymond James/Barchart quoted shares at $1.335, down 3.96% at 12:40 p.m. ET, after early gains. Q3 gross margin remained negative 53%, so financing relief does not establish profitable production.",
+        "id": "scout-20261222-1530-widepoint-contract-reaward",
+        "observed_at": "2026-12-22T15:35:47-05:00",
+        "title": "WidePoint jumps on DHS wireless-management contract re-award",
+        "summary": "WidePoint was selected again following a procurement protest and corrective action. The ten-year contract has a $3.1 billion ceiling, not guaranteed sales; Washington Technology reported the incumbent program represented 77% of 2025 revenue. RTTNews reported shares at $10.85, up 24.18%, at 11:39 a.m. ET. The re-award reduces uncertainty around a concentrated revenue stream.",
         "tickers": [
-          "EOSE"
+          "WYY"
         ],
         "sectors": [
-          "Grid storage",
-          "Manufacturing",
-          "Power infrastructure"
+          "Networking",
+          "Managed services"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Net proceeds",
-            "value": "$135–148.5 million conditional on qualifying credits; $27 million received, company announcement."
+            "label": "Morning price report",
+            "value": "$10.85, +24.18%, RTTNews 11:39 a.m. ET."
           },
           {
-            "label": "12:40 p.m. ET snapshot",
-            "value": "$1.335, -3.96%, Raymond James/Barchart."
+            "label": "Contract structure",
+            "value": "One base year plus nine one-year options; $3.1 billion ceiling."
           },
           {
-            "label": "Q3 gross margin",
-            "value": "-53%, company November 5 release."
+            "label": "Customer concentration",
+            "value": "77% of $105.5 million fiscal 2025 revenue from incumbent program, Washington Technology."
           }
         ],
-        "key_finding": "Monitor production yields, credit generation, cash burn and gross margin improvement; cash proceeds are not product revenue.",
+        "key_finding": "Monitor actual task orders, option exercises, any renewed protest and margins; ceiling value is not backlog or guaranteed revenue.",
         "sources": [
           {
-            "title": "Eos investor release",
-            "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-receive-1485-million-net-proceeds-through-sale"
+            "title": "WidePoint company announcement",
+            "url": "https://www.globenewswire.com/news-release/2026/12/22/3425848/0/en/widepoint-selected-for-award-of-the-3-1-billion-dhs-cwms-3-0-contract-after-corrective-action-result-and-decision.html"
           },
           {
-            "title": "Raymond James/Barchart quote",
-            "url": "https://raymondjames.websol.barchart.com/?0=NEWS&1_selected=stockQuote&module=stockDetail&region=US&symbol=EOSE"
+            "title": "Washington Technology independent report",
+            "url": "https://www.washingtontechnology.com/contracts/2026/12/dhs-sticks-widepoint-3b-mobility-re-award/417956/"
           },
           {
-            "title": "Eos Q3 results",
-            "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827"
+            "title": "RTTNews intraday reports",
+            "url": "https://www.rttnews.com/list/quick-facts.aspx?Id=1497206&Node=B1"
           },
           {
-            "title": "GuruFocus premarket report",
-            "url": "https://www.gurufocus.com/news/9267706/eose-shares-rise-on-150m-fortune-500-tax-credit-deal"
+            "title": "Investing.com market reaction",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261222-1430-market-breadth-divergence",
-        "observed_at": "2026-12-22T14:30:22-05:00",
-        "title": "Positive S&P 500 breadth contrasts with concentrated AI selloff",
-        "summary": "TheStreet reported 56% of S&P 500 constituents advancing at about 12:25 p.m. ET, while Nasdaq decliners substantially outnumbered advancers. MarketWatch separately reported more than 300 S&P 500 stocks rising despite a 0.6% index decline in Tuesday afternoon trading. The divergence suggests concentrated technology weakness rather than universal selling; it does not establish a durable rotation.",
+        "id": "scout-20261222-1530-endava-credit-restatement",
+        "observed_at": "2026-12-22T15:35:47-05:00",
+        "title": "Endava rebounds on proposed debt extension and progress toward financial restatement",
+        "summary": "Endava secured lender commitments for a proposed £287.7 million credit facility through June 2028, down from £350 million. A 2:15 p.m. ET market snapshot put shares up 34.44% at $1.60. Its audit committee found accounting issues, management identified material control weaknesses, and the fiscal 2026 annual report is still pending. Financing relief remains conditional on definitive documentation.",
         "tickers": [
-          "SPY",
-          "QQQ"
+          "DAVA"
         ],
         "sectors": [
-          "Macro",
-          "Market breadth",
-          "Technology"
+          "Software services",
+          "International markets"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "12:25 p.m. ET breadth",
-            "value": "56% of S&P 500 stocks higher; Nasdaq 62.9% declining versus 32.6% advancing, TheStreet citing StockCharts."
+            "label": "2:15 p.m. ET price snapshot",
+            "value": "$1.60, +34.44%, WeeklyTrader."
           },
           {
-            "label": "Afternoon independent report",
-            "value": "Over 300 S&P 500 stocks advancing while index down 0.6%, MarketWatch; precise time unavailable."
+            "label": "Credit facility",
+            "value": "£287.7 million proposed; £223.5 million borrowed as of December 19, per 6-K."
+          },
+          {
+            "label": "Restatement",
+            "value": "Expected fiscal 2026 revenue adjustments equivalent to 2–4% of fiscal 2025 revenue."
           }
         ],
-        "key_finding": "Watch equal-weight versus capitalization-weighted benchmarks, sector breadth and tomorrow's inflation and spending data to test whether the divergence persists.",
+        "key_finding": "Monitor execution of financing documents, audited annual report, liquidity covenants and remediation of accounting controls; a rebound does not establish business recovery.",
         "sources": [
           {
-            "title": "TheStreet intraday market coverage",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+            "title": "Endava investor release",
+            "url": "https://investors.endava.com/news-events/press-releases/detail/129/endava-secures-lender-commitments-to-extend-revolving-credit-facility-and-provides-business-updates"
           },
           {
-            "title": "MarketWatch breadth report",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/s-p-500-sees-strong-breadth-despite-falling-RslSaKcHYvrRviOZhhrC"
+            "title": "SEC 6-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526506141/d67726d6k.htm"
+          },
+          {
+            "title": "WeeklyTrader 2:15 p.m. market snapshot",
+            "url": "https://weeklytrader.io/gainers.php"
+          },
+          {
+            "title": "Nasdaq / Fintel reporting",
+            "url": "https://www.nasdaq.com/articles/endava-plc-enters-commitment-letter-proposed-amended-revolving-credit-facility-and"
           }
         ],
         "status": "new",
