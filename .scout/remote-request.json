@@ -1,107 +1,104 @@
 {
-  "base": "a0f67476bf5bdf42c8bee8e384e99dfb2302b847",
+  "base": "7d479ef9fe8f44d1cd837a91a8fe507bc7eb8a8c",
   "sweep": {
-    "slot": "2026-12-22T09:30:00-05:00",
+    "slot": "2026-12-22T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T09:30:01-05:00",
-    "completed_at": "2026-12-22T09:30:36-05:00",
+    "started_at": "2026-12-22T10:32:44-05:00",
+    "completed_at": "2026-12-22T10:33:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP, MarketWatch and Investopedia premarket chip selloff, export control status and ASML capacity plan; no materially distinct new catalyst beyond current feed.",
-      "software_networking": "Reviewed Oracle AI financing coverage, recent Palo Alto/Clutch and Cloudflare announcements, Paychex investor calendar; no fresh software catalyst or Paychex results independently established.",
-      "power_grid": "Reviewed PJM official site, auction timing after 4 p.m., Vistra/Amazon/X-energy December 21 announcement and Reuters report; no fresh auction result yet.",
-      "healthcare": "Reviewed early mover snapshots, Cullinan 8-K Phase 1 results and safety, prior Mineralys approval, PepGen filings and upcoming readouts; no new verified PepGen catalyst.",
-      "international": "Reviewed Asia and Europe equity snapshots, China trade response, Stellantis December 17 statement and December 21 filing, and existing Reckitt guidance.",
-      "oil_shipping": "Reviewed MarineTraffic/Kpler and Windward transit reports, MARAD advisories, UKMTO-attributed reporting, Saudi exports and port operations, Brent/WTI snapshots, energy ETF snapshot with uncertain quote session, EIA inventories and SPR, ICE Brent positioning; searched DOE/OFAC, API, CFTC, rig counts, IEA/OPEC without establishing a new release.",
-      "macro_markets": "Reviewed futures, rates around 5%, holiday liquidity, upcoming consumer confidence at 10 a.m., PCE and Paychex calendar; no new macro release verified."
+      "semiconductors_ai": "Checked AP opening market coverage, Reuters Asia and MarketWatch on export control implementation; AMD down 7.4% in AP snapshot, but existing feed already covers the same catalyst.",
+      "software_networking": "Checked Paychex results filing, earnings expectations, WSJ tech and telecom market talk and cybersecurity share movement reported for Monday; no new separately corroborated material networking catalyst.",
+      "power_grid": "Checked PJM active messages for the 2029/30 auction release this afternoon; no results yet, checked data center infrastructure coverage and prior cooling news.",
+      "healthcare": "Checked Gilead primary release, independent Reuters and AP reporting of FDA approval and share reaction, and biotechnology headlines.",
+      "international": "Checked Reuters European bank and technology rotation, Asian equity weakness and ADR reporting in WSJ; existing chip and Reckitt findings cover major catalysts.",
+      "oil_shipping": "Checked AP and MarketWatch morning crude snapshots, Reuters JODI exports, ENGINE tanker and ICE positioning update, active MARAD Hormuz and Red Sea notices and searched for UKMTO, DOE/SPR, OFAC, EIA/API, rig counts, CFTC, IEA/OPEC and XLE/XOP. No fresh comparable ETF quotes or new official slower series established; existing oil alerts cover transit risk.",
+      "macro_markets": "Checked AP December confidence release, prior Conference Board release, market breadth, yields and oil, and Wednesday PCE calendar."
     },
     "items": [
       {
-        "id": "scout-20261222-0930-hormuz-transit-revision-risk",
-        "observed_at": "2026-12-22T09:30:36-05:00",
-        "title": "Hormuz shipping counts show disruption risk but remain subject to substantial revisions",
-        "summary": "MarineTraffic's December 21 monitor counted 126 crossings for December 14–20, up 5% from the comparable preliminary prior-week count of 120. The prior week was subsequently revised to 215. Windward independently reported that nine of eleven ships entering the Gulf on December 21 crossed without AIS. These observations complicate estimates of actual crude deliveries; they do not establish a new physical shortfall.",
+        "id": "scout-20261222-1030-gilead-myeloma-approval",
+        "observed_at": "2026-12-22T10:33:27-05:00",
+        "title": "Gilead rises after accelerated FDA approval of acquired myeloma cell therapy",
+        "summary": "Gilead announced accelerated approval for Zenddmya, a single-infusion CAR T-cell therapy for adults with relapsed or refractory multiple myeloma after at least three prior treatment lines. AP reported shares up 4% in Tuesday trading; Reuters reported an earlier premarket gain above 2%. The therapy underpins Gilead's Arcellx acquisition, valued at up to $7.8 billion.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "GILD"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "Healthcare",
+          "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Comparable preliminary weekly count",
-            "value": "126 versus 120; previous week revised to 215 (MarineTraffic/Kpler)."
+            "label": "Market reaction",
+            "value": "AP Tuesday morning report: +4%; exact quote time not provided."
           },
           {
-            "label": "Tracking limitations",
-            "value": "Windward reported nine of eleven Gulf entries on December 21 without AIS."
+            "label": "Regulatory status",
+            "value": "Accelerated approval, continued approval may depend on confirmatory trial."
           }
         ],
-        "key_finding": "Monitor revised laden-vessel counts, terminal loadings and arrivals rather than inferring oil supply from incomplete vessel tracking. Next EIA report is December 23.",
+        "key_finding": "Monitor commercial uptake, manufacturing capacity, safety and confirmatory study results; approval does not establish commercial return on the acquisition.",
         "sources": [
           {
-            "title": "MarineTraffic/Kpler weekly transit monitor",
-            "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21"
+            "title": "Gilead primary release",
+            "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
           },
           {
-            "title": "Windward daily intelligence",
-            "url": "https://insights.windward.ai/"
+            "title": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215"
           },
           {
-            "title": "ENGINE independent energy market coverage",
-            "url": "https://www.engine.online/news/brent-gains-as-attacks-on-tankers-and-saudi-ports-persist-85e5"
+            "title": "Associated Press",
+            "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
           },
           {
-            "title": "MARAD active maritime advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "Company release via Stock Titan",
+            "url": "https://www.stocktitan.net/news/GILD/fda-approves-zenddmyatm-anitocabtagene-autoleucel-or-anito-cel-a-nfbo1jgrljcu.html"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261222-0830-brent-spike-renewed-shipping-risk"
+        "status": "new",
+        "supersedes": null
       },
       {
-        "id": "scout-20261222-0930-cgem-autoimmune-phase1",
-        "observed_at": "2026-12-22T09:30:36-05:00",
-        "title": "Cullinan reports early autoimmune remission data after overnight share gain",
-        "summary": "Cullinan's December 22 filing reports updated Phase 1 CLN-978 results in lupus, rheumatoid arthritis and Sjogren's disease. Four of five rheumatoid arthritis patients and three of six lupus patients in small multiple-dose cohorts achieved remission by the respective trial measures. One grade 3 neurotoxicity event resolved; screening and supportive-care protocols were modified. The company plans Phase 2 expansion in 2027.",
-        "tickers": [
-          "CGEM"
-        ],
+        "id": "scout-20261222-1030-consumer-confidence-drop",
+        "observed_at": "2026-12-22T10:33:27-05:00",
+        "title": "December US consumer confidence falls sharply to 92.2",
+        "summary": "AP reported the Conference Board's December consumer confidence index fell 10.2 points to 92.2 at the scheduled 10 a.m. release, with weaker views of current conditions and the outlook. TheStreet had reported consensus of 101.5 before release. The decline raises concern about demand but survey sentiment alone does not establish a contraction in spending.",
+        "tickers": [],
         "sectors": [
-          "Biotechnology",
-          "Autoimmune therapeutics"
+          "Macro",
+          "Consumer demand"
         ],
         "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Early premarket snapshot",
-            "value": "Market Chameleon reported $10.44, +17.8%, at 5:05 a.m. ET; before the webcast."
+            "label": "December confidence",
+            "value": "92.2, down 10.2 points from revised November reading."
           },
           {
-            "label": "Safety",
-            "value": "Company reported 63 patients in preliminary safety analysis; one grade 3 neurotoxicity event and one previously reported grade 3 cytokine release event."
+            "label": "Expectations index",
+            "value": "73.8, down 9.2 points."
+          },
+          {
+            "label": "Present situation",
+            "value": "119.9, down 11.4 points."
           }
         ],
-        "key_finding": "Watch larger controlled studies, durability off treatment, safety, and the Phase 2 design; small uncontrolled cohorts are not proof of efficacy.",
+        "key_finding": "Compare the sentiment decline with December 23 personal spending and income data, inflation and subsequent employment readings.",
         "sources": [
           {
-            "title": "December 22 company 8-K and exhibit via ADVFN",
-            "url": "https://jp.advfn.com/exchanges/NASDAQ/CGEM/share-news/99951874/form-8-k-current-report"
+            "title": "Associated Press",
+            "url": "https://apnews.com/article/e581fc0c4543d232c2475d5ab2a6a493"
           },
           {
-            "title": "RTTNews pre-webcast coverage",
-            "url": "https://www.nasdaq.com/articles/cullinan-therapeutics-present-updated-cln-978-data-autoimmune-diseases-today-stock"
+            "title": "TheStreet pre-release consensus",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
           },
           {
-            "title": "Market Chameleon premarket snapshot",
-            "url": "https://marketchameleon.com/Reports/PreMarketTrading"
-          },
-          {
-            "title": "Company webcast announcement",
-            "url": "https://www.globenewswire.com/news-release/2026/12/21/3425649/0/en/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-results-for-cln-978-a-cd19-t-cell-engager-in-systemic-lupus-erythematosus-rheumatoid-arthritis-and-sj%C3%B6grens-diseas.html"
+            "title": "Conference Board release calendar and prior report",
+            "url": "https://www.conference-board.org/topics/consumer-confidence/"
           }
         ],
         "status": "new",
