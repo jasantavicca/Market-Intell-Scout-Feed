@@ -1,108 +1,105 @@
 {
-  "base": "095bd6a49a4222b17ad65b6fc33b9056abc3da81",
+  "base": "d8f4c0d63a57f71a793ee888f0b7a194226028be",
   "sweep": {
-    "slot": "2026-12-22T13:30:00-05:00",
+    "slot": "2026-12-22T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T13:34:44-05:00",
-    "completed_at": "2026-12-22T13:35:17-05:00",
+    "started_at": "2026-12-22T14:30:05-05:00",
+    "completed_at": "2026-12-22T14:30:22-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked S&P rating actions, AP, Reuters headline, Stock Titan and MarketWatch regular-session chip moves; distinguished credit action from export-control selloff.",
-      "software_networking": "Checked Cadence, Synopsys, Coherent, Lumentum, Marvell and software/networking market coverage; widening selloff in EDA and optical suppliers.",
-      "power_grid": "Checked PJM active messages: 2029/30 auction result posting underway, no result established yet; capacity exchange outage scheduled until 4:30 p.m.",
-      "healthcare": "Reviewed RTT biotech updates and Sanofi primary release on Cablivi label expansion, MiMedx clearance, Gilead prior catalyst; no new outsized reaction established.",
-      "international": "Reviewed Reuters/Euronext and Sharecast European markets; bank and auto gains offset chip losses; Asia declines reported by AP.",
-      "oil_shipping": "Reviewed Reuters, ENGINE/Windward, AP and MarketWatch crude snapshots, Hormuz tanker reports, Saudi loadings and SPR, EIA schedule and latest inventory, API calendar and Brent speculative positioning. Searched MARAD/UKMTO, Red Sea, OFAC, rigs, IEA/OPEC and XLE/XOP; no fresh independently timed ETF pair or slower-indicator update established.",
-      "macro_markets": "Reviewed AP 12:15 p.m. market breadth and index losses, Wells Fargo yields, prior confidence/holiday spending and today's Treasury auction calendar; tomorrow income/PCE/GDP."
+      "semiconductors_ai": "Reviewed Reuters, Stock Titan and TheStreet on chip export controls and the ongoing equipment/AI selloff; no separate new verified catalyst beyond earlier Scout findings.",
+      "software_networking": "Checked TheStreet midday optical and EDA declines and market reports; earlier Scout already covered the selloff.",
+      "power_grid": "Reviewed Eos credit sale, Q3 operating results and intraday pricing; PJM official system notice confirms capacity auction results pending around 4 p.m.",
+      "healthcare": "Reviewed RTT biotech movers, MDxHealth company release and competing quote sources; excluded MDXH due to inconsistent price evidence; Gilead and Cullinan already covered earlier.",
+      "international": "Reviewed Reuters European banks and Asian semiconductor market weakness; no new material ADR catalyst beyond earlier findings.",
+      "oil_shipping": "Reviewed Reuters oil prices and shipping/terminal incident reporting, MARAD active advisories and alerts, UKMTO-related reporting, XLE/XOP snapshots at different times, latest EIA inventories, rig counts, IEA/OPEC comparison and sanctions searches; no new verified physical-flow loss or fresh API/SPR/CFTC release established.",
+      "macro_markets": "Reviewed TheStreet noon breadth, MarketWatch breadth report, yields, previously reported confidence and upcoming income/PCE data; breadth divergence selected."
     },
     "items": [
       {
-        "id": "scout-20261222-1330-nvda-credit-downgrade",
-        "observed_at": "2026-12-22T13:35:17-05:00",
-        "title": "Nvidia credit rating cut to AA- with negative outlook",
-        "summary": "S&P Global Ratings lowered Nvidia from AA to AA- at 12:02 p.m. ET, citing heightened management and governance risk. The Wall Street Journal reported shares down about 5% following the announcement, amid the broader chip export-control selloff. Internal-control weaknesses and ongoing investigations add a distinct company-specific risk; no financial misstatement or final finding of violations is established by the downgrade.",
+        "id": "scout-20261222-1430-eose-tax-credit-liquidity",
+        "observed_at": "2026-12-22T14:30:22-05:00",
+        "title": "Eos Energy tax-credit monetization adds liquidity but shares reverse early gain",
+        "summary": "Eos announced expected net proceeds of $135–148.5 million from selling production tax credits, with about $27 million already received and quarterly installments through May 2028. Raymond James/Barchart quoted shares at $1.335, down 3.96% at 12:40 p.m. ET, after early gains. Q3 gross margin remained negative 53%, so financing relief does not establish profitable production.",
         "tickers": [
-          "NVDA"
+          "EOSE"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "Credit"
+          "Grid storage",
+          "Manufacturing",
+          "Power infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Rating",
-            "value": "AA- from AA; negative outlook, S&P action December 22."
+            "label": "Net proceeds",
+            "value": "$135–148.5 million conditional on qualifying credits; $27 million received, company announcement."
           },
           {
-            "label": "Equity reaction",
-            "value": "WSJ reported about -5% after the announcement; exact quote time unavailable."
+            "label": "12:40 p.m. ET snapshot",
+            "value": "$1.335, -3.96%, Raymond James/Barchart."
+          },
+          {
+            "label": "Q3 gross margin",
+            "value": "-53%, company November 5 release."
           }
         ],
-        "key_finding": "Monitor investigation outcomes, board oversight, remediation, credit spreads and actual order exposure; AA- remains investment grade.",
+        "key_finding": "Monitor production yields, credit generation, cash burn and gross margin improvement; cash proceeds are not product revenue.",
         "sources": [
           {
-            "title": "S&P Global Ratings actions",
-            "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/ratings-actions"
+            "title": "Eos investor release",
+            "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-receive-1485-million-net-proceeds-through-sale"
           },
           {
-            "title": "S&P press releases",
-            "url": "https://www.spglobal.com/ratings/en/regulatory/press-releases?Action=&Emails=&Forum="
+            "title": "Raymond James/Barchart quote",
+            "url": "https://raymondjames.websol.barchart.com/?0=NEWS&1_selected=stockQuote&module=stockDetail&region=US&symbol=EOSE"
           },
           {
-            "title": "Wall Street Journal",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/s-p-lowers-nvidia-credit-rating-to-aa--7VkLbKjZdoDseq1rS5sD"
+            "title": "Eos Q3 results",
+            "url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827"
           },
           {
-            "title": "Investing.com",
-            "url": "https://ng.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-2873433"
+            "title": "GuruFocus premarket report",
+            "url": "https://www.gurufocus.com/news/9267706/eose-shares-rise-on-150m-fortune-500-tax-credit-deal"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261222-1330-eda-optical-selloff",
-        "observed_at": "2026-12-22T13:35:17-05:00",
-        "title": "AI selloff spreads to chip design software and optical networking suppliers",
-        "summary": "MarketWatch reported Coherent down nearly 15% and Cadence nearly 11% in regular trading. Stock Titan's 11:01 a.m. ET data showed Coherent down 13.66%, Cadence 10.31%, Synopsys 8.47% and Lumentum 9.70%. Export controls and potential restrictions on remote access to AI compute are weighing on expectations across the supply chain, not just GPU vendors.",
+        "id": "scout-20261222-1430-market-breadth-divergence",
+        "observed_at": "2026-12-22T14:30:22-05:00",
+        "title": "Positive S&P 500 breadth contrasts with concentrated AI selloff",
+        "summary": "TheStreet reported 56% of S&P 500 constituents advancing at about 12:25 p.m. ET, while Nasdaq decliners substantially outnumbered advancers. MarketWatch separately reported more than 300 S&P 500 stocks rising despite a 0.6% index decline in Tuesday afternoon trading. The divergence suggests concentrated technology weakness rather than universal selling; it does not establish a durable rotation.",
         "tickers": [
-          "COHR",
-          "CDNS",
-          "SNPS",
-          "LITE",
-          "MRVL"
+          "SPY",
+          "QQQ"
         ],
         "sectors": [
-          "Software",
-          "Networking",
-          "Semiconductors"
+          "Macro",
+          "Market breadth",
+          "Technology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "11:01 a.m. ET regular session",
-            "value": "COHR -13.66%, CDNS -10.31%, SNPS -8.47%, LITE -9.70%, per Stock Titan."
+            "label": "12:25 p.m. ET breadth",
+            "value": "56% of S&P 500 stocks higher; Nasdaq 62.9% declining versus 32.6% advancing, TheStreet citing StockCharts."
           },
           {
-            "label": "Independent report",
-            "value": "MarketWatch reported COHR nearly -15% and CDNS nearly -11%; exact quote time unavailable."
+            "label": "Afternoon independent report",
+            "value": "Over 300 S&P 500 stocks advancing while index down 0.6%, MarketWatch; precise time unavailable."
           }
         ],
-        "key_finding": "Watch final rules, optical orders, EDA license renewals and customer concentration; equity declines do not quantify lost sales.",
+        "key_finding": "Watch equal-weight versus capitalization-weighted benchmarks, sector breadth and tomorrow's inflation and spending data to test whether the divergence persists.",
         "sources": [
           {
-            "title": "MarketWatch",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/cadence-heads-for-worst-day-since-2020-K3IA8pNyn9y4L2hYw7U0"
+            "title": "TheStreet intraday market coverage",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
           },
           {
-            "title": "Stock Titan timestamped data",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-          },
-          {
-            "title": "Proactive regular-session coverage",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/markets-live-wall-street-futures-114700731.html"
+            "title": "MarketWatch breadth report",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data/card/s-p-500-sees-strong-breadth-despite-falling-RslSaKcHYvrRviOZhhrC"
           }
         ],
         "status": "new",
