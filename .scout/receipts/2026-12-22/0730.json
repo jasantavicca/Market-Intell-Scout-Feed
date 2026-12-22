@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "slot": "2026-12-22T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "2684db02d57744a4a8614758534ae125",
+  "started_at": "2026-12-22T07:57:54-05:00",
+  "completed_at": "2026-12-22T07:58:43-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "22a46012e5c58b3d2ce3c333047a554c8d97b61d",
+  "feed_blob_sha": "dd31de2365f938080d8fd51ffdd5b4ea717aa4ff",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261222-0730-asml-expansion-export-risk",
+      "url": "https://live.euronext.com/en/financial-news/asml-continue-expansion-plans-despite-us-match-act",
+      "final_url": "https://live.euronext.com/en/financial-news/asml-continue-expansion-plans-despite-new-us-bill-china-sales",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261222-0730-reckitt-china-guidance",
+      "url": "https://www.reckitt.com/pre-close-trading-statement/",
+      "final_url": "https://www.reckitt.com/news/pre-close-trading-statement/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261222-0730-oil-hormuz-lpg-update",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

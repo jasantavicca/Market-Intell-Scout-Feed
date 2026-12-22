@@ -1,8 +1,88 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-21T20:30:29-05:00",
-  "as_of_et": "December 21, 2026 at 08:30 PM UTC-05:00",
+  "generated_at": "2026-12-22T07:58:43-05:00",
+  "as_of_et": "December 22, 2026 at 07:58 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261222-0730-asml-expansion-export-risk",
+      "observed_at": "2026-12-22T07:58:43-05:00",
+      "title": "ASML retains 2027 DUV expansion plan despite chip export-control selloff",
+      "summary": "Reuters reports ASML still plans to expand immersion DUV tool capacity by 30% in 2027 following congressional passage of tighter China export controls. MarketWatch reported ASML and Nvidia down about 4% premarket. ASML says the vote does not immediately change operations; future licensing and allied-government negotiations remain uncertain.",
+      "tickers": [
+        "ASML",
+        "NVDA",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "US premarket",
+          "value": "ASML and Nvidia down about 4% in MarketWatch reporting; precise quote time unavailable."
+        },
+        {
+          "label": "Capacity plan",
+          "value": "30% expansion in 2027, ASML statement reported by Reuters."
+        }
+      ],
+      "key_finding": "Monitor implementing rules, China exposure and whether orders support the planned capacity expansion.",
+      "sources": [
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/asml-continue-expansion-plans-despite-us-match-act"
+        },
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024"
+        },
+        {
+          "title": "Reuters via MarketScreener",
+          "url": "https://uk.marketscreener.com/news/asml-to-continue-expansion-plans-despite-new-us-bill-on-china-sales-ce7850d3df8ef023"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261222-0730-reckitt-china-guidance",
+      "observed_at": "2026-12-22T07:58:43-05:00",
+      "title": "Reckitt cuts full-year growth guidance on weaker China sales",
+      "summary": "Reckitt lowered 2026 core like-for-like revenue growth guidance to 3.0–3.5% from 3.5–4.5%, citing China social-commerce marketing restrictions and other local challenges. It expects a mid-teens decline in fourth-quarter China sales but maintains adjusted margin and EPS expectations.",
+      "tickers": [
+        "RBGLY"
+      ],
+      "sectors": [
+        "Consumer staples",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "2026 core revenue growth",
+          "value": "3.0–3.5%, previously 3.5–4.5%."
+        },
+        {
+          "label": "Adjusted operating margin outlook",
+          "value": "24.9–25.6% for Core Reckitt plus MJN."
+        }
+      ],
+      "key_finding": "Monitor consumer reach, China sales recovery and whether maintained profit guidance holds; full-year results due February 25.",
+      "sources": [
+        {
+          "title": "Reckitt pre-close statement",
+          "url": "https://www.reckitt.com/pre-close-trading-statement/"
+        },
+        {
+          "title": "Reuters via MarketScreener",
+          "url": "https://uk.marketscreener.com/news/reckitt-cuts-annual-sales-view-again-on-weak-china-ce7850d3df8df524"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261221-2030-rfil-earnings-cooling",
       "observed_at": "2026-12-21T20:30:29-05:00",
@@ -141,106 +221,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1830-viking-abbvie-obesity",
-      "observed_at": "2026-12-21T18:30:30-05:00",
-      "title": "Viking falls roughly 27% after AbbVie licenses rival obesity candidate",
-      "summary": "Viking shares closed about 27% lower after AbbVie announced licensing rights outside Greater China to Raynovent's experimental GLP-1/GIP candidates, including RAY1225. AbbVie will pay $150 million upfront and up to $2.05 billion in milestones. The move is consistent with reduced takeover expectations and increased competitive pressure; Viking's clinical development remains the key independent test.",
-      "tickers": [
-        "VKTX",
-        "ABBV",
-        "LLY",
-        "NVO"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Obesity therapeutics"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 21 closing move",
-          "value": "Approximately -27%; Investing.com history reports $28.255, -27.14%."
-        },
-        {
-          "label": "AbbVie agreement",
-          "value": "$150 million upfront; up to $2.05 billion in contingent milestones plus royalties."
-        }
-      ],
-      "key_finding": "Monitor Viking's late-stage VK2735 trial results, financing needs and any actual partnership disclosures; takeover speculation is not a confirmed asset value.",
-      "sources": [
-        {
-          "title": "AbbVie announcement",
-          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR"
-        },
-        {
-          "title": "Investing.com historical quotes",
-          "url": "https://www.investing.com/equities/viking-therapeutics-inc-historical-data"
-        },
-        {
-          "title": "Yahoo Finance reporting",
-          "url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html"
-        },
-        {
-          "title": "IBD closing market report",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261221-1830-oil-shipping-settlement",
-      "observed_at": "2026-12-21T18:30:30-05:00",
-      "title": "Crude settles higher as renewed shipping risk offsets surplus concerns",
-      "summary": "January WTI expired at $81.94 and DTN reported February WTI settling at $81.67. Dow Jones reported February Brent at $90.61. Gulf News reported a UKMTO warning following a December 20 bulk-carrier incident in Hormuz. These are evidence of transit risk and market response, not proof of a new physical oil shortfall.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "January WTI settlement",
-          "value": "$81.94, approximately +0.85%; expiring contract."
-        },
-        {
-          "label": "February WTI",
-          "value": "DTN reports $81.67, +1.21%; Dow Jones reports a different February snapshot."
-        },
-        {
-          "label": "Shipping signal",
-          "value": "UKMTO warning 256-26 following reported December 20 incident."
-        }
-      ],
-      "key_finding": "Track actual oil loadings, arrivals, freight and insurance, and February WTI rather than the expired January contract.",
-      "sources": [
-        {
-          "title": "DTN settlement report",
-          "url": "https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/21/oil-futures-tanker-strikes-offset"
-        },
-        {
-          "title": "Gulf News on UKMTO warning",
-          "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
-        },
-        {
-          "title": "Dow Jones settlement report",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c"
-        },
-        {
-          "title": "Reuters oil market coverage",
-          "url": "https://ca.marketscreener.com/news/oil-stable-as-caution-remains-over-middle-east-backdrop-ce7850d2de81f422"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-21T20:30:29-05:00",
+  "last_checked_at": "2026-12-22T07:58:43-05:00",
   "last_check_status": "new_findings"
 }
