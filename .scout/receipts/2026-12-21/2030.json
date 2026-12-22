@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-21T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "1586d88909f3426cb98df5ef7185428d",
+  "started_at": "2026-12-21T20:30:04-05:00",
+  "completed_at": "2026-12-21T20:30:29-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "0cb4f59880c4ea5a6ca1bd2b27673cc07df606a4",
+  "feed_blob_sha": "eef1ffcc498edb5b5c92e51c56945d172124abe9",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261221-2030-rfil-earnings-cooling",
+      "url": "https://www.stocktitan.net/sec-filings/RFIL/8-k-r-f-industries-ltd-reports-material-event-a3af93ee2451.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/RFIL/8-k-r-f-industries-ltd-reports-material-event-a3af93ee2451.html",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261221-2030-trane-cooling-acquisition",
+      "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx",
+      "final_url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
