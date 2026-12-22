@@ -1,104 +1,145 @@
 {
-  "base": "7d479ef9fe8f44d1cd837a91a8fe507bc7eb8a8c",
+  "base": "6568e733fd4f950c65885efb914079d0984ed77e",
   "sweep": {
-    "slot": "2026-12-22T10:30:00-05:00",
+    "slot": "2026-12-22T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T10:32:44-05:00",
-    "completed_at": "2026-12-22T10:33:27-05:00",
+    "started_at": "2026-12-22T11:30:10-05:00",
+    "completed_at": "2026-12-22T11:30:58-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP opening market coverage, Reuters Asia and MarketWatch on export control implementation; AMD down 7.4% in AP snapshot, but existing feed already covers the same catalyst.",
-      "software_networking": "Checked Paychex results filing, earnings expectations, WSJ tech and telecom market talk and cybersecurity share movement reported for Monday; no new separately corroborated material networking catalyst.",
-      "power_grid": "Checked PJM active messages for the 2029/30 auction release this afternoon; no results yet, checked data center infrastructure coverage and prior cooling news.",
-      "healthcare": "Checked Gilead primary release, independent Reuters and AP reporting of FDA approval and share reaction, and biotechnology headlines.",
-      "international": "Checked Reuters European bank and technology rotation, Asian equity weakness and ADR reporting in WSJ; existing chip and Reckitt findings cover major catalysts.",
-      "oil_shipping": "Checked AP and MarketWatch morning crude snapshots, Reuters JODI exports, ENGINE tanker and ICE positioning update, active MARAD Hormuz and Red Sea notices and searched for UKMTO, DOE/SPR, OFAC, EIA/API, rig counts, CFTC, IEA/OPEC and XLE/XOP. No fresh comparable ETF quotes or new official slower series established; existing oil alerts cover transit risk.",
-      "macro_markets": "Checked AP December confidence release, prior Conference Board release, market breadth, yields and oil, and Wednesday PCE calendar."
+      "semiconductors_ai": "Checked AP and MarketWatch regular-session semiconductor losses against earlier premarket feed; reviewed Israel government and independent reporting on Nebius contract.",
+      "software_networking": "Checked optical/networking selloff in StockTitan and Investopedia, Nebius cloud computing agreement and Paychex investor calendar; current Paychex results not located.",
+      "power_grid": "Checked PJM official maintenance notice for 2029/30 capacity auction posting this afternoon; no new auction results yet.",
+      "healthcare": "Reviewed RTT FDA decisions, AstraZeneca Phase III release and Cullinan Phase I release and 8-K, including early premarket quotes and safety limitations; Gilead already in feed.",
+      "international": "Reviewed Reuters and Sharecast European sector moves and Commerzbank official announcement and Reuters on leadership transition.",
+      "oil_shipping": "Reviewed MARAD active advisories, UKMTO reporting via ENGINE, AP and MarketWatch Brent/WTI updates, XLE/XOP stale or premarket quotes, EIA December 16 inventory and release schedule, December 18 rig count, IEA December report and ICE positioning via ENGINE; searched DOE/SPR, OFAC, API, CFTC and OPEC updates without finding fresh comparable data. No new physical shortfall verified.",
+      "macro_markets": "Reviewed AP regular-session breadth, yields and consumer confidence, MarketWatch Nasdaq decline, and TheStreet data calendar; consumer confidence already published."
     },
     "items": [
       {
-        "id": "scout-20261222-1030-gilead-myeloma-approval",
-        "observed_at": "2026-12-22T10:33:27-05:00",
-        "title": "Gilead rises after accelerated FDA approval of acquired myeloma cell therapy",
-        "summary": "Gilead announced accelerated approval for Zenddmya, a single-infusion CAR T-cell therapy for adults with relapsed or refractory multiple myeloma after at least three prior treatment lines. AP reported shares up 4% in Tuesday trading; Reuters reported an earlier premarket gain above 2%. The therapy underpins Gilead's Arcellx acquisition, valued at up to $7.8 billion.",
+        "id": "scout-20261222-1130-nebius-israel-compute",
+        "observed_at": "2026-12-22T11:30:58-05:00",
+        "title": "Nebius wins six-year Israeli AI compute agreement worth about $780 million",
+        "summary": "Israel's government announced a six-year agreement worth NIS 2.59 billion with Nebius for advanced Nvidia-based computing services. Service is expected from November 2027, with infrastructure abroad and an interim domestic option if necessary. The contract supports demand for rented AI compute, but the specific accelerator quantity and project margins were not disclosed.",
         "tickers": [
-          "GILD"
+          "NBIS",
+          "NVDA"
         ],
         "sectors": [
-          "Healthcare",
-          "Biotechnology"
+          "AI infrastructure",
+          "Cloud computing"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Market reaction",
-            "value": "AP Tuesday morning report: +4%; exact quote time not provided."
+            "label": "Contract value",
+            "value": "NIS 2.59 billion, approximately $780 million, over six years."
           },
           {
-            "label": "Regulatory status",
-            "value": "Accelerated approval, continued approval may depend on confirmatory trial."
+            "label": "Expected start",
+            "value": "November 2027; infrastructure location and accelerator quantity not disclosed."
           }
         ],
-        "key_finding": "Monitor commercial uptake, manufacturing capacity, safety and confirmatory study results; approval does not establish commercial return on the acquisition.",
+        "key_finding": "Monitor capacity funding, installation, delivery dates and contract economics; total contract value is not immediate revenue.",
         "sources": [
           {
-            "title": "Gilead primary release",
-            "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+            "title": "Israeli government announcement",
+            "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
           },
           {
-            "title": "Reuters",
-            "url": "https://www.investing.com/news/stock-market-news/us-fda-approves-gileads-blood-cancer-cell-therapy-from-nearly-8-billion-deal-5100215"
+            "title": "Globes",
+            "url": "https://en.globes.co.il/en/article-israel-to-buy-nis-26b-of-ai-computing-power-from-nebius-1001568461"
           },
           {
-            "title": "Associated Press",
-            "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
-          },
-          {
-            "title": "Company release via Stock Titan",
-            "url": "https://www.stocktitan.net/news/GILD/fda-approves-zenddmyatm-anitocabtagene-autoleucel-or-anito-cel-a-nfbo1jgrljcu.html"
+            "title": "CTech",
+            "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261222-1030-consumer-confidence-drop",
-        "observed_at": "2026-12-22T10:33:27-05:00",
-        "title": "December US consumer confidence falls sharply to 92.2",
-        "summary": "AP reported the Conference Board's December consumer confidence index fell 10.2 points to 92.2 at the scheduled 10 a.m. release, with weaker views of current conditions and the outlook. TheStreet had reported consensus of 101.5 before release. The decline raises concern about demand but survey sentiment alone does not establish a contraction in spending.",
-        "tickers": [],
+        "id": "scout-20261222-1130-cgem-autoimmune-data",
+        "observed_at": "2026-12-22T11:30:58-05:00",
+        "title": "Cullinan reports preliminary autoimmune remission data across three indications",
+        "summary": "Cullinan released preliminary Phase 1 CLN-978 results covering lupus, rheumatoid arthritis and Sjogren's disease. In the single-dose lupus cohort 8 of 22 achieved remission; in the multi-dose rheumatoid arthritis cohort 4 of 5 achieved remission. A Grade 3 neurotoxicity event was reported and resolved. Small cohorts and variable follow-up limit conclusions; Phase 2 expansion is planned in 2027.",
+        "tickers": [
+          "CGEM"
+        ],
         "sectors": [
-          "Macro",
-          "Consumer demand"
+          "Biotechnology",
+          "Healthcare"
         ],
         "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "December confidence",
-            "value": "92.2, down 10.2 points from revised November reading."
+            "label": "Clinical data",
+            "value": "Company release at 7:00 a.m. ET; safety analysis included 63 patients."
           },
           {
-            "label": "Expectations index",
-            "value": "73.8, down 9.2 points."
-          },
-          {
-            "label": "Present situation",
-            "value": "119.9, down 11.4 points."
+            "label": "Earlier premarket quote",
+            "value": "Yahoo Finance reported $10.40, +17.38% at 6:16:21 a.m. ET, before results release; current regular-session move not established."
           }
         ],
-        "key_finding": "Compare the sentiment decline with December 23 personal spending and income data, inflation and subsequent employment readings.",
+        "key_finding": "Monitor larger controlled trials, durability, safety and protocol changes; the pre-release quote does not measure reaction to the results.",
         "sources": [
           {
-            "title": "Associated Press",
-            "url": "https://apnews.com/article/e581fc0c4543d232c2475d5ab2a6a493"
+            "title": "Company release via GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html"
           },
           {
-            "title": "TheStreet pre-release consensus",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+            "title": "8-K via Stock Titan",
+            "url": "https://www.stocktitan.net/sec-filings/CGEM/8-k-cullinan-therapeutics-inc-reports-material-event-ee3f1b77e767.html"
           },
           {
-            "title": "Conference Board release calendar and prior report",
-            "url": "https://www.conference-board.org/topics/consumer-confidence/"
+            "title": "Company release via ADVFN",
+            "url": "https://uk.advfn.com/stock-market/NASDAQ/CGEM/share-news/Cullinan-Therapeutics-Showcases-Deep-and-Durable-Clinical-Responses-Across-Three/99951664"
+          },
+          {
+            "title": "Yahoo Finance premarket snapshot",
+            "url": "https://finance.yahoo.com/quote/CGEM/sec-filing/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261222-1130-commerzbank-transition",
+        "observed_at": "2026-12-22T11:30:58-05:00",
+        "title": "Commerzbank leadership transition advances as UniCredit withdraws no-confidence motion",
+        "summary": "Commerzbank said its CEO, deputy CEO, CFO and HR chief offered binding termination agreements late December 21. UniCredit withdrew its proposed no-confidence vote. Executives remain until successors take office; agreements can be countersigned after the extraordinary general meeting. Reuters estimates a combined bank would have more than EUR1.3 trillion of assets.",
+        "tickers": [
+          "UNCRY",
+          "CRZBY"
+        ],
+        "sectors": [
+          "International markets",
+          "Banking"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Leadership",
+            "value": "Four executives offered termination agreements; departures not yet effective."
+          },
+          {
+            "label": "Next step",
+            "value": "Extraordinary general meeting in February, Reuters reports."
+          }
+        ],
+        "key_finding": "Monitor new supervisory board, successor appointments, integration terms and regulatory approvals; combined asset scale does not establish merger returns.",
+        "sources": [
+          {
+            "title": "Commerzbank announcement",
+            "url": "https://www.commerzbank.de/group/newsroom/press-releases/management-board-members-make-binding-offers-of-termination-agreements.html"
+          },
+          {
+            "title": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/commerzbank-ceo-and-three-board-members-agree-step-down-unicredit-takes-control"
+          },
+          {
+            "title": "Reuters via MarketScreener",
+            "url": "https://uk.marketscreener.com/news/commerzbank-ceo-and-three-board-members-agree-to-step-down-as-unicredit-takes-control-ce7850d3dd8aff27"
           }
         ],
         "status": "new",
