@@ -1,30 +1,69 @@
 {
-  "base": "e8eeabb0733b607f2e4ba33ccbf9773e2ef25deb",
+  "base": "02f56be41ebe450c4937f25188dfca6dbfe61c96",
   "sweep": {
-    "slot": "2026-12-22T16:30:00-05:00",
+    "slot": "2026-12-22T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T16:30:04-05:00",
-    "completed_at": "2026-12-22T16:30:29-05:00",
+    "started_at": "2026-12-22T17:30:05-05:00",
+    "completed_at": "2026-12-22T17:30:31-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters Intel China commitments and chip-export restrictions, closing Nvidia and AI share moves.",
-      "software_networking": "Reviewed Stock Titan and MarketWatch optical and EDA selloff, IBD cybersecurity stocks, and previous WidePoint and Endava findings.",
-      "power_grid": "Checked PJM official auction calendar and capacity market page; new auction clearing results not yet verified.",
-      "healthcare": "Reviewed AP closing Gilead reaction, RTTNews biotech movers and MDxHealth study release; conflicting MDXH price snapshots omitted.",
-      "international": "Reviewed Reuters European closing autos and tech sector divergence and Asian market weakness.",
-      "oil_shipping": "Reviewed WSJ and AP settlements, Reuters Saudi exports, ENGINE transit risks, MARAD advisories, EIA schedule, SPR and API timing; no verified new physical delivery shortfall.",
-      "macro_markets": "Cross-checked AP and WSJ US closing index values and market breadth, IBD yields and upcoming inflation release."
+      "semiconductors_ai": "Reviewed December 22 Yahoo Finance, Business Insider and Axios chip export-control and Nvidia downgrade coverage; no materially distinct new catalyst beyond prior reports.",
+      "software_networking": "Reviewed TheStreet chip-design software and networking selloff and after-hours earnings search; no new verified catalyst beyond current and earlier reports.",
+      "power_grid": "Read PJM's December 22 official 2029/30 auction release; material shortfall and capped price newly available.",
+      "healthcare": "Reviewed RTTNews and Schwab biotech mover reports and clinical/FDA updates; MDXH price history remains inconsistent, no new sufficiently distinct finding selected.",
+      "international": "Reviewed Reuters European bank, defense and technology rotation, ASML and Reckitt developments; no distinct new catalyst selected.",
+      "oil_shipping": "Reviewed Dow Jones settlements, Market Hour corroborative coverage, MARAD active advisories, Reuters shipment risk, EIA prior inventory and XLE/XOP relative moves. API December 22 result still blank in two calendars; no fresh confirmed physical-flow loss. Broader supply and sanctions search did not produce a verified new catalyst.",
+      "macro_markets": "Reviewed AP closing indices and breadth, Reuters yields, TheStreet confidence and upcoming spending releases; close confirms earlier tech-led divergence."
     },
     "items": [
       {
-        "id": "scout-20261222-1630-oil-settlement-risk",
-        "observed_at": "2026-12-22T16:30:29-05:00",
-        "title": "Brent and WTI settle sharply higher as shipping risks persist",
-        "summary": "Brent closed at $93.90, up 3.6%, and WTI at $84.34, up 3.3%, according to Dow Jones. AP independently reported the Brent level and a 2.2% rise in ConocoPhillips. Renewed shipping disruption and thin holiday liquidity are lifting risk premiums, but actual new delivery losses remain unquantified.",
+        "id": "scout-20261222-1730-pjm-capacity-shortfall",
+        "observed_at": "2026-12-22T17:30:31-05:00",
+        "title": "PJM capacity auction shortfall more than doubles as price reaches cap again",
+        "summary": "PJM reported its 2029/2030 auction secured 131,466 MW of accredited capacity, with total commitments falling 16,313 MW short of its reliability requirement. Prices cleared at $337.83 per MW-day, the federally approved cap. PJM cited growing data-center demand, lower offered capacity and reduced accreditation. The shortfall is a forward reserve projection, not an immediate electricity deficit.",
+        "tickers": [],
+        "sectors": [
+          "Power infrastructure",
+          "Utilities",
+          "Data-center power"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "2029/30 reliability shortfall",
+            "value": "16,313 MW versus about 6,800 MW in the prior auction, PJM."
+          },
+          {
+            "label": "Capacity clearing price",
+            "value": "$337.83/MW-day UCAP; capped."
+          },
+          {
+            "label": "Total regional reserve margin",
+            "value": "8.0% versus 20.4% target; PJM reports 1,344 MW of new generation and uprates cleared."
+          }
+        ],
+        "key_finding": "Monitor FERC approval of the proposed March backstop procurement, generation interconnection and large-load supply arrangements. Capacity prices do not translate directly into retail bill increases.",
+        "sources": [
+          {
+            "title": "PJM official December 22 auction announcement",
+            "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+          },
+          {
+            "title": "Independent pre-auction context",
+            "url": "https://www.tokenpost.com/news/business/80171"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261222-1730-oil-settlement-energy-relative-strength",
+        "observed_at": "2026-12-22T17:30:31-05:00",
+        "title": "Crude settles over 3% higher while energy equities outperform",
+        "summary": "Dow Jones reported Brent settled at $93.90 and WTI at $84.34, both up more than 3%, amid renewed Middle East shipping and infrastructure risks. XOP and XLE gained roughly 2% and 1.5% respectively, contrasting with a declining S&P 500. Fresh physical supply losses remain unverified and the December 22 API inventory figure was not available in checked calendars.",
         "tickers": [
           "XLE",
-          "XOP",
-          "COP"
+          "XOP"
         ],
         "sectors": [
           "Oil and energy",
@@ -33,87 +72,47 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Brent settlement",
-            "value": "$93.90, +3.6%; Dow Jones and AP report $93.90."
+            "label": "Reported futures settlements",
+            "value": "Brent $93.90 (+3.6%); WTI $84.34 (+3.3%), Dow Jones; Market Hour reports matching figures."
           },
           {
-            "label": "WTI settlement",
-            "value": "$84.34, +3.3%, Dow Jones."
+            "label": "Energy equities",
+            "value": "The Salient reports XLE +1.5%, XOP +2.0%; Investing.com reports XOP +2.11% at close."
           },
           {
-            "label": "Energy equity reaction",
-            "value": "COP +2.2% at close, AP."
+            "label": "Inventory",
+            "value": "December 22 API figure unavailable in checked calendars; next EIA report December 23."
           }
         ],
-        "key_finding": "Monitor revised laden-vessel arrivals, terminal loadings, API estimates and EIA December 23 inventories; a rising risk premium is not proof of lost physical supply.",
+        "key_finding": "Monitor actual crude loadings, arrivals, war-risk costs and inventory releases. Thin holiday liquidity and geopolitical risk premium may amplify price moves without a corresponding physical shortage.",
         "sources": [
           {
-            "title": "Associated Press closing report",
-            "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
+            "title": "Market Hour settlement and energy coverage",
+            "url": "https://themarkethour.com/commodities/oil-prices-jump-brent-93-90-wti-84-34-middle-east-attacks-dec-22-2026"
           },
           {
-            "title": "Dow Jones oil settlement",
+            "title": "Dow Jones settlement report",
             "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f"
           },
           {
-            "title": "MARAD active advisories",
+            "title": "Energy sector closing comparison",
+            "url": "https://the-salient.com/markets?range=1M"
+          },
+          {
+            "title": "Investing.com XOP closing data",
+            "url": "https://ca.investing.com/etfs/spdr-s-p-oil--gas-explor---product-historical-data"
+          },
+          {
+            "title": "MARAD current advisories",
             "url": "https://www.maritime.dot.gov/msci-advisories"
           },
           {
-            "title": "EIA release schedule",
-            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            "title": "API calendar",
+            "url": "https://tradingeconomics.com/united-states/api-crude-oil-stock-change"
           }
         ],
         "status": "new",
         "supersedes": null
-      },
-      {
-        "id": "scout-20261222-1630-close-breadth-confirmation",
-        "observed_at": "2026-12-22T16:30:29-05:00",
-        "title": "Nasdaq closes down 1.08% while most S&P constituents advance",
-        "summary": "AP and the Wall Street Journal reported matching Tuesday closing levels: the S&P 500 fell to 7,318.07, Nasdaq to 24,745.98 and Dow to 49,781.23. AP reported most S&P 500 constituents gained despite the index decline. This confirms the earlier intraday breadth divergence, although it does not establish durable sector rotation.",
-        "tickers": [
-          "SPY",
-          "QQQ",
-          "NVDA"
-        ],
-        "sectors": [
-          "Macro",
-          "Market breadth",
-          "Technology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "S&P 500 close",
-            "value": "7,318.07, -0.42%."
-          },
-          {
-            "label": "Nasdaq Composite close",
-            "value": "24,745.98, -1.08%."
-          },
-          {
-            "label": "Dow close",
-            "value": "49,781.23, -0.04%."
-          }
-        ],
-        "key_finding": "Monitor equal-weight versus capitalization-weighted returns and December 23 spending and inflation data; concentrated selling can still broaden.",
-        "sources": [
-          {
-            "title": "AP closing index report",
-            "url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304"
-          },
-          {
-            "title": "Wall Street Journal closing market report",
-            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384"
-          },
-          {
-            "title": "AP market breadth and closing report",
-            "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261222-1430-market-breadth-divergence"
       }
     ]
   }
