@@ -1,114 +1,62 @@
 {
-  "base": "02f56be41ebe450c4937f25188dfca6dbfe61c96",
+  "base": "44c5782d4faea63a1f11187c4fbad1d49c12810b",
   "sweep": {
-    "slot": "2026-12-22T17:30:00-05:00",
+    "slot": "2026-12-22T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T17:30:05-05:00",
-    "completed_at": "2026-12-22T17:30:31-05:00",
+    "started_at": "2026-12-22T18:33:04-05:00",
+    "completed_at": "2026-12-22T18:33:33-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed December 22 Yahoo Finance, Business Insider and Axios chip export-control and Nvidia downgrade coverage; no materially distinct new catalyst beyond prior reports.",
-      "software_networking": "Reviewed TheStreet chip-design software and networking selloff and after-hours earnings search; no new verified catalyst beyond current and earlier reports.",
-      "power_grid": "Read PJM's December 22 official 2029/30 auction release; material shortfall and capped price newly available.",
-      "healthcare": "Reviewed RTTNews and Schwab biotech mover reports and clinical/FDA updates; MDXH price history remains inconsistent, no new sufficiently distinct finding selected.",
-      "international": "Reviewed Reuters European bank, defense and technology rotation, ASML and Reckitt developments; no distinct new catalyst selected.",
-      "oil_shipping": "Reviewed Dow Jones settlements, Market Hour corroborative coverage, MARAD active advisories, Reuters shipment risk, EIA prior inventory and XLE/XOP relative moves. API December 22 result still blank in two calendars; no fresh confirmed physical-flow loss. Broader supply and sanctions search did not produce a verified new catalyst.",
-      "macro_markets": "Reviewed AP closing indices and breadth, Reuters yields, TheStreet confidence and upcoming spending releases; close confirms earlier tech-led divergence."
+      "semiconductors_ai": "Reviewed AP and IBD closing coverage of chip export restrictions and Nvidia downgrade; no distinct new catalyst.",
+      "software_networking": "Reviewed closing AI software and networking market coverage and earnings searches; Paychex results and closing outperformance checked.",
+      "power_grid": "Reviewed PJM official auction results; no materially new development versus prior feed.",
+      "healthcare": "Reviewed BioPharmSignal December 22 clinical and FDA announcements and RTTNews biotechnology updates; no distinct after-hours catalyst selected.",
+      "international": "Reviewed BNY ADR Asia and Europe closing summaries and Reuters bank and semiconductor rotation.",
+      "oil_shipping": "Reviewed Reuters Hormuz transit coverage, Dow Jones oil and utility roundup, WTI price history, API calendars and inventory expectations; December 22 API actual still unavailable; no distinct new verified physical supply loss.",
+      "macro_markets": "Reviewed AP market close, IBD breadth and rates, KB Home SEC earnings release and independent after-hours reporting; tomorrow PCE and GDP remain key."
     },
     "items": [
       {
-        "id": "scout-20261222-1730-pjm-capacity-shortfall",
-        "observed_at": "2026-12-22T17:30:31-05:00",
-        "title": "PJM capacity auction shortfall more than doubles as price reaches cap again",
-        "summary": "PJM reported its 2029/2030 auction secured 131,466 MW of accredited capacity, with total commitments falling 16,313 MW short of its reliability requirement. Prices cleared at $337.83 per MW-day, the federally approved cap. PJM cited growing data-center demand, lower offered capacity and reduced accreditation. The shortfall is a forward reserve projection, not an immediate electricity deficit.",
-        "tickers": [],
-        "sectors": [
-          "Power infrastructure",
-          "Utilities",
-          "Data-center power"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "2029/30 reliability shortfall",
-            "value": "16,313 MW versus about 6,800 MW in the prior auction, PJM."
-          },
-          {
-            "label": "Capacity clearing price",
-            "value": "$337.83/MW-day UCAP; capped."
-          },
-          {
-            "label": "Total regional reserve margin",
-            "value": "8.0% versus 20.4% target; PJM reports 1,344 MW of new generation and uprates cleared."
-          }
-        ],
-        "key_finding": "Monitor FERC approval of the proposed March backstop procurement, generation interconnection and large-load supply arrangements. Capacity prices do not translate directly into retail bill increases.",
-        "sources": [
-          {
-            "title": "PJM official December 22 auction announcement",
-            "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
-          },
-          {
-            "title": "Independent pre-auction context",
-            "url": "https://www.tokenpost.com/news/business/80171"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261222-1730-oil-settlement-energy-relative-strength",
-        "observed_at": "2026-12-22T17:30:31-05:00",
-        "title": "Crude settles over 3% higher while energy equities outperform",
-        "summary": "Dow Jones reported Brent settled at $93.90 and WTI at $84.34, both up more than 3%, amid renewed Middle East shipping and infrastructure risks. XOP and XLE gained roughly 2% and 1.5% respectively, contrasting with a declining S&P 500. Fresh physical supply losses remain unverified and the December 22 API inventory figure was not available in checked calendars.",
+        "id": "scout-20261222-1830-kbh-housing-demand",
+        "observed_at": "2026-12-22T18:33:33-05:00",
+        "title": "KB Home falls after hours as net orders drop 24% and earnings miss estimates",
+        "summary": "KB Home reported fourth-quarter revenue of $1.54 billion, down 9% year over year, and diluted EPS of $1.07 versus $1.55 a year earlier. Net orders fell 24%. Benzinga reported shares down 4.42% to $36.39 at 4:37 p.m. ET. Management cited affordability pressures and expects first-quarter housing gross margin of 11.2–12.8%, down from 14.1%.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "KBH"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "Housing",
+          "Consumer demand",
+          "Construction"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Reported futures settlements",
-            "value": "Brent $93.90 (+3.6%); WTI $84.34 (+3.3%), Dow Jones; Market Hour reports matching figures."
+            "label": "After-hours snapshot",
+            "value": "$36.39, -4.42%, Benzinga 4:37 p.m. ET; not a closing quote."
           },
           {
-            "label": "Energy equities",
-            "value": "The Salient reports XLE +1.5%, XOP +2.0%; Investing.com reports XOP +2.11% at close."
+            "label": "Q4 net orders",
+            "value": "1,827, down 24% year over year."
           },
           {
-            "label": "Inventory",
-            "value": "December 22 API figure unavailable in checked calendars; next EIA report December 23."
+            "label": "Q1 housing revenue outlook",
+            "value": "$900–950 million; 2,000–2,100 deliveries."
           }
         ],
-        "key_finding": "Monitor actual crude loadings, arrivals, war-risk costs and inventory releases. Thin holiday liquidity and geopolitical risk premium may amplify price moves without a corresponding physical shortage.",
+        "key_finding": "Monitor mortgage rates, net orders, incentives and gross margins; one builder's weakness is not proof of a nationwide housing contraction.",
         "sources": [
           {
-            "title": "Market Hour settlement and energy coverage",
-            "url": "https://themarkethour.com/commodities/oil-prices-jump-brent-93-90-wti-84-34-middle-east-attacks-dec-22-2026"
+            "title": "SEC filed company earnings release",
+            "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
           },
           {
-            "title": "Dow Jones settlement report",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f"
+            "title": "Benzinga after-hours report",
+            "url": "https://www.benzinga.com/markets/earnings/26/12/64393733/kb-home-q4-earnings-disappoint-as-housing-market-conditions-deteriorate"
           },
           {
-            "title": "Energy sector closing comparison",
-            "url": "https://the-salient.com/markets?range=1M"
-          },
-          {
-            "title": "Investing.com XOP closing data",
-            "url": "https://ca.investing.com/etfs/spdr-s-p-oil--gas-explor---product-historical-data"
-          },
-          {
-            "title": "MARAD current advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
-          },
-          {
-            "title": "API calendar",
-            "url": "https://tradingeconomics.com/united-states/api-crude-oil-stock-change"
+            "title": "Wall Street Journal independent coverage",
+            "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a"
           }
         ],
         "status": "new",
