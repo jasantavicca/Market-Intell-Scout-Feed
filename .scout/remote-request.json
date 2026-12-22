@@ -1,106 +1,26 @@
 {
-  "base": "22a46012e5c58b3d2ce3c333047a554c8d97b61d",
+  "base": "68e85ce66c96f9725d88f02bc7fccfc379220b4d",
   "sweep": {
-    "slot": "2026-12-22T07:30:00-05:00",
+    "slot": "2026-12-22T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T07:57:54-05:00",
-    "completed_at": "2026-12-22T07:58:43-05:00",
+    "started_at": "2026-12-22T09:08:37-05:00",
+    "completed_at": "2026-12-22T09:09:23-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP, Reuters and MarketWatch premarket chip declines, congressional export legislation and ASML's capacity statement.",
-      "software_networking": "Searched cloud, networking, cybersecurity and software catalysts; reviewed DTST December 18 filing and prior Cloudflare contract coverage; no fresh independent catalyst found.",
-      "power_grid": "Checked PJM active messages for 2029/30 auction posting later today and prior cooling infrastructure coverage.",
-      "healthcare": "Reviewed Sana SEC trial and financing filings, biotech catalyst calendar and premarket news; no fresh trial result or offering completion verified.",
-      "international": "Checked Asian equity and European market reports, China response, and Reckitt guidance statement and independent Reuters coverage.",
-      "oil_shipping": "Checked Reuters crude snapshots, MARAD active Hormuz/Red Sea advisories, UKMTO-related reports, tanker insurance, refinery and pipeline news searches, EIA inventories and SPR, and searched for OFAC, DOE, API, CFTC, rig counts and IEA/OPEC updates; synchronized energy ETF quotes and fresh slower-indicator data not established.",
-      "macro_markets": "Checked Reuters, AP and Investing.com futures and holiday liquidity, Asian market moves and US data calendar."
+      "semiconductors_ai": "Checked the official House vote and reporting on Nvidia, AMD, Broadcom, equipment names and SOXX. Compared the broad U.S. moves with the prior ASML operating update.",
+      "software_networking": "Reviewed Tuesday premarket AI software and infrastructure coverage, including Anthropic, Broadcom and chip restrictions on access to AI compute.",
+      "power_grid": "Checked PJM’s primary 2029/30 auction schedule, coverage of the applicable price cap and the pending results, and the Trane cooling deal already in the feed.",
+      "healthcare": "Reviewed Sana follow-through, Cullinan’s morning clinical update event and reported Hikma generic approval. No additional item selected.",
+      "international": "Reviewed Reuters and AP on Taiwan and Korea chip weakness, European bank and defense strength, and the Reckitt China guidance already published.",
+      "oil_shipping": "Checked current price reports, December 21–22 maritime advisories and transit monitoring for Gulf and Red Sea routes, Jazan and Iraqi tanker reports, Saudi pipeline and export data, older DOE/SPR and OFAC actions, IEA/OPEC outlook, CFTC and rig reads, and API/EIA holiday inventory timing. Comparable current XLE/XOP snapshots were unavailable.",
+      "macro_markets": "Checked U.S. premarket index divergence, Treasury yields above 5%, the consumer-confidence calendar and upcoming inflation data."
     },
     "items": [
       {
-        "id": "scout-20261222-0730-asml-expansion-export-risk",
-        "observed_at": "2026-12-22T07:58:43-05:00",
-        "title": "ASML retains 2027 DUV expansion plan despite chip export-control selloff",
-        "summary": "Reuters reports ASML still plans to expand immersion DUV tool capacity by 30% in 2027 following congressional passage of tighter China export controls. MarketWatch reported ASML and Nvidia down about 4% premarket. ASML says the vote does not immediately change operations; future licensing and allied-government negotiations remain uncertain.",
-        "tickers": [
-          "ASML",
-          "NVDA",
-          "SMH"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "US premarket",
-            "value": "ASML and Nvidia down about 4% in MarketWatch reporting; precise quote time unavailable."
-          },
-          {
-            "label": "Capacity plan",
-            "value": "30% expansion in 2027, ASML statement reported by Reuters."
-          }
-        ],
-        "key_finding": "Monitor implementing rules, China exposure and whether orders support the planned capacity expansion.",
-        "sources": [
-          {
-            "title": "Reuters via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/asml-continue-expansion-plans-despite-us-match-act"
-          },
-          {
-            "title": "MarketWatch",
-            "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024"
-          },
-          {
-            "title": "Reuters via MarketScreener",
-            "url": "https://uk.marketscreener.com/news/asml-to-continue-expansion-plans-despite-new-us-bill-on-china-sales-ce7850d3df8ef023"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261222-0730-reckitt-china-guidance",
-        "observed_at": "2026-12-22T07:58:43-05:00",
-        "title": "Reckitt cuts full-year growth guidance on weaker China sales",
-        "summary": "Reckitt lowered 2026 core like-for-like revenue growth guidance to 3.0–3.5% from 3.5–4.5%, citing China social-commerce marketing restrictions and other local challenges. It expects a mid-teens decline in fourth-quarter China sales but maintains adjusted margin and EPS expectations.",
-        "tickers": [
-          "RBGLY"
-        ],
-        "sectors": [
-          "Consumer staples",
-          "International markets"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "2026 core revenue growth",
-            "value": "3.0–3.5%, previously 3.5–4.5%."
-          },
-          {
-            "label": "Adjusted operating margin outlook",
-            "value": "24.9–25.6% for Core Reckitt plus MJN."
-          }
-        ],
-        "key_finding": "Monitor consumer reach, China sales recovery and whether maintained profit guidance holds; full-year results due February 25.",
-        "sources": [
-          {
-            "title": "Reckitt pre-close statement",
-            "url": "https://www.reckitt.com/pre-close-trading-statement/"
-          },
-          {
-            "title": "Reuters via MarketScreener",
-            "url": "https://uk.marketscreener.com/news/reckitt-cuts-annual-sales-view-again-on-weak-china-ce7850d3df8df524"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261222-0730-oil-hormuz-lpg-update",
-        "observed_at": "2026-12-22T07:58:43-05:00",
-        "title": "Oil near Monday settlements as tanker incident adds transit risk",
-        "summary": "Reuters reported Brent at $90.60 and WTI at $81.66 at 2:31 a.m. ET Tuesday, both down one cent. Separate tanker and bulk-carrier incidents were reported; Times of India identifies one tanker as an LPG carrier. Higher Saudi crude exports offset shipping concerns. A fresh physical crude shortage is not established.",
+        "id": "scout-20261222-0830-brent-spike-renewed-shipping-risk",
+        "observed_at": "2026-12-22T09:09:23-05:00",
+        "title": "Brent jumps above $93 as fresh Gulf shipping reports lift supply risk",
+        "summary": "Brent rose more than 3% in Tuesday morning trading after fresh reports of attacks on shipping and energy infrastructure in the Middle East. Reuters had earlier reported that Saudi crude exports reached 6.27 million barrels a day in October. The older export data give a physical-flow benchmark, while the morning price move reflects renewed disruption risk. The extent of any fresh delivery shortfall remains unclear.",
         "tickers": [
           "XLE",
           "XOP"
@@ -112,35 +32,79 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Brent / WTI",
-            "value": "$90.60 / $81.66 at 2:31 a.m. ET per Reuters."
+            "label": "Brent, 8:22 a.m. ET report",
+            "value": "Barron’s reported February Brent at $93.93, up 3.7%."
           },
           {
-            "label": "Shipping risk",
-            "value": "MARAD Hormuz and Red Sea advisories remain active; LPG tanker incident reported."
+            "label": "Saudi crude exports, October",
+            "value": "JODI data cited by Reuters showed 6.27 million barrels a day, up 16.5% from September."
           }
         ],
-        "key_finding": "Track actual crude loadings and arrivals, tanker insurance and December 23 EIA inventory release.",
+        "key_finding": "Watch current terminal loadings, vessel arrivals and war-risk costs to see whether the price spike tracks an actual reduction in deliveries.",
         "sources": [
           {
-            "title": "Reuters via MarketScreener",
-            "url": "https://sa.marketscreener.com/index.php/news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-ce7850d3dc89f32d"
+            "title": "The Guardian | Morning Brent move and tanker report",
+            "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live"
           },
           {
-            "title": "Times of India",
-            "url": "https://timesofindia.indiatimes.com/world/middle-east/marshall-islands-flagged-tanker-struck-in-hormuz-5-indians-safe/articleshow/136943247.cms"
+            "title": "Barron’s | Morning crude futures snapshot",
+            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/oil-prices-spike-on-reports-of-renewed-houthi-attacks-in-saudi-arabia-g6zxN4uLgefh6xecj0Gd"
           },
           {
-            "title": "MARAD advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "Arab News / Reuters | JODI export figures",
+            "url": "https://www.arabnews.com/energy/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks-3017366"
           },
           {
-            "title": "EIA SPR data",
-            "url": "https://www.eia.gov/dnav/pet/hist/leafhandler.ashx?f=w&n=pet&s=wcsstus1"
+            "title": "Associated Press | Jazan tanker report attributed to UKMTO",
+            "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261221-1830-oil-shipping-settlement"
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261222-0830-us-chip-licensing-vote-premarket",
+        "observed_at": "2026-12-22T09:09:23-05:00",
+        "title": "U.S. chip stocks slide premarket after House passes export bill 331–0",
+        "summary": "The House passed S. 6088 by 331–0 Monday. The bill would tighten licensing requirements for certain advanced chips if enacted. Reuters reported broad selling across semiconductor stocks Tuesday before the U.S. open. Investopedia later reported Nvidia and the semiconductor ETF SOXX down more than 5% premarket.",
+        "tickers": [
+          "NVDA",
+          "AMD",
+          "AVGO",
+          "SOXX"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "House result",
+            "value": "331–0 on December 21 for S. 6088."
+          },
+          {
+            "label": "Premarket, 8:25 a.m. ET report",
+            "value": "Nvidia and SOXX each down more than 5%, per Investopedia."
+          }
+        ],
+        "key_finding": "Watch presidential action and the final licensing scope. Revenue exposure will depend on which products and customers the rules cover.",
+        "sources": [
+          {
+            "title": "U.S. House Clerk | Official vote",
+            "url": "https://clerk.house.gov/Votes/2026382"
+          },
+          {
+            "title": "Investopedia | Tuesday premarket snapshot",
+            "url": "https://www.investopedia.com/5-things-investors-need-to-know-about-stock-market-december-22-2026-12402346"
+          },
+          {
+            "title": "Reuters via MarketScreener | Premarket semiconductor selloff",
+            "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-futures-slip-as-chip-export-control-bill-rekindles-ai-jitters-ce7850d3de8cf420"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
