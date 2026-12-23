@@ -1,187 +1,198 @@
 {
   "base": "520d8afc819ea0a27549564febfbba7ec29c9e78",
   "sweep": {
-    "slot": "2026-12-23T08:30:00-05:00",
+    "slot": "2026-12-23T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-23T08:30:04-05:00",
-    "completed_at": "2026-12-23T08:30:35-05:00",
+    "started_at": "2026-12-23T11:30:00-05:00",
+    "completed_at": "2026-12-23T11:31:28-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Reuters chip bill and Intel reported China commitments, AP chip selloff and MarketWatch; no signed bill or firm Intel order established.",
-      "software_networking": "Checked Reuters FCC Sparkle clearance, MLex notice coverage, Fortra acquisition and Palo Alto announcement; selected fresh regulatory clearance.",
-      "power_grid": "Checked PJM official results and Talen company release; selected distinct Talen company capacity revenue disclosure.",
-      "healthcare": "Checked RTTNews biotech roundup, Viatris release and independent Stocktwits coverage; selected FDA approval.",
-      "international": "Checked Reuters Europe/Asia and AP Taiwan/Japan; European banks and defence outperform while chip-export concerns persist; no additional distinct alert.",
-      "oil_shipping": "Checked AP and Reuters oil snapshots, Windward transit and attacks, MARAD advisories, UKMTO-related reporting, war-risk insurance, EIA schedule and Baker Hughes; searched refinery/pipeline, OFAC, SPR, CFTC, IEA and OPEC. No newly verified physical supply volume change or fresh slower indicator since previous slot; deeper crude decline and insurance context selected.",
-      "macro_markets": "Checked Dow Jones, Reuters and BEA schedule, yields and futures; 8:30 PCE/GDP figures not yet visible in retrieved public results; no actual figures asserted."
+      "semiconductors_ai": "Compared the S&P Global Ratings downgrade with Reuters on export legislation and AP on Wednesday chip trading. MarketWatch’s SpaceX order coverage attributes the figure to a report, with no signed order established.",
+      "software_networking": "Checked recent Arista networking disclosures, SpaceX connectivity and orbital-compute reporting, and searches for current Oracle, Cisco and security catalysts. No distinct, corroborated same-day earnings, M&A or policy catalyst qualified.",
+      "power_grid": "Checked PJM’s auction report, Maryland’s response and Vistra’s filing. The 16.3 GW reliability shortfall and Vistra’s 12.5 GW clearing were already represented in the feed. No separate new auction finding qualified.",
+      "healthcare": "Compared Compass’s filing-acceptance announcement with Reuters and independent coverage. Checked the FDA calendar and coverage of Merck/Moderna, Gilead/Kite and NeOnc. The existing Merck/Moderna item already covers that filing.",
+      "international": "Reviewed Reuters coverage of Asian/European shares, the dollar and chip-export uncertainty, and the existing China rare-earth/MP Materials finding. No enacted retaliatory restriction or independently corroborated ADR dislocation qualified.",
+      "oil_shipping": "Checked Brent and WTI, the API estimate against EIA crude/product and SPR data, refinery runs and net imports, and XLE/XOP coverage without a verified comparable intraday quote. Reviewed Hormuz and Red Sea warnings from MARAD/UKMTO, Gulf tanker notices, Treasury’s OFAC shipping action, and CFTC positioning, Baker Hughes rigs, and IEA/OPEC supply context. No confirmed new route closure or specific pipeline outage was established in the sweep.",
+      "macro_markets": "Checked BEA’s November PCE and real spending release against Dow Jones coverage and AP’s 10:30 a.m. equity snapshot. Reviewed Treasury yields, stock-index direction and holiday liquidity. No verified breadth or volatility break qualified."
     },
     "items": [
       {
-        "id": "scout-20261223-0830-oil-shipping-risk",
-        "observed_at": "2026-12-23T08:30:35-05:00",
-        "title": "Crude extends decline even as tanker insurance costs remain elevated",
-        "summary": "AP reported Brent down 3.5% to $90.66 and US crude down 3% to $81.81 in its Wednesday market coverage. MarketWatch reported similar declines. Meanwhile, December 21 reporting put Hormuz war-risk premiums near 7% of vessel value versus 5% in recent weeks, and Windward reported attacks on December 22. The price move does not establish restored shipping flows.",
+        "id": "scout-20261223-1130-eia-crude-build",
+        "observed_at": "2026-12-23T11:31:28-05:00",
+        "title": "EIA confirms a smaller U.S. crude build as oil gives back gains",
+        "summary": "EIA reported commercial crude stocks rose 828,000 barrels in the week ended December 18, less than API’s 2.48 million-barrel estimate and against survey expectations of a draw. Gasoline and distillate stocks also rose as refineries ran at 98.2% utilization. Earlier, Dow Jones reported WTI and Brent down about 3% at 9:32 a.m. ET after U.S. comments eased immediate escalation concerns.",
         "tickers": [
           "XLE",
           "XOP"
         ],
         "sectors": [
-          "Oil and energy",
+          "Oil",
           "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Wednesday reported prices",
-            "value": "Brent $90.66 (-3.5%); US crude $81.81 (-3%), AP; exact quote time not supplied."
+            "label": "Commercial crude",
+            "value": "Up 828,000 barrels to 423.3 million"
           },
           {
-            "label": "Insurance risk",
-            "value": "Around 7% of vessel value versus 5% in recent weeks, December 21 Insurance Journal reporting."
+            "label": "Product stocks",
+            "value": "Gasoline up 877,000 barrels and distillates up 1.7 million"
           },
           {
-            "label": "Inventory and drilling",
-            "value": "EIA due 10:30 AM ET; Baker Hughes Dec 18 US rig count 612 (+4), holiday update due Dec 23."
+            "label": "9:32 a.m. ET futures snapshot",
+            "value": "WTI $81.74 and Brent $91.10"
           }
         ],
-        "key_finding": "Watch EIA inventories, tanker arrivals, freight and insurance premiums; no verified incremental physical supply loss or restoration quantified.",
+        "key_finding": "Watch for sustained Gulf transit or export losses and whether U.S. product inventories keep building. The early price decline alone does not establish restored shipping flows.",
         "sources": [
           {
-            "title": "AP global markets",
-            "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2"
+            "title": "EIA Weekly Petroleum Status Report",
+            "url": "https://www.eia.gov/petroleum/supply/weekly/"
           },
           {
-            "title": "MarketWatch oil update",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/oil-prices-slide-after-trump-comments-on-iran-zJwHTWsJtkoHmiCgJhZr"
+            "title": "Dow Jones reporting on the EIA release",
+            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8"
           },
           {
-            "title": "Insurance Journal war-risk premiums",
-            "url": "https://www.insurancejournal.com/news/international/2026/12/21/896623.htm"
+            "title": "Dow Jones 9:32 a.m. ET futures snapshot",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a"
           },
           {
-            "title": "Baker Hughes rig count",
-            "url": "https://bakerhughesrigcount.gcs-web.com/rig-count-overview?source=news_body_link"
+            "title": "Invezz morning oil and shipping coverage",
+            "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
           }
         ],
         "status": "updated",
         "supersedes": "scout-20261223-0730-oil-inventory-reversal"
       },
       {
-        "id": "scout-20261223-0830-talen-capacity-revenue",
-        "observed_at": "2026-12-23T08:30:35-05:00",
-        "title": "Talen discloses approximately $965 million in future PJM capacity revenue",
-        "summary": "Talen's December 22 release disclosed 7,827 MW cleared at $337.83 per MW-day for PJM's June 2029 to May 2030 delivery year, representing about $965 million in capacity revenue. It excludes roughly 2.9 GW of previously announced capacity agreements. PJM separately reported a 16.3 GW reliability shortfall. The auction result is future revenue, not current earnings.",
+        "id": "scout-20261223-1130-pce-yields",
+        "observed_at": "2026-12-23T11:31:28-05:00",
+        "title": "November PCE inflation holds at 3.8% as Treasury yields stay elevated",
+        "summary": "BEA reported headline PCE inflation of 3.8% year over year, versus 3.7% expected in a Wall Street Journal survey. Core PCE rose 0.2% from October and 3.4% from a year earlier, while real spending rose 0.3% on the month. AP reported the 10-year Treasury yield near 5.02% during the morning session.",
         "tickers": [
-          "TLN"
+          "SPY",
+          "QQQ"
         ],
         "sectors": [
-          "Power infrastructure",
-          "Utilities",
-          "Data-center power"
+          "Macro",
+          "Rates"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Talen auction",
-            "value": "7,827 MW; approximately $965 million in capacity revenue for 2029/30, company release."
+            "label": "Headline PCE",
+            "value": "0.1% month over month; 3.8% year over year"
           },
           {
-            "label": "Previously contracted capacity",
-            "value": "Approximately 2.9 GW excluded from auction result."
+            "label": "Core PCE",
+            "value": "0.2% month over month; 3.4% year over year"
+          },
+          {
+            "label": "Morning 10-year Treasury yield",
+            "value": "About 5.02%, per AP"
           }
         ],
-        "key_finding": "Watch capacity obligations, operating costs, contract offsets and delivery-year regulatory changes; do not equate capacity revenue with profit.",
+        "key_finding": "Steady spending and inflation above the Fed target keep pressure on rate-sensitive valuations. Watch where Treasury yields settle after holiday-thinned trading.",
         "sources": [
           {
-            "title": "Talen company release",
-            "url": "https://www.globenewswire.com/news-release/2026/12/22/3426527/0/en/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-year.html"
+            "title": "BEA November personal income and outlays",
+            "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
           },
           {
-            "title": "PJM official auction results",
-            "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+            "title": "Associated Press morning market coverage",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
+          },
+          {
+            "title": "Dow Jones coverage of bond yields and PCE consensus",
+            "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261223-0830-viatris-approval",
-        "observed_at": "2026-12-23T08:30:35-05:00",
-        "title": "Viatris gains new non-opioid pain product approval",
-        "summary": "Viatris announced FDA approval of KLADGLO for adults with moderate-to-severe acute pain on December 22, expanding its pain portfolio following the Pacira acquisition. Independent coverage reported an approximately 1.4% after-hours gain. The company expects availability in early Q1 2027. Commercial uptake, reimbursement and the drug's cardiovascular and gastrointestinal boxed warnings remain important risks.",
+        "id": "scout-20261223-1130-nvidia-rating",
+        "observed_at": "2026-12-23T11:31:28-05:00",
+        "title": "Nvidia steadies after S&P cuts issuer rating to AA−",
+        "summary": "S&P Global Ratings lowered Nvidia to AA− from AA on Tuesday, citing governance and control concerns while continuing to describe its competitive and financial position as strong. Chip-export legislation also weighed on Tuesday’s session. AP reported Nvidia up about 0.5% at 10:30 a.m. ET Wednesday after earlier weakness.",
         "tickers": [
-          "VTRS"
+          "NVDA"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Issuer rating",
+            "value": "AA−, down from AA"
+          },
+          {
+            "label": "10:30 a.m. ET share move",
+            "value": "About +0.5%, per AP"
+          }
+        ],
+        "key_finding": "Watch Nvidia’s response to the governance concerns and the fate of the export bill. The rating remains investment grade and the agency did not forecast a material operating deterioration from the governance issues.",
+        "sources": [
+          {
+            "title": "S&P Global Ratings action",
+            "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945"
+          },
+          {
+            "title": "Reuters on the prior session and chip-export legislation",
+            "url": "https://www.marketscreener.com/news/wall-st-retreats-on-chip-export-curbs-nvidia-extends-losses-on-s-p-move-ce7959dad980f322"
+          },
+          {
+            "title": "Associated Press morning market coverage",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261223-1130-compass-fda-review",
+        "observed_at": "2026-12-23T11:31:28-05:00",
+        "title": "Compass Pathways says FDA accepted COMP360 for priority review",
+        "summary": "Compass Pathways said the FDA accepted its COMP360 application for treatment-resistant depression, granted priority review, and indicated it plans to act before the customary July 4, 2027 target under an expedited review. Investing.com reported Compass shares were up 4.3% in premarket trading.",
+        "tickers": [
+          "CMPS"
         ],
         "sectors": [
           "Healthcare",
-          "Pharmaceuticals"
+          "Biotech"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Regulatory milestone",
-            "value": "FDA approval announced Dec 22; launch expected early Q1 2027."
+            "label": "Review milestone",
+            "value": "FDA accepted the application for priority review, according to Compass"
           },
           {
-            "label": "After-hours move",
-            "value": "Approximately +1.4% in Dec 22 7:24 PM ET report; exact quote time not supplied."
+            "label": "Customary FDA action date",
+            "value": "July 4, 2027; the agency indicated it plans to act earlier"
+          },
+          {
+            "label": "Premarket share move",
+            "value": "+4.3%, per Investing.com"
           }
         ],
-        "key_finding": "Monitor actual launch, pricing, formulary coverage and integration with the acquired pain portfolio; approval alone does not establish material profit.",
+        "key_finding": "The acceptance brings forward a potential regulatory catalyst. Watch for an actual FDA decision, any label or safety requirements, and scheduling or rollout constraints if approved.",
         "sources": [
           {
-            "title": "Viatris company announcement",
-            "url": "https://newsroom.viatris.com/2026-12-22-Viatris-Receives-FDA-Approval-of-KLADGLO-TM-for-Adults-with-Moderate-to-Severe-Acute-Pain%2C-Strengthening-Its-Leadership-Position-in-Non-Opioid-Pain-Management"
+            "title": "Compass Pathways release",
+            "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
           },
           {
-            "title": "RTTNews coverage",
-            "url": "https://www.rttnews.com/3725113/fda-approves-viatris-vtrs-kladglo-for-acute-pain.aspx?type=bio"
+            "title": "Reuters report",
+            "url": "https://kfgo.com/2026/12/23/us-fda-grants-priority-review-to-compass-psychedelic-depression-drug/"
           },
           {
-            "title": "Independent after-hours coverage",
-            "url": "https://finance.yahoo.com/healthcare/articles/vtrs-stock-rises-hours-fda-002414191.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261223-0830-sparkle-fcc",
-        "observed_at": "2026-12-23T08:30:35-05:00",
-        "title": "FCC clearance removes regulatory hurdle for Telecom Italia subsea sale",
-        "summary": "Reuters reported US regulatory clearance for Telecom Italia's Sparkle subsea network sale to an Italian Treasury-led consortium. MLex independently described the FCC notice and security commitments. Reuters reports the completion deadline was extended to January 11 and parties had discussed lowering the initial EUR700 million valuation to roughly EUR560 million. Final terms and closing remain uncertain.",
-        "tickers": [
-          "TLIT"
-        ],
-        "sectors": [
-          "Networking",
-          "Telecommunications",
-          "International markets"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Regulatory clearance",
-            "value": "FCC clearance reported Dec 23; final regulatory hurdle, Reuters."
-          },
-          {
-            "label": "Potential consideration",
-            "value": "EUR560 million under discussion versus original EUR700 million valuation, Reuters; not final."
-          }
-        ],
-        "key_finding": "Watch signed revised consideration, January closing and cash/debt effects. Regulatory clearance is not completed sale proceeds.",
-        "sources": [
-          {
-            "title": "Reuters detailed sale report",
-            "url": "https://ca.marketscreener.com/news/us-regulator-approves-tim-s-sparkle-sale-to-italian-state-led-consortium-ce7959dadd8eff25"
-          },
-          {
-            "title": "MLex FCC notice coverage",
-            "url": "https://www.mlex.com/mlex/articles/2570729/tim-s-sparkle-sale-authorized-by-us-federal-communications-commission"
-          },
-          {
-            "title": "Reuters via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/us-fcc-clears-sale-telecom-italias-subsea-unit"
+            "title": "Investing.com premarket coverage",
+            "url": "https://www.investing.com/news/stock-market-news/compass-pathways-jumps-as-fda-accepts-comp360-nda-for-depression-93CH-5102430"
           }
         ],
         "status": "new",
