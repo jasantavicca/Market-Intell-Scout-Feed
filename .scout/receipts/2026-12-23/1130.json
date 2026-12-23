@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "slot": "2026-12-23T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "79741ed791bd48adac85757576e02294",
+  "started_at": "2026-12-23T11:30:00-05:00",
+  "completed_at": "2026-12-23T11:31:28-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "520d8afc819ea0a27549564febfbba7ec29c9e78",
+  "feed_blob_sha": "5e4cfd9bd8ae761f52ca9b5700d772d7078db207",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261223-1130-eia-crude-build",
+      "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/",
+      "final_url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261223-1130-pce-yields",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "final_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261223-1130-nvidia-rating",
+      "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945",
+      "final_url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261223-1130-compass-fda-review",
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx",
+      "final_url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
