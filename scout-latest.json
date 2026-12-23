@@ -1,8 +1,89 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-23T13:16:47-05:00",
-  "as_of_et": "December 23, 2026 at 1:16 PM UTC-05:00",
+  "generated_at": "2026-12-23T15:07:01-05:00",
+  "as_of_et": "December 23, 2026 at 3:07 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261223-1430-spacex-starship-recovery",
+      "observed_at": "2026-12-23T15:07:01-05:00",
+      "title": "SpaceX rises after first full Starship recovery, with chip report in focus",
+      "summary": "SpaceX shares rose in afternoon trading after the first full recovery of both Starship stages in one mission. BrokerPick reported shares at $157.62 at 1:21 p.m. ET, up 4.8%, and noted investor focus on reported Nvidia chip purchases. That $250 billion figure for 2027 is unconfirmed by either company, and no filing documents it.",
+      "tickers": [
+        "SPCX",
+        "NVDA"
+      ],
+      "sectors": [
+        "Aerospace",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "1:21 p.m. ET share move",
+          "value": "$157.62, up $7.27 or 4.84%, per BrokerPick"
+        },
+        {
+          "label": "Recovery",
+          "value": "Both the Starship spacecraft and its booster returned safely, per BrokerPick"
+        },
+        {
+          "label": "Chip report status",
+          "value": "Reported about $250 billion of Nvidia chips in 2027; unconfirmed, per Chip Dispatch"
+        }
+      ],
+      "key_finding": "Watch for company confirmation of the reported chip purchases. The recovery is reported by multiple sources; the $250 billion figure is not confirmed.",
+      "sources": [
+        {
+          "title": "BrokerPick on SpaceX shares after the Starship recovery",
+          "url": "https://www.brokerpick.com/news/spacex-shares-rise-nearly-5-after-starship-recovery"
+        },
+        {
+          "title": "Chip Dispatch on SpaceX shares and the unconfirmed Nvidia report",
+          "url": "https://chipdispatch.com/articles/spacex-shares-rise-5-7-on-unconfirmed-250b-nvidia-report"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261223-1430-eia-gas-draw",
+      "observed_at": "2026-12-23T15:07:01-05:00",
+      "title": "Natural gas storage posts season's first triple-digit draw, surplus remains",
+      "summary": "The EIA reported U.S. working natural gas fell 101 billion cubic feet in the week ended December 18 to 3,655 Bcf, the season's first triple-digit draw, released a day early at noon ET for the Christmas holiday. Stocks remained 227 Bcf above the five-year average and 218 Bcf above a year earlier, so the in-line draw left a comfortable surplus.",
+      "tickers": [],
+      "sectors": [
+        "Natural gas",
+        "Energy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Weekly draw",
+          "value": "Down 101 Bcf to 3,655 Bcf for the week ended December 18"
+        },
+        {
+          "label": "Versus averages",
+          "value": "227 Bcf above the five-year average and 218 Bcf above a year earlier"
+        },
+        {
+          "label": "Largest regional draw",
+          "value": "Midwest, down 39 Bcf"
+        }
+      ],
+      "key_finding": "Watch the next storage report on December 31. An in-line draw that trails the five-year average draw leaves inventories above the historical range.",
+      "sources": [
+        {
+          "title": "CrudeQuant on the EIA gas storage draw",
+          "url": "https://crudequant.com/news/eia-gas-storage-draws-101-bcf-in-line-with-forecasts-surplus-near-216-bcf/"
+        },
+        {
+          "title": "Money and World wire on U.S. natural gas storage",
+          "url": "https://moneyandworld.com/wire/us-natural-gas-storage-december18-101-bcf-withdrawal/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261223-1230-hub-group-auditor-exit",
       "observed_at": "2026-12-23T13:16:47-05:00",
@@ -136,95 +217,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261223-0730-oil-inventory-reversal"
-    },
-    {
-      "id": "scout-20261223-1130-pce-yields",
-      "observed_at": "2026-12-23T11:31:28-05:00",
-      "title": "November PCE inflation holds at 3.8% as Treasury yields stay elevated",
-      "summary": "BEA reported headline PCE inflation of 3.8% year over year, versus 3.7% expected in a Wall Street Journal survey. Core PCE rose 0.2% from October and 3.4% from a year earlier, while real spending rose 0.3% on the month. AP reported the 10-year Treasury yield near 5.02% during the morning session.",
-      "tickers": [
-        "SPY",
-        "QQQ"
-      ],
-      "sectors": [
-        "Macro",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Headline PCE",
-          "value": "0.1% month over month; 3.8% year over year"
-        },
-        {
-          "label": "Core PCE",
-          "value": "0.2% month over month; 3.4% year over year"
-        },
-        {
-          "label": "Morning 10-year Treasury yield",
-          "value": "About 5.02%, per AP"
-        }
-      ],
-      "key_finding": "Steady spending and inflation above the Fed target keep pressure on rate-sensitive valuations. Watch where Treasury yields settle after holiday-thinned trading.",
-      "sources": [
-        {
-          "title": "BEA November personal income and outlays",
-          "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
-        },
-        {
-          "title": "Associated Press morning market coverage",
-          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
-        },
-        {
-          "title": "Dow Jones coverage of bond yields and PCE consensus",
-          "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261223-1130-nvidia-rating",
-      "observed_at": "2026-12-23T11:31:28-05:00",
-      "title": "Nvidia steadies after S&P cuts issuer rating to AA−",
-      "summary": "S&P Global Ratings lowered Nvidia to AA− from AA on Tuesday, citing governance and control concerns while continuing to describe its competitive and financial position as strong. Chip-export legislation also weighed on Tuesday’s session. AP reported Nvidia up about 0.5% at 10:30 a.m. ET Wednesday after earlier weakness.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Issuer rating",
-          "value": "AA−, down from AA"
-        },
-        {
-          "label": "10:30 a.m. ET share move",
-          "value": "About +0.5%, per AP"
-        }
-      ],
-      "key_finding": "Watch Nvidia’s response to the governance concerns and the fate of the export bill. The rating remains investment grade and the agency did not forecast a material operating deterioration from the governance issues.",
-      "sources": [
-        {
-          "title": "S&P Global Ratings action",
-          "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945"
-        },
-        {
-          "title": "Reuters on the prior session and chip-export legislation",
-          "url": "https://www.marketscreener.com/news/wall-st-retreats-on-chip-export-curbs-nvidia-extends-losses-on-s-p-move-ce7959dad980f322"
-        },
-        {
-          "title": "Associated Press morning market coverage",
-          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-23T13:16:47-05:00",
+  "last_checked_at": "2026-12-23T15:07:01-05:00",
   "last_check_status": "new_findings"
 }
