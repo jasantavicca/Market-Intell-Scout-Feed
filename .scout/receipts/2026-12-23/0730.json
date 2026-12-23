@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "slot": "2026-12-23T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "27c69124aba3499fb8fbb25eff6f8af9",
+  "started_at": "2026-12-23T07:57:35-05:00",
+  "completed_at": "2026-12-23T07:58:46-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "late",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "d5a6a4f245af196f9779863b200798f70a6b5aab",
+  "feed_blob_sha": "50ae9e40119f75077a4f83331a07aae98de06a16",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261223-0730-oil-inventory-reversal",
+      "url": "https://live.euronext.com/en/financial-news/oil-prices-fall-after-trump-says-no-immediate-plan-iran",
+      "final_url": "https://live.euronext.com/en/financial-news/oil-prices-fall-after-trump-says-no-immediate-plan-iran",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261223-0730-rare-earth-retaliation",
+      "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+      "final_url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261223-0730-vistra-capacity-clearing",
+      "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-049274/ef20088413_8k.htm",
+      "final_url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-049274/ef20088413_8k.htm",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261223-0730-moderna-merck-priority-review",
+      "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+      "final_url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

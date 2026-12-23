@@ -1,8 +1,192 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-22T20:55:56-05:00",
-  "as_of_et": "December 22, 2026 at 08:55 PM UTC-05:00",
+  "generated_at": "2026-12-23T07:58:46-05:00",
+  "as_of_et": "December 23, 2026 at 07:58 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261223-0730-oil-inventory-reversal",
+      "observed_at": "2026-12-23T07:58:46-05:00",
+      "title": "Oil reverses gains as API reports unexpected US crude-stock build",
+      "summary": "Reuters reported Brent at $92.94 and WTI at $83.75 at 12:30 a.m. ET after Tuesday's more than 3% rally. Dow Jones later reported deeper declines. API estimated US crude stocks rose 2.48 million barrels versus expectations of a draw. Easing near-term escalation concerns and inventory news reduced the risk premium; actual shipping losses remain uncertain.",
+      "tickers": [
+        "XLE",
+        "XOP",
+        "XOM",
+        "CVX"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Early report",
+          "value": "Brent $92.94 (-1%); WTI $83.75 (-0.7%), Reuters 12:30 a.m. ET."
+        },
+        {
+          "label": "Later snapshot",
+          "value": "Brent $91.92 (-2.1%); WTI ~$82.70 (-1.9%), WSJ 4:32 a.m. ET report."
+        },
+        {
+          "label": "Inventory",
+          "value": "API +2.48 million barrels; EIA release due 10:30 a.m. ET."
+        }
+      ],
+      "key_finding": "Watch confirmed EIA stocks, actual terminal flows and vessel arrivals, and energy shares after the open. Lower futures do not establish normalized physical supply.",
+      "sources": [
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-fall-after-trump-says-no-immediate-plan-iran"
+        },
+        {
+          "title": "Dow Jones early market snapshot",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572"
+        },
+        {
+          "title": "OilPrice API coverage",
+          "url": "https://www.investing.com/analysis/us-petroleum-inventories-see-big-gains-200694127"
+        },
+        {
+          "title": "EIA weekly schedule",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261222-1730-oil-settlement-energy-relative-strength"
+    },
+    {
+      "id": "scout-20261223-0730-rare-earth-retaliation",
+      "observed_at": "2026-12-23T07:58:46-05:00",
+      "title": "MP Materials jumps premarket as China reportedly weighs rare-earth export curbs",
+      "summary": "Reuters reported that Beijing is considering broader rare-earth restrictions, potentially extending them to foreign chipmaking equipment containing Chinese rare earths. No decision or target markets were established. The Wall Street Journal reported MP Materials shares up nearly 7% premarket. Potential retaliation adds a separate supply-chain risk to the pending US chip bill.",
+      "tickers": [
+        "MP",
+        "ASML",
+        "NVDA"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "Semiconductors",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket reaction",
+          "value": "MP up nearly 7%, WSJ report at 5:29 a.m. ET; quote time not supplied."
+        },
+        {
+          "label": "Policy status",
+          "value": "Proposals reported by Reuters sources; not enacted."
+        }
+      ],
+      "key_finding": "Monitor official Chinese export notices, US bill enactment, rare-earth availability, and customer qualification of alternative supply. The price reaction does not establish incremental MP revenue.",
+      "sources": [
+        {
+          "title": "Reuters exclusive",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+        },
+        {
+          "title": "WSJ premarket movers",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/stocks-to-watch-mp-materials-exxon-spacex-Jh9YTAaiJeQTuttFRWtF"
+        },
+        {
+          "title": "Reuters via CNA",
+          "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261223-0730-vistra-capacity-clearing",
+      "observed_at": "2026-12-23T07:58:46-05:00",
+      "title": "Vistra files 12.5 GW of cleared PJM capacity at auction price cap",
+      "summary": "Vistra's December 22 8-K reports 12,529 MW cleared for the 2029/2030 PJM planning year at $337.83 per MW-day. The filing adds company-level exposure to the grid operator's previously reported 16.3 GW system shortfall. MarketWatch independently covered the constrained auction this morning. The result is forward capacity compensation, not immediate power sales or guaranteed incremental profit.",
+      "tickers": [
+        "VST"
+      ],
+      "sectors": [
+        "Power infrastructure",
+        "Utilities",
+        "Data-center power"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Vistra cleared capacity",
+          "value": "12,528.9 MW across seven zones, company 8-K."
+        },
+        {
+          "label": "Capacity price",
+          "value": "$337.83 per MW-day, federally capped."
+        },
+        {
+          "label": "System context",
+          "value": "16,313 MW below reliability target for 2029/30, PJM."
+        }
+      ],
+      "key_finding": "Monitor availability obligations, contract offsets, regulatory changes and actual capacity revenue realization; avoid treating gross capacity value as net earnings.",
+      "sources": [
+        {
+          "title": "Vistra 8-K",
+          "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-049274/ef20088413_8k.htm"
+        },
+        {
+          "title": "PJM auction results",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        },
+        {
+          "title": "MarketWatch grid coverage",
+          "url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261222-1730-pjm-capacity-shortfall"
+    },
+    {
+      "id": "scout-20261223-0730-moderna-merck-priority-review",
+      "observed_at": "2026-12-23T07:58:46-05:00",
+      "title": "Merck and Moderna secure priority review of personalized melanoma therapy",
+      "summary": "Merck and Moderna announced FDA acceptance and priority review for investigational intismeran combined with Keytruda in resected melanoma. The FDA target date is June 28, 2027. MarketWatch reported this morning that Moderna's shares have gained sharply year to date, reflecting enthusiasm for the pipeline. Review acceptance does not mean approval or establish commercial uptake.",
+      "tickers": [
+        "MRNA",
+        "MRK"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Regulatory milestone",
+          "value": "BLA accepted for priority review; target date June 28, 2027."
+        },
+        {
+          "label": "Clinical basis",
+          "value": "Phase 3 INTerpath-001 data, company announcement."
+        },
+        {
+          "label": "Market context",
+          "value": "MarketWatch reports MRNA +745.4% year to date; not a live quote."
+        }
+      ],
+      "key_finding": "Watch regulatory decision, manufacturing scalability, reimbursement and follow-on trial results; high expectations increase sensitivity to delays.",
+      "sources": [
+        {
+          "title": "Merck primary announcement",
+          "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+        },
+        {
+          "title": "MarketWatch independent analysis",
+          "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261222-1930-ai-inference-pricing",
       "observed_at": "2026-12-22T19:30:19-05:00",
@@ -51,208 +235,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1930-kbh-housing-demand",
-      "observed_at": "2026-12-22T19:30:19-05:00",
-      "title": "KB Home earnings and weaker orders signal continued housing pressure",
-      "summary": "KB Home reported quarterly revenue of $1.54 billion, down 9%, and EPS of $1.07 versus $1.55 a year earlier. Net orders declined 24% and housing gross margin fell to 14.1% from 17%. Benzinga reported a 4.42% extended-hours decline at 4:37 p.m. ET. Management expects the first quarter of fiscal 2027 to be the year's low point for revenue and profitability.",
-      "tickers": [
-        "KBH"
-      ],
-      "sectors": [
-        "Homebuilding",
-        "Consumer demand"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "After-hours snapshot",
-          "value": "$36.39, -4.42%, Benzinga at 4:37 p.m. ET."
-        },
-        {
-          "label": "Net orders",
-          "value": "1,827, down 24% year over year."
-        },
-        {
-          "label": "First-quarter guidance",
-          "value": "Housing revenue $900–950 million; gross margin 11.2–12.8% excluding inventory-related charges."
-        }
-      ],
-      "key_finding": "Monitor mortgage rates, incentives, net orders, margin and actual demand; the projected recovery later in 2027 remains conditional.",
-      "sources": [
-        {
-          "title": "Company release via Stock Titan",
-          "url": "https://www.stocktitan.net/news/KBH/kb-home-reports-2026-fourth-quarter-and-full-year-cbau5vwqz03u.html"
-        },
-        {
-          "title": "KB Home investor release",
-          "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx"
-        },
-        {
-          "title": "SEC exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
-        },
-        {
-          "title": "Benzinga extended-hours report",
-          "url": "https://www.benzinga.com/markets/earnings/26/12/64393733/kb-home-q4-earnings-disappoint-as-housing-market-conditions-deteriorate"
-        },
-        {
-          "title": "Wall Street Journal earnings report",
-          "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1730-pjm-capacity-shortfall",
-      "observed_at": "2026-12-22T17:30:31-05:00",
-      "title": "PJM capacity auction shortfall more than doubles as price reaches cap again",
-      "summary": "PJM reported its 2029/2030 auction secured 131,466 MW of accredited capacity, with total commitments falling 16,313 MW short of its reliability requirement. Prices cleared at $337.83 per MW-day, the federally approved cap. PJM cited growing data-center demand, lower offered capacity and reduced accreditation. The shortfall is a forward reserve projection, not an immediate electricity deficit.",
-      "tickers": [],
-      "sectors": [
-        "Power infrastructure",
-        "Utilities",
-        "Data-center power"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "2029/30 reliability shortfall",
-          "value": "16,313 MW versus about 6,800 MW in the prior auction, PJM."
-        },
-        {
-          "label": "Capacity clearing price",
-          "value": "$337.83/MW-day UCAP; capped."
-        },
-        {
-          "label": "Total regional reserve margin",
-          "value": "8.0% versus 20.4% target; PJM reports 1,344 MW of new generation and uprates cleared."
-        }
-      ],
-      "key_finding": "Monitor FERC approval of the proposed March backstop procurement, generation interconnection and large-load supply arrangements. Capacity prices do not translate directly into retail bill increases.",
-      "sources": [
-        {
-          "title": "PJM official December 22 auction announcement",
-          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
-        },
-        {
-          "title": "Independent pre-auction context",
-          "url": "https://www.tokenpost.com/news/business/80171"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1730-oil-settlement-energy-relative-strength",
-      "observed_at": "2026-12-22T17:30:31-05:00",
-      "title": "Crude settles over 3% higher while energy equities outperform",
-      "summary": "Dow Jones reported Brent settled at $93.90 and WTI at $84.34, both up more than 3%, amid renewed Middle East shipping and infrastructure risks. XOP and XLE gained roughly 2% and 1.5% respectively, contrasting with a declining S&P 500. Fresh physical supply losses remain unverified and the December 22 API inventory figure was not available in checked calendars.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Reported futures settlements",
-          "value": "Brent $93.90 (+3.6%); WTI $84.34 (+3.3%), Dow Jones; Market Hour reports matching figures."
-        },
-        {
-          "label": "Energy equities",
-          "value": "The Salient reports XLE +1.5%, XOP +2.0%; Investing.com reports XOP +2.11% at close."
-        },
-        {
-          "label": "Inventory",
-          "value": "December 22 API figure unavailable in checked calendars; next EIA report December 23."
-        }
-      ],
-      "key_finding": "Monitor actual crude loadings, arrivals, war-risk costs and inventory releases. Thin holiday liquidity and geopolitical risk premium may amplify price moves without a corresponding physical shortage.",
-      "sources": [
-        {
-          "title": "Market Hour settlement and energy coverage",
-          "url": "https://themarkethour.com/commodities/oil-prices-jump-brent-93-90-wti-84-34-middle-east-attacks-dec-22-2026"
-        },
-        {
-          "title": "Dow Jones settlement report",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f"
-        },
-        {
-          "title": "Energy sector closing comparison",
-          "url": "https://the-salient.com/markets?range=1M"
-        },
-        {
-          "title": "Investing.com XOP closing data",
-          "url": "https://ca.investing.com/etfs/spdr-s-p-oil--gas-explor---product-historical-data"
-        },
-        {
-          "title": "MARAD current advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        },
-        {
-          "title": "API calendar",
-          "url": "https://tradingeconomics.com/united-states/api-crude-oil-stock-change"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261222-1530-widepoint-contract-reaward",
-      "observed_at": "2026-12-22T15:35:47-05:00",
-      "title": "WidePoint jumps on DHS wireless-management contract re-award",
-      "summary": "WidePoint was selected again following a procurement protest and corrective action. The ten-year contract has a $3.1 billion ceiling, not guaranteed sales; Washington Technology reported the incumbent program represented 77% of 2025 revenue. RTTNews reported shares at $10.85, up 24.18%, at 11:39 a.m. ET. The re-award reduces uncertainty around a concentrated revenue stream.",
-      "tickers": [
-        "WYY"
-      ],
-      "sectors": [
-        "Networking",
-        "Managed services"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Morning price report",
-          "value": "$10.85, +24.18%, RTTNews 11:39 a.m. ET."
-        },
-        {
-          "label": "Contract structure",
-          "value": "One base year plus nine one-year options; $3.1 billion ceiling."
-        },
-        {
-          "label": "Customer concentration",
-          "value": "77% of $105.5 million fiscal 2025 revenue from incumbent program, Washington Technology."
-        }
-      ],
-      "key_finding": "Monitor actual task orders, option exercises, any renewed protest and margins; ceiling value is not backlog or guaranteed revenue.",
-      "sources": [
-        {
-          "title": "WidePoint company announcement",
-          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425848/0/en/widepoint-selected-for-award-of-the-3-1-billion-dhs-cwms-3-0-contract-after-corrective-action-result-and-decision.html"
-        },
-        {
-          "title": "Washington Technology independent report",
-          "url": "https://www.washingtontechnology.com/contracts/2026/12/dhs-sticks-widepoint-3b-mobility-re-award/417956/"
-        },
-        {
-          "title": "RTTNews intraday reports",
-          "url": "https://www.rttnews.com/list/quick-facts.aspx?Id=1497206&Node=B1"
-        },
-        {
-          "title": "Investing.com market reaction",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-widepoint-stock-surging-today-93CH-5100561"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-22T20:55:56-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-23T07:58:46-05:00",
+  "last_check_status": "new_findings"
 }
