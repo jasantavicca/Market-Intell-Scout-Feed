@@ -1,61 +1,117 @@
 {
-  "base": "44c5782d4faea63a1f11187c4fbad1d49c12810b",
+  "base": "55184683a6ce7bf598c65b530b2d39ca235cf0b5",
   "sweep": {
-    "slot": "2026-12-22T18:30:00-05:00",
+    "slot": "2026-12-22T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T18:33:04-05:00",
-    "completed_at": "2026-12-22T18:33:33-05:00",
+    "started_at": "2026-12-22T19:30:04-05:00",
+    "completed_at": "2026-12-22T19:30:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP and IBD closing coverage of chip export restrictions and Nvidia downgrade; no distinct new catalyst.",
-      "software_networking": "Reviewed closing AI software and networking market coverage and earnings searches; Paychex results and closing outperformance checked.",
-      "power_grid": "Reviewed PJM official auction results; no materially new development versus prior feed.",
-      "healthcare": "Reviewed BioPharmSignal December 22 clinical and FDA announcements and RTTNews biotechnology updates; no distinct after-hours catalyst selected.",
-      "international": "Reviewed BNY ADR Asia and Europe closing summaries and Reuters bank and semiconductor rotation.",
-      "oil_shipping": "Reviewed Reuters Hormuz transit coverage, Dow Jones oil and utility roundup, WTI price history, API calendars and inventory expectations; December 22 API actual still unavailable; no distinct new verified physical supply loss.",
-      "macro_markets": "Reviewed AP market close, IBD breadth and rates, KB Home SEC earnings release and independent after-hours reporting; tomorrow PCE and GDP remain key."
+      "semiconductors_ai": "Checked Reuters and MarketWatch closing chip/export-control coverage; Kimi model launch and domestic accelerator support.",
+      "software_networking": "Checked Moonshot model pricing, API rollout and WSJ AI software equity closing recap.",
+      "power_grid": "Rechecked PJM December 22 capacity auction release; no additional material change identified.",
+      "healthcare": "Checked Sana FDA IND clearance and financing announcement, current FDA decision listings and healthcare roundup; no material new evening catalyst identified.",
+      "international": "Checked Reuters Asian equity recap and BNY European close; European tech lagged while broader shares rose.",
+      "oil_shipping": "Reviewed UKMTO-related Gulf shipping reports, IMO confirmed incidents, MarineTraffic transit data, Reuters oil/rates coverage and API calendars; today's API actual remains unavailable.",
+      "macro_markets": "Checked AP and WSJ close, Treasury yields, upcoming PCE, and KB Home earnings and first-quarter outlook."
     },
     "items": [
       {
-        "id": "scout-20261222-1830-kbh-housing-demand",
-        "observed_at": "2026-12-22T18:33:33-05:00",
-        "title": "KB Home falls after hours as net orders drop 24% and earnings miss estimates",
-        "summary": "KB Home reported fourth-quarter revenue of $1.54 billion, down 9% year over year, and diluted EPS of $1.07 versus $1.55 a year earlier. Net orders fell 24%. Benzinga reported shares down 4.42% to $36.39 at 4:37 p.m. ET. Management cited affordability pressures and expects first-quarter housing gross margin of 11.2–12.8%, down from 14.1%.",
+        "id": "scout-20261222-1930-ai-inference-pricing",
+        "observed_at": "2026-12-22T19:30:19-05:00",
+        "title": "Moonshot's lower-priced AI model intensifies inference economics competition",
+        "summary": "Moonshot introduced Kimi K3.2 Flash with announced API pricing of $0.30 per million input tokens and $1.20 per million output tokens, roughly seven and eight times cheaper than its previous flagship, respectively, according to WSJ. API access and open weights are planned rather than released. WSJ reported Anthropic shares fell about 7% Tuesday amid broader AI-sector pressure; the pricing announcement does not establish a causal share-price attribution.",
+        "tickers": [
+          "ANT"
+        ],
+        "sectors": [
+          "AI software",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Announced pricing",
+            "value": "$0.30 input and $1.20 output per million tokens; cached input $0.006, Moonshot."
+          },
+          {
+            "label": "Market reaction",
+            "value": "Anthropic down roughly 7% Tuesday in WSJ closing coverage."
+          },
+          {
+            "label": "Availability",
+            "value": "App rollout underway; API and weights planned for coming weeks."
+          }
+        ],
+        "key_finding": "Monitor real task-level costs, quality, API availability, customer adoption and inference margins; lower token prices may be offset by greater usage.",
+        "sources": [
+          {
+            "title": "Moonshot official launch and pricing",
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          },
+          {
+            "title": "PYMNTS independent coverage",
+            "url": "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/"
+          },
+          {
+            "title": "Wall Street Journal model launch",
+            "url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869"
+          },
+          {
+            "title": "WSJ closing stock recap",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/stocks-to-watch-nvidia-asml-spacex-DKzBepn2HPdPDcbH9e1T"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261222-1930-kbh-housing-demand",
+        "observed_at": "2026-12-22T19:30:19-05:00",
+        "title": "KB Home earnings and weaker orders signal continued housing pressure",
+        "summary": "KB Home reported quarterly revenue of $1.54 billion, down 9%, and EPS of $1.07 versus $1.55 a year earlier. Net orders declined 24% and housing gross margin fell to 14.1% from 17%. Benzinga reported a 4.42% extended-hours decline at 4:37 p.m. ET. Management expects the first quarter of fiscal 2027 to be the year's low point for revenue and profitability.",
         "tickers": [
           "KBH"
         ],
         "sectors": [
-          "Housing",
-          "Consumer demand",
-          "Construction"
+          "Homebuilding",
+          "Consumer demand"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
             "label": "After-hours snapshot",
-            "value": "$36.39, -4.42%, Benzinga 4:37 p.m. ET; not a closing quote."
+            "value": "$36.39, -4.42%, Benzinga at 4:37 p.m. ET."
           },
           {
-            "label": "Q4 net orders",
+            "label": "Net orders",
             "value": "1,827, down 24% year over year."
           },
           {
-            "label": "Q1 housing revenue outlook",
-            "value": "$900–950 million; 2,000–2,100 deliveries."
+            "label": "First-quarter guidance",
+            "value": "Housing revenue $900–950 million; gross margin 11.2–12.8% excluding inventory-related charges."
           }
         ],
-        "key_finding": "Monitor mortgage rates, net orders, incentives and gross margins; one builder's weakness is not proof of a nationwide housing contraction.",
+        "key_finding": "Monitor mortgage rates, incentives, net orders, margin and actual demand; the projected recovery later in 2027 remains conditional.",
         "sources": [
           {
-            "title": "SEC filed company earnings release",
+            "title": "Company release via Stock Titan",
+            "url": "https://www.stocktitan.net/news/KBH/kb-home-reports-2026-fourth-quarter-and-full-year-cbau5vwqz03u.html"
+          },
+          {
+            "title": "KB Home investor release",
+            "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx"
+          },
+          {
+            "title": "SEC exhibit",
             "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
           },
           {
-            "title": "Benzinga after-hours report",
+            "title": "Benzinga extended-hours report",
             "url": "https://www.benzinga.com/markets/earnings/26/12/64393733/kb-home-q4-earnings-disappoint-as-housing-market-conditions-deteriorate"
           },
           {
-            "title": "Wall Street Journal independent coverage",
+            "title": "Wall Street Journal earnings report",
             "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a"
           }
         ],
