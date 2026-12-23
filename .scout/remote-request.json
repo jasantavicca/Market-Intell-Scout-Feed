@@ -1,118 +1,200 @@
 {
-  "base": "55184683a6ce7bf598c65b530b2d39ca235cf0b5",
+  "base": "d5a6a4f245af196f9779863b200798f70a6b5aab",
   "sweep": {
-    "slot": "2026-12-22T19:30:00-05:00",
+    "slot": "2026-12-23T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-22T19:30:04-05:00",
-    "completed_at": "2026-12-22T19:30:19-05:00",
+    "started_at": "2026-12-23T07:57:35-05:00",
+    "completed_at": "2026-12-23T07:58:46-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Reuters and MarketWatch closing chip/export-control coverage; Kimi model launch and domestic accelerator support.",
-      "software_networking": "Checked Moonshot model pricing, API rollout and WSJ AI software equity closing recap.",
-      "power_grid": "Rechecked PJM December 22 capacity auction release; no additional material change identified.",
-      "healthcare": "Checked Sana FDA IND clearance and financing announcement, current FDA decision listings and healthcare roundup; no material new evening catalyst identified.",
-      "international": "Checked Reuters Asian equity recap and BNY European close; European tech lagged while broader shares rose.",
-      "oil_shipping": "Reviewed UKMTO-related Gulf shipping reports, IMO confirmed incidents, MarineTraffic transit data, Reuters oil/rates coverage and API calendars; today's API actual remains unavailable.",
-      "macro_markets": "Checked AP and WSJ close, Treasury yields, upcoming PCE, and KB Home earnings and first-quarter outlook."
+      "semiconductors_ai": "Reviewed Reuters, AP, WSJ and Investing.com on chip-export law, Asian selloff and rare-earth retaliation; MP premarket reaction identified.",
+      "software_networking": "Checked software/networking and cybersecurity market coverage (IBD Fortinet/Arista, Nasdaq Zacks, CoinDesk and Coinbase quantum-readiness coverage); no new sufficiently material company-specific catalyst selected.",
+      "power_grid": "Reviewed PJM auction, Vistra 8-K and MarketWatch; added company-specific cleared capacity.",
+      "healthcare": "Reviewed RTT biotech announcements and Merck/Moderna company release plus MarketWatch; selected priority review; other early-stage headlines not selected.",
+      "international": "Reuters/AP Asian and European market snapshots, Taiwan decline versus European banks/defence gains; rare-earth export risk selected.",
+      "oil_shipping": "Reviewed Reuters/WSJ futures, API inventory, EIA release schedule, UKMTO and Windward maritime updates, MARAD alerts, SPR inventory reporting, and rig calendar; searched pipeline/refinery, OFAC, CFTC, IEA and OPEC updates; no verified new physical-flow loss or fresh slower-indicator release located. Oil reversal selected.",
+      "macro_markets": "Reviewed Reuters, WSJ, AP, Barron's and BEA schedule; muted futures, rates near 5%, softer crude and pending 8:30 GDP/PCE data; no unreleased figures reported."
     },
     "items": [
       {
-        "id": "scout-20261222-1930-ai-inference-pricing",
-        "observed_at": "2026-12-22T19:30:19-05:00",
-        "title": "Moonshot's lower-priced AI model intensifies inference economics competition",
-        "summary": "Moonshot introduced Kimi K3.2 Flash with announced API pricing of $0.30 per million input tokens and $1.20 per million output tokens, roughly seven and eight times cheaper than its previous flagship, respectively, according to WSJ. API access and open weights are planned rather than released. WSJ reported Anthropic shares fell about 7% Tuesday amid broader AI-sector pressure; the pricing announcement does not establish a causal share-price attribution.",
+        "id": "scout-20261223-0730-oil-inventory-reversal",
+        "observed_at": "2026-12-23T07:58:46-05:00",
+        "title": "Oil reverses gains as API reports unexpected US crude-stock build",
+        "summary": "Reuters reported Brent at $92.94 and WTI at $83.75 at 12:30 a.m. ET after Tuesday's more than 3% rally. Dow Jones later reported deeper declines. API estimated US crude stocks rose 2.48 million barrels versus expectations of a draw. Easing near-term escalation concerns and inventory news reduced the risk premium; actual shipping losses remain uncertain.",
         "tickers": [
-          "ANT"
+          "XLE",
+          "XOP",
+          "XOM",
+          "CVX"
         ],
         "sectors": [
-          "AI software",
-          "AI infrastructure"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Announced pricing",
-            "value": "$0.30 input and $1.20 output per million tokens; cached input $0.006, Moonshot."
+            "label": "Early report",
+            "value": "Brent $92.94 (-1%); WTI $83.75 (-0.7%), Reuters 12:30 a.m. ET."
           },
           {
-            "label": "Market reaction",
-            "value": "Anthropic down roughly 7% Tuesday in WSJ closing coverage."
+            "label": "Later snapshot",
+            "value": "Brent $91.92 (-2.1%); WTI ~$82.70 (-1.9%), WSJ 4:32 a.m. ET report."
           },
           {
-            "label": "Availability",
-            "value": "App rollout underway; API and weights planned for coming weeks."
+            "label": "Inventory",
+            "value": "API +2.48 million barrels; EIA release due 10:30 a.m. ET."
           }
         ],
-        "key_finding": "Monitor real task-level costs, quality, API availability, customer adoption and inference margins; lower token prices may be offset by greater usage.",
+        "key_finding": "Watch confirmed EIA stocks, actual terminal flows and vessel arrivals, and energy shares after the open. Lower futures do not establish normalized physical supply.",
         "sources": [
           {
-            "title": "Moonshot official launch and pricing",
-            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+            "title": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-fall-after-trump-says-no-immediate-plan-iran"
           },
           {
-            "title": "PYMNTS independent coverage",
-            "url": "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/"
+            "title": "Dow Jones early market snapshot",
+            "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572"
           },
           {
-            "title": "Wall Street Journal model launch",
-            "url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869"
+            "title": "OilPrice API coverage",
+            "url": "https://www.investing.com/analysis/us-petroleum-inventories-see-big-gains-200694127"
           },
           {
-            "title": "WSJ closing stock recap",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/stocks-to-watch-nvidia-asml-spacex-DKzBepn2HPdPDcbH9e1T"
+            "title": "EIA weekly schedule",
+            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261222-1730-oil-settlement-energy-relative-strength"
+      },
+      {
+        "id": "scout-20261223-0730-rare-earth-retaliation",
+        "observed_at": "2026-12-23T07:58:46-05:00",
+        "title": "MP Materials jumps premarket as China reportedly weighs rare-earth export curbs",
+        "summary": "Reuters reported that Beijing is considering broader rare-earth restrictions, potentially extending them to foreign chipmaking equipment containing Chinese rare earths. No decision or target markets were established. The Wall Street Journal reported MP Materials shares up nearly 7% premarket. Potential retaliation adds a separate supply-chain risk to the pending US chip bill.",
+        "tickers": [
+          "MP",
+          "ASML",
+          "NVDA"
+        ],
+        "sectors": [
+          "Critical minerals",
+          "Semiconductors",
+          "International markets"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Premarket reaction",
+            "value": "MP up nearly 7%, WSJ report at 5:29 a.m. ET; quote time not supplied."
+          },
+          {
+            "label": "Policy status",
+            "value": "Proposals reported by Reuters sources; not enacted."
+          }
+        ],
+        "key_finding": "Monitor official Chinese export notices, US bill enactment, rare-earth availability, and customer qualification of alternative supply. The price reaction does not establish incremental MP revenue.",
+        "sources": [
+          {
+            "title": "Reuters exclusive",
+            "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+          },
+          {
+            "title": "WSJ premarket movers",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/stocks-to-watch-mp-materials-exxon-spacex-Jh9YTAaiJeQTuttFRWtF"
+          },
+          {
+            "title": "Reuters via CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261222-1930-kbh-housing-demand",
-        "observed_at": "2026-12-22T19:30:19-05:00",
-        "title": "KB Home earnings and weaker orders signal continued housing pressure",
-        "summary": "KB Home reported quarterly revenue of $1.54 billion, down 9%, and EPS of $1.07 versus $1.55 a year earlier. Net orders declined 24% and housing gross margin fell to 14.1% from 17%. Benzinga reported a 4.42% extended-hours decline at 4:37 p.m. ET. Management expects the first quarter of fiscal 2027 to be the year's low point for revenue and profitability.",
+        "id": "scout-20261223-0730-vistra-capacity-clearing",
+        "observed_at": "2026-12-23T07:58:46-05:00",
+        "title": "Vistra files 12.5 GW of cleared PJM capacity at auction price cap",
+        "summary": "Vistra's December 22 8-K reports 12,529 MW cleared for the 2029/2030 PJM planning year at $337.83 per MW-day. The filing adds company-level exposure to the grid operator's previously reported 16.3 GW system shortfall. MarketWatch independently covered the constrained auction this morning. The result is forward capacity compensation, not immediate power sales or guaranteed incremental profit.",
         "tickers": [
-          "KBH"
+          "VST"
         ],
         "sectors": [
-          "Homebuilding",
-          "Consumer demand"
+          "Power infrastructure",
+          "Utilities",
+          "Data-center power"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "After-hours snapshot",
-            "value": "$36.39, -4.42%, Benzinga at 4:37 p.m. ET."
+            "label": "Vistra cleared capacity",
+            "value": "12,528.9 MW across seven zones, company 8-K."
           },
           {
-            "label": "Net orders",
-            "value": "1,827, down 24% year over year."
+            "label": "Capacity price",
+            "value": "$337.83 per MW-day, federally capped."
           },
           {
-            "label": "First-quarter guidance",
-            "value": "Housing revenue $900–950 million; gross margin 11.2–12.8% excluding inventory-related charges."
+            "label": "System context",
+            "value": "16,313 MW below reliability target for 2029/30, PJM."
           }
         ],
-        "key_finding": "Monitor mortgage rates, incentives, net orders, margin and actual demand; the projected recovery later in 2027 remains conditional.",
+        "key_finding": "Monitor availability obligations, contract offsets, regulatory changes and actual capacity revenue realization; avoid treating gross capacity value as net earnings.",
         "sources": [
           {
-            "title": "Company release via Stock Titan",
-            "url": "https://www.stocktitan.net/news/KBH/kb-home-reports-2026-fourth-quarter-and-full-year-cbau5vwqz03u.html"
+            "title": "Vistra 8-K",
+            "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-049274/ef20088413_8k.htm"
           },
           {
-            "title": "KB Home investor release",
-            "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx"
+            "title": "PJM auction results",
+            "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
           },
           {
-            "title": "SEC exhibit",
-            "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+            "title": "MarketWatch grid coverage",
+            "url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261222-1730-pjm-capacity-shortfall"
+      },
+      {
+        "id": "scout-20261223-0730-moderna-merck-priority-review",
+        "observed_at": "2026-12-23T07:58:46-05:00",
+        "title": "Merck and Moderna secure priority review of personalized melanoma therapy",
+        "summary": "Merck and Moderna announced FDA acceptance and priority review for investigational intismeran combined with Keytruda in resected melanoma. The FDA target date is June 28, 2027. MarketWatch reported this morning that Moderna's shares have gained sharply year to date, reflecting enthusiasm for the pipeline. Review acceptance does not mean approval or establish commercial uptake.",
+        "tickers": [
+          "MRNA",
+          "MRK"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biotechnology"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Regulatory milestone",
+            "value": "BLA accepted for priority review; target date June 28, 2027."
           },
           {
-            "title": "Benzinga extended-hours report",
-            "url": "https://www.benzinga.com/markets/earnings/26/12/64393733/kb-home-q4-earnings-disappoint-as-housing-market-conditions-deteriorate"
+            "label": "Clinical basis",
+            "value": "Phase 3 INTerpath-001 data, company announcement."
           },
           {
-            "title": "Wall Street Journal earnings report",
-            "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a"
+            "label": "Market context",
+            "value": "MarketWatch reports MRNA +745.4% year to date; not a live quote."
+          }
+        ],
+        "key_finding": "Watch regulatory decision, manufacturing scalability, reimbursement and follow-on trial results; high expectations increase sensitivity to delays.",
+        "sources": [
+          {
+            "title": "Merck primary announcement",
+            "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+          },
+          {
+            "title": "MarketWatch independent analysis",
+            "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c"
           }
         ],
         "status": "new",
