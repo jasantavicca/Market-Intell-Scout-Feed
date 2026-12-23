@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "slot": "2026-12-23T16:30:00-05:00",
+  "operator": "claude-fallback",
+  "outcome": "repair",
+  "incident": "INC-2026-12-23-02",
+  "attempt_id": "35552b1552824544bd87fb712162b438",
+  "coverage": [
+    "semiconductors_ai",
+    "software_networking",
+    "power_grid",
+    "healthcare",
+    "international",
+    "oil_shipping",
+    "macro_markets"
+  ],
+  "feed_blob_sha": "d79424d225e7a66891069b72ee2786d045989484",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "url": "https://ndaq.com/market-close-wednesday-december-23-2026/",
+      "status": 200
+    },
+    {
+      "url": "https://auditedtraders.com/news/why-is-stock-market-up-today-december-23-dow-50000",
+      "status": 200
+    },
+    {
+      "url": "https://kwsn.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wmconnect.com:443/pf/story/0001/20261223/35c0c1d24eaae230333cc930de3d7061",
+      "status": 200
+    }
+  ]
+}

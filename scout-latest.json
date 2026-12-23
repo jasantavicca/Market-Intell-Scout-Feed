@@ -1,13 +1,13 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-23T15:57:00-05:00",
-  "as_of_et": "December 23, 2026 at 3:57 PM UTC-05:00",
+  "generated_at": "2026-12-23T17:05:00-05:00",
+  "as_of_et": "December 23, 2026 at 5:05 PM UTC-05:00",
   "items": [
     {
-      "id": "scout-20261223-1530-dow-50000-chip-recovery",
-      "observed_at": "2026-12-23T15:57:00-05:00",
-      "title": "Dow crosses 50,000 as chipmakers lead an afternoon recovery",
-      "summary": "Reuters reported that at 2 p.m. ET the Dow Jones Industrial Average rose 0.52% to 50,039.52, above 50,000, while the S&P 500 gained 0.59% to 7,361.15 and the Nasdaq Composite rose 0.83% to 24,950.21. Nvidia rose 3% and Broadcom 1.8%, lifting the broader chip index 0.6% a day after the export-control selloff. Trading stayed choppy because the November PCE inflation reading kept bets on further Federal Reserve tightening in place.",
+      "id": "scout-20261223-1630-markets-close-dow-50000",
+      "observed_at": "2026-12-23T16:30:00-05:00",
+      "title": "Dow closes above 50,000 as chip rebound holds into the close",
+      "summary": "Stocks closed higher Wednesday as the chip rebound held: the Dow Jones Industrial Average rose 0.65% to 50,106.46, its first close above 50,000 since December 9; the S&P 500 gained 0.82% to 7,378.44 and the Nasdaq Composite rose 1.14% to 25,028.96. Nvidia closed up about 4.4% and Broadcom about 2.8% a day after the export-control selloff. The gains came even as November core PCE inflation printed 3.4% year over year, a three-year high.",
       "tickers": [
         "NVDA",
         "AVGO"
@@ -16,30 +16,70 @@
         "Semiconductors",
         "Broad market"
       ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Closing levels",
+          "value": "Dow 50,106.46 (+0.65%); S&P 500 7,378.44 (+0.82%); Nasdaq Composite 25,028.96 (+1.14%), per Nasdaq's market-close report, matching Yahoo Finance figures"
+        },
+        {
+          "label": "Chip leaders at the close",
+          "value": "Nvidia +4.4% to $140.81; Broadcom +2.8%, per closing reports"
+        },
+        {
+          "label": "Small caps and volatility",
+          "value": "Russell 2000 about 2,688.78 (+0.45%); VIX about 15.68, down roughly 9.6%, per closing reports"
+        }
+      ],
+      "key_finding": "The Dow held above 50,000 into the close, so Tuesday's chip selloff was retraced in one session; Thursday's 1 p.m. ET early close will show whether the rebound carries on thin holiday volume.",
+      "sources": [
+        {
+          "title": "Nasdaq market close report, Wednesday December 23, 2026",
+          "url": "https://ndaq.com/market-close-wednesday-december-23-2026/"
+        },
+        {
+          "title": "Audited Traders on the December 23 close (Yahoo Finance data)",
+          "url": "https://auditedtraders.com/news/why-is-stock-market-up-today-december-23-dow-50000"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261223-1530-dow-50000-chip-recovery"
+    },
+    {
+      "id": "scout-20261223-1630-us-china-truce-extension",
+      "observed_at": "2026-12-23T16:29:00-05:00",
+      "title": "U.S. and China extend trade truce six months, to July 10, 2027",
+      "summary": "The United States and China agreed to extend their Busan trade truce by six months, to July 10, 2027, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced Wednesday. The truce had been due to expire January 10. The joint statement said the extension avoids unnecessary disruption while the U.S. works to restore critical industries. No Chinese confirmation of the new date had been published by Wednesday evening, and the chip export-control bill still awaits the President's decision.",
+      "tickers": [],
+      "sectors": [
+        "Trade policy",
+        "Semiconductors",
+        "Critical minerals"
+      ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "2 p.m. ET indexes",
-          "value": "Dow 50,039.52 (+0.52%); S&P 500 7,361.15 (+0.59%); Nasdaq 24,950.21 (+0.83%), per Reuters"
+          "label": "New expiry",
+          "value": "July 10, 2027, extended from January 10, per the Bessent-Greer joint statement reported by Reuters and the Associated Press"
         },
         {
-          "label": "Chip leaders",
-          "value": "Nvidia +3% and Broadcom +1.8%; broader chip index +0.6%, per Reuters"
+          "label": "Stated rationale",
+          "value": "Extension 'avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries'"
         },
         {
-          "label": "Policy backdrop",
-          "value": "November PCE kept bets on further Fed tightening next year, per Reuters"
+          "label": "Open points",
+          "value": "No Beijing confirmation of the date published yet; the Export Controls Modernization Act remains unsigned"
         }
       ],
-      "key_finding": "Watch the close in thin holiday trading: the Dow's move above 50,000 is an intraday reading, and chip gains must hold for it to carry into Thursday's early close.",
+      "key_finding": "The January 10 cliff is removed for now, but rare-earth supply complaints under the Busan terms and the unsigned chip bill keep the underlying dispute live inside the truce window.",
       "sources": [
         {
-          "title": "Reuters via MarketOwl on Wall Street indexes at 2 p.m. ET",
-          "url": "https://marketowl.in/news/wall-street-indexes-rose-as-inflation-data-kept-trading-choppy"
+          "title": "Reuters via KWSN: U.S. and China agree on 6-month extension of Busan trade pact",
+          "url": "https://kwsn.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/"
         },
         {
-          "title": "Reuters via Mint on Wall Street rising with Nvidia",
-          "url": "https://medianews.tech/article.php?id=50beeb8ab07a&lang=en"
+          "title": "Associated Press via WM Connect: truce extended six months to July 10, 2027",
+          "url": "https://www.wmconnect.com:443/pf/story/0001/20261223/35c0c1d24eaae230333cc930de3d7061"
         }
       ],
       "status": "new",
@@ -166,51 +206,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261223-1230-rare-earth-curbs",
-      "observed_at": "2026-12-23T13:16:47-05:00",
-      "title": "Rare-earth stocks surge again as China reportedly weighs wider export curbs",
-      "summary": "Reuters reported Wednesday, citing two people familiar with the matter, that China is weighing broad new rare-earth export restrictions, possibly including an outright ban on some items, in response to the U.S. chip export bill. No decision has been announced. U.S. rare-earth shares rose for a second day, with MP Materials up about 8% late morning and USA Rare Earth and Critical Metals up more sharply.",
-      "tickers": [
-        "MP",
-        "USAR",
-        "CRML"
-      ],
-      "sectors": [
-        "Rare earths",
-        "Critical minerals"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "11:20 a.m. ET moves",
-          "value": "MP Materials +8.0% at $44.11; USA Rare Earth +17.9%; Critical Metals +35.7%"
-        },
-        {
-          "label": "Premarket moves",
-          "value": "MP Materials +6.5%, USA Rare Earth +8.7%, Critical Metals +15.5% at 14:07 UTC, per Newsquawk via NataPulse"
-        },
-        {
-          "label": "Policy status",
-          "value": "Curbs are under consideration, per the report; Beijing has announced no decision"
-        }
-      ],
-      "key_finding": "Watch whether Beijing announces actual curbs and whether the president signs the chip bill. The reported measures are under consideration, not adopted policy.",
-      "sources": [
-        {
-          "title": "Economic Titan on the rare-earth move and the Reuters report",
-          "url": "https://theeconomictitan.com/why-are-rare-earth-stocks-up-today-china-weighs-export-ban/"
-        },
-        {
-          "title": "NataPulse on USA Rare Earth and sector moves",
-          "url": "https://news.natapulse.com/articles/us-rare-earth-stocks-jump-china-export-curbs/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-23T15:57:00-05:00",
+  "last_checked_at": "2026-12-23T17:05:00-05:00",
   "last_check_status": "new_findings"
 }
