@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-23T15:07:01-05:00",
-  "as_of_et": "December 23, 2026 at 3:07 PM UTC-05:00",
+  "generated_at": "2026-12-23T15:57:00-05:00",
+  "as_of_et": "December 23, 2026 at 3:57 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261223-1530-dow-50000-chip-recovery",
+      "observed_at": "2026-12-23T15:57:00-05:00",
+      "title": "Dow crosses 50,000 as chipmakers lead an afternoon recovery",
+      "summary": "Reuters reported that at 2 p.m. ET the Dow Jones Industrial Average rose 0.52% to 50,039.52, above 50,000, while the S&P 500 gained 0.59% to 7,361.15 and the Nasdaq Composite rose 0.83% to 24,950.21. Nvidia rose 3% and Broadcom 1.8%, lifting the broader chip index 0.6% a day after the export-control selloff. Trading stayed choppy because the November PCE inflation reading kept bets on further Federal Reserve tightening in place.",
+      "tickers": [
+        "NVDA",
+        "AVGO"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Broad market"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "2 p.m. ET indexes",
+          "value": "Dow 50,039.52 (+0.52%); S&P 500 7,361.15 (+0.59%); Nasdaq 24,950.21 (+0.83%), per Reuters"
+        },
+        {
+          "label": "Chip leaders",
+          "value": "Nvidia +3% and Broadcom +1.8%; broader chip index +0.6%, per Reuters"
+        },
+        {
+          "label": "Policy backdrop",
+          "value": "November PCE kept bets on further Fed tightening next year, per Reuters"
+        }
+      ],
+      "key_finding": "Watch the close in thin holiday trading: the Dow's move above 50,000 is an intraday reading, and chip gains must hold for it to carry into Thursday's early close.",
+      "sources": [
+        {
+          "title": "Reuters via MarketOwl on Wall Street indexes at 2 p.m. ET",
+          "url": "https://marketowl.in/news/wall-street-indexes-rose-as-inflation-data-kept-trading-choppy"
+        },
+        {
+          "title": "Reuters via Mint on Wall Street rising with Nvidia",
+          "url": "https://medianews.tech/article.php?id=50beeb8ab07a&lang=en"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261223-1430-spacex-starship-recovery",
       "observed_at": "2026-12-23T15:07:01-05:00",
@@ -167,58 +209,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261223-1130-eia-crude-build",
-      "observed_at": "2026-12-23T11:31:28-05:00",
-      "title": "EIA confirms a smaller U.S. crude build as oil gives back gains",
-      "summary": "EIA reported commercial crude stocks rose 828,000 barrels in the week ended December 18, less than API’s 2.48 million-barrel estimate and against survey expectations of a draw. Gasoline and distillate stocks also rose as refineries ran at 98.2% utilization. Earlier, Dow Jones reported WTI and Brent down about 3% at 9:32 a.m. ET after U.S. comments eased immediate escalation concerns.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Commercial crude",
-          "value": "Up 828,000 barrels to 423.3 million"
-        },
-        {
-          "label": "Product stocks",
-          "value": "Gasoline up 877,000 barrels and distillates up 1.7 million"
-        },
-        {
-          "label": "9:32 a.m. ET futures snapshot",
-          "value": "WTI $81.74 and Brent $91.10"
-        }
-      ],
-      "key_finding": "Watch for sustained Gulf transit or export losses and whether U.S. product inventories keep building. The early price decline alone does not establish restored shipping flows.",
-      "sources": [
-        {
-          "title": "EIA Weekly Petroleum Status Report",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/"
-        },
-        {
-          "title": "Dow Jones reporting on the EIA release",
-          "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8"
-        },
-        {
-          "title": "Dow Jones 9:32 a.m. ET futures snapshot",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a"
-        },
-        {
-          "title": "Invezz morning oil and shipping coverage",
-          "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261223-0730-oil-inventory-reversal"
     }
   ],
-  "last_checked_at": "2026-12-23T15:07:01-05:00",
+  "last_checked_at": "2026-12-23T15:57:00-05:00",
   "last_check_status": "new_findings"
 }
