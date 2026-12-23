@@ -1,8 +1,47 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-23T17:05:00-05:00",
-  "as_of_et": "December 23, 2026 at 5:05 PM UTC-05:00",
+  "generated_at": "2026-12-23T17:55:00-05:00",
+  "as_of_et": "December 23, 2026 at 5:55 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261223-1730-oil-settlement-reversal",
+      "observed_at": "2026-12-23T17:45:00-05:00",
+      "title": "Oil settles sharply lower as Trump rules out immediate Iran strikes",
+      "summary": "Crude oil gave back Tuesday's gains at Wednesday's settlement: West Texas Intermediate fell 3.62% to $81.29 a barrel and Brent fell about 3.7% to roughly $90.40, after President Trump said the United States has no immediate plans for military action against Iran. Brent had settled up 3.6% at $93.90 on Tuesday as attacks spread around the Strait of Hormuz, where tanker transits remain far below normal.",
+      "tickers": [],
+      "sectors": [
+        "Oil and energy",
+        "Geopolitics"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "WTI settlement",
+          "value": "$81.29 a barrel, down $3.05 or 3.62%, per end-of-day market reports"
+        },
+        {
+          "label": "Brent settlement",
+          "value": "About $90.40 a barrel, down roughly 3.7% (reports ranged $90.37-$90.44)"
+        },
+        {
+          "label": "Stated driver",
+          "value": "Trump said there were no immediate plans for U.S. military action against Iran, per Reuters reporting in end-of-day wraps"
+        }
+      ],
+      "key_finding": "The settlement unwinds Tuesday's war-premium jump without any change on the water: Hormuz transits are still depressed, so the premium can rebuild quickly if attacks on shipping resume.",
+      "sources": [
+        {
+          "title": "Finwire evening digest: oil prices slide as Trump rules out immediate Iran action",
+          "url": "https://finwire.io/news/economy-news/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions"
+        },
+        {
+          "title": "Investrade market review, December 23, 2026 (WTI settlement)",
+          "url": "https://investrade.com/market-review-december-23-2026/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261223-1630-markets-close-dow-50000",
       "observed_at": "2026-12-23T16:30:00-05:00",
@@ -165,49 +204,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261223-1230-hub-group-auditor-exit",
-      "observed_at": "2026-12-23T13:16:47-05:00",
-      "title": "Hub Group falls sharply after EY declines to stay on as auditor",
-      "summary": "Hub Group disclosed in a Tuesday evening SEC filing that Ernst & Young will not stand for reappointment as its fiscal 2026 auditor, citing governance concerns tied to the removal of independent directors overseeing an accounting restatement investigation. FreightWaves reported shares down about 20% in early Wednesday trading. The company has engaged BDO USA for 2026 and is seeking a Nasdaq filing extension through February 26, 2027.",
-      "tickers": [
-        "HUBG"
-      ],
-      "sectors": [
-        "Logistics",
-        "Transportation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Share move",
-          "value": "Down about 17% to about $16.90, per NataPulse; FreightWaves reported about 20% early Wednesday"
-        },
-        {
-          "label": "Auditor decision",
-          "value": "EY notified the audit committee on December 17 that it would not stand for reappointment for fiscal 2026"
-        },
-        {
-          "label": "Nasdaq status",
-          "value": "Extension sought through February 26, 2027; the panel cannot extend beyond March 12, 2027"
-        }
-      ],
-      "key_finding": "Watch Nasdaq's decision on the extension and whether BDO completes client acceptance. Continued listing is at risk while the 2025 annual filing remains outstanding.",
-      "sources": [
-        {
-          "title": "FreightWaves on Hub Group's auditor exit and share fall",
-          "url": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil"
-        },
-        {
-          "title": "NataPulse summary of Hub Group's December 22 Form 8-K",
-          "url": "https://news.natapulse.com/articles/hub-group-shares-fall-ey-declines-auditor-reappointment/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-23T17:05:00-05:00",
+  "last_checked_at": "2026-12-23T17:55:00-05:00",
   "last_check_status": "new_findings"
 }
