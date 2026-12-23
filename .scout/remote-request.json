@@ -1,31 +1,29 @@
 {
-  "base": "d5a6a4f245af196f9779863b200798f70a6b5aab",
+  "base": "520d8afc819ea0a27549564febfbba7ec29c9e78",
   "sweep": {
-    "slot": "2026-12-23T07:30:00-05:00",
+    "slot": "2026-12-23T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-23T07:57:35-05:00",
-    "completed_at": "2026-12-23T07:58:46-05:00",
+    "started_at": "2026-12-23T08:30:04-05:00",
+    "completed_at": "2026-12-23T08:30:35-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters, AP, WSJ and Investing.com on chip-export law, Asian selloff and rare-earth retaliation; MP premarket reaction identified.",
-      "software_networking": "Checked software/networking and cybersecurity market coverage (IBD Fortinet/Arista, Nasdaq Zacks, CoinDesk and Coinbase quantum-readiness coverage); no new sufficiently material company-specific catalyst selected.",
-      "power_grid": "Reviewed PJM auction, Vistra 8-K and MarketWatch; added company-specific cleared capacity.",
-      "healthcare": "Reviewed RTT biotech announcements and Merck/Moderna company release plus MarketWatch; selected priority review; other early-stage headlines not selected.",
-      "international": "Reuters/AP Asian and European market snapshots, Taiwan decline versus European banks/defence gains; rare-earth export risk selected.",
-      "oil_shipping": "Reviewed Reuters/WSJ futures, API inventory, EIA release schedule, UKMTO and Windward maritime updates, MARAD alerts, SPR inventory reporting, and rig calendar; searched pipeline/refinery, OFAC, CFTC, IEA and OPEC updates; no verified new physical-flow loss or fresh slower-indicator release located. Oil reversal selected.",
-      "macro_markets": "Reviewed Reuters, WSJ, AP, Barron's and BEA schedule; muted futures, rates near 5%, softer crude and pending 8:30 GDP/PCE data; no unreleased figures reported."
+      "semiconductors_ai": "Checked Reuters chip bill and Intel reported China commitments, AP chip selloff and MarketWatch; no signed bill or firm Intel order established.",
+      "software_networking": "Checked Reuters FCC Sparkle clearance, MLex notice coverage, Fortra acquisition and Palo Alto announcement; selected fresh regulatory clearance.",
+      "power_grid": "Checked PJM official results and Talen company release; selected distinct Talen company capacity revenue disclosure.",
+      "healthcare": "Checked RTTNews biotech roundup, Viatris release and independent Stocktwits coverage; selected FDA approval.",
+      "international": "Checked Reuters Europe/Asia and AP Taiwan/Japan; European banks and defence outperform while chip-export concerns persist; no additional distinct alert.",
+      "oil_shipping": "Checked AP and Reuters oil snapshots, Windward transit and attacks, MARAD advisories, UKMTO-related reporting, war-risk insurance, EIA schedule and Baker Hughes; searched refinery/pipeline, OFAC, SPR, CFTC, IEA and OPEC. No newly verified physical supply volume change or fresh slower indicator since previous slot; deeper crude decline and insurance context selected.",
+      "macro_markets": "Checked Dow Jones, Reuters and BEA schedule, yields and futures; 8:30 PCE/GDP figures not yet visible in retrieved public results; no actual figures asserted."
     },
     "items": [
       {
-        "id": "scout-20261223-0730-oil-inventory-reversal",
-        "observed_at": "2026-12-23T07:58:46-05:00",
-        "title": "Oil reverses gains as API reports unexpected US crude-stock build",
-        "summary": "Reuters reported Brent at $92.94 and WTI at $83.75 at 12:30 a.m. ET after Tuesday's more than 3% rally. Dow Jones later reported deeper declines. API estimated US crude stocks rose 2.48 million barrels versus expectations of a draw. Easing near-term escalation concerns and inventory news reduced the risk premium; actual shipping losses remain uncertain.",
+        "id": "scout-20261223-0830-oil-shipping-risk",
+        "observed_at": "2026-12-23T08:30:35-05:00",
+        "title": "Crude extends decline even as tanker insurance costs remain elevated",
+        "summary": "AP reported Brent down 3.5% to $90.66 and US crude down 3% to $81.81 in its Wednesday market coverage. MarketWatch reported similar declines. Meanwhile, December 21 reporting put Hormuz war-risk premiums near 7% of vessel value versus 5% in recent weeks, and Windward reported attacks on December 22. The price move does not establish restored shipping flows.",
         "tickers": [
           "XLE",
-          "XOP",
-          "XOM",
-          "CVX"
+          "XOP"
         ],
         "sectors": [
           "Oil and energy",
@@ -34,91 +32,47 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Early report",
-            "value": "Brent $92.94 (-1%); WTI $83.75 (-0.7%), Reuters 12:30 a.m. ET."
+            "label": "Wednesday reported prices",
+            "value": "Brent $90.66 (-3.5%); US crude $81.81 (-3%), AP; exact quote time not supplied."
           },
           {
-            "label": "Later snapshot",
-            "value": "Brent $91.92 (-2.1%); WTI ~$82.70 (-1.9%), WSJ 4:32 a.m. ET report."
+            "label": "Insurance risk",
+            "value": "Around 7% of vessel value versus 5% in recent weeks, December 21 Insurance Journal reporting."
           },
           {
-            "label": "Inventory",
-            "value": "API +2.48 million barrels; EIA release due 10:30 a.m. ET."
+            "label": "Inventory and drilling",
+            "value": "EIA due 10:30 AM ET; Baker Hughes Dec 18 US rig count 612 (+4), holiday update due Dec 23."
           }
         ],
-        "key_finding": "Watch confirmed EIA stocks, actual terminal flows and vessel arrivals, and energy shares after the open. Lower futures do not establish normalized physical supply.",
+        "key_finding": "Watch EIA inventories, tanker arrivals, freight and insurance premiums; no verified incremental physical supply loss or restoration quantified.",
         "sources": [
           {
-            "title": "Reuters via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/oil-prices-fall-after-trump-says-no-immediate-plan-iran"
+            "title": "AP global markets",
+            "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2"
           },
           {
-            "title": "Dow Jones early market snapshot",
-            "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572"
+            "title": "MarketWatch oil update",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-latest-round-inflation-data-pce-price-index/card/oil-prices-slide-after-trump-comments-on-iran-zJwHTWsJtkoHmiCgJhZr"
           },
           {
-            "title": "OilPrice API coverage",
-            "url": "https://www.investing.com/analysis/us-petroleum-inventories-see-big-gains-200694127"
+            "title": "Insurance Journal war-risk premiums",
+            "url": "https://www.insurancejournal.com/news/international/2026/12/21/896623.htm"
           },
           {
-            "title": "EIA weekly schedule",
-            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            "title": "Baker Hughes rig count",
+            "url": "https://bakerhughesrigcount.gcs-web.com/rig-count-overview?source=news_body_link"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261222-1730-oil-settlement-energy-relative-strength"
+        "supersedes": "scout-20261223-0730-oil-inventory-reversal"
       },
       {
-        "id": "scout-20261223-0730-rare-earth-retaliation",
-        "observed_at": "2026-12-23T07:58:46-05:00",
-        "title": "MP Materials jumps premarket as China reportedly weighs rare-earth export curbs",
-        "summary": "Reuters reported that Beijing is considering broader rare-earth restrictions, potentially extending them to foreign chipmaking equipment containing Chinese rare earths. No decision or target markets were established. The Wall Street Journal reported MP Materials shares up nearly 7% premarket. Potential retaliation adds a separate supply-chain risk to the pending US chip bill.",
+        "id": "scout-20261223-0830-talen-capacity-revenue",
+        "observed_at": "2026-12-23T08:30:35-05:00",
+        "title": "Talen discloses approximately $965 million in future PJM capacity revenue",
+        "summary": "Talen's December 22 release disclosed 7,827 MW cleared at $337.83 per MW-day for PJM's June 2029 to May 2030 delivery year, representing about $965 million in capacity revenue. It excludes roughly 2.9 GW of previously announced capacity agreements. PJM separately reported a 16.3 GW reliability shortfall. The auction result is future revenue, not current earnings.",
         "tickers": [
-          "MP",
-          "ASML",
-          "NVDA"
-        ],
-        "sectors": [
-          "Critical minerals",
-          "Semiconductors",
-          "International markets"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Premarket reaction",
-            "value": "MP up nearly 7%, WSJ report at 5:29 a.m. ET; quote time not supplied."
-          },
-          {
-            "label": "Policy status",
-            "value": "Proposals reported by Reuters sources; not enacted."
-          }
-        ],
-        "key_finding": "Monitor official Chinese export notices, US bill enactment, rare-earth availability, and customer qualification of alternative supply. The price reaction does not establish incremental MP revenue.",
-        "sources": [
-          {
-            "title": "Reuters exclusive",
-            "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
-          },
-          {
-            "title": "WSJ premarket movers",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/stocks-to-watch-mp-materials-exxon-spacex-Jh9YTAaiJeQTuttFRWtF"
-          },
-          {
-            "title": "Reuters via CNA",
-            "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261223-0730-vistra-capacity-clearing",
-        "observed_at": "2026-12-23T07:58:46-05:00",
-        "title": "Vistra files 12.5 GW of cleared PJM capacity at auction price cap",
-        "summary": "Vistra's December 22 8-K reports 12,529 MW cleared for the 2029/2030 PJM planning year at $337.83 per MW-day. The filing adds company-level exposure to the grid operator's previously reported 16.3 GW system shortfall. MarketWatch independently covered the constrained auction this morning. The result is forward capacity compensation, not immediate power sales or guaranteed incremental profit.",
-        "tickers": [
-          "VST"
+          "TLN"
         ],
         "sectors": [
           "Power infrastructure",
@@ -128,73 +82,106 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Vistra cleared capacity",
-            "value": "12,528.9 MW across seven zones, company 8-K."
+            "label": "Talen auction",
+            "value": "7,827 MW; approximately $965 million in capacity revenue for 2029/30, company release."
           },
           {
-            "label": "Capacity price",
-            "value": "$337.83 per MW-day, federally capped."
-          },
-          {
-            "label": "System context",
-            "value": "16,313 MW below reliability target for 2029/30, PJM."
+            "label": "Previously contracted capacity",
+            "value": "Approximately 2.9 GW excluded from auction result."
           }
         ],
-        "key_finding": "Monitor availability obligations, contract offsets, regulatory changes and actual capacity revenue realization; avoid treating gross capacity value as net earnings.",
+        "key_finding": "Watch capacity obligations, operating costs, contract offsets and delivery-year regulatory changes; do not equate capacity revenue with profit.",
         "sources": [
           {
-            "title": "Vistra 8-K",
-            "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-049274/ef20088413_8k.htm"
+            "title": "Talen company release",
+            "url": "https://www.globenewswire.com/news-release/2026/12/22/3426527/0/en/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-year.html"
           },
           {
-            "title": "PJM auction results",
+            "title": "PJM official auction results",
             "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
-          },
-          {
-            "title": "MarketWatch grid coverage",
-            "url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261222-1730-pjm-capacity-shortfall"
+        "status": "new",
+        "supersedes": null
       },
       {
-        "id": "scout-20261223-0730-moderna-merck-priority-review",
-        "observed_at": "2026-12-23T07:58:46-05:00",
-        "title": "Merck and Moderna secure priority review of personalized melanoma therapy",
-        "summary": "Merck and Moderna announced FDA acceptance and priority review for investigational intismeran combined with Keytruda in resected melanoma. The FDA target date is June 28, 2027. MarketWatch reported this morning that Moderna's shares have gained sharply year to date, reflecting enthusiasm for the pipeline. Review acceptance does not mean approval or establish commercial uptake.",
+        "id": "scout-20261223-0830-viatris-approval",
+        "observed_at": "2026-12-23T08:30:35-05:00",
+        "title": "Viatris gains new non-opioid pain product approval",
+        "summary": "Viatris announced FDA approval of KLADGLO for adults with moderate-to-severe acute pain on December 22, expanding its pain portfolio following the Pacira acquisition. Independent coverage reported an approximately 1.4% after-hours gain. The company expects availability in early Q1 2027. Commercial uptake, reimbursement and the drug's cardiovascular and gastrointestinal boxed warnings remain important risks.",
         "tickers": [
-          "MRNA",
-          "MRK"
+          "VTRS"
         ],
         "sectors": [
           "Healthcare",
-          "Biotechnology"
+          "Pharmaceuticals"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
             "label": "Regulatory milestone",
-            "value": "BLA accepted for priority review; target date June 28, 2027."
+            "value": "FDA approval announced Dec 22; launch expected early Q1 2027."
           },
           {
-            "label": "Clinical basis",
-            "value": "Phase 3 INTerpath-001 data, company announcement."
-          },
-          {
-            "label": "Market context",
-            "value": "MarketWatch reports MRNA +745.4% year to date; not a live quote."
+            "label": "After-hours move",
+            "value": "Approximately +1.4% in Dec 22 7:24 PM ET report; exact quote time not supplied."
           }
         ],
-        "key_finding": "Watch regulatory decision, manufacturing scalability, reimbursement and follow-on trial results; high expectations increase sensitivity to delays.",
+        "key_finding": "Monitor actual launch, pricing, formulary coverage and integration with the acquired pain portfolio; approval alone does not establish material profit.",
         "sources": [
           {
-            "title": "Merck primary announcement",
-            "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+            "title": "Viatris company announcement",
+            "url": "https://newsroom.viatris.com/2026-12-22-Viatris-Receives-FDA-Approval-of-KLADGLO-TM-for-Adults-with-Moderate-to-Severe-Acute-Pain%2C-Strengthening-Its-Leadership-Position-in-Non-Opioid-Pain-Management"
           },
           {
-            "title": "MarketWatch independent analysis",
-            "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c"
+            "title": "RTTNews coverage",
+            "url": "https://www.rttnews.com/3725113/fda-approves-viatris-vtrs-kladglo-for-acute-pain.aspx?type=bio"
+          },
+          {
+            "title": "Independent after-hours coverage",
+            "url": "https://finance.yahoo.com/healthcare/articles/vtrs-stock-rises-hours-fda-002414191.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261223-0830-sparkle-fcc",
+        "observed_at": "2026-12-23T08:30:35-05:00",
+        "title": "FCC clearance removes regulatory hurdle for Telecom Italia subsea sale",
+        "summary": "Reuters reported US regulatory clearance for Telecom Italia's Sparkle subsea network sale to an Italian Treasury-led consortium. MLex independently described the FCC notice and security commitments. Reuters reports the completion deadline was extended to January 11 and parties had discussed lowering the initial EUR700 million valuation to roughly EUR560 million. Final terms and closing remain uncertain.",
+        "tickers": [
+          "TLIT"
+        ],
+        "sectors": [
+          "Networking",
+          "Telecommunications",
+          "International markets"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Regulatory clearance",
+            "value": "FCC clearance reported Dec 23; final regulatory hurdle, Reuters."
+          },
+          {
+            "label": "Potential consideration",
+            "value": "EUR560 million under discussion versus original EUR700 million valuation, Reuters; not final."
+          }
+        ],
+        "key_finding": "Watch signed revised consideration, January closing and cash/debt effects. Regulatory clearance is not completed sale proceeds.",
+        "sources": [
+          {
+            "title": "Reuters detailed sale report",
+            "url": "https://ca.marketscreener.com/news/us-regulator-approves-tim-s-sparkle-sale-to-italian-state-led-consortium-ce7959dadd8eff25"
+          },
+          {
+            "title": "MLex FCC notice coverage",
+            "url": "https://www.mlex.com/mlex/articles/2570729/tim-s-sparkle-sale-authorized-by-us-federal-communications-commission"
+          },
+          {
+            "title": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/us-fcc-clears-sale-telecom-italias-subsea-unit"
           }
         ],
         "status": "new",
