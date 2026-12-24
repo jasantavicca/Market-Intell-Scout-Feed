@@ -1,8 +1,94 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-23T17:55:00-05:00",
-  "as_of_et": "December 23, 2026 at 5:55 PM UTC-05:00",
+  "generated_at": "2026-12-23T19:09:47-05:00",
+  "as_of_et": "December 23, 2026 at 7:09 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261223-1830-rare-earth-after-hours-slide",
+      "observed_at": "2026-12-23T18:28:00-05:00",
+      "title": "Rare earth stocks slide after hours as trade truce extension cools curb fears",
+      "summary": "Rare earth stocks fell in extended trading Wednesday after the United States and China extended their trade truce to July 10, 2027. MP Materials fell about 4.9% to $38.12 after hours, USA Rare Earth fell 6.5% and Critical Metals fell 5.9%, giving back part of the day's rally on reports China might widen rare earth export curbs. After-hours trading is thin, so prices can move sharply before Thursday's open.",
+      "tickers": [
+        "MP",
+        "USAR",
+        "CRML",
+        "ALOY",
+        "UAMY"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "Trade policy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "MP Materials after hours",
+          "value": "Down 4.9% to $38.12 at about 6:28 p.m. ET, after closing down 1.8%, per First Feed News; a second after-hours report put the decline at 5.18%"
+        },
+        {
+          "label": "Peers after hours",
+          "value": "USA Rare Earth down 6.5% to $5.44 and Critical Metals down 5.9% to $2.71 at about 6:28 p.m. ET, per First Feed News"
+        },
+        {
+          "label": "Driver",
+          "value": "Benzinga tied the pullback to the Bessent-Greer announcement extending the Busan trade truce to July 10, 2027, per First Feed News"
+        }
+      ],
+      "key_finding": "The truce extension removed the near-term scarcity premium that lifted rare earth names during the session; the chip export bill, still unsigned, remains the unresolved driver that could revive the curb story.",
+      "sources": [
+        {
+          "title": "First Feed News: Market After Hours, Dec. 23 — rare earth stocks slide",
+          "url": "https://firstfeednews.com/2026/12/23/market-after-hours-dec-23-2026/"
+        },
+        {
+          "title": "Wall Street Insiders: Rare earth stocks give back gains after hours as Washington extends China trade truce",
+          "url": "https://www.wallstinsiders.com/stock-market-news/80052/rare-earth-stocks-give-back-gains-after-hours-as-washington-extends-china-trade-truce"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261223-1630-us-china-truce-extension"
+    },
+    {
+      "id": "scout-20261223-1830-commerce-haveli-buyout",
+      "observed_at": "2026-12-23T18:28:00-05:00",
+      "title": "Commerce.com jumps after hours on $4.15-a-share Haveli take-private deal",
+      "summary": "Commerce.com, the parent of BigCommerce, agreed to be acquired by Haveli Investments in an all-cash deal valuing it at about $380 million in enterprise value. Shareholders will receive $4.15 a share, about a 28% premium to Wednesday's $3.25 close, and the shares rose about 25% to $4.07 in after-hours trading. The deal is expected to close in the first quarter of 2027, subject to a tender offer and antitrust clearance.",
+      "tickers": [
+        "CMRC"
+      ],
+      "sectors": [
+        "Software",
+        "E-commerce"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Deal terms",
+          "value": "$4.15 a share in cash, enterprise value about $380 million, per the company's announcement as reported by GuruFocus"
+        },
+        {
+          "label": "After-hours move",
+          "value": "Up 25.2% to $4.07 from the $3.25 close at about 6:28 p.m. ET, per First Feed News"
+        },
+        {
+          "label": "Closing conditions",
+          "value": "Tender offer for a majority of voting power, then a second-step merger; Hart-Scott-Rodino clearance required; expected close in the first quarter of 2027, per GuruFocus's report of the announcement"
+        }
+      ],
+      "key_finding": "A signed take-private at a 28% premium, with the stock trading just below the offer price after hours, leaves mainly tender and antitrust completion risk before the expected first-quarter 2027 close.",
+      "sources": [
+        {
+          "title": "First Feed News: Market After Hours, Dec. 23 — Commerce.com jumps on buyout",
+          "url": "https://firstfeednews.com/2026/12/23/market-after-hours-dec-23-2026/"
+        },
+        {
+          "title": "GuruFocus: Commerce (CMRC) agrees to be acquired by Haveli",
+          "url": "https://www.gurufocus.com/news/9269693/commerce-cmrc-agrees-to-be-acquired-by-haveli"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261223-1730-oil-settlement-reversal",
       "observed_at": "2026-12-23T17:45:00-05:00",
@@ -85,46 +171,6 @@
       "supersedes": "scout-20261223-1530-dow-50000-chip-recovery"
     },
     {
-      "id": "scout-20261223-1630-us-china-truce-extension",
-      "observed_at": "2026-12-23T16:29:00-05:00",
-      "title": "U.S. and China extend trade truce six months, to July 10, 2027",
-      "summary": "The United States and China agreed to extend their Busan trade truce by six months, to July 10, 2027, Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced Wednesday. The truce had been due to expire January 10. The joint statement said the extension avoids unnecessary disruption while the U.S. works to restore critical industries. No Chinese confirmation of the new date had been published by Wednesday evening, and the chip export-control bill still awaits the President's decision.",
-      "tickers": [],
-      "sectors": [
-        "Trade policy",
-        "Semiconductors",
-        "Critical minerals"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "New expiry",
-          "value": "July 10, 2027, extended from January 10, per the Bessent-Greer joint statement reported by Reuters and the Associated Press"
-        },
-        {
-          "label": "Stated rationale",
-          "value": "Extension 'avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries'"
-        },
-        {
-          "label": "Open points",
-          "value": "No Beijing confirmation of the date published yet; the Export Controls Modernization Act remains unsigned"
-        }
-      ],
-      "key_finding": "The January 10 cliff is removed for now, but rare-earth supply complaints under the Busan terms and the unsigned chip bill keep the underlying dispute live inside the truce window.",
-      "sources": [
-        {
-          "title": "Reuters via KWSN: U.S. and China agree on 6-month extension of Busan trade pact",
-          "url": "https://kwsn.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/"
-        },
-        {
-          "title": "Associated Press via WM Connect: truce extended six months to July 10, 2027",
-          "url": "https://www.wmconnect.com:443/pf/story/0001/20261223/35c0c1d24eaae230333cc930de3d7061"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
       "id": "scout-20261223-1430-spacex-starship-recovery",
       "observed_at": "2026-12-23T15:07:01-05:00",
       "title": "SpaceX rises after first full Starship recovery, with chip report in focus",
@@ -165,47 +211,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261223-1430-eia-gas-draw",
-      "observed_at": "2026-12-23T15:07:01-05:00",
-      "title": "Natural gas storage posts season's first triple-digit draw, surplus remains",
-      "summary": "The EIA reported U.S. working natural gas fell 101 billion cubic feet in the week ended December 18 to 3,655 Bcf, the season's first triple-digit draw, released a day early at noon ET for the Christmas holiday. Stocks remained 227 Bcf above the five-year average and 218 Bcf above a year earlier, so the in-line draw left a comfortable surplus.",
-      "tickers": [],
-      "sectors": [
-        "Natural gas",
-        "Energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Weekly draw",
-          "value": "Down 101 Bcf to 3,655 Bcf for the week ended December 18"
-        },
-        {
-          "label": "Versus averages",
-          "value": "227 Bcf above the five-year average and 218 Bcf above a year earlier"
-        },
-        {
-          "label": "Largest regional draw",
-          "value": "Midwest, down 39 Bcf"
-        }
-      ],
-      "key_finding": "Watch the next storage report on December 31. An in-line draw that trails the five-year average draw leaves inventories above the historical range.",
-      "sources": [
-        {
-          "title": "CrudeQuant on the EIA gas storage draw",
-          "url": "https://crudequant.com/news/eia-gas-storage-draws-101-bcf-in-line-with-forecasts-surplus-near-216-bcf/"
-        },
-        {
-          "title": "Money and World wire on U.S. natural gas storage",
-          "url": "https://moneyandworld.com/wire/us-natural-gas-storage-december18-101-bcf-withdrawal/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-23T17:55:00-05:00",
+  "last_checked_at": "2026-12-23T19:09:47-05:00",
   "last_check_status": "new_findings"
 }
