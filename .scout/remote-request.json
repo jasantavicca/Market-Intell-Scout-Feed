@@ -1,208 +1,117 @@
 {
-  "base": "bbe8555e9c702d5e63171b90d6dbb6db6e0b5388",
+  "base": "22f53c1a31aa9d472423427cf6fd74756517bb1b",
   "sweep": {
-    "slot": "2026-12-24T09:30:00-05:00",
+    "slot": "2026-12-24T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T09:30:04-05:00",
-    "completed_at": "2026-12-24T09:30:27-05:00",
+    "started_at": "2026-12-24T10:30:06-05:00",
+    "completed_at": "2026-12-24T10:30:32-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and Anadolu on China's explicit countermeasure warning and Politico on prospective 2027 export legislation. Current feed already covers truce and unresolved chip bill; no enactment verified.",
-      "software_networking": "Reviewed Palo Alto/Terra announcement and TechCrunch, Fortra acquisition, and Dutch court, Reuters and AP on Meta privacy ruling; selected Meta regulatory catalyst.",
-      "power_grid": "Reviewed PJM December 22 auction shortfall and fresh XPLR/Ares joint announcement and Dow Jones coverage; selected XPLR transaction.",
-      "healthcare": "Reviewed RTTNews biotech roundup, Abivax company release, SEC prior filing and Investing.com coverage; compared CLRB and RGP premarket scanners with current feed; selected Abivax regulatory milestone.",
-      "international": "Reviewed Reuters European markets and Imperial Brands proposed offer, AP Asian markets and China response, and Dutch court ruling; selected Meta cross-border regulatory development.",
-      "oil_shipping": "Reviewed Reuters and Bloomberg Brent/WTI and Gulf flow claims, IMO confirmed incidents, UKMTO/JMIC and MARAD Hormuz/Red Sea advisory listings, Saudi coalition and Houthi claims via Reuters and Anadolu, EIA/API prior crude build, refinery runs, SPR, and searches for tanker insurance/freight, OFAC, pipelines, CFTC, rig count, IEA/OPEC and XLE/XOP. No newly verified comparable ETF quotes, slower readings or quantified physical supply losses. Selected fresh Saudi infrastructure risk.",
-      "macro_markets": "Reviewed Reuters, AP, Nasdaq/RTTNews and Barron's premarket futures, yields, VIX and holiday-shortened session; no distinct macro surprise beyond truce, prior PCE and market holiday context."
+      "semiconductors_ai": "Reviewed WhiteFiber SEC filing, premarket moves, Reuters chip export bill and Politico on additional proposed restrictions; selected WhiteFiber financing and revenue warning.",
+      "software_networking": "Reviewed Meta Dutch court statement, Reuters, AP and The Verge; selected previously source-gated item with additional independent links. Commerce/Haveli deal already reported in prior feed history.",
+      "power_grid": "Reviewed PJM December 22 auction and December 24 Data Center Dynamics coverage; XPLR acquisition already in current feed; no distinct new binding grid policy found.",
+      "healthcare": "Reviewed RTTNews 9:16 biotech roundup, Compass FDA review, Relmada and Cellectar premarket coverage; no distinct new US clinical catalyst selected beyond previously reported items.",
+      "international": "Reviewed Reuters and AP regional markets, trade truce, rare earth premarket reversal and proposed chip export rules; no independently verified new enacted restriction.",
+      "oil_shipping": "Reviewed Reuters Brent/WTI, UKMTO warnings and Reuters tanker reporting, MARAD active Gulf and Red Sea advisories, EIA crude/product inventories, refinery utilization and SPR, Baker Hughes, IEA and CFTC; searched freight, insurance, pipeline, OFAC and OPEC. No additional quantified supply change or fresh XLE/XOP comparable quote established.",
+      "macro_markets": "Reviewed Yahoo Finance 9:36 open, AP and Schwab, Treasury yields, volatility and Nasdaq early-close calendar; no additional material macro catalyst beyond existing truce and inflation coverage."
     },
     "items": [
       {
-        "id": "scout-20261224-0930-saudi-energy-risk",
-        "observed_at": "2026-12-24T09:30:27-05:00",
-        "title": "Saudi energy infrastructure claims add to shipping risk despite lower crude",
-        "summary": "Saudi-led coalition confirmed an interception on Thursday; Houthi claims of attacks on Saudi energy facilities remain unconfirmed by Saudi authorities. Reuters reported Brent at $90.59 and WTI at $81.13 at 7:04 AM ET. No verified outage or loss of output has been established.",
+        "id": "scout-20261224-1030-whitefiber-cloud-warning",
+        "observed_at": "2026-12-24T10:30:32-05:00",
+        "title": "WhiteFiber falls about 20% premarket on cloud revenue warning and shelf filing",
+        "summary": "WhiteFiber disclosed December 23 that annualized cloud revenue at full deployment will be substantially below prior guidance as it shifts toward capital-light managed services and colocation. It registered up to $500 million in securities, including a $200 million at-the-market program. StockTitan reported shares down 20.07% at 9:02 AM ET; InsiderFinance reported a 20.56% decline at 9:18 AM.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "WYFI",
+          "BTBT"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "AI infrastructure",
+          "Cloud services",
+          "Data-center financing"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Market snapshot",
-            "value": "Brent $90.59; WTI $81.13 at 7:04 AM ET, Reuters."
+            "label": "Premarket",
+            "value": "$7.29 (-20.56%) at 9:18 AM ET, InsiderFinance; StockTitan -20.07% at 9:02 AM."
           },
           {
-            "label": "Physical supply",
-            "value": "No confirmed new outage or quantified delivery loss in retrieved reports."
+            "label": "Financing",
+            "value": "$500 million primary shelf includes $200 million ATM; neither primary nor resale shelf effective as of Dec 23."
           },
           {
-            "label": "Security",
-            "value": "Coalition reported interception; claims of additional infrastructure attacks remain unconfirmed."
+            "label": "Business outlook",
+            "value": "Lower expected cloud contracted value and annualized revenue; proposed capital savings depend on counterparties."
           }
         ],
-        "key_finding": "Monitor operator statements, verified export loadings, tanker arrivals and freight insurance; softer futures do not establish physical supply normalization.",
+        "key_finding": "Watch contract renegotiations, customer prepayment refund exposure, funding and Q4 results. Shelf registration is not actual issuance; reduced capital requirements do not yet establish improved cash flow.",
         "sources": [
           {
-            "title": "Reuters security reporting",
-            "url": "https://malaysia.news.yahoo.com/saudi-led-coalition-intercepts-houthi-024318566.html"
+            "title": "WhiteFiber SEC 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm"
           },
           {
-            "title": "Anadolu independent coverage",
-            "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-saudi-arabia/4169286"
+            "title": "StockTitan premarket report",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
           },
           {
-            "title": "Reuters crude update",
-            "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+            "title": "Benzinga market report",
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427856/whitefiber-usa-rare-earth-realloys-and-other-big-stocks-moving-lower-in-thursdays-pre-market-session"
           },
           {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261224-0830-oman-shipping-risk"
-      },
-      {
-        "id": "scout-20261224-0930-xifr-ares",
-        "observed_at": "2026-12-24T09:30:27-05:00",
-        "title": "XPLR Infrastructure surges on $11-per-unit Ares take-private agreement",
-        "summary": "Ares agreed to buy all publicly traded XPLR units for $11 cash, nearly double Wednesday's $5.51 close. Dow Jones reported units up about 94% to $10.70 in early extended trading. The transaction includes approximately $1.5 billion additional equity and $1.9 billion new secured debt intended to simplify the capital structure.",
-        "tickers": [
-          "XIFR",
-          "ARES",
-          "NEE"
-        ],
-        "sectors": [
-          "Power infrastructure",
-          "Renewables"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Offer",
-            "value": "$11 cash per unit; about 100% premium to Dec 23 close."
-          },
-          {
-            "label": "Premarket move",
-            "value": "Approximately +94% to $10.70, Dow Jones 8:18 AM ET report; exact quote time not supplied."
-          },
-          {
-            "label": "Timing",
-            "value": "Expected Q2 2027 close, subject to approvals."
-          }
-        ],
-        "key_finding": "Monitor closing conditions, financing and regulatory approvals. The large gain reflects signed transaction consideration rather than sudden operating growth.",
-        "sources": [
-          {
-            "title": "Joint company announcement via PR Newswire",
-            "url": "https://www.stockwatch.com/News/Item/U-FL26496-U%21XIFR-20261224/U/XIFR"
-          },
-          {
-            "title": "Dow Jones transaction coverage",
-            "url": "https://www.marketscreener.com/news/ares-management-to-take-xplr-infrastructure-private-ce7959dbd88ffe22"
-          },
-          {
-            "title": "Investing.com market report",
-            "url": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868"
+            "title": "InsiderFinance premarket snapshot",
+            "url": "https://www.insiderfinance.io/premarket-movers"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261224-0930-meta-glasses",
-        "observed_at": "2026-12-24T09:30:27-05:00",
-        "title": "Dutch court orders Meta to stop smart-glasses sales over privacy concerns",
-        "summary": "A Dutch court issued an interim order stopping Meta smart-glasses sales in the Netherlands and restricting processing of Dutch residents' recordings for AI training. Meta says it will appeal. The ruling is country-specific but may raise compliance and design costs if similar restrictions emerge elsewhere.",
+        "id": "scout-20261224-1030-meta-glasses-appeal",
+        "observed_at": "2026-12-24T10:30:32-05:00",
+        "title": "Dutch court orders Meta smart-glasses sales halt; company plans appeal",
+        "summary": "The Amsterdam District Court ordered a halt to Meta smart-glasses sales in the Netherlands and restrictions on processing recordings of Dutch residents and using them for AI training. Noncompliance penalties begin January 18, at up to EUR100,000 per day capped at EUR10 million. Meta disputes the ruling and plans to appeal, according to AP and Dow Jones.",
         "tickers": [
           "META"
         ],
         "sectors": [
-          "Consumer electronics",
           "AI software",
+          "Consumer electronics",
           "Privacy regulation"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Court order",
-            "value": "Interim Dutch sales prohibition, December 24."
+            "label": "Scope",
+            "value": "Interim Netherlands ruling, not an EU-wide sales prohibition."
           },
           {
-            "label": "Potential penalties",
-            "value": "EUR100,000 per day, capped at EUR10 million, for noncompliance starting Jan 18."
+            "label": "Penalty",
+            "value": "EUR100,000 daily, capped at EUR10 million, beginning January 18, 2027."
           },
           {
-            "label": "Share snapshot",
-            "value": "META $729.50 (-0.10%) at 6:58 AM ET premarket, MarketScreener."
+            "label": "Next step",
+            "value": "Meta says it plans to appeal; share-price impact not independently established."
           }
         ],
-        "key_finding": "Monitor appeal, privacy safeguards and other jurisdictions; no quantified global revenue impact or wider prohibition is established.",
+        "key_finding": "Monitor appeal, privacy safeguards and any similar actions elsewhere. No quantified financial impact has been established.",
         "sources": [
           {
-            "title": "Dutch court announcement",
+            "title": "Dutch judiciary statement",
             "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
-          },
-          {
-            "title": "Reuters independent coverage",
-            "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755"
-          },
-          {
-            "title": "Reuters appeal coverage and premarket snapshot",
-            "url": "https://www.marketscreener.com/news/meta-will-appeal-order-to-halt-sales-of-smart-glasses-in-netherlands-ce7959dbd88af324"
           },
           {
             "title": "AP independent coverage",
             "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261224-0930-abvx-nda",
-        "observed_at": "2026-12-24T09:30:27-05:00",
-        "title": "Abivax submits first U.S. drug application for ulcerative colitis",
-        "summary": "Abivax announced December 23 that it filed an FDA application for obefazimod, backed by Phase 3 induction and maintenance trial results. The company says its July offering extends cash runway into Q4 2029. Investing.com reported the stock up 2.9% on Thursday, without a precise quote timestamp in its report. FDA filing acceptance and approval remain pending.",
-        "tickers": [
-          "ABVX"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Biotechnology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Regulatory milestone",
-            "value": "NDA submitted Dec 23; FDA acceptance pending."
           },
           {
-            "label": "Clinical basis",
-            "value": "Company reports primary and key secondary endpoints met in Phase 3 ABTECT trials."
+            "title": "The Verge independent coverage",
+            "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
           },
           {
-            "label": "Reported move",
-            "value": "+2.9% in Dec 24 Investing.com report; exact quote time and listing not specified."
-          }
-        ],
-        "key_finding": "Monitor FDA filing acceptance, review timetable, safety assessment and launch economics; submission is not approval.",
-        "sources": [
-          {
-            "title": "Abivax primary announcement",
-            "url": "https://abivax.gcs-web.com/news-releases/news-release-details/abivax-submits-new-drug-application-us-fda-obefazimod-treatment"
-          },
-          {
-            "title": "Investing.com market report",
-            "url": "https://in.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5772890"
-          },
-          {
-            "title": "RTTNews biotech roundup",
-            "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx"
+            "title": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands"
           }
         ],
         "status": "new",
