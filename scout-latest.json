@@ -1,8 +1,109 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T09:30:27-05:00",
-  "as_of_et": "December 24, 2026 at 09:30 AM UTC-05:00",
+  "generated_at": "2026-12-24T10:30:32-05:00",
+  "as_of_et": "December 24, 2026 at 10:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1030-whitefiber-cloud-warning",
+      "observed_at": "2026-12-24T10:30:32-05:00",
+      "title": "WhiteFiber falls about 20% premarket on cloud revenue warning and shelf filing",
+      "summary": "WhiteFiber disclosed December 23 that annualized cloud revenue at full deployment will be substantially below prior guidance as it shifts toward capital-light managed services and colocation. It registered up to $500 million in securities, including a $200 million at-the-market program. StockTitan reported shares down 20.07% at 9:02 AM ET; InsiderFinance reported a 20.56% decline at 9:18 AM.",
+      "tickers": [
+        "WYFI",
+        "BTBT"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Cloud services",
+        "Data-center financing"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket",
+          "value": "$7.29 (-20.56%) at 9:18 AM ET, InsiderFinance; StockTitan -20.07% at 9:02 AM."
+        },
+        {
+          "label": "Financing",
+          "value": "$500 million primary shelf includes $200 million ATM; neither primary nor resale shelf effective as of Dec 23."
+        },
+        {
+          "label": "Business outlook",
+          "value": "Lower expected cloud contracted value and annualized revenue; proposed capital savings depend on counterparties."
+        }
+      ],
+      "key_finding": "Watch contract renegotiations, customer prepayment refund exposure, funding and Q4 results. Shelf registration is not actual issuance; reduced capital requirements do not yet establish improved cash flow.",
+      "sources": [
+        {
+          "title": "WhiteFiber SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm"
+        },
+        {
+          "title": "StockTitan premarket report",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        },
+        {
+          "title": "Benzinga market report",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427856/whitefiber-usa-rare-earth-realloys-and-other-big-stocks-moving-lower-in-thursdays-pre-market-session"
+        },
+        {
+          "title": "InsiderFinance premarket snapshot",
+          "url": "https://www.insiderfinance.io/premarket-movers"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1030-meta-glasses-appeal",
+      "observed_at": "2026-12-24T10:30:32-05:00",
+      "title": "Dutch court orders Meta smart-glasses sales halt; company plans appeal",
+      "summary": "The Amsterdam District Court ordered a halt to Meta smart-glasses sales in the Netherlands and restrictions on processing recordings of Dutch residents and using them for AI training. Noncompliance penalties begin January 18, at up to EUR100,000 per day capped at EUR10 million. Meta disputes the ruling and plans to appeal, according to AP and Dow Jones.",
+      "tickers": [
+        "META"
+      ],
+      "sectors": [
+        "AI software",
+        "Consumer electronics",
+        "Privacy regulation"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Scope",
+          "value": "Interim Netherlands ruling, not an EU-wide sales prohibition."
+        },
+        {
+          "label": "Penalty",
+          "value": "EUR100,000 daily, capped at EUR10 million, beginning January 18, 2027."
+        },
+        {
+          "label": "Next step",
+          "value": "Meta says it plans to appeal; share-price impact not independently established."
+        }
+      ],
+      "key_finding": "Monitor appeal, privacy safeguards and any similar actions elsewhere. No quantified financial impact has been established.",
+      "sources": [
+        {
+          "title": "Dutch judiciary statement",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+        },
+        {
+          "title": "AP independent coverage",
+          "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
+        },
+        {
+          "title": "The Verge independent coverage",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        },
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-0930-saudi-energy-risk",
       "observed_at": "2026-12-24T09:30:27-05:00",
@@ -144,107 +245,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-0830-oman-shipping-risk",
-      "observed_at": "2026-12-24T08:33:35-05:00",
-      "title": "Fresh Gulf shipping incidents reinforce risk despite softer oil prices",
-      "summary": "UKMTO corrected an initial report near Oman: the impact was on a tug attached to a tanker, not the tanker itself. A separate incident also drew reporting, with details evolving. Reuters reported continued maritime attacks, while Dow Jones reported Brent near $90.60 and WTI around $81 Thursday morning. Neither incident establishes a quantified loss of crude deliveries.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Maritime security",
-          "value": "UKMTO warning corrected to distinguish tug from tanker; reports of separate incident remain evolving."
-        },
-        {
-          "label": "Morning futures",
-          "value": "Brent near $90.60; WTI around $81, Dow Jones morning report."
-        },
-        {
-          "label": "Drilling",
-          "value": "Baker Hughes December 23 count 614, up two week over week."
-        }
-      ],
-      "key_finding": "Watch independently verified cargo flows, insurance costs and vessel arrivals; lower futures do not establish shipping normalization.",
-      "sources": [
-        {
-          "title": "UKMTO correction",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26-update_001.pdf?rev=6c3b07f47f6a4a8fac7c40c42db711a5"
-        },
-        {
-          "title": "The National maritime coverage",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/"
-        },
-        {
-          "title": "Dow Jones morning markets",
-          "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4"
-        },
-        {
-          "title": "Baker Hughes",
-          "url": "https://rigcount.bakerhughes.com/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261224-0730-crude-holds-holiday-inventory-build"
-    },
-    {
-      "id": "scout-20261224-0830-rgp-countsy",
-      "observed_at": "2026-12-24T08:33:35-05:00",
-      "title": "Resources Connection rises about 29% premarket on Countsy divestiture",
-      "summary": "Resources Connection filed a definitive agreement to sell Countsy for $74 million, with estimated net proceeds of approximately $60 million. InsiderFinance reported RGP at $2.61, up 29.16% at 7:23 AM ET; RTTNews reported $2.59, up 28% at 6:30 AM. The anticipated January closing remains conditional.",
-      "tickers": [
-        "RGP"
-      ],
-      "sectors": [
-        "Business services",
-        "Software-enabled services"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket 7:23 AM ET",
-          "value": "$2.61, +29.16%, InsiderFinance."
-        },
-        {
-          "label": "Sale terms",
-          "value": "$74 million gross, approximately $60 million estimated net cash."
-        },
-        {
-          "label": "Expected closing",
-          "value": "End of January 2027, subject to conditions."
-        }
-      ],
-      "key_finding": "Net proceeds are sizable relative to reported equity value, but assess liabilities, lost earnings, capital allocation and actual closing before drawing a valuation conclusion.",
-      "sources": [
-        {
-          "title": "SEC filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/rgp-20261223.htm"
-        },
-        {
-          "title": "Company release",
-          "url": "https://sg.finance.yahoo.com/news/rgp-announces-agreement-sell-countsy-210500531.html/"
-        },
-        {
-          "title": "RTTNews premarket",
-          "url": "https://www.rttnews.com/3725443/morning-market-movers-ehgo-jdzg-rgp-cmrc-see-big-swings.aspx"
-        },
-        {
-          "title": "InsiderFinance premarket",
-          "url": "https://www.insiderfinance.io/premarket-movers"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T09:30:27-05:00",
+  "last_checked_at": "2026-12-24T10:30:32-05:00",
   "last_check_status": "new_findings"
 }

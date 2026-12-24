@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "8c118fd1bcf14d6289bdd676bb96e016",
+  "started_at": "2026-12-24T10:30:06-05:00",
+  "completed_at": "2026-12-24T10:30:32-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "22f53c1a31aa9d472423427cf6fd74756517bb1b",
+  "feed_blob_sha": "724ca292cbb044bc7b411d5b73cba58d8cc0dce2",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-1030-whitefiber-cloud-warning",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "final_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261224-1030-meta-glasses-appeal",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "final_url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 404",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
