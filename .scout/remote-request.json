@@ -1,26 +1,26 @@
 {
-  "base": "fe3d0e2b0e126455356bfaca90da9a6ead3bc70b",
+  "base": "bbe8555e9c702d5e63171b90d6dbb6db6e0b5388",
   "sweep": {
-    "slot": "2026-12-24T08:30:00-05:00",
+    "slot": "2026-12-24T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T08:32:41-05:00",
-    "completed_at": "2026-12-24T08:33:35-05:00",
+    "started_at": "2026-12-24T09:30:04-05:00",
+    "completed_at": "2026-12-24T09:30:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters, AP, Dow Jones and Taiwan closing coverage, chip-export bill and China confirmation; checked NVDA and other premarket quotes.",
-      "software_networking": "Reviewed PANW Terra announcement, TechCrunch and Fortra acquisition; compared Commerce take-private against existing feed; selected RGP business-services divestiture with SEC filing and premarket confirmation.",
-      "power_grid": "Reviewed PJM December 22 auction and Bloomberg watchdog proposal via Investing.com; no newer enacted connection policy established.",
-      "healthcare": "Reviewed Cellectar company case report, Benzinga, InsiderFinance and premarket screens including Relmada; selected CLRB with single-patient caveat.",
-      "international": "Reviewed Reuters China confirmation, SCMP, AP, Taiwan closing coverage, and USAR premarket tape; selected policy and cross-market confirmation.",
-      "oil_shipping": "Reviewed UKMTO notices and corrections, Reuters and The National, MARAD active Hormuz/Red Sea advisories, Dow Jones futures and EIA inventory coverage, Baker Hughes rig count, IEA outlook, CFTC secondary positioning summary, and searches for OFAC, pipeline/refinery, OPEC and freight/insurance developments. No newly verified physical flow loss, current comparable XLE/XOP quote, or fresh OFAC/OPEC change established.",
-      "macro_markets": "Reviewed Reuters, AP, Yahoo Finance and Nasdaq/Zacks on futures, yields, prior breadth and volatility, and holiday schedule; no separate new macro catalyst qualified."
+      "semiconductors_ai": "Reviewed Reuters and Anadolu on China's explicit countermeasure warning and Politico on prospective 2027 export legislation. Current feed already covers truce and unresolved chip bill; no enactment verified.",
+      "software_networking": "Reviewed Palo Alto/Terra announcement and TechCrunch, Fortra acquisition, and Dutch court, Reuters and AP on Meta privacy ruling; selected Meta regulatory catalyst.",
+      "power_grid": "Reviewed PJM December 22 auction shortfall and fresh XPLR/Ares joint announcement and Dow Jones coverage; selected XPLR transaction.",
+      "healthcare": "Reviewed RTTNews biotech roundup, Abivax company release, SEC prior filing and Investing.com coverage; compared CLRB and RGP premarket scanners with current feed; selected Abivax regulatory milestone.",
+      "international": "Reviewed Reuters European markets and Imperial Brands proposed offer, AP Asian markets and China response, and Dutch court ruling; selected Meta cross-border regulatory development.",
+      "oil_shipping": "Reviewed Reuters and Bloomberg Brent/WTI and Gulf flow claims, IMO confirmed incidents, UKMTO/JMIC and MARAD Hormuz/Red Sea advisory listings, Saudi coalition and Houthi claims via Reuters and Anadolu, EIA/API prior crude build, refinery runs, SPR, and searches for tanker insurance/freight, OFAC, pipelines, CFTC, rig count, IEA/OPEC and XLE/XOP. No newly verified comparable ETF quotes, slower readings or quantified physical supply losses. Selected fresh Saudi infrastructure risk.",
+      "macro_markets": "Reviewed Reuters, AP, Nasdaq/RTTNews and Barron's premarket futures, yields, VIX and holiday-shortened session; no distinct macro surprise beyond truce, prior PCE and market holiday context."
     },
     "items": [
       {
-        "id": "scout-20261224-0830-oman-shipping-risk",
-        "observed_at": "2026-12-24T08:33:35-05:00",
-        "title": "Fresh Gulf shipping incidents reinforce risk despite softer oil prices",
-        "summary": "UKMTO corrected an initial report near Oman: the impact was on a tug attached to a tanker, not the tanker itself. A separate incident also drew reporting, with details evolving. Reuters reported continued maritime attacks, while Dow Jones reported Brent near $90.60 and WTI around $81 Thursday morning. Neither incident establishes a quantified loss of crude deliveries.",
+        "id": "scout-20261224-0930-saudi-energy-risk",
+        "observed_at": "2026-12-24T09:30:27-05:00",
+        "title": "Saudi energy infrastructure claims add to shipping risk despite lower crude",
+        "summary": "Saudi-led coalition confirmed an interception on Thursday; Houthi claims of attacks on Saudi energy facilities remain unconfirmed by Saudi authorities. Reuters reported Brent at $90.59 and WTI at $81.13 at 7:04 AM ET. No verified outage or loss of output has been established.",
         "tickers": [
           "XLE",
           "XOP"
@@ -32,191 +32,181 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Maritime security",
-            "value": "UKMTO warning corrected to distinguish tug from tanker; reports of separate incident remain evolving."
+            "label": "Market snapshot",
+            "value": "Brent $90.59; WTI $81.13 at 7:04 AM ET, Reuters."
           },
           {
-            "label": "Morning futures",
-            "value": "Brent near $90.60; WTI around $81, Dow Jones morning report."
+            "label": "Physical supply",
+            "value": "No confirmed new outage or quantified delivery loss in retrieved reports."
           },
           {
-            "label": "Drilling",
-            "value": "Baker Hughes December 23 count 614, up two week over week."
+            "label": "Security",
+            "value": "Coalition reported interception; claims of additional infrastructure attacks remain unconfirmed."
           }
         ],
-        "key_finding": "Watch independently verified cargo flows, insurance costs and vessel arrivals; lower futures do not establish shipping normalization.",
+        "key_finding": "Monitor operator statements, verified export loadings, tanker arrivals and freight insurance; softer futures do not establish physical supply normalization.",
         "sources": [
           {
-            "title": "UKMTO correction",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26-update_001.pdf?rev=6c3b07f47f6a4a8fac7c40c42db711a5"
+            "title": "Reuters security reporting",
+            "url": "https://malaysia.news.yahoo.com/saudi-led-coalition-intercepts-houthi-024318566.html"
           },
           {
-            "title": "The National maritime coverage",
-            "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/"
+            "title": "Anadolu independent coverage",
+            "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-saudi-arabia/4169286"
           },
           {
-            "title": "Dow Jones morning markets",
-            "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4"
+            "title": "Reuters crude update",
+            "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
           },
           {
-            "title": "Baker Hughes",
-            "url": "https://rigcount.bakerhughes.com/"
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261224-0730-crude-holds-holiday-inventory-build"
+        "supersedes": "scout-20261224-0830-oman-shipping-risk"
       },
       {
-        "id": "scout-20261224-0830-rgp-countsy",
-        "observed_at": "2026-12-24T08:33:35-05:00",
-        "title": "Resources Connection rises about 29% premarket on Countsy divestiture",
-        "summary": "Resources Connection filed a definitive agreement to sell Countsy for $74 million, with estimated net proceeds of approximately $60 million. InsiderFinance reported RGP at $2.61, up 29.16% at 7:23 AM ET; RTTNews reported $2.59, up 28% at 6:30 AM. The anticipated January closing remains conditional.",
+        "id": "scout-20261224-0930-xifr-ares",
+        "observed_at": "2026-12-24T09:30:27-05:00",
+        "title": "XPLR Infrastructure surges on $11-per-unit Ares take-private agreement",
+        "summary": "Ares agreed to buy all publicly traded XPLR units for $11 cash, nearly double Wednesday's $5.51 close. Dow Jones reported units up about 94% to $10.70 in early extended trading. The transaction includes approximately $1.5 billion additional equity and $1.9 billion new secured debt intended to simplify the capital structure.",
         "tickers": [
-          "RGP"
+          "XIFR",
+          "ARES",
+          "NEE"
         ],
         "sectors": [
-          "Business services",
-          "Software-enabled services"
+          "Power infrastructure",
+          "Renewables"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket 7:23 AM ET",
-            "value": "$2.61, +29.16%, InsiderFinance."
+            "label": "Offer",
+            "value": "$11 cash per unit; about 100% premium to Dec 23 close."
           },
           {
-            "label": "Sale terms",
-            "value": "$74 million gross, approximately $60 million estimated net cash."
+            "label": "Premarket move",
+            "value": "Approximately +94% to $10.70, Dow Jones 8:18 AM ET report; exact quote time not supplied."
           },
           {
-            "label": "Expected closing",
-            "value": "End of January 2027, subject to conditions."
+            "label": "Timing",
+            "value": "Expected Q2 2027 close, subject to approvals."
           }
         ],
-        "key_finding": "Net proceeds are sizable relative to reported equity value, but assess liabilities, lost earnings, capital allocation and actual closing before drawing a valuation conclusion.",
+        "key_finding": "Monitor closing conditions, financing and regulatory approvals. The large gain reflects signed transaction consideration rather than sudden operating growth.",
         "sources": [
           {
-            "title": "SEC filing",
-            "url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/rgp-20261223.htm"
+            "title": "Joint company announcement via PR Newswire",
+            "url": "https://www.stockwatch.com/News/Item/U-FL26496-U%21XIFR-20261224/U/XIFR"
           },
           {
-            "title": "Company release",
-            "url": "https://sg.finance.yahoo.com/news/rgp-announces-agreement-sell-countsy-210500531.html/"
+            "title": "Dow Jones transaction coverage",
+            "url": "https://www.marketscreener.com/news/ares-management-to-take-xplr-infrastructure-private-ce7959dbd88ffe22"
           },
           {
-            "title": "RTTNews premarket",
-            "url": "https://www.rttnews.com/3725443/morning-market-movers-ehgo-jdzg-rgp-cmrc-see-big-swings.aspx"
-          },
-          {
-            "title": "InsiderFinance premarket",
-            "url": "https://www.insiderfinance.io/premarket-movers"
+            "title": "Investing.com market report",
+            "url": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261224-0830-clrb-case-response",
-        "observed_at": "2026-12-24T08:33:35-05:00",
-        "title": "Cellectar spikes premarket following single-patient lymphoma case report",
-        "summary": "Cellectar reported December 23 a complete response in one heavily pretreated patient receiving investigational iopofosine I 131 for relapsed primary CNS lymphoma. Benzinga reported a 31.95% premarket gain at $0.77 in its 4:36 AM ET article; InsiderFinance showed $1.00, up 71.41%, at 7:23 AM. A single case cannot establish population-level efficacy.",
+        "id": "scout-20261224-0930-meta-glasses",
+        "observed_at": "2026-12-24T09:30:27-05:00",
+        "title": "Dutch court orders Meta to stop smart-glasses sales over privacy concerns",
+        "summary": "A Dutch court issued an interim order stopping Meta smart-glasses sales in the Netherlands and restricting processing of Dutch residents' recordings for AI training. Meta says it will appeal. The ruling is country-specific but may raise compliance and design costs if similar restrictions emerge elsewhere.",
         "tickers": [
-          "CLRB"
+          "META"
         ],
         "sectors": [
-          "Biotechnology",
-          "Healthcare"
+          "Consumer electronics",
+          "AI software",
+          "Privacy regulation"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "7:23 AM ET premarket",
-            "value": "$1.00 (+71.41%), InsiderFinance."
+            "label": "Court order",
+            "value": "Interim Dutch sales prohibition, December 24."
           },
           {
-            "label": "Earlier snapshot",
-            "value": "$0.77 (+31.95%), Benzinga 4:36 AM ET article."
+            "label": "Potential penalties",
+            "value": "EUR100,000 per day, capped at EUR10 million, for noncompliance starting Jan 18."
           },
           {
-            "label": "Evidence",
-            "value": "One patient; company reported 27.9-month response duration."
+            "label": "Share snapshot",
+            "value": "META $729.50 (-0.10%) at 6:58 AM ET premarket, MarketScreener."
           }
         ],
-        "key_finding": "Watch controlled trial evidence, regulatory pathway, cash runway and dilution. The outsized move in a microcap can reverse rapidly.",
+        "key_finding": "Monitor appeal, privacy safeguards and other jurisdictions; no quantified global revenue impact or wider prohibition is established.",
         "sources": [
           {
-            "title": "Company release",
-            "url": "https://www.globenewswire.com/news-release/2026/12/23/3426714/29076/en/cellectar-biosciences-reports-complete-response-and-durable-survival-in-heavily-pretreated-patient-with-relapsed-primary-central-nervous-system-lymphoma-treated-with-iopofosine-i-1.html"
+            "title": "Dutch court announcement",
+            "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
           },
           {
-            "title": "Benzinga coverage",
-            "url": "https://www.benzinga.com/markets/equities/26/12/64426318/cellectar-biosciences-shares-surge-overnight-cancer-treatment-results"
+            "title": "Reuters independent coverage",
+            "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755"
           },
           {
-            "title": "InsiderFinance premarket",
-            "url": "https://www.insiderfinance.io/premarket-movers"
+            "title": "Reuters appeal coverage and premarket snapshot",
+            "url": "https://www.marketscreener.com/news/meta-will-appeal-order-to-halt-sales-of-smart-glasses-in-netherlands-ce7959dbd88af324"
+          },
+          {
+            "title": "AP independent coverage",
+            "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261224-0830-china-confirmation",
-        "observed_at": "2026-12-24T08:33:35-05:00",
-        "title": "China confirms trade truce extension as Taiwan chips rebound and rare-earth shares retreat",
-        "summary": "China's commerce ministry confirmed the six-month extension Thursday, Reuters and SCMP reported. Taiwan's Taiex closed 2.06% higher, with TSMC up 2.66% locally. USA Rare Earth was down 8.74% at 7:23 AM ET according to InsiderFinance. The US chip-export bill remains unresolved; truce implementation and any retaliation are separate risks.",
+        "id": "scout-20261224-0930-abvx-nda",
+        "observed_at": "2026-12-24T09:30:27-05:00",
+        "title": "Abivax submits first U.S. drug application for ulcerative colitis",
+        "summary": "Abivax announced December 23 that it filed an FDA application for obefazimod, backed by Phase 3 induction and maintenance trial results. The company says its July offering extends cash runway into Q4 2029. Investing.com reported the stock up 2.9% on Thursday, without a precise quote timestamp in its report. FDA filing acceptance and approval remain pending.",
         "tickers": [
-          "TSM",
-          "EWT",
-          "MP",
-          "USAR",
-          "REMX"
+          "ABVX"
         ],
         "sectors": [
-          "Semiconductors",
-          "Critical minerals",
-          "International markets"
+          "Healthcare",
+          "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Taiwan closing session",
-            "value": "Taiex 38,040.02 (+2.06%); TSMC NT$2,120 (+2.66%), J-Core; AP corroborates rounded gains."
+            "label": "Regulatory milestone",
+            "value": "NDA submitted Dec 23; FDA acceptance pending."
           },
           {
-            "label": "USAR premarket 7:23 AM ET",
-            "value": "$5.31, -8.74%, InsiderFinance."
+            "label": "Clinical basis",
+            "value": "Company reports primary and key secondary endpoints met in Phase 3 ABTECT trials."
           },
           {
-            "label": "Policy",
-            "value": "China confirmed extension to July 10, 2027; implementation details pending."
+            "label": "Reported move",
+            "value": "+2.9% in Dec 24 Investing.com report; exact quote time and listing not specified."
           }
         ],
-        "key_finding": "Monitor the chip bill, actual export regulations and domestic rare-earth production milestones; the relief rally does not remove export-control risk.",
+        "key_finding": "Monitor FDA filing acceptance, review timetable, safety assessment and launch economics; submission is not approval.",
         "sources": [
           {
-            "title": "Reuters trade confirmation",
-            "url": "https://www.taiwannews.com.tw/news/6492615"
+            "title": "Abivax primary announcement",
+            "url": "https://abivax.gcs-web.com/news-releases/news-release-details/abivax-submits-new-drug-application-us-fda-obefazimod-treatment"
           },
           {
-            "title": "SCMP confirmation",
-            "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+            "title": "Investing.com market report",
+            "url": "https://in.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5772890"
           },
           {
-            "title": "AP Asian markets",
-            "url": "https://www.itv.com/news/2026-12-24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks"
-          },
-          {
-            "title": "Taiwan close",
-            "url": "https://jcoreresearch.com/en/news/2026-12-24-taiex-closes-2-06-percent-higher-at-38040-02-as-tsmc-rises-2-66-percent-to-nt2120/"
-          },
-          {
-            "title": "InsiderFinance premarket",
-            "url": "https://www.insiderfinance.io/premarket-movers"
+            "title": "RTTNews biotech roundup",
+            "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261223-1830-rare-earth-after-hours-slide"
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
