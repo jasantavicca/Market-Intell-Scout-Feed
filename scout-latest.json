@@ -1,8 +1,155 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T12:33:19-05:00",
-  "as_of_et": "December 24, 2026 at 12:33 PM UTC-05:00",
+  "generated_at": "2026-12-24T13:34:18-05:00",
+  "as_of_et": "December 24, 2026 at 01:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1330-holiday-close",
+      "observed_at": "2026-12-24T13:34:18-05:00",
+      "title": "Dow gains about 430 points in shortened Christmas Eve session",
+      "summary": "The Associated Press reported the Dow up 0.9%, S&P 500 up 0.7% and Nasdaq Composite up 0.6% at Thursday's early close. MarketWatch independently reported a roughly 430-point Dow advance and gains across all three indexes. The trade-truce extension supported sentiment; holiday liquidity and unresolved chip restrictions limit the conclusions that can be drawn from this session.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "IWM"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Semiconductors"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "1 PM ET close, AP",
+          "value": "Dow +0.9%, S&P 500 +0.7%, Nasdaq +0.6%, Russell 2000 +0.5%. Exact Nasdaq levels differ across retrieved sources."
+        },
+        {
+          "label": "Dow move",
+          "value": "Approximately +430 points, MarketWatch; AP reported 50,539.15."
+        },
+        {
+          "label": "Weekly performance",
+          "value": "S&P 500 +1.8%, AP; regular trading resumes Dec 28."
+        }
+      ],
+      "key_finding": "Watch whether breadth and gains persist on normal volume next week, and monitor yields and unresolved chip-export rules. Holiday gains do not establish a sustained rally.",
+      "sources": [
+        {
+          "title": "Associated Press closing recap",
+          "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+        },
+        {
+          "title": "MarketWatch closing coverage",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/dow-ends-up-430-points-s-p-500-and-nasdaq-finish-higher-to-kick-off-santa-claus-rally-period-cPlKFpVSl8UCyS2cQpeK"
+        },
+        {
+          "title": "Schwab holiday schedule",
+          "url": "https://www.schwab.com/node/49676"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1330-oil-equity-divergence",
+      "observed_at": "2026-12-24T13:34:18-05:00",
+      "title": "Energy shares hold gains despite softer crude ahead of holiday",
+      "summary": "Reuters reported Brent at $90.53 and WTI at $80.88 at 11:24 AM ET, both lower. Yahoo Finance subsequently showed XLE and XOP above Wednesday's close. A separate UKMTO warning reported another tanker incident off Oman; no environmental impact was reported. The equity and crude observations are not synchronized and do not establish additional physical supply losses.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reuters futures snapshot, 11:24 AM ET",
+          "value": "Brent $90.53 (-0.1%); WTI $80.88 (-0.5%)."
+        },
+        {
+          "label": "Late-session equity snapshots",
+          "value": "XLE $62.02 (+0.77%) at 12:50 PM ET; XOP $165.23 (+1.00%) at 12:35 PM ET, Yahoo Finance."
+        },
+        {
+          "label": "Shipping",
+          "value": "UKMTO warning 268-26 reports a separate tanker incident on Dec 24; no new volume loss quantified."
+        }
+      ],
+      "key_finding": "Monitor actual loadings and deliveries, insurance costs, freight and next inventory report; do not interpret relative equity strength as confirmation of a supply disruption.",
+      "sources": [
+        {
+          "title": "Reuters oil report via GV Wire",
+          "url": "https://gvwire.com/2026/12/24/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain/"
+        },
+        {
+          "title": "UKMTO warning",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf"
+        },
+        {
+          "title": "Yahoo Finance XLE",
+          "url": "https://finance.yahoo.com/quote/XLE/history/"
+        },
+        {
+          "title": "Yahoo Finance XOP",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
+        },
+        {
+          "title": "Bloomberg insurance coverage via gCaptain",
+          "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261224-1130-gulf-export-clarification"
+    },
+    {
+      "id": "scout-20261224-1330-pharming-supply",
+      "observed_at": "2026-12-24T13:34:18-05:00",
+      "title": "Pharming maintains RUCONEST manufacturing pause; January update expected",
+      "summary": "Pharming disclosed December 23 that RUCONEST manufacturing remains paused while it works with its third-party facility to requalify the process. The company expects an update by mid-January on a possible restart and release of held inventory. RTTNews covered the development Thursday. No confirmed restart date or current share-price reaction was established.",
+      "tickers": [
+        "PHAR"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Manufacturing",
+          "value": "Pause ongoing; FDA notified, according to company."
+        },
+        {
+          "label": "Next milestone",
+          "value": "Mid-January 2027 update on investigation, possible restart and held inventory."
+        },
+        {
+          "label": "Market reaction",
+          "value": "No verified contemporaneous quote obtained."
+        }
+      ],
+      "key_finding": "Monitor regulatory communication, qualified manufacturing restart, supply continuity and revenue exposure; the January update is not a commitment to restart.",
+      "sources": [
+        {
+          "title": "Pharming release",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/23/3427012/0/en/pharming-provides-update-on-ruconest-manufacturing-and-u-s-supply.html"
+        },
+        {
+          "title": "6-K filing summary",
+          "url": "https://www.stocktitan.net/sec-filings/PHAR/6-k-pharming-group-n-v-current-report-foreign-issuer-aeb047266f3a.html"
+        },
+        {
+          "title": "RTTNews industry coverage",
+          "url": "https://www.rttnews.com/CONTENT/IndustryNews.aspx?Industry=Biotechnology+%26+Drugs"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-1230-ny-data-center-rules",
       "observed_at": "2026-12-24T12:33:19-05:00",
@@ -83,157 +230,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1230-rare-earth-recovery",
-      "observed_at": "2026-12-24T12:33:19-05:00",
-      "title": "MP and USA Rare Earth recover most early losses as Critical Metals lags",
-      "summary": "StockTitan reported that from 10:01 to 11:33 AM ET, MP Materials' decline narrowed from 3.41% to 0.12% and USA Rare Earth's from 4.21% to 0.34%, while Critical Metals fell 6.60%. Reuters and Yahoo Finance reported the trade-truce extension and unresolved chip-export legislation. The exact later quotes are from one market-data provider.",
-      "tickers": [
-        "MP",
-        "USAR",
-        "CRML"
-      ],
-      "sectors": [
-        "Critical minerals",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "11:33 AM ET",
-          "value": "MP -0.12%; USAR -0.34%; CRML -6.60%, StockTitan."
-        },
-        {
-          "label": "Policy",
-          "value": "Trade truce extended through July 10, 2027; proposed chip restrictions remain unresolved."
-        }
-      ],
-      "key_finding": "Watch official policy decisions and project funding; holiday-session price reversals do not establish changes in underlying business value.",
-      "sources": [
-        {
-          "title": "StockTitan regular-session snapshot",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-        },
-        {
-          "title": "Reuters global markets",
-          "url": "https://www.lse.co.uk/news/global-markets-stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-xd4ve38har1vtdf.html"
-        },
-        {
-          "title": "Yahoo Finance market coverage",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261224-1130-rare-earth-truce-reversal"
-    },
-    {
-      "id": "scout-20261224-1130-gulf-export-clarification",
-      "observed_at": "2026-12-24T11:34:04-05:00",
-      "title": "Iraqi export halt reports disputed as Gulf shipping risk persists",
-      "summary": "Reuters reported Thursday that four port and industry sources said southern Iraqi oil exports continued despite Wednesday's tanker attacks, contradicting an earlier security-source report of a halt. Iraq's oil ministry spokesman also said exports continued. UKMTO separately corrected an Oman incident report: a tug, rather than its attached tanker, was struck. Shipping delays remain possible, but a sustained export loss is not established.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Iraq export status",
-          "value": "Reuters and Iraqi oil ministry spokesman report continued crude exports; Al Jazeera reported a halt on Dec 23."
-        },
-        {
-          "label": "Oman correction",
-          "value": "UKMTO warning 267-26 update 001 identifies a tug, not the tanker, as the damaged vessel."
-        },
-        {
-          "label": "Energy equities",
-          "value": "XLE $62 (+0.75%) at 10:02 AM ET, Twelve Data; XOP $165.17 (+0.97%) at 10:30:46 AM ET, Yahoo Finance. Different observation times."
-        }
-      ],
-      "key_finding": "Watch verified terminal loadings, tanker arrivals, insurance and freight. Conflicting reports and thin holiday trading make price moves unreliable evidence of physical supply losses.",
-      "sources": [
-        {
-          "title": "Reuters on Iraqi export operations",
-          "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
-        },
-        {
-          "title": "Shafaq News quoting Iraqi oil ministry spokesman",
-          "url": "https://shafaq.com/en/Economy/Iraqi-oil-exports-continue-despite-Basra-tanker-attacks-5"
-        },
-        {
-          "title": "Al Jazeera earlier halt report",
-          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-        },
-        {
-          "title": "UKMTO correction reported by Reuters",
-          "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
-        },
-        {
-          "title": "XLE quote",
-          "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
-        },
-        {
-          "title": "XOP quote",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1130-rare-earth-truce-reversal",
-      "observed_at": "2026-12-24T11:34:04-05:00",
-      "title": "Rare-earth stocks remain volatile after U.S.-China trade truce extension",
-      "summary": "MarketWatch reported MP Materials down roughly 5.4% and USA Rare Earth down more than 9% early Thursday after the trade truce extension. Nexqual's 10:24 AM ET snapshot showed USA Rare Earth down 2.29% and Critical Metals down 5.73%. The six-month extension reduces immediate export-restriction fears, but proposed U.S. chip curbs remain unresolved.",
-      "tickers": [
-        "MP",
-        "USAR",
-        "CRML"
-      ],
-      "sectors": [
-        "Critical minerals",
-        "Semiconductors",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket",
-          "value": "MP roughly -5%; USAR and CRML approximately -8%, Yahoo Finance 8:51 AM ET report."
-        },
-        {
-          "label": "10:24 AM ET snapshot",
-          "value": "USAR $5.69 (-2.29%); CRML $2.72 (-5.73%), Nexqual."
-        }
-      ],
-      "key_finding": "Watch official export rules, project financing and commercial production milestones; the policy-driven volatility does not establish any change in underlying mine economics.",
-      "sources": [
-        {
-          "title": "MarketWatch rare-earth coverage",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/rare-earth-stocks-slide-on-extension-of-u-s-china-trade-truce-AoFesLc9LykI91B5RgqV"
-        },
-        {
-          "title": "Yahoo Finance market coverage",
-          "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html"
-        },
-        {
-          "title": "Nexqual intraday snapshot",
-          "url": "https://nexqual.com/discover/movers"
-        },
-        {
-          "title": "Reuters trade truce context",
-          "url": "https://live.euronext.com/en/financial-news/us-china-trade-truce-lends-christmas-lift-stocks"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T12:33:19-05:00",
+  "last_checked_at": "2026-12-24T13:34:18-05:00",
   "last_check_status": "new_findings"
 }
