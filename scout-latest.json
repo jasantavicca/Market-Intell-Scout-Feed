@@ -1,8 +1,98 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T15:34:19-05:00",
-  "as_of_et": "December 24, 2026 at 03:34 PM UTC-05:00",
+  "generated_at": "2026-12-24T16:31:41-05:00",
+  "as_of_et": "December 24, 2026 at 04:31 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1630-pjm-capacity-gap",
+      "observed_at": "2026-12-24T16:31:41-05:00",
+      "title": "PJM's projected 2029–30 capacity gap reaches 16.3 GW",
+      "summary": "PJM's December 22 auction results, covered again December 24 by Data Center Dynamics, show a 16.3 GW reliability shortfall for 2029–30, versus 6.8 GW in the prior auction. Capacity cleared at the regulatory ceiling. Data-center demand and reduced offered capacity contribute to the gap. This reinforces the need for generation and grid investment but could also delay new data-center connections.",
+      "tickers": [
+        "ETN",
+        "VRT",
+        "VST",
+        "CEG"
+      ],
+      "sectors": [
+        "Power and grid",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "2029–30 projected shortfall",
+          "value": "16,313 MW versus approximately 6,800 MW for 2028–29, PJM."
+        },
+        {
+          "label": "Capacity clearing price",
+          "value": "$337.83/MW-day, approved cap."
+        },
+        {
+          "label": "Timing",
+          "value": "Auction result announced December 22; sector coverage December 24. Not a new outage or a verified share-price move."
+        }
+      ],
+      "key_finding": "Monitor FERC approval of proposed March backstop procurement, interconnection reforms and actual generation commitments. The gap is projected rather than a current supply interruption; procurement and execution risks remain.",
+      "sources": [
+        {
+          "title": "PJM primary auction release",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        },
+        {
+          "title": "Data Center Dynamics December 24 coverage",
+          "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/"
+        },
+        {
+          "title": "Bisnow independent reporting",
+          "url": "https://www.bisnow.com/news/national/data-center-power/swamped-by-data-centers-the-largest-us-grid-falls-far-short-of-securing-enough-power"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1630-oil-settlement",
+      "observed_at": "2026-12-24T16:31:41-05:00",
+      "title": "Crude settles mixed ahead of Christmas despite shipping risks",
+      "summary": "Dow Jones reported at 2:12 PM ET that Brent finished near $90.80, up 0.2%, while WTI settled at $80.93, down 0.4%. Both posted small weekly gains despite Wednesday's sharp selloff. Earlier Reuters reporting showed both benchmarks lower intraday. The mixed settlement suggests immediate escalation fears have eased without eliminating Gulf shipping risks.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Dec 24 settlement, Dow Jones",
+          "value": "Brent approximately $90.80 (+0.2%); WTI $80.93 (-0.4%). Settlement figures from one originating source."
+        },
+        {
+          "label": "Weekly change",
+          "value": "Brent +0.9%; WTI +0.3%, same source."
+        }
+      ],
+      "key_finding": "Monitor weekend shipping advisories, export loadings and inventory changes; a mixed price settlement does not confirm restored physical flows.",
+      "sources": [
+        {
+          "title": "Dow Jones settlement report",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132"
+        },
+        {
+          "title": "Dow Jones alternate settlement coverage",
+          "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1"
+        },
+        {
+          "title": "Reuters earlier context",
+          "url": "https://live.euronext.com/en/financial-news/oil-slips-trump-eases-iran-fears-set-big-annual-gain"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-1530-generac-grid-rule",
       "observed_at": "2026-12-24T15:34:19-05:00",
@@ -143,102 +233,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1430-hormuz-transit-comparison",
-      "observed_at": "2026-12-24T14:30:27-05:00",
-      "title": "Hormuz transit data show why preliminary counts need caution",
-      "summary": "MarineTraffic/Kpler recorded 126 preliminary Hormuz crossings for December 14–20, up 5% versus 120 at the comparable reporting stage but down 41.4% versus the prior week's revised 215. The National highlighted the latter comparison Thursday. Kpler cautions that delayed confirmations may lift the current count substantially. Continuing shipping attacks and uncertain routing remain risks; vessel counts alone do not establish lost oil volumes.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Comparable preliminary counts",
-          "value": "126 versus 120, +5%, Kpler December 21 monitor updated December 22."
-        },
-        {
-          "label": "Prior revised count",
-          "value": "215; last week's count was revised upward by 79%."
-        },
-        {
-          "label": "Red Sea context",
-          "value": "Bab el-Mandeb preliminary crossings 299 versus 270, +10.7%, Kpler."
-        }
-      ],
-      "key_finding": "Monitor revisions, actual cargo loadings and delivery volumes. Avoid treating a preliminary-to-final crossing comparison as a verified 41% physical supply decline.",
-      "sources": [
-        {
-          "title": "MarineTraffic/Kpler primary transit monitor",
-          "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21"
-        },
-        {
-          "title": "The National shipping coverage",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
-        },
-        {
-          "title": "Windward maritime intelligence",
-          "url": "https://insights.windward.ai/?_bhlid=4e7df2dad81e178c60308e25644dc37316562c8d"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1330-holiday-close",
-      "observed_at": "2026-12-24T13:34:18-05:00",
-      "title": "Dow gains about 430 points in shortened Christmas Eve session",
-      "summary": "The Associated Press reported the Dow up 0.9%, S&P 500 up 0.7% and Nasdaq Composite up 0.6% at Thursday's early close. MarketWatch independently reported a roughly 430-point Dow advance and gains across all three indexes. The trade-truce extension supported sentiment; holiday liquidity and unresolved chip restrictions limit the conclusions that can be drawn from this session.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "DIA",
-        "IWM"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Semiconductors"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "1 PM ET close, AP",
-          "value": "Dow +0.9%, S&P 500 +0.7%, Nasdaq +0.6%, Russell 2000 +0.5%. Exact Nasdaq levels differ across retrieved sources."
-        },
-        {
-          "label": "Dow move",
-          "value": "Approximately +430 points, MarketWatch; AP reported 50,539.15."
-        },
-        {
-          "label": "Weekly performance",
-          "value": "S&P 500 +1.8%, AP; regular trading resumes Dec 28."
-        }
-      ],
-      "key_finding": "Watch whether breadth and gains persist on normal volume next week, and monitor yields and unresolved chip-export rules. Holiday gains do not establish a sustained rally.",
-      "sources": [
-        {
-          "title": "Associated Press closing recap",
-          "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
-        },
-        {
-          "title": "MarketWatch closing coverage",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/dow-ends-up-430-points-s-p-500-and-nasdaq-finish-higher-to-kick-off-santa-claus-rally-period-cPlKFpVSl8UCyS2cQpeK"
-        },
-        {
-          "title": "Schwab holiday schedule",
-          "url": "https://www.schwab.com/node/49676"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T15:34:19-05:00",
+  "last_checked_at": "2026-12-24T16:31:41-05:00",
   "last_check_status": "new_findings"
 }
