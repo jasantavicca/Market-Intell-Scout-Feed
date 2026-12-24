@@ -1,117 +1,122 @@
 {
-  "base": "22f53c1a31aa9d472423427cf6fd74756517bb1b",
+  "base": "56b4b0643a6ad04ea457b82bb52b63d8bb9bd147",
   "sweep": {
-    "slot": "2026-12-24T10:30:00-05:00",
+    "slot": "2026-12-24T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T10:30:06-05:00",
-    "completed_at": "2026-12-24T10:30:32-05:00",
+    "started_at": "2026-12-24T11:33:15-05:00",
+    "completed_at": "2026-12-24T11:34:04-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed WhiteFiber SEC filing, premarket moves, Reuters chip export bill and Politico on additional proposed restrictions; selected WhiteFiber financing and revenue warning.",
-      "software_networking": "Reviewed Meta Dutch court statement, Reuters, AP and The Verge; selected previously source-gated item with additional independent links. Commerce/Haveli deal already reported in prior feed history.",
-      "power_grid": "Reviewed PJM December 22 auction and December 24 Data Center Dynamics coverage; XPLR acquisition already in current feed; no distinct new binding grid policy found.",
-      "healthcare": "Reviewed RTTNews 9:16 biotech roundup, Compass FDA review, Relmada and Cellectar premarket coverage; no distinct new US clinical catalyst selected beyond previously reported items.",
-      "international": "Reviewed Reuters and AP regional markets, trade truce, rare earth premarket reversal and proposed chip export rules; no independently verified new enacted restriction.",
-      "oil_shipping": "Reviewed Reuters Brent/WTI, UKMTO warnings and Reuters tanker reporting, MARAD active Gulf and Red Sea advisories, EIA crude/product inventories, refinery utilization and SPR, Baker Hughes, IEA and CFTC; searched freight, insurance, pipeline, OFAC and OPEC. No additional quantified supply change or fresh XLE/XOP comparable quote established.",
-      "macro_markets": "Reviewed Yahoo Finance 9:36 open, AP and Schwab, Treasury yields, volatility and Nasdaq early-close calendar; no additional material macro catalyst beyond existing truce and inflation coverage."
+      "semiconductors_ai": "Reviewed Reuters and AP on chip-export legislation, Nvidia and broader chip gains, Nexqual on active AI stocks and WhiteFiber warning already in feed; no new enacted restriction identified.",
+      "software_networking": "Checked Palo Alto Terra acquisition announcement, Rapid7 and Arqit coverage, and current software movers; Meta ruling already in feed; no distinct new verified catalyst identified.",
+      "power_grid": "Checked PJM capacity shortfall and watchdog comments, S&P Global utility financing structures, XPLR transaction and Generac move without identified catalyst; no fresh binding policy identified.",
+      "healthcare": "Reviewed StockTitan biotech movers, Abivax already in feed, FDA decision calendar and Gilead and Mineralys approvals dated Dec 22 and Dec 21; no new milestone identified since prior sweep.",
+      "international": "Reviewed Reuters Asia and Europe and global market coverage, Yahoo Finance and MarketWatch rare-earth reactions and Nexqual regular-session snapshot; selected rare-earth reversal.",
+      "oil_shipping": "Reviewed Reuters and Dow Jones Brent/WTI, XLE and XOP timestamped quotes, MARAD Red Sea and Gulf advisories, UKMTO correction, IMO incidents, Iraq conflicting export reports, commodity freight coverage, EIA crude and refined products, Baker Hughes Dec 23 rig count and MEES IEA/OPEC balance discussion. Searched OFAC, SPR, pipeline and CFTC updates without establishing a new verified development. Selected export-status clarification.",
+      "macro_markets": "Reviewed Reuters 10:29 AM ET global market report, AP first half-hour snapshot, Schwab holiday schedule, StockNews sector and index snapshot, VIX and Treasury yield coverage; broad gains in thin holiday trade, no separate material macro catalyst selected."
     },
     "items": [
       {
-        "id": "scout-20261224-1030-whitefiber-cloud-warning",
-        "observed_at": "2026-12-24T10:30:32-05:00",
-        "title": "WhiteFiber falls about 20% premarket on cloud revenue warning and shelf filing",
-        "summary": "WhiteFiber disclosed December 23 that annualized cloud revenue at full deployment will be substantially below prior guidance as it shifts toward capital-light managed services and colocation. It registered up to $500 million in securities, including a $200 million at-the-market program. StockTitan reported shares down 20.07% at 9:02 AM ET; InsiderFinance reported a 20.56% decline at 9:18 AM.",
+        "id": "scout-20261224-1130-gulf-export-clarification",
+        "observed_at": "2026-12-24T11:34:04-05:00",
+        "title": "Iraqi export halt reports disputed as Gulf shipping risk persists",
+        "summary": "Reuters reported Thursday that four port and industry sources said southern Iraqi oil exports continued despite Wednesday's tanker attacks, contradicting an earlier security-source report of a halt. Iraq's oil ministry spokesman also said exports continued. UKMTO separately corrected an Oman incident report: a tug, rather than its attached tanker, was struck. Shipping delays remain possible, but a sustained export loss is not established.",
         "tickers": [
-          "WYFI",
-          "BTBT"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "AI infrastructure",
-          "Cloud services",
-          "Data-center financing"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket",
-            "value": "$7.29 (-20.56%) at 9:18 AM ET, InsiderFinance; StockTitan -20.07% at 9:02 AM."
+            "label": "Iraq export status",
+            "value": "Reuters and Iraqi oil ministry spokesman report continued crude exports; Al Jazeera reported a halt on Dec 23."
           },
           {
-            "label": "Financing",
-            "value": "$500 million primary shelf includes $200 million ATM; neither primary nor resale shelf effective as of Dec 23."
+            "label": "Oman correction",
+            "value": "UKMTO warning 267-26 update 001 identifies a tug, not the tanker, as the damaged vessel."
           },
           {
-            "label": "Business outlook",
-            "value": "Lower expected cloud contracted value and annualized revenue; proposed capital savings depend on counterparties."
+            "label": "Energy equities",
+            "value": "XLE $62 (+0.75%) at 10:02 AM ET, Twelve Data; XOP $165.17 (+0.97%) at 10:30:46 AM ET, Yahoo Finance. Different observation times."
           }
         ],
-        "key_finding": "Watch contract renegotiations, customer prepayment refund exposure, funding and Q4 results. Shelf registration is not actual issuance; reduced capital requirements do not yet establish improved cash flow.",
+        "key_finding": "Watch verified terminal loadings, tanker arrivals, insurance and freight. Conflicting reports and thin holiday trading make price moves unreliable evidence of physical supply losses.",
         "sources": [
           {
-            "title": "WhiteFiber SEC 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm"
+            "title": "Reuters on Iraqi export operations",
+            "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
           },
           {
-            "title": "StockTitan premarket report",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+            "title": "Shafaq News quoting Iraqi oil ministry spokesman",
+            "url": "https://shafaq.com/en/Economy/Iraqi-oil-exports-continue-despite-Basra-tanker-attacks-5"
           },
           {
-            "title": "Benzinga market report",
-            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427856/whitefiber-usa-rare-earth-realloys-and-other-big-stocks-moving-lower-in-thursdays-pre-market-session"
+            "title": "Al Jazeera earlier halt report",
+            "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
           },
           {
-            "title": "InsiderFinance premarket snapshot",
-            "url": "https://www.insiderfinance.io/premarket-movers"
+            "title": "UKMTO correction reported by Reuters",
+            "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+          },
+          {
+            "title": "XLE quote",
+            "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
+          },
+          {
+            "title": "XOP quote",
+            "url": "https://finance.yahoo.com/quote/XOP/history/"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261224-1030-meta-glasses-appeal",
-        "observed_at": "2026-12-24T10:30:32-05:00",
-        "title": "Dutch court orders Meta smart-glasses sales halt; company plans appeal",
-        "summary": "The Amsterdam District Court ordered a halt to Meta smart-glasses sales in the Netherlands and restrictions on processing recordings of Dutch residents and using them for AI training. Noncompliance penalties begin January 18, at up to EUR100,000 per day capped at EUR10 million. Meta disputes the ruling and plans to appeal, according to AP and Dow Jones.",
+        "id": "scout-20261224-1130-rare-earth-truce-reversal",
+        "observed_at": "2026-12-24T11:34:04-05:00",
+        "title": "Rare-earth stocks remain volatile after U.S.-China trade truce extension",
+        "summary": "MarketWatch reported MP Materials down roughly 5.4% and USA Rare Earth down more than 9% early Thursday after the trade truce extension. Nexqual's 10:24 AM ET snapshot showed USA Rare Earth down 2.29% and Critical Metals down 5.73%. The six-month extension reduces immediate export-restriction fears, but proposed U.S. chip curbs remain unresolved.",
         "tickers": [
-          "META"
+          "MP",
+          "USAR",
+          "CRML"
         ],
         "sectors": [
-          "AI software",
-          "Consumer electronics",
-          "Privacy regulation"
+          "Critical minerals",
+          "Semiconductors",
+          "International markets"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Scope",
-            "value": "Interim Netherlands ruling, not an EU-wide sales prohibition."
+            "label": "Premarket",
+            "value": "MP roughly -5%; USAR and CRML approximately -8%, Yahoo Finance 8:51 AM ET report."
           },
           {
-            "label": "Penalty",
-            "value": "EUR100,000 daily, capped at EUR10 million, beginning January 18, 2027."
-          },
-          {
-            "label": "Next step",
-            "value": "Meta says it plans to appeal; share-price impact not independently established."
+            "label": "10:24 AM ET snapshot",
+            "value": "USAR $5.69 (-2.29%); CRML $2.72 (-5.73%), Nexqual."
           }
         ],
-        "key_finding": "Monitor appeal, privacy safeguards and any similar actions elsewhere. No quantified financial impact has been established.",
+        "key_finding": "Watch official export rules, project financing and commercial production milestones; the policy-driven volatility does not establish any change in underlying mine economics.",
         "sources": [
           {
-            "title": "Dutch judiciary statement",
-            "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+            "title": "MarketWatch rare-earth coverage",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/rare-earth-stocks-slide-on-extension-of-u-s-china-trade-truce-AoFesLc9LykI91B5RgqV"
           },
           {
-            "title": "AP independent coverage",
-            "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
+            "title": "Yahoo Finance market coverage",
+            "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html"
           },
           {
-            "title": "The Verge independent coverage",
-            "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+            "title": "Nexqual intraday snapshot",
+            "url": "https://nexqual.com/discover/movers"
           },
           {
-            "title": "Reuters via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands"
+            "title": "Reuters trade truce context",
+            "url": "https://live.euronext.com/en/financial-news/us-china-trade-truce-lends-christmas-lift-stocks"
           }
         ],
         "status": "new",
