@@ -1,1 +1,69 @@
-{"base":"1c36974b75ef5893dc71566512ef674a35877937","sweep":{"slot":"2026-12-24T17:30:00-05:00","operator":"chatgpt","started_at":"2026-12-24T17:30:00-05:00","completed_at":"2026-12-24T17:30:15-05:00","incident":null,"coverage":{"semiconductors_ai":"Checked Yahoo Finance chip selloff and SK Hynix exposure, Reuters global close; no new signature verification.","software_networking":"Reviewed PANW Terra acquisition coverage from CSO and TechCrunch and new analyst commentary; no distinct late catalyst.","power_grid":"Reviewed ERCOT December 18 market notices and December 23/24 Texas Tribune coverage of load forecast delays; selected Texas interconnection uncertainty.","healthcare":"Checked Nasdaq/RTTNews weekly approval, licensing and trial roundup and latest announcement searches; no distinct late catalyst located.","international":"Reviewed Reuters European and global closes and dollar/yuan reporting; no distinct later development versus prior trade-truce coverage.","oil_shipping":"Checked Reuters UKMTO Oman reporting and correction, Hormuz/Red Sea and MARAD/OFAC searches, oil settlement, EIA/API inventory reporting, IEA supply outlook and Baker Hughes rig count; selected rig count as separate leading indicator; no verified additional physical flow loss or new material official sanction/SPR notice located.","macro_markets":"Reviewed AP holiday close, Reuters global markets, Treasury daily yield rates and Dow Jones rate expectations; no separate later material macro event."},"items":[{"id":"scout-20261224-1730-ercot-load-forecast","observed_at":"2026-12-24T17:30:15-05:00","title":"Texas grid load verification delays expose data-center demand uncertainty","summary":"Texas Tribune reported December 23 that ERCOT now targets October 2027 to determine power allocations for additional data-center projects, six months behind the prior schedule. Another 136 projects seek 107 GW, not yet established as deliverable. ERCOT's December 18 notice confirms its December capacity and demand report was waived because a finalized long-term load forecast was unavailable. This underscores the gap between requested and committed power demand.","tickers":["ETN","VRT","CEG","VST"],"sectors":["Power and grid","AI infrastructure"],"evidence_grade":"corroborated","observations":[{"label":"Additional project requests","value":"136 projects requesting 107 GW, Texas Tribune; not committed demand."},{"label":"Planning status","value":"ERCOT targets October 2027 for allocation clarity; December capacity report waived, ERCOT notice Dec 18."}],"key_finding":"Watch actual interconnection commitments, transmission upgrades and ERCOT's finalized load forecast. Delayed or cancelled projects could temper equipment orders even as infrastructure needs remain substantial.","sources":[{"title":"ERCOT market notice on capacity forecast","url":"https://www.ercot.com/services/comm/mkt_notices/M-D121826-01"},{"title":"Texas Tribune reporting","url":"https://www.texastribune.org/2026/12/23/how-many-data-centers-are-coming-to-texas/"},{"title":"ERCOT energization notice","url":"https://www.ercot.com/services/comm/mkt_notices/M-E121826-01"}],"status":"new","supersedes":null},{"id":"scout-20261224-1730-us-rig-count","observed_at":"2026-12-24T17:30:15-05:00","title":"US drilling rig count reaches highest level since April 2024","summary":"Baker Hughes' early holiday report on December 23 showed 614 active US rigs, up two on the week and 69 year over year. Reuters reported this was the third consecutive weekly rise and the highest count since April 2024. Separately, EIA data showed crude inventories rose about 800,000 barrels to 423.3 million, near the five-year average. Domestic drilling activity is a leading supply indicator, not immediate output.","tickers":["XLE","XOP","OIH","BKR"],"sectors":["Oil and energy","Oilfield services"],"evidence_grade":"corroborated","observations":[{"label":"US active rigs, Dec 23","value":"614, +2 weekly, +69 year over year; Baker Hughes."},{"label":"Oil rigs","value":"477, +1 weekly; Reuters."},{"label":"US commercial crude stocks, week ended Dec 18","value":"423.3 million barrels, +0.8 million; EIA via Oil & Gas Journal."}],"key_finding":"Monitor actual production, well completions, inventories and shipping flows. Rising domestic activity may support oilfield services but does not immediately offset overseas disruptions.","sources":[{"title":"Baker Hughes primary rig count","url":"https://rigcount.bakerhughes.com/"},{"title":"Reuters rig count report","url":"https://boereport.com/2026/12/23/us-energy-firms-add-drilling-rigs-for-third-week-in-a-row-baker-hughes-says/amp/"},{"title":"Oil & Gas Journal EIA inventory report","url":"https://www.ogj.com/general-interest/economics-markets/news/55427056/eia-us-crude-oil-inventories-up-800000-bbl"}],"status":"new","supersedes":null}]}}
+{
+  "base": "93ca896bf67ef00b7fd8761645e219f1b781826a",
+  "sweep": {
+    "slot": "2026-12-24T18:30:00-05:00",
+    "operator": "chatgpt",
+    "started_at": "2026-12-24T18:32:20-05:00",
+    "completed_at": "2026-12-24T18:32:57-05:00",
+    "incident": null,
+    "coverage": {
+      "semiconductors_ai": "Reviewed Dec 24 5:04 PM Motley Fool closing report and Dec 23 NYT-derived SpaceX procurement reporting; NVDA +0.72%, proposed export controls remain a risk.",
+      "software_networking": "Reviewed cloud/cybersecurity premarket sector snapshots and Broadcom closing coverage; no new verified software/networking corporate catalyst identified.",
+      "power_grid": "Reviewed ERCOT planning coverage, PJM watchdog proposal and DOE foreign-equipment rule coverage; prior feed already captures main capacity and backup-power developments.",
+      "healthcare": "Reviewed Dec 24 biotech weekly news and Viatris Dec 22 FDA announcement; approval of KLADGLO and early Q1 launch expectation, no fresh post-close material update located.",
+      "international": "Reviewed AP Asian market report and India/global trade truce coverage; Taiwan tech strength and India divergence, no fresh material update.",
+      "oil_shipping": "Reviewed Reuters UKMTO tanker/tug clarification, Hormuz risks, Reuters and Bloomberg crude reports, prior EIA and Baker Hughes findings; no new quantified physical flow loss identified.",
+      "macro_markets": "Reviewed AP Christmas Eve close and Yahoo market report; S&P +0.7%, Nasdaq +0.6%, shortened session, 10-year yield 5.03% per AP; no fresh macro surprise."
+    },
+    "items": [
+      {
+        "id": "scout-20261224-1830-nvidia-spacex-demand",
+        "observed_at": "2026-12-24T18:32:57-05:00",
+        "title": "Nvidia ends holiday session higher as reported SpaceX chip demand raises concentration questions",
+        "summary": "Nvidia closed at $141.83, up 0.72%, according to a 5:04 PM ET market report. A December 23 New York Times report citing an unnamed source estimated SpaceX could purchase approximately $250 billion of Nvidia chips in 2027. Neither company has verified the amount. Potential demand is substantial, but reported discounts, financing requirements, customer concentration and export controls complicate the revenue and margin outlook.",
+        "tickers": [
+          "NVDA",
+          "SPCX",
+          "AVGO",
+          "AMD"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "NVDA close, 1 PM ET Dec 24",
+            "value": "$141.83, +0.72%; Motley Fool closing report."
+          },
+          {
+            "label": "Reported 2027 procurement",
+            "value": "Approximately $250 billion; NYT unnamed-source estimate, not a verified purchase order."
+          },
+          {
+            "label": "Session volume",
+            "value": "116.5 million shares, about 48% below three-month average; shortened session."
+          }
+        ],
+        "key_finding": "Monitor formal purchase commitments, financing and actual deliveries, Nvidia customer concentration and gross margins, and export-rule implementation. The estimate is not booked revenue.",
+        "sources": [
+          {
+            "title": "Motley Fool Dec 24 closing report",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+          },
+          {
+            "title": "MarketWatch Dec 23 reporting on NYT estimate",
+            "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
+          },
+          {
+            "title": "24/7 Wall St. Dec 24 financing analysis",
+            "url": "https://247wallst.com/investing/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      }
+    ]
+  }
+}
