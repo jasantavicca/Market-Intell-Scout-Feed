@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "872fa158e2e84890b32852fb51463cf0",
+  "started_at": "2026-12-24T11:33:15-05:00",
+  "completed_at": "2026-12-24T11:34:04-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "56b4b0643a6ad04ea457b82bb52b63d8bb9bd147",
+  "feed_blob_sha": "94a53018a4345a490ce52848e2c5e7b21ba7b921",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-1130-gulf-export-clarification",
+      "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058",
+      "final_url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261224-1130-rare-earth-truce-reversal",
+      "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html",
+      "final_url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401"
+      ]
+    }
+  ]
+}

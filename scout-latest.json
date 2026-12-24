@@ -1,8 +1,114 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T10:30:32-05:00",
-  "as_of_et": "December 24, 2026 at 10:30 AM UTC-05:00",
+  "generated_at": "2026-12-24T11:34:04-05:00",
+  "as_of_et": "December 24, 2026 at 11:34 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1130-gulf-export-clarification",
+      "observed_at": "2026-12-24T11:34:04-05:00",
+      "title": "Iraqi export halt reports disputed as Gulf shipping risk persists",
+      "summary": "Reuters reported Thursday that four port and industry sources said southern Iraqi oil exports continued despite Wednesday's tanker attacks, contradicting an earlier security-source report of a halt. Iraq's oil ministry spokesman also said exports continued. UKMTO separately corrected an Oman incident report: a tug, rather than its attached tanker, was struck. Shipping delays remain possible, but a sustained export loss is not established.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Iraq export status",
+          "value": "Reuters and Iraqi oil ministry spokesman report continued crude exports; Al Jazeera reported a halt on Dec 23."
+        },
+        {
+          "label": "Oman correction",
+          "value": "UKMTO warning 267-26 update 001 identifies a tug, not the tanker, as the damaged vessel."
+        },
+        {
+          "label": "Energy equities",
+          "value": "XLE $62 (+0.75%) at 10:02 AM ET, Twelve Data; XOP $165.17 (+0.97%) at 10:30:46 AM ET, Yahoo Finance. Different observation times."
+        }
+      ],
+      "key_finding": "Watch verified terminal loadings, tanker arrivals, insurance and freight. Conflicting reports and thin holiday trading make price moves unreliable evidence of physical supply losses.",
+      "sources": [
+        {
+          "title": "Reuters on Iraqi export operations",
+          "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
+        },
+        {
+          "title": "Shafaq News quoting Iraqi oil ministry spokesman",
+          "url": "https://shafaq.com/en/Economy/Iraqi-oil-exports-continue-despite-Basra-tanker-attacks-5"
+        },
+        {
+          "title": "Al Jazeera earlier halt report",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+        },
+        {
+          "title": "UKMTO correction reported by Reuters",
+          "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+        },
+        {
+          "title": "XLE quote",
+          "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
+        },
+        {
+          "title": "XOP quote",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1130-rare-earth-truce-reversal",
+      "observed_at": "2026-12-24T11:34:04-05:00",
+      "title": "Rare-earth stocks remain volatile after U.S.-China trade truce extension",
+      "summary": "MarketWatch reported MP Materials down roughly 5.4% and USA Rare Earth down more than 9% early Thursday after the trade truce extension. Nexqual's 10:24 AM ET snapshot showed USA Rare Earth down 2.29% and Critical Metals down 5.73%. The six-month extension reduces immediate export-restriction fears, but proposed U.S. chip curbs remain unresolved.",
+      "tickers": [
+        "MP",
+        "USAR",
+        "CRML"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "Semiconductors",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket",
+          "value": "MP roughly -5%; USAR and CRML approximately -8%, Yahoo Finance 8:51 AM ET report."
+        },
+        {
+          "label": "10:24 AM ET snapshot",
+          "value": "USAR $5.69 (-2.29%); CRML $2.72 (-5.73%), Nexqual."
+        }
+      ],
+      "key_finding": "Watch official export rules, project financing and commercial production milestones; the policy-driven volatility does not establish any change in underlying mine economics.",
+      "sources": [
+        {
+          "title": "MarketWatch rare-earth coverage",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/rare-earth-stocks-slide-on-extension-of-u-s-china-trade-truce-AoFesLc9LykI91B5RgqV"
+        },
+        {
+          "title": "Yahoo Finance market coverage",
+          "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html"
+        },
+        {
+          "title": "Nexqual intraday snapshot",
+          "url": "https://nexqual.com/discover/movers"
+        },
+        {
+          "title": "Reuters trade truce context",
+          "url": "https://live.euronext.com/en/financial-news/us-china-trade-truce-lends-christmas-lift-stocks"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-1030-whitefiber-cloud-warning",
       "observed_at": "2026-12-24T10:30:32-05:00",
@@ -153,100 +259,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261224-0830-oman-shipping-risk"
-    },
-    {
-      "id": "scout-20261224-0930-xifr-ares",
-      "observed_at": "2026-12-24T09:30:27-05:00",
-      "title": "XPLR Infrastructure surges on $11-per-unit Ares take-private agreement",
-      "summary": "Ares agreed to buy all publicly traded XPLR units for $11 cash, nearly double Wednesday's $5.51 close. Dow Jones reported units up about 94% to $10.70 in early extended trading. The transaction includes approximately $1.5 billion additional equity and $1.9 billion new secured debt intended to simplify the capital structure.",
-      "tickers": [
-        "XIFR",
-        "ARES",
-        "NEE"
-      ],
-      "sectors": [
-        "Power infrastructure",
-        "Renewables"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Offer",
-          "value": "$11 cash per unit; about 100% premium to Dec 23 close."
-        },
-        {
-          "label": "Premarket move",
-          "value": "Approximately +94% to $10.70, Dow Jones 8:18 AM ET report; exact quote time not supplied."
-        },
-        {
-          "label": "Timing",
-          "value": "Expected Q2 2027 close, subject to approvals."
-        }
-      ],
-      "key_finding": "Monitor closing conditions, financing and regulatory approvals. The large gain reflects signed transaction consideration rather than sudden operating growth.",
-      "sources": [
-        {
-          "title": "Joint company announcement via PR Newswire",
-          "url": "https://www.stockwatch.com/News/Item/U-FL26496-U%21XIFR-20261224/U/XIFR"
-        },
-        {
-          "title": "Dow Jones transaction coverage",
-          "url": "https://www.marketscreener.com/news/ares-management-to-take-xplr-infrastructure-private-ce7959dbd88ffe22"
-        },
-        {
-          "title": "Investing.com market report",
-          "url": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-0930-abvx-nda",
-      "observed_at": "2026-12-24T09:30:27-05:00",
-      "title": "Abivax submits first U.S. drug application for ulcerative colitis",
-      "summary": "Abivax announced December 23 that it filed an FDA application for obefazimod, backed by Phase 3 induction and maintenance trial results. The company says its July offering extends cash runway into Q4 2029. Investing.com reported the stock up 2.9% on Thursday, without a precise quote timestamp in its report. FDA filing acceptance and approval remain pending.",
-      "tickers": [
-        "ABVX"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regulatory milestone",
-          "value": "NDA submitted Dec 23; FDA acceptance pending."
-        },
-        {
-          "label": "Clinical basis",
-          "value": "Company reports primary and key secondary endpoints met in Phase 3 ABTECT trials."
-        },
-        {
-          "label": "Reported move",
-          "value": "+2.9% in Dec 24 Investing.com report; exact quote time and listing not specified."
-        }
-      ],
-      "key_finding": "Monitor FDA filing acceptance, review timetable, safety assessment and launch economics; submission is not approval.",
-      "sources": [
-        {
-          "title": "Abivax primary announcement",
-          "url": "https://abivax.gcs-web.com/news-releases/news-release-details/abivax-submits-new-drug-application-us-fda-obefazimod-treatment"
-        },
-        {
-          "title": "Investing.com market report",
-          "url": "https://in.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5772890"
-        },
-        {
-          "title": "RTTNews biotech roundup",
-          "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T10:30:32-05:00",
+  "last_checked_at": "2026-12-24T11:34:04-05:00",
   "last_check_status": "new_findings"
 }
