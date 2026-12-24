@@ -1,8 +1,110 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T13:34:18-05:00",
-  "as_of_et": "December 24, 2026 at 01:34 PM UTC-05:00",
+  "generated_at": "2026-12-24T14:30:27-05:00",
+  "as_of_et": "December 24, 2026 at 02:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1430-chip-bill-signature-intent",
+      "observed_at": "2026-12-24T14:30:27-05:00",
+      "title": "Trump says he will sign chip-export bill; rare-earth shares reverse losses",
+      "summary": "President Trump told NBC News he intends to sign the Export Controls Modernization Act, despite potential trade consequences. Reuters reported the decision and noted that the extended trade truce does not cover export controls. StockTitan reported a late-session reversal in rare-earth shares after the interview. The bill has not yet been signed in the retrieved reports, and Chinese retaliation remains prospective.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "ASML",
+        "MP",
+        "USAR",
+        "CRML"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Critical minerals",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:59 PM ET snapshot",
+          "value": "USAR +4.73%, MP +3.78%, CRML +2.08%; all were negative at 12:37 PM ET, StockTitan."
+        },
+        {
+          "label": "Chip sector",
+          "value": "Philadelphia Semiconductor Index fell 4.4% for the week, Reuters closing report."
+        },
+        {
+          "label": "Policy status",
+          "value": "Intent to sign announced; enactment and implementation not verified."
+        }
+      ],
+      "key_finding": "Monitor actual signature, implementation notices and Chinese countermeasures. Exposure to China and domestic critical-mineral financing are distinct risks; the late rally does not establish new earnings.",
+      "sources": [
+        {
+          "title": "Reuters policy report",
+          "url": "https://www.marketscreener.com/news/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat-ce7959dbdb8dff23"
+        },
+        {
+          "title": "CBS News report",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        },
+        {
+          "title": "StockTitan late-session snapshots",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        },
+        {
+          "title": "Reuters closing market report",
+          "url": "https://ca.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1430-hormuz-transit-comparison",
+      "observed_at": "2026-12-24T14:30:27-05:00",
+      "title": "Hormuz transit data show why preliminary counts need caution",
+      "summary": "MarineTraffic/Kpler recorded 126 preliminary Hormuz crossings for December 14–20, up 5% versus 120 at the comparable reporting stage but down 41.4% versus the prior week's revised 215. The National highlighted the latter comparison Thursday. Kpler cautions that delayed confirmations may lift the current count substantially. Continuing shipping attacks and uncertain routing remain risks; vessel counts alone do not establish lost oil volumes.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Comparable preliminary counts",
+          "value": "126 versus 120, +5%, Kpler December 21 monitor updated December 22."
+        },
+        {
+          "label": "Prior revised count",
+          "value": "215; last week's count was revised upward by 79%."
+        },
+        {
+          "label": "Red Sea context",
+          "value": "Bab el-Mandeb preliminary crossings 299 versus 270, +10.7%, Kpler."
+        }
+      ],
+      "key_finding": "Monitor revisions, actual cargo loadings and delivery volumes. Avoid treating a preliminary-to-final crossing comparison as a verified 41% physical supply decline.",
+      "sources": [
+        {
+          "title": "MarineTraffic/Kpler primary transit monitor",
+          "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21"
+        },
+        {
+          "title": "The National shipping coverage",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+        },
+        {
+          "title": "Windward maritime intelligence",
+          "url": "https://insights.windward.ai/?_bhlid=4e7df2dad81e178c60308e25644dc37316562c8d"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-1330-holiday-close",
       "observed_at": "2026-12-24T13:34:18-05:00",
@@ -149,89 +251,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1230-ny-data-center-rules",
-      "observed_at": "2026-12-24T12:33:19-05:00",
-      "title": "New York signs expanded data-center restrictions",
-      "summary": "Governor Hochul signed legislation late December 23 expanding New York's data-center moratorium. The governor's announced compromise extends the pause for projects of at least 36 MW and calls for community investments of at least $1 million per MW. Changes to the signed legislation are expected in January; project-specific cost and schedule impacts remain uncertain.",
-      "tickers": [],
-      "sectors": [
-        "AI infrastructure",
-        "Utilities",
-        "Data-center power"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Policy",
-          "value": "Signed Dec 23; governor announcement Dec 24."
-        },
-        {
-          "label": "Announced compromise",
-          "value": "36 MW moratorium threshold; community investment of at least $1 million per MW."
-        },
-        {
-          "label": "Implementation",
-          "value": "Chapter amendments expected in January; final details pending."
-        }
-      ],
-      "key_finding": "Monitor final amendment language, permitting schedules and whether developers redirect capital to other states; no quantified issuer-specific impact established.",
-      "sources": [
-        {
-          "title": "Governor's announcement via Public",
-          "url": "https://pubt.io/view/54C1DEA3FDFAAEC121F1C615809A2B2DA50E3C96"
-        },
-        {
-          "title": "Politico independent reporting",
-          "url": "https://www.politico.com/news/2026/12/24/hochul-data-center-bill-01227491"
-        },
-        {
-          "title": "New York Public News Network",
-          "url": "https://www.wxxinews.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1230-lis-licensing",
-      "observed_at": "2026-12-24T12:33:19-05:00",
-      "title": "LIS Technologies gains 17% after limited NRC filing exemption",
-      "summary": "LIS Technologies announced December 24 that the Nuclear Regulatory Commission granted a temporary exemption permitting early submission of an environmental report for its proposed Tennessee facility. StockTitan reported shares up 17.20% at 11:33 AM ET. This is a procedural milestone, not a license or approval to operate.",
-      "tickers": [
-        "LIS"
-      ],
-      "sectors": [
-        "Nuclear fuel",
-        "Power infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regular session",
-          "value": "LIS +17.20% at 11:33 AM ET, StockTitan."
-        },
-        {
-          "label": "Regulatory status",
-          "value": "Early environmental filing permitted; full licensing review remains pending."
-        }
-      ],
-      "key_finding": "Monitor the full licensing process, financing and commercial execution; a procedural exemption does not establish future production or earnings.",
-      "sources": [
-        {
-          "title": "Company announcement",
-          "url": "https://www.globenewswire.com/news-release/2026/12/24/3427292/0/en/lis-technologies-inc-receives-exemption-grant-from-the-u-s-nuclear-regulatory-commission-for-early-environmental-report-submission-for-its-u-s-origin-laser-enrichment-technology-li.html"
-        },
-        {
-          "title": "StockTitan regular-session coverage",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T13:34:18-05:00",
+  "last_checked_at": "2026-12-24T14:30:27-05:00",
   "last_check_status": "new_findings"
 }

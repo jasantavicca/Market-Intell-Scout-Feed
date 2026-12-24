@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "5a85fed0e6634b13928badebe0c1ffd3",
+  "started_at": "2026-12-24T14:30:02-05:00",
+  "completed_at": "2026-12-24T14:30:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "cc6f4642fe51265c1dabe1dd75ab7add1aeb1498",
+  "feed_blob_sha": "44bc559d204207800715e51ae5178ffa5f19a61d",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-1430-chip-bill-signature-intent",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "final_url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261224-1430-hormuz-transit-comparison",
+      "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21",
+      "final_url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
