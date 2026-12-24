@@ -1,8 +1,150 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T08:33:35-05:00",
-  "as_of_et": "December 24, 2026 at 08:33 AM UTC-05:00",
+  "generated_at": "2026-12-24T09:30:27-05:00",
+  "as_of_et": "December 24, 2026 at 09:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-0930-saudi-energy-risk",
+      "observed_at": "2026-12-24T09:30:27-05:00",
+      "title": "Saudi energy infrastructure claims add to shipping risk despite lower crude",
+      "summary": "Saudi-led coalition confirmed an interception on Thursday; Houthi claims of attacks on Saudi energy facilities remain unconfirmed by Saudi authorities. Reuters reported Brent at $90.59 and WTI at $81.13 at 7:04 AM ET. No verified outage or loss of output has been established.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Market snapshot",
+          "value": "Brent $90.59; WTI $81.13 at 7:04 AM ET, Reuters."
+        },
+        {
+          "label": "Physical supply",
+          "value": "No confirmed new outage or quantified delivery loss in retrieved reports."
+        },
+        {
+          "label": "Security",
+          "value": "Coalition reported interception; claims of additional infrastructure attacks remain unconfirmed."
+        }
+      ],
+      "key_finding": "Monitor operator statements, verified export loadings, tanker arrivals and freight insurance; softer futures do not establish physical supply normalization.",
+      "sources": [
+        {
+          "title": "Reuters security reporting",
+          "url": "https://malaysia.news.yahoo.com/saudi-led-coalition-intercepts-houthi-024318566.html"
+        },
+        {
+          "title": "Anadolu independent coverage",
+          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-saudi-arabia/4169286"
+        },
+        {
+          "title": "Reuters crude update",
+          "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261224-0830-oman-shipping-risk"
+    },
+    {
+      "id": "scout-20261224-0930-xifr-ares",
+      "observed_at": "2026-12-24T09:30:27-05:00",
+      "title": "XPLR Infrastructure surges on $11-per-unit Ares take-private agreement",
+      "summary": "Ares agreed to buy all publicly traded XPLR units for $11 cash, nearly double Wednesday's $5.51 close. Dow Jones reported units up about 94% to $10.70 in early extended trading. The transaction includes approximately $1.5 billion additional equity and $1.9 billion new secured debt intended to simplify the capital structure.",
+      "tickers": [
+        "XIFR",
+        "ARES",
+        "NEE"
+      ],
+      "sectors": [
+        "Power infrastructure",
+        "Renewables"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Offer",
+          "value": "$11 cash per unit; about 100% premium to Dec 23 close."
+        },
+        {
+          "label": "Premarket move",
+          "value": "Approximately +94% to $10.70, Dow Jones 8:18 AM ET report; exact quote time not supplied."
+        },
+        {
+          "label": "Timing",
+          "value": "Expected Q2 2027 close, subject to approvals."
+        }
+      ],
+      "key_finding": "Monitor closing conditions, financing and regulatory approvals. The large gain reflects signed transaction consideration rather than sudden operating growth.",
+      "sources": [
+        {
+          "title": "Joint company announcement via PR Newswire",
+          "url": "https://www.stockwatch.com/News/Item/U-FL26496-U%21XIFR-20261224/U/XIFR"
+        },
+        {
+          "title": "Dow Jones transaction coverage",
+          "url": "https://www.marketscreener.com/news/ares-management-to-take-xplr-infrastructure-private-ce7959dbd88ffe22"
+        },
+        {
+          "title": "Investing.com market report",
+          "url": "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-0930-abvx-nda",
+      "observed_at": "2026-12-24T09:30:27-05:00",
+      "title": "Abivax submits first U.S. drug application for ulcerative colitis",
+      "summary": "Abivax announced December 23 that it filed an FDA application for obefazimod, backed by Phase 3 induction and maintenance trial results. The company says its July offering extends cash runway into Q4 2029. Investing.com reported the stock up 2.9% on Thursday, without a precise quote timestamp in its report. FDA filing acceptance and approval remain pending.",
+      "tickers": [
+        "ABVX"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Regulatory milestone",
+          "value": "NDA submitted Dec 23; FDA acceptance pending."
+        },
+        {
+          "label": "Clinical basis",
+          "value": "Company reports primary and key secondary endpoints met in Phase 3 ABTECT trials."
+        },
+        {
+          "label": "Reported move",
+          "value": "+2.9% in Dec 24 Investing.com report; exact quote time and listing not specified."
+        }
+      ],
+      "key_finding": "Monitor FDA filing acceptance, review timetable, safety assessment and launch economics; submission is not approval.",
+      "sources": [
+        {
+          "title": "Abivax primary announcement",
+          "url": "https://abivax.gcs-web.com/news-releases/news-release-details/abivax-submits-new-drug-application-us-fda-obefazimod-treatment"
+        },
+        {
+          "title": "Investing.com market report",
+          "url": "https://in.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5772890"
+        },
+        {
+          "title": "RTTNews biotech roundup",
+          "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-0830-oman-shipping-risk",
       "observed_at": "2026-12-24T08:33:35-05:00",
@@ -101,157 +243,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-0830-clrb-case-response",
-      "observed_at": "2026-12-24T08:33:35-05:00",
-      "title": "Cellectar spikes premarket following single-patient lymphoma case report",
-      "summary": "Cellectar reported December 23 a complete response in one heavily pretreated patient receiving investigational iopofosine I 131 for relapsed primary CNS lymphoma. Benzinga reported a 31.95% premarket gain at $0.77 in its 4:36 AM ET article; InsiderFinance showed $1.00, up 71.41%, at 7:23 AM. A single case cannot establish population-level efficacy.",
-      "tickers": [
-        "CLRB"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Healthcare"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "7:23 AM ET premarket",
-          "value": "$1.00 (+71.41%), InsiderFinance."
-        },
-        {
-          "label": "Earlier snapshot",
-          "value": "$0.77 (+31.95%), Benzinga 4:36 AM ET article."
-        },
-        {
-          "label": "Evidence",
-          "value": "One patient; company reported 27.9-month response duration."
-        }
-      ],
-      "key_finding": "Watch controlled trial evidence, regulatory pathway, cash runway and dilution. The outsized move in a microcap can reverse rapidly.",
-      "sources": [
-        {
-          "title": "Company release",
-          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426714/29076/en/cellectar-biosciences-reports-complete-response-and-durable-survival-in-heavily-pretreated-patient-with-relapsed-primary-central-nervous-system-lymphoma-treated-with-iopofosine-i-1.html"
-        },
-        {
-          "title": "Benzinga coverage",
-          "url": "https://www.benzinga.com/markets/equities/26/12/64426318/cellectar-biosciences-shares-surge-overnight-cancer-treatment-results"
-        },
-        {
-          "title": "InsiderFinance premarket",
-          "url": "https://www.insiderfinance.io/premarket-movers"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-0830-china-confirmation",
-      "observed_at": "2026-12-24T08:33:35-05:00",
-      "title": "China confirms trade truce extension as Taiwan chips rebound and rare-earth shares retreat",
-      "summary": "China's commerce ministry confirmed the six-month extension Thursday, Reuters and SCMP reported. Taiwan's Taiex closed 2.06% higher, with TSMC up 2.66% locally. USA Rare Earth was down 8.74% at 7:23 AM ET according to InsiderFinance. The US chip-export bill remains unresolved; truce implementation and any retaliation are separate risks.",
-      "tickers": [
-        "TSM",
-        "EWT",
-        "MP",
-        "USAR",
-        "REMX"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Critical minerals",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Taiwan closing session",
-          "value": "Taiex 38,040.02 (+2.06%); TSMC NT$2,120 (+2.66%), J-Core; AP corroborates rounded gains."
-        },
-        {
-          "label": "USAR premarket 7:23 AM ET",
-          "value": "$5.31, -8.74%, InsiderFinance."
-        },
-        {
-          "label": "Policy",
-          "value": "China confirmed extension to July 10, 2027; implementation details pending."
-        }
-      ],
-      "key_finding": "Monitor the chip bill, actual export regulations and domestic rare-earth production milestones; the relief rally does not remove export-control risk.",
-      "sources": [
-        {
-          "title": "Reuters trade confirmation",
-          "url": "https://www.taiwannews.com.tw/news/6492615"
-        },
-        {
-          "title": "SCMP confirmation",
-          "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
-        },
-        {
-          "title": "AP Asian markets",
-          "url": "https://www.itv.com/news/2026-12-24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks"
-        },
-        {
-          "title": "Taiwan close",
-          "url": "https://jcoreresearch.com/en/news/2026-12-24-taiex-closes-2-06-percent-higher-at-38040-02-as-tsmc-rises-2-66-percent-to-nt2120/"
-        },
-        {
-          "title": "InsiderFinance premarket",
-          "url": "https://www.insiderfinance.io/premarket-movers"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261223-1830-rare-earth-after-hours-slide"
-    },
-    {
-      "id": "scout-20261224-0730-crude-holds-holiday-inventory-build",
-      "observed_at": "2026-12-24T07:32:01-05:00",
-      "title": "Crude steadies after Wednesday’s drop as U.S. inventories rise",
-      "summary": "Reuters reported Brent near $90.60 and WTI near $81.10 early Thursday after both lost more than 3% Wednesday. U.S. commercial crude inventories rose 800,000 barrels in the week ending December 18, with gasoline and distillate stocks also higher. The inventory build adds a domestic supply signal while tanker incidents keep Middle East shipping risk elevated.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Futures at 5:53 a.m. ET",
-          "value": "Reuters reported Brent at $90.61 and WTI at $81.12."
-        },
-        {
-          "label": "U.S. crude inventories",
-          "value": "Commercial crude rose 800,000 barrels to 423.3 million barrels for the week ending December 18."
-        }
-      ],
-      "key_finding": "Watch whether further U.S. inventory builds and actual Gulf loading or arrival data reinforce the softer price trend after the holiday.",
-      "sources": [
-        {
-          "title": "Reuters via Euronext | Thursday futures and shipment risk",
-          "url": "https://live.euronext.com/en/financial-news/oil-steadies-trump-eases-iran-fears-amid-tanker-attacks"
-        },
-        {
-          "title": "Oil & Gas Journal | EIA weekly crude inventory figures",
-          "url": "https://www.ogj.com/general-interest/economics-markets/news/55427056/eia-us-crude-oil-inventories-up-800000-bbl"
-        },
-        {
-          "title": "Dow Jones | Early price weakness and inventory build",
-          "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1"
-        },
-        {
-          "title": "U.S. Energy Information Administration | Weekly Petroleum Status Report",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261223-1730-oil-settlement-reversal"
     }
   ],
-  "last_checked_at": "2026-12-24T08:33:35-05:00",
+  "last_checked_at": "2026-12-24T09:30:27-05:00",
   "last_check_status": "new_findings"
 }

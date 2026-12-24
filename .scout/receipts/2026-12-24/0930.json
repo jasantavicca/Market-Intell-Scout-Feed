@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "a52654c1bf834ce4a64dd3fae41c9fc3",
+  "started_at": "2026-12-24T09:30:04-05:00",
+  "completed_at": "2026-12-24T09:30:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "bbe8555e9c702d5e63171b90d6dbb6db6e0b5388",
+  "feed_blob_sha": "3dd2e0a64abb02bdf0df97e131c0ea23eab60829",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-0930-saudi-energy-risk",
+      "url": "https://malaysia.news.yahoo.com/saudi-led-coalition-intercepts-houthi-024318566.html",
+      "final_url": "https://malaysia.news.yahoo.com/saudi-led-coalition-intercepts-houthi-024318566.html",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261224-0930-xifr-ares",
+      "url": "https://www.stockwatch.com/News/Item/U-FL26496-U%21XIFR-20261224/U/XIFR",
+      "final_url": "https://www.stockwatch.com/News/Item/U-FL26496-U%21XIFR-20261224/U/XIFR",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261224-0930-abvx-nda",
+      "url": "https://www.rttnews.com/list/biotech-daily-dose.aspx",
+      "final_url": "https://www.rttnews.com/list/biotech-daily-dose.aspx",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261224-0930-meta-glasses",
+      "prior_failures": [
+        "OSError: Source HTTP 404",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
