@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "6d0c045162cf4f18b06e37cd95c2eed7",
+  "started_at": "2026-12-24T07:30:21-05:00",
+  "completed_at": "2026-12-24T07:32:01-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "7643b7109b465ff7ab10b983da4c506698c7d351",
+  "feed_blob_sha": "5438c8440e870ae5ed2455cb2c2f495c7cabc42d",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-0730-crude-holds-holiday-inventory-build",
+      "url": "https://live.euronext.com/en/financial-news/oil-steadies-trump-eases-iran-fears-amid-tanker-attacks",
+      "final_url": "https://live.euronext.com/en/financial-news/oil-steadies-trump-eases-iran-fears-amid-tanker-attacks",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

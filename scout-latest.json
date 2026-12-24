@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-23T20:56:12-05:00",
-  "as_of_et": "December 23, 2026 at 8:56 PM UTC-05:00",
+  "generated_at": "2026-12-24T07:32:01-05:00",
+  "as_of_et": "December 24, 2026 at 07:32 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-0730-crude-holds-holiday-inventory-build",
+      "observed_at": "2026-12-24T07:32:01-05:00",
+      "title": "Crude steadies after Wednesday’s drop as U.S. inventories rise",
+      "summary": "Reuters reported Brent near $90.60 and WTI near $81.10 early Thursday after both lost more than 3% Wednesday. U.S. commercial crude inventories rose 800,000 barrels in the week ending December 18, with gasoline and distillate stocks also higher. The inventory build adds a domestic supply signal while tanker incidents keep Middle East shipping risk elevated.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Futures at 5:53 a.m. ET",
+          "value": "Reuters reported Brent at $90.61 and WTI at $81.12."
+        },
+        {
+          "label": "U.S. crude inventories",
+          "value": "Commercial crude rose 800,000 barrels to 423.3 million barrels for the week ending December 18."
+        }
+      ],
+      "key_finding": "Watch whether further U.S. inventory builds and actual Gulf loading or arrival data reinforce the softer price trend after the holiday.",
+      "sources": [
+        {
+          "title": "Reuters via Euronext | Thursday futures and shipment risk",
+          "url": "https://live.euronext.com/en/financial-news/oil-steadies-trump-eases-iran-fears-amid-tanker-attacks"
+        },
+        {
+          "title": "Oil & Gas Journal | EIA weekly crude inventory figures",
+          "url": "https://www.ogj.com/general-interest/economics-markets/news/55427056/eia-us-crude-oil-inventories-up-800000-bbl"
+        },
+        {
+          "title": "Dow Jones | Early price weakness and inventory build",
+          "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1"
+        },
+        {
+          "title": "U.S. Energy Information Administration | Weekly Petroleum Status Report",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261223-1730-oil-settlement-reversal"
+    },
     {
       "id": "scout-20261223-1830-rare-earth-after-hours-slide",
       "observed_at": "2026-12-23T18:28:00-05:00",
@@ -37,7 +83,7 @@
       "key_finding": "The truce extension removed the near-term scarcity premium that lifted rare earth names during the session; the chip export bill, still unsigned, remains the unresolved driver that could revive the curb story.",
       "sources": [
         {
-          "title": "First Feed News: Market After Hours, Dec. 23 \u2014 rare earth stocks slide",
+          "title": "First Feed News: Market After Hours, Dec. 23 — rare earth stocks slide",
           "url": "https://firstfeednews.com/2026/12/23/market-after-hours-dec-23-2026/"
         },
         {
@@ -78,7 +124,7 @@
       "key_finding": "A signed take-private at a 28% premium, with the stock trading just below the offer price after hours, leaves mainly tender and antitrust completion risk before the expected first-quarter 2027 close.",
       "sources": [
         {
-          "title": "First Feed News: Market After Hours, Dec. 23 \u2014 Commerce.com jumps on buyout",
+          "title": "First Feed News: Market After Hours, Dec. 23 — Commerce.com jumps on buyout",
           "url": "https://firstfeednews.com/2026/12/23/market-after-hours-dec-23-2026/"
         },
         {
@@ -169,50 +215,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261223-1530-dow-50000-chip-recovery"
-    },
-    {
-      "id": "scout-20261223-1430-spacex-starship-recovery",
-      "observed_at": "2026-12-23T15:07:01-05:00",
-      "title": "SpaceX rises after first full Starship recovery, with chip report in focus",
-      "summary": "SpaceX shares rose in afternoon trading after the first full recovery of both Starship stages in one mission. BrokerPick reported shares at $157.62 at 1:21 p.m. ET, up 4.8%, and noted investor focus on reported Nvidia chip purchases. That $250 billion figure for 2027 is unconfirmed by either company, and no filing documents it.",
-      "tickers": [
-        "SPCX",
-        "NVDA"
-      ],
-      "sectors": [
-        "Aerospace",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "1:21 p.m. ET share move",
-          "value": "$157.62, up $7.27 or 4.84%, per BrokerPick"
-        },
-        {
-          "label": "Recovery",
-          "value": "Both the Starship spacecraft and its booster returned safely, per BrokerPick"
-        },
-        {
-          "label": "Chip report status",
-          "value": "Reported about $250 billion of Nvidia chips in 2027; unconfirmed, per Chip Dispatch"
-        }
-      ],
-      "key_finding": "Watch for company confirmation of the reported chip purchases. The recovery is reported by multiple sources; the $250 billion figure is not confirmed.",
-      "sources": [
-        {
-          "title": "BrokerPick on SpaceX shares after the Starship recovery",
-          "url": "https://www.brokerpick.com/news/spacex-shares-rise-nearly-5-after-starship-recovery"
-        },
-        {
-          "title": "Chip Dispatch on SpaceX shares and the unconfirmed Nvidia report",
-          "url": "https://chipdispatch.com/articles/spacex-shares-rise-5-7-on-unconfirmed-250b-nvidia-report"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-23T20:56:12-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-24T07:32:01-05:00",
+  "last_check_status": "new_findings"
 }
