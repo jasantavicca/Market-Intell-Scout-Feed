@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "06a1a6a615064be186c811e77bc7db6b",
+  "started_at": "2026-12-24T18:32:20-05:00",
+  "completed_at": "2026-12-24T18:32:57-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "93ca896bf67ef00b7fd8761645e219f1b781826a",
+  "feed_blob_sha": "5bc63aa167c800fc1367772f4849a4b9b6cbb97a",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-1830-nvidia-spacex-demand",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+      "final_url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

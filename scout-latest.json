@@ -1,8 +1,56 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T17:30:15-05:00",
-  "as_of_et": "December 24, 2026 at 05:30 PM UTC-05:00",
+  "generated_at": "2026-12-24T18:32:57-05:00",
+  "as_of_et": "December 24, 2026 at 06:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1830-nvidia-spacex-demand",
+      "observed_at": "2026-12-24T18:32:57-05:00",
+      "title": "Nvidia ends holiday session higher as reported SpaceX chip demand raises concentration questions",
+      "summary": "Nvidia closed at $141.83, up 0.72%, according to a 5:04 PM ET market report. A December 23 New York Times report citing an unnamed source estimated SpaceX could purchase approximately $250 billion of Nvidia chips in 2027. Neither company has verified the amount. Potential demand is substantial, but reported discounts, financing requirements, customer concentration and export controls complicate the revenue and margin outlook.",
+      "tickers": [
+        "NVDA",
+        "SPCX",
+        "AVGO",
+        "AMD"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "NVDA close, 1 PM ET Dec 24",
+          "value": "$141.83, +0.72%; Motley Fool closing report."
+        },
+        {
+          "label": "Reported 2027 procurement",
+          "value": "Approximately $250 billion; NYT unnamed-source estimate, not a verified purchase order."
+        },
+        {
+          "label": "Session volume",
+          "value": "116.5 million shares, about 48% below three-month average; shortened session."
+        }
+      ],
+      "key_finding": "Monitor formal purchase commitments, financing and actual deliveries, Nvidia customer concentration and gross margins, and export-rule implementation. The estimate is not booked revenue.",
+      "sources": [
+        {
+          "title": "Motley Fool Dec 24 closing report",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+        },
+        {
+          "title": "MarketWatch Dec 23 reporting on NYT estimate",
+          "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
+        },
+        {
+          "title": "24/7 Wall St. Dec 24 financing analysis",
+          "url": "https://247wallst.com/investing/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-1730-ercot-load-forecast",
       "observed_at": "2026-12-24T17:30:15-05:00",
@@ -184,50 +232,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1530-generac-grid-rule",
-      "observed_at": "2026-12-24T15:34:19-05:00",
-      "title": "Generac gains about 7% as proposed DOE grid review excludes standalone backup systems",
-      "summary": "Generac shares rose about 7% near Thursday's early close after analysts highlighted the scope of DOE's December 23 proposed foreign grid-equipment review. Standalone backup systems serving only on-site needs and not bulk-power functions are outside the proposal's scope. This could reduce procurement uncertainty for data-center generators, but it is not a final rule and supplier reviews could still delay grid-connected equipment.",
-      "tickers": [
-        "GNRC",
-        "AMZN"
-      ],
-      "sectors": [
-        "Power and grid",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "12:59 PM ET snapshot",
-          "value": "GNRC up about 7%, Stocktwits via Yahoo Finance; separate 11:34 AM report also cited a 7% rise."
-        },
-        {
-          "label": "Regulatory status",
-          "value": "Proposed risk-based review, not final; 60-day comment period following Federal Register publication."
-        }
-      ],
-      "key_finding": "Monitor the final definition of bulk-power functions, comment period, generator deliveries and order conversion; grid-connected installations may remain exposed to review delays.",
-      "sources": [
-        {
-          "title": "DOE primary announcement",
-          "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
-        },
-        {
-          "title": "Stocktwits via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/generac-bulk-power-overhang-over-175931386.html"
-        },
-        {
-          "title": "Crypto Briefing market report",
-          "url": "https://cryptobriefing.com/generac-shares-doe-backup-generator-exemption/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T17:30:15-05:00",
+  "last_checked_at": "2026-12-24T18:32:57-05:00",
   "last_check_status": "new_findings"
 }
