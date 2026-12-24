@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "450a16c77add4db4ac9439a2c62e3e7b",
+  "started_at": "2026-12-24T08:32:41-05:00",
+  "completed_at": "2026-12-24T08:33:35-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "fe3d0e2b0e126455356bfaca90da9a6ead3bc70b",
+  "feed_blob_sha": "92e65b58fab793418f76a7f3b20ade8ac6e9aec8",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-0830-oman-shipping-risk",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/",
+      "final_url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261224-0830-rgp-countsy",
+      "url": "https://sg.finance.yahoo.com/news/rgp-announces-agreement-sell-countsy-210500531.html/",
+      "final_url": "https://sg.finance.yahoo.com/news/rgp-announces-agreement-sell-countsy-210500531.html/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261224-0830-clrb-case-response",
+      "url": "https://www.insiderfinance.io/premarket-movers",
+      "final_url": "https://www.insiderfinance.io/premarket-movers",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261224-0830-china-confirmation",
+      "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill",
+      "final_url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

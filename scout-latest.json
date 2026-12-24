@@ -1,8 +1,210 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T07:32:01-05:00",
-  "as_of_et": "December 24, 2026 at 07:32 AM UTC-05:00",
+  "generated_at": "2026-12-24T08:33:35-05:00",
+  "as_of_et": "December 24, 2026 at 08:33 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-0830-oman-shipping-risk",
+      "observed_at": "2026-12-24T08:33:35-05:00",
+      "title": "Fresh Gulf shipping incidents reinforce risk despite softer oil prices",
+      "summary": "UKMTO corrected an initial report near Oman: the impact was on a tug attached to a tanker, not the tanker itself. A separate incident also drew reporting, with details evolving. Reuters reported continued maritime attacks, while Dow Jones reported Brent near $90.60 and WTI around $81 Thursday morning. Neither incident establishes a quantified loss of crude deliveries.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Maritime security",
+          "value": "UKMTO warning corrected to distinguish tug from tanker; reports of separate incident remain evolving."
+        },
+        {
+          "label": "Morning futures",
+          "value": "Brent near $90.60; WTI around $81, Dow Jones morning report."
+        },
+        {
+          "label": "Drilling",
+          "value": "Baker Hughes December 23 count 614, up two week over week."
+        }
+      ],
+      "key_finding": "Watch independently verified cargo flows, insurance costs and vessel arrivals; lower futures do not establish shipping normalization.",
+      "sources": [
+        {
+          "title": "UKMTO correction",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_267-26-update_001.pdf?rev=6c3b07f47f6a4a8fac7c40c42db711a5"
+        },
+        {
+          "title": "The National maritime coverage",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/"
+        },
+        {
+          "title": "Dow Jones morning markets",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4"
+        },
+        {
+          "title": "Baker Hughes",
+          "url": "https://rigcount.bakerhughes.com/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261224-0730-crude-holds-holiday-inventory-build"
+    },
+    {
+      "id": "scout-20261224-0830-rgp-countsy",
+      "observed_at": "2026-12-24T08:33:35-05:00",
+      "title": "Resources Connection rises about 29% premarket on Countsy divestiture",
+      "summary": "Resources Connection filed a definitive agreement to sell Countsy for $74 million, with estimated net proceeds of approximately $60 million. InsiderFinance reported RGP at $2.61, up 29.16% at 7:23 AM ET; RTTNews reported $2.59, up 28% at 6:30 AM. The anticipated January closing remains conditional.",
+      "tickers": [
+        "RGP"
+      ],
+      "sectors": [
+        "Business services",
+        "Software-enabled services"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket 7:23 AM ET",
+          "value": "$2.61, +29.16%, InsiderFinance."
+        },
+        {
+          "label": "Sale terms",
+          "value": "$74 million gross, approximately $60 million estimated net cash."
+        },
+        {
+          "label": "Expected closing",
+          "value": "End of January 2027, subject to conditions."
+        }
+      ],
+      "key_finding": "Net proceeds are sizable relative to reported equity value, but assess liabilities, lost earnings, capital allocation and actual closing before drawing a valuation conclusion.",
+      "sources": [
+        {
+          "title": "SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/rgp-20261223.htm"
+        },
+        {
+          "title": "Company release",
+          "url": "https://sg.finance.yahoo.com/news/rgp-announces-agreement-sell-countsy-210500531.html/"
+        },
+        {
+          "title": "RTTNews premarket",
+          "url": "https://www.rttnews.com/3725443/morning-market-movers-ehgo-jdzg-rgp-cmrc-see-big-swings.aspx"
+        },
+        {
+          "title": "InsiderFinance premarket",
+          "url": "https://www.insiderfinance.io/premarket-movers"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-0830-clrb-case-response",
+      "observed_at": "2026-12-24T08:33:35-05:00",
+      "title": "Cellectar spikes premarket following single-patient lymphoma case report",
+      "summary": "Cellectar reported December 23 a complete response in one heavily pretreated patient receiving investigational iopofosine I 131 for relapsed primary CNS lymphoma. Benzinga reported a 31.95% premarket gain at $0.77 in its 4:36 AM ET article; InsiderFinance showed $1.00, up 71.41%, at 7:23 AM. A single case cannot establish population-level efficacy.",
+      "tickers": [
+        "CLRB"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "7:23 AM ET premarket",
+          "value": "$1.00 (+71.41%), InsiderFinance."
+        },
+        {
+          "label": "Earlier snapshot",
+          "value": "$0.77 (+31.95%), Benzinga 4:36 AM ET article."
+        },
+        {
+          "label": "Evidence",
+          "value": "One patient; company reported 27.9-month response duration."
+        }
+      ],
+      "key_finding": "Watch controlled trial evidence, regulatory pathway, cash runway and dilution. The outsized move in a microcap can reverse rapidly.",
+      "sources": [
+        {
+          "title": "Company release",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426714/29076/en/cellectar-biosciences-reports-complete-response-and-durable-survival-in-heavily-pretreated-patient-with-relapsed-primary-central-nervous-system-lymphoma-treated-with-iopofosine-i-1.html"
+        },
+        {
+          "title": "Benzinga coverage",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64426318/cellectar-biosciences-shares-surge-overnight-cancer-treatment-results"
+        },
+        {
+          "title": "InsiderFinance premarket",
+          "url": "https://www.insiderfinance.io/premarket-movers"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-0830-china-confirmation",
+      "observed_at": "2026-12-24T08:33:35-05:00",
+      "title": "China confirms trade truce extension as Taiwan chips rebound and rare-earth shares retreat",
+      "summary": "China's commerce ministry confirmed the six-month extension Thursday, Reuters and SCMP reported. Taiwan's Taiex closed 2.06% higher, with TSMC up 2.66% locally. USA Rare Earth was down 8.74% at 7:23 AM ET according to InsiderFinance. The US chip-export bill remains unresolved; truce implementation and any retaliation are separate risks.",
+      "tickers": [
+        "TSM",
+        "EWT",
+        "MP",
+        "USAR",
+        "REMX"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Critical minerals",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Taiwan closing session",
+          "value": "Taiex 38,040.02 (+2.06%); TSMC NT$2,120 (+2.66%), J-Core; AP corroborates rounded gains."
+        },
+        {
+          "label": "USAR premarket 7:23 AM ET",
+          "value": "$5.31, -8.74%, InsiderFinance."
+        },
+        {
+          "label": "Policy",
+          "value": "China confirmed extension to July 10, 2027; implementation details pending."
+        }
+      ],
+      "key_finding": "Monitor the chip bill, actual export regulations and domestic rare-earth production milestones; the relief rally does not remove export-control risk.",
+      "sources": [
+        {
+          "title": "Reuters trade confirmation",
+          "url": "https://www.taiwannews.com.tw/news/6492615"
+        },
+        {
+          "title": "SCMP confirmation",
+          "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+        },
+        {
+          "title": "AP Asian markets",
+          "url": "https://www.itv.com/news/2026-12-24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks"
+        },
+        {
+          "title": "Taiwan close",
+          "url": "https://jcoreresearch.com/en/news/2026-12-24-taiex-closes-2-06-percent-higher-at-38040-02-as-tsmc-rises-2-66-percent-to-nt2120/"
+        },
+        {
+          "title": "InsiderFinance premarket",
+          "url": "https://www.insiderfinance.io/premarket-movers"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261223-1830-rare-earth-after-hours-slide"
+    },
     {
       "id": "scout-20261224-0730-crude-holds-holiday-inventory-build",
       "observed_at": "2026-12-24T07:32:01-05:00",
@@ -48,175 +250,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261223-1730-oil-settlement-reversal"
-    },
-    {
-      "id": "scout-20261223-1830-rare-earth-after-hours-slide",
-      "observed_at": "2026-12-23T18:28:00-05:00",
-      "title": "Rare earth stocks slide after hours as trade truce extension cools curb fears",
-      "summary": "Rare earth stocks fell in extended trading Wednesday after the United States and China extended their trade truce to July 10, 2027. MP Materials fell about 4.9% to $38.12 after hours, USA Rare Earth fell 6.5% and Critical Metals fell 5.9%, giving back part of the day's rally on reports China might widen rare earth export curbs. After-hours trading is thin, so prices can move sharply before Thursday's open.",
-      "tickers": [
-        "MP",
-        "USAR",
-        "CRML",
-        "ALOY",
-        "UAMY"
-      ],
-      "sectors": [
-        "Critical minerals",
-        "Trade policy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "MP Materials after hours",
-          "value": "Down 4.9% to $38.12 at about 6:28 p.m. ET, after closing down 1.8%, per First Feed News; a second after-hours report put the decline at 5.18%"
-        },
-        {
-          "label": "Peers after hours",
-          "value": "USA Rare Earth down 6.5% to $5.44 and Critical Metals down 5.9% to $2.71 at about 6:28 p.m. ET, per First Feed News"
-        },
-        {
-          "label": "Driver",
-          "value": "Benzinga tied the pullback to the Bessent-Greer announcement extending the Busan trade truce to July 10, 2027, per First Feed News"
-        }
-      ],
-      "key_finding": "The truce extension removed the near-term scarcity premium that lifted rare earth names during the session; the chip export bill, still unsigned, remains the unresolved driver that could revive the curb story.",
-      "sources": [
-        {
-          "title": "First Feed News: Market After Hours, Dec. 23 — rare earth stocks slide",
-          "url": "https://firstfeednews.com/2026/12/23/market-after-hours-dec-23-2026/"
-        },
-        {
-          "title": "Wall Street Insiders: Rare earth stocks give back gains after hours as Washington extends China trade truce",
-          "url": "https://www.wallstinsiders.com/stock-market-news/80052/rare-earth-stocks-give-back-gains-after-hours-as-washington-extends-china-trade-truce"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261223-1630-us-china-truce-extension"
-    },
-    {
-      "id": "scout-20261223-1830-commerce-haveli-buyout",
-      "observed_at": "2026-12-23T18:28:00-05:00",
-      "title": "Commerce.com jumps after hours on $4.15-a-share Haveli take-private deal",
-      "summary": "Commerce.com, the parent of BigCommerce, agreed to be acquired by Haveli Investments in an all-cash deal valuing it at about $380 million in enterprise value. Shareholders will receive $4.15 a share, about a 28% premium to Wednesday's $3.25 close, and the shares rose about 25% to $4.07 in after-hours trading. The deal is expected to close in the first quarter of 2027, subject to a tender offer and antitrust clearance.",
-      "tickers": [
-        "CMRC"
-      ],
-      "sectors": [
-        "Software",
-        "E-commerce"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Deal terms",
-          "value": "$4.15 a share in cash, enterprise value about $380 million, per the company's announcement as reported by GuruFocus"
-        },
-        {
-          "label": "After-hours move",
-          "value": "Up 25.2% to $4.07 from the $3.25 close at about 6:28 p.m. ET, per First Feed News"
-        },
-        {
-          "label": "Closing conditions",
-          "value": "Tender offer for a majority of voting power, then a second-step merger; Hart-Scott-Rodino clearance required; expected close in the first quarter of 2027, per GuruFocus's report of the announcement"
-        }
-      ],
-      "key_finding": "A signed take-private at a 28% premium, with the stock trading just below the offer price after hours, leaves mainly tender and antitrust completion risk before the expected first-quarter 2027 close.",
-      "sources": [
-        {
-          "title": "First Feed News: Market After Hours, Dec. 23 — Commerce.com jumps on buyout",
-          "url": "https://firstfeednews.com/2026/12/23/market-after-hours-dec-23-2026/"
-        },
-        {
-          "title": "GuruFocus: Commerce (CMRC) agrees to be acquired by Haveli",
-          "url": "https://www.gurufocus.com/news/9269693/commerce-cmrc-agrees-to-be-acquired-by-haveli"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261223-1730-oil-settlement-reversal",
-      "observed_at": "2026-12-23T17:45:00-05:00",
-      "title": "Oil settles sharply lower as Trump rules out immediate Iran strikes",
-      "summary": "Crude oil gave back Tuesday's gains at Wednesday's settlement: West Texas Intermediate fell 3.62% to $81.29 a barrel and Brent fell about 3.7% to roughly $90.40, after President Trump said the United States has no immediate plans for military action against Iran. Brent had settled up 3.6% at $93.90 on Tuesday as attacks spread around the Strait of Hormuz, where tanker transits remain far below normal.",
-      "tickers": [],
-      "sectors": [
-        "Oil and energy",
-        "Geopolitics"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "WTI settlement",
-          "value": "$81.29 a barrel, down $3.05 or 3.62%, per end-of-day market reports"
-        },
-        {
-          "label": "Brent settlement",
-          "value": "About $90.40 a barrel, down roughly 3.7% (reports ranged $90.37-$90.44)"
-        },
-        {
-          "label": "Stated driver",
-          "value": "Trump said there were no immediate plans for U.S. military action against Iran, per Reuters reporting in end-of-day wraps"
-        }
-      ],
-      "key_finding": "The settlement unwinds Tuesday's war-premium jump without any change on the water: Hormuz transits are still depressed, so the premium can rebuild quickly if attacks on shipping resume.",
-      "sources": [
-        {
-          "title": "Finwire evening digest: oil prices slide as Trump rules out immediate Iran action",
-          "url": "https://finwire.io/news/economy-news/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions"
-        },
-        {
-          "title": "Investrade market review, December 23, 2026 (WTI settlement)",
-          "url": "https://investrade.com/market-review-december-23-2026/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261223-1630-markets-close-dow-50000",
-      "observed_at": "2026-12-23T16:30:00-05:00",
-      "title": "Dow closes above 50,000 as chip rebound holds into the close",
-      "summary": "Stocks closed higher Wednesday as the chip rebound held: the Dow Jones Industrial Average rose 0.65% to 50,106.46, its first close above 50,000 since December 9; the S&P 500 gained 0.82% to 7,378.44 and the Nasdaq Composite rose 1.14% to 25,028.96. Nvidia closed up about 4.4% and Broadcom about 2.8% a day after the export-control selloff. The gains came even as November core PCE inflation printed 3.4% year over year, a three-year high.",
-      "tickers": [
-        "NVDA",
-        "AVGO"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Broad market"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Closing levels",
-          "value": "Dow 50,106.46 (+0.65%); S&P 500 7,378.44 (+0.82%); Nasdaq Composite 25,028.96 (+1.14%), per Nasdaq's market-close report, matching Yahoo Finance figures"
-        },
-        {
-          "label": "Chip leaders at the close",
-          "value": "Nvidia +4.4% to $140.81; Broadcom +2.8%, per closing reports"
-        },
-        {
-          "label": "Small caps and volatility",
-          "value": "Russell 2000 about 2,688.78 (+0.45%); VIX about 15.68, down roughly 9.6%, per closing reports"
-        }
-      ],
-      "key_finding": "The Dow held above 50,000 into the close, so Tuesday's chip selloff was retraced in one session; Thursday's 1 p.m. ET early close will show whether the rebound carries on thin holiday volume.",
-      "sources": [
-        {
-          "title": "Nasdaq market close report, Wednesday December 23, 2026",
-          "url": "https://ndaq.com/market-close-wednesday-december-23-2026/"
-        },
-        {
-          "title": "Audited Traders on the December 23 close (Yahoo Finance data)",
-          "url": "https://auditedtraders.com/news/why-is-stock-market-up-today-december-23-dow-50000"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261223-1530-dow-50000-chip-recovery"
     }
   ],
-  "last_checked_at": "2026-12-24T07:32:01-05:00",
+  "last_checked_at": "2026-12-24T08:33:35-05:00",
   "last_check_status": "new_findings"
 }
