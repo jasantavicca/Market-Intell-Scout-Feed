@@ -1,8 +1,132 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T11:34:04-05:00",
-  "as_of_et": "December 24, 2026 at 11:34 AM UTC-05:00",
+  "generated_at": "2026-12-24T12:33:19-05:00",
+  "as_of_et": "December 24, 2026 at 12:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1230-ny-data-center-rules",
+      "observed_at": "2026-12-24T12:33:19-05:00",
+      "title": "New York signs expanded data-center restrictions",
+      "summary": "Governor Hochul signed legislation late December 23 expanding New York's data-center moratorium. The governor's announced compromise extends the pause for projects of at least 36 MW and calls for community investments of at least $1 million per MW. Changes to the signed legislation are expected in January; project-specific cost and schedule impacts remain uncertain.",
+      "tickers": [],
+      "sectors": [
+        "AI infrastructure",
+        "Utilities",
+        "Data-center power"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Policy",
+          "value": "Signed Dec 23; governor announcement Dec 24."
+        },
+        {
+          "label": "Announced compromise",
+          "value": "36 MW moratorium threshold; community investment of at least $1 million per MW."
+        },
+        {
+          "label": "Implementation",
+          "value": "Chapter amendments expected in January; final details pending."
+        }
+      ],
+      "key_finding": "Monitor final amendment language, permitting schedules and whether developers redirect capital to other states; no quantified issuer-specific impact established.",
+      "sources": [
+        {
+          "title": "Governor's announcement via Public",
+          "url": "https://pubt.io/view/54C1DEA3FDFAAEC121F1C615809A2B2DA50E3C96"
+        },
+        {
+          "title": "Politico independent reporting",
+          "url": "https://www.politico.com/news/2026/12/24/hochul-data-center-bill-01227491"
+        },
+        {
+          "title": "New York Public News Network",
+          "url": "https://www.wxxinews.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1230-lis-licensing",
+      "observed_at": "2026-12-24T12:33:19-05:00",
+      "title": "LIS Technologies gains 17% after limited NRC filing exemption",
+      "summary": "LIS Technologies announced December 24 that the Nuclear Regulatory Commission granted a temporary exemption permitting early submission of an environmental report for its proposed Tennessee facility. StockTitan reported shares up 17.20% at 11:33 AM ET. This is a procedural milestone, not a license or approval to operate.",
+      "tickers": [
+        "LIS"
+      ],
+      "sectors": [
+        "Nuclear fuel",
+        "Power infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Regular session",
+          "value": "LIS +17.20% at 11:33 AM ET, StockTitan."
+        },
+        {
+          "label": "Regulatory status",
+          "value": "Early environmental filing permitted; full licensing review remains pending."
+        }
+      ],
+      "key_finding": "Monitor the full licensing process, financing and commercial execution; a procedural exemption does not establish future production or earnings.",
+      "sources": [
+        {
+          "title": "Company announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/12/24/3427292/0/en/lis-technologies-inc-receives-exemption-grant-from-the-u-s-nuclear-regulatory-commission-for-early-environmental-report-submission-for-its-u-s-origin-laser-enrichment-technology-li.html"
+        },
+        {
+          "title": "StockTitan regular-session coverage",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1230-rare-earth-recovery",
+      "observed_at": "2026-12-24T12:33:19-05:00",
+      "title": "MP and USA Rare Earth recover most early losses as Critical Metals lags",
+      "summary": "StockTitan reported that from 10:01 to 11:33 AM ET, MP Materials' decline narrowed from 3.41% to 0.12% and USA Rare Earth's from 4.21% to 0.34%, while Critical Metals fell 6.60%. Reuters and Yahoo Finance reported the trade-truce extension and unresolved chip-export legislation. The exact later quotes are from one market-data provider.",
+      "tickers": [
+        "MP",
+        "USAR",
+        "CRML"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "11:33 AM ET",
+          "value": "MP -0.12%; USAR -0.34%; CRML -6.60%, StockTitan."
+        },
+        {
+          "label": "Policy",
+          "value": "Trade truce extended through July 10, 2027; proposed chip restrictions remain unresolved."
+        }
+      ],
+      "key_finding": "Watch official policy decisions and project funding; holiday-session price reversals do not establish changes in underlying business value.",
+      "sources": [
+        {
+          "title": "StockTitan regular-session snapshot",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        },
+        {
+          "title": "Reuters global markets",
+          "url": "https://www.lse.co.uk/news/global-markets-stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-xd4ve38har1vtdf.html"
+        },
+        {
+          "title": "Yahoo Finance market coverage",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261224-1130-rare-earth-truce-reversal"
+    },
     {
       "id": "scout-20261224-1130-gulf-export-clarification",
       "observed_at": "2026-12-24T11:34:04-05:00",
@@ -108,159 +232,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1030-whitefiber-cloud-warning",
-      "observed_at": "2026-12-24T10:30:32-05:00",
-      "title": "WhiteFiber falls about 20% premarket on cloud revenue warning and shelf filing",
-      "summary": "WhiteFiber disclosed December 23 that annualized cloud revenue at full deployment will be substantially below prior guidance as it shifts toward capital-light managed services and colocation. It registered up to $500 million in securities, including a $200 million at-the-market program. StockTitan reported shares down 20.07% at 9:02 AM ET; InsiderFinance reported a 20.56% decline at 9:18 AM.",
-      "tickers": [
-        "WYFI",
-        "BTBT"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Cloud services",
-        "Data-center financing"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket",
-          "value": "$7.29 (-20.56%) at 9:18 AM ET, InsiderFinance; StockTitan -20.07% at 9:02 AM."
-        },
-        {
-          "label": "Financing",
-          "value": "$500 million primary shelf includes $200 million ATM; neither primary nor resale shelf effective as of Dec 23."
-        },
-        {
-          "label": "Business outlook",
-          "value": "Lower expected cloud contracted value and annualized revenue; proposed capital savings depend on counterparties."
-        }
-      ],
-      "key_finding": "Watch contract renegotiations, customer prepayment refund exposure, funding and Q4 results. Shelf registration is not actual issuance; reduced capital requirements do not yet establish improved cash flow.",
-      "sources": [
-        {
-          "title": "WhiteFiber SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm"
-        },
-        {
-          "title": "StockTitan premarket report",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-        },
-        {
-          "title": "Benzinga market report",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427856/whitefiber-usa-rare-earth-realloys-and-other-big-stocks-moving-lower-in-thursdays-pre-market-session"
-        },
-        {
-          "title": "InsiderFinance premarket snapshot",
-          "url": "https://www.insiderfinance.io/premarket-movers"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1030-meta-glasses-appeal",
-      "observed_at": "2026-12-24T10:30:32-05:00",
-      "title": "Dutch court orders Meta smart-glasses sales halt; company plans appeal",
-      "summary": "The Amsterdam District Court ordered a halt to Meta smart-glasses sales in the Netherlands and restrictions on processing recordings of Dutch residents and using them for AI training. Noncompliance penalties begin January 18, at up to EUR100,000 per day capped at EUR10 million. Meta disputes the ruling and plans to appeal, according to AP and Dow Jones.",
-      "tickers": [
-        "META"
-      ],
-      "sectors": [
-        "AI software",
-        "Consumer electronics",
-        "Privacy regulation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Scope",
-          "value": "Interim Netherlands ruling, not an EU-wide sales prohibition."
-        },
-        {
-          "label": "Penalty",
-          "value": "EUR100,000 daily, capped at EUR10 million, beginning January 18, 2027."
-        },
-        {
-          "label": "Next step",
-          "value": "Meta says it plans to appeal; share-price impact not independently established."
-        }
-      ],
-      "key_finding": "Monitor appeal, privacy safeguards and any similar actions elsewhere. No quantified financial impact has been established.",
-      "sources": [
-        {
-          "title": "Dutch judiciary statement",
-          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
-        },
-        {
-          "title": "AP independent coverage",
-          "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
-        },
-        {
-          "title": "The Verge independent coverage",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-        },
-        {
-          "title": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-0930-saudi-energy-risk",
-      "observed_at": "2026-12-24T09:30:27-05:00",
-      "title": "Saudi energy infrastructure claims add to shipping risk despite lower crude",
-      "summary": "Saudi-led coalition confirmed an interception on Thursday; Houthi claims of attacks on Saudi energy facilities remain unconfirmed by Saudi authorities. Reuters reported Brent at $90.59 and WTI at $81.13 at 7:04 AM ET. No verified outage or loss of output has been established.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Market snapshot",
-          "value": "Brent $90.59; WTI $81.13 at 7:04 AM ET, Reuters."
-        },
-        {
-          "label": "Physical supply",
-          "value": "No confirmed new outage or quantified delivery loss in retrieved reports."
-        },
-        {
-          "label": "Security",
-          "value": "Coalition reported interception; claims of additional infrastructure attacks remain unconfirmed."
-        }
-      ],
-      "key_finding": "Monitor operator statements, verified export loadings, tanker arrivals and freight insurance; softer futures do not establish physical supply normalization.",
-      "sources": [
-        {
-          "title": "Reuters security reporting",
-          "url": "https://malaysia.news.yahoo.com/saudi-led-coalition-intercepts-houthi-024318566.html"
-        },
-        {
-          "title": "Anadolu independent coverage",
-          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-saudi-arabia/4169286"
-        },
-        {
-          "title": "Reuters crude update",
-          "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261224-0830-oman-shipping-risk"
     }
   ],
-  "last_checked_at": "2026-12-24T11:34:04-05:00",
+  "last_checked_at": "2026-12-24T12:33:19-05:00",
   "last_check_status": "new_findings"
 }

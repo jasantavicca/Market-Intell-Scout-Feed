@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "54dc9fcbac8745b58eebc43f9fb8ba01",
+  "started_at": "2026-12-24T12:32:37-05:00",
+  "completed_at": "2026-12-24T12:33:19-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "05c291c368310f8175e831b491590cfbb4b70380",
+  "feed_blob_sha": "fc0c92154fbedb9bc9576898dfe268efa9be84a3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-1230-ny-data-center-rules",
+      "url": "https://pubt.io/view/54C1DEA3FDFAAEC121F1C615809A2B2DA50E3C96",
+      "final_url": "https://pubt.io/view/54C1DEA3FDFAAEC121F1C615809A2B2DA50E3C96",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261224-1230-lis-licensing",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "final_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261224-1230-rare-earth-recovery",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "final_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
