@@ -1,144 +1,167 @@
 {
-  "base": "05c291c368310f8175e831b491590cfbb4b70380",
+  "base": "fb7df5f6b4195936a11a74661500befdfba8764a",
   "sweep": {
-    "slot": "2026-12-24T12:30:00-05:00",
+    "slot": "2026-12-24T13:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T12:32:37-05:00",
-    "completed_at": "2026-12-24T12:33:19-05:00",
+    "started_at": "2026-12-24T13:33:34-05:00",
+    "completed_at": "2026-12-24T13:34:18-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP, Reuters, Schwab and StockTitan chip and AI infrastructure performance, trade truce and unresolved export bill; selected NY infrastructure policy and rare-earth update.",
-      "software_networking": "Reviewed PANW Terra announcement, StockTitan Commerce buyout and WhiteFiber regular-session recovery; previous catalysts already reported, no distinct new software/networking announcement qualified.",
-      "power_grid": "Reviewed PJM capacity shortfall, watchdog proposal, New York governor announcement and independent reporting, LIS regulatory release and market snapshot; selected NY and LIS.",
-      "healthcare": "Reviewed RTTNews biotech movers, Nasdaq weekly regulatory roundup, StockTitan and prior CLRB/RLMD/ABVX items; no distinct new verified healthcare catalyst selected.",
-      "international": "Reviewed Reuters, AP, AFP and Yahoo Finance global markets and trade truce, Imperial Brands offer context and rare-earth relative moves; selected rare-earth update.",
-      "oil_shipping": "Reviewed Reuters morning oil, Dow Jones inventory and refinery details, AP and Barron's later quotes (Brent snapshots differ), Baker Hughes holiday rig count and insurance context; searched MARAD/UKMTO, Hormuz/Red Sea, tanker freight, pipeline/refinery, SPR, OFAC, CFTC, IEA and OPEC. No additional quantified physical-flow change or fresh comparable XLE/XOP quote verified; IEA current full report subscription-restricted. Prior Iraq clarification remains relevant.",
-      "macro_markets": "Reviewed AP, Reuters, Schwab, Yahoo Finance, StockTitan market breadth (SPY/RSP/IWM), Treasury yields and holiday early close. No new distinct macro catalyst qualified."
+      "semiconductors_ai": "Checked WSJ and Reuters trade-truce and chip restrictions coverage, IBD and AP market recap; no new enacted chip restriction established.",
+      "software_networking": "Checked StockTitan Commerce.com transaction and BlockBeats cloud/cybersecurity quotes; no distinct new catalyst beyond prior reports.",
+      "power_grid": "Checked PJM auction and Data Center Knowledge December 24 follow-up, StockTitan XPLR and LIS; prior themes already reported, no new binding development established.",
+      "healthcare": "Checked RTTNews biotech movers and industry coverage, Pharming release and 6-K coverage; selected ongoing manufacturing pause as newly surfaced risk.",
+      "international": "Checked Reuters European and Asian market coverage and rare-earth sector trading; truce extension already reported.",
+      "oil_shipping": "Checked Reuters Brent and WTI, UKMTO and MARAD Hormuz/Red Sea advisories, Bloomberg insurance and tanker risk, Reuters and Dow Jones EIA/API, refinery utilization and SPR, Baker Hughes rig count, IEA outlook, and Yahoo XLE/XOP snapshots. Searched freight, pipeline, OFAC, CFTC and OPEC; no newer verified indicator or quantified flow disruption obtained.",
+      "macro_markets": "Checked AP and MarketWatch early close, Schwab holiday schedule, WSJ yields, and StockNews.AI sector breadth. Exact index quotes differ in retrieved results; no claim of exact Nasdaq closing level."
     },
     "items": [
       {
-        "id": "scout-20261224-1230-ny-data-center-rules",
-        "observed_at": "2026-12-24T12:33:19-05:00",
-        "title": "New York signs expanded data-center restrictions",
-        "summary": "Governor Hochul signed legislation late December 23 expanding New York's data-center moratorium. The governor's announced compromise extends the pause for projects of at least 36 MW and calls for community investments of at least $1 million per MW. Changes to the signed legislation are expected in January; project-specific cost and schedule impacts remain uncertain.",
-        "tickers": [],
+        "id": "scout-20261224-1330-holiday-close",
+        "observed_at": "2026-12-24T13:34:18-05:00",
+        "title": "Dow gains about 430 points in shortened Christmas Eve session",
+        "summary": "The Associated Press reported the Dow up 0.9%, S&P 500 up 0.7% and Nasdaq Composite up 0.6% at Thursday's early close. MarketWatch independently reported a roughly 430-point Dow advance and gains across all three indexes. The trade-truce extension supported sentiment; holiday liquidity and unresolved chip restrictions limit the conclusions that can be drawn from this session.",
+        "tickers": [
+          "SPY",
+          "QQQ",
+          "DIA",
+          "IWM"
+        ],
         "sectors": [
-          "AI infrastructure",
-          "Utilities",
-          "Data-center power"
+          "Macro and markets",
+          "Semiconductors"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Policy",
-            "value": "Signed Dec 23; governor announcement Dec 24."
+            "label": "1 PM ET close, AP",
+            "value": "Dow +0.9%, S&P 500 +0.7%, Nasdaq +0.6%, Russell 2000 +0.5%. Exact Nasdaq levels differ across retrieved sources."
           },
           {
-            "label": "Announced compromise",
-            "value": "36 MW moratorium threshold; community investment of at least $1 million per MW."
+            "label": "Dow move",
+            "value": "Approximately +430 points, MarketWatch; AP reported 50,539.15."
           },
           {
-            "label": "Implementation",
-            "value": "Chapter amendments expected in January; final details pending."
+            "label": "Weekly performance",
+            "value": "S&P 500 +1.8%, AP; regular trading resumes Dec 28."
           }
         ],
-        "key_finding": "Monitor final amendment language, permitting schedules and whether developers redirect capital to other states; no quantified issuer-specific impact established.",
+        "key_finding": "Watch whether breadth and gains persist on normal volume next week, and monitor yields and unresolved chip-export rules. Holiday gains do not establish a sustained rally.",
         "sources": [
           {
-            "title": "Governor's announcement via Public",
-            "url": "https://pubt.io/view/54C1DEA3FDFAAEC121F1C615809A2B2DA50E3C96"
+            "title": "Associated Press closing recap",
+            "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
           },
           {
-            "title": "Politico independent reporting",
-            "url": "https://www.politico.com/news/2026/12/24/hochul-data-center-bill-01227491"
+            "title": "MarketWatch closing coverage",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/dow-ends-up-430-points-s-p-500-and-nasdaq-finish-higher-to-kick-off-santa-claus-rally-period-cPlKFpVSl8UCyS2cQpeK"
           },
           {
-            "title": "New York Public News Network",
-            "url": "https://www.wxxinews.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+            "title": "Schwab holiday schedule",
+            "url": "https://www.schwab.com/node/49676"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261224-1230-lis-licensing",
-        "observed_at": "2026-12-24T12:33:19-05:00",
-        "title": "LIS Technologies gains 17% after limited NRC filing exemption",
-        "summary": "LIS Technologies announced December 24 that the Nuclear Regulatory Commission granted a temporary exemption permitting early submission of an environmental report for its proposed Tennessee facility. StockTitan reported shares up 17.20% at 11:33 AM ET. This is a procedural milestone, not a license or approval to operate.",
+        "id": "scout-20261224-1330-oil-equity-divergence",
+        "observed_at": "2026-12-24T13:34:18-05:00",
+        "title": "Energy shares hold gains despite softer crude ahead of holiday",
+        "summary": "Reuters reported Brent at $90.53 and WTI at $80.88 at 11:24 AM ET, both lower. Yahoo Finance subsequently showed XLE and XOP above Wednesday's close. A separate UKMTO warning reported another tanker incident off Oman; no environmental impact was reported. The equity and crude observations are not synchronized and do not establish additional physical supply losses.",
         "tickers": [
-          "LIS"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Nuclear fuel",
-          "Power infrastructure"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Regular session",
-            "value": "LIS +17.20% at 11:33 AM ET, StockTitan."
+            "label": "Reuters futures snapshot, 11:24 AM ET",
+            "value": "Brent $90.53 (-0.1%); WTI $80.88 (-0.5%)."
           },
           {
-            "label": "Regulatory status",
-            "value": "Early environmental filing permitted; full licensing review remains pending."
+            "label": "Late-session equity snapshots",
+            "value": "XLE $62.02 (+0.77%) at 12:50 PM ET; XOP $165.23 (+1.00%) at 12:35 PM ET, Yahoo Finance."
+          },
+          {
+            "label": "Shipping",
+            "value": "UKMTO warning 268-26 reports a separate tanker incident on Dec 24; no new volume loss quantified."
           }
         ],
-        "key_finding": "Monitor the full licensing process, financing and commercial execution; a procedural exemption does not establish future production or earnings.",
+        "key_finding": "Monitor actual loadings and deliveries, insurance costs, freight and next inventory report; do not interpret relative equity strength as confirmation of a supply disruption.",
         "sources": [
           {
-            "title": "Company announcement",
-            "url": "https://www.globenewswire.com/news-release/2026/12/24/3427292/0/en/lis-technologies-inc-receives-exemption-grant-from-the-u-s-nuclear-regulatory-commission-for-early-environmental-report-submission-for-its-u-s-origin-laser-enrichment-technology-li.html"
+            "title": "Reuters oil report via GV Wire",
+            "url": "https://gvwire.com/2026/12/24/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain/"
           },
           {
-            "title": "StockTitan regular-session coverage",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261224-1230-rare-earth-recovery",
-        "observed_at": "2026-12-24T12:33:19-05:00",
-        "title": "MP and USA Rare Earth recover most early losses as Critical Metals lags",
-        "summary": "StockTitan reported that from 10:01 to 11:33 AM ET, MP Materials' decline narrowed from 3.41% to 0.12% and USA Rare Earth's from 4.21% to 0.34%, while Critical Metals fell 6.60%. Reuters and Yahoo Finance reported the trade-truce extension and unresolved chip-export legislation. The exact later quotes are from one market-data provider.",
-        "tickers": [
-          "MP",
-          "USAR",
-          "CRML"
-        ],
-        "sectors": [
-          "Critical minerals",
-          "International markets"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "11:33 AM ET",
-            "value": "MP -0.12%; USAR -0.34%; CRML -6.60%, StockTitan."
+            "title": "UKMTO warning",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf"
           },
           {
-            "label": "Policy",
-            "value": "Trade truce extended through July 10, 2027; proposed chip restrictions remain unresolved."
-          }
-        ],
-        "key_finding": "Watch official policy decisions and project funding; holiday-session price reversals do not establish changes in underlying business value.",
-        "sources": [
-          {
-            "title": "StockTitan regular-session snapshot",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+            "title": "Yahoo Finance XLE",
+            "url": "https://finance.yahoo.com/quote/XLE/history/"
           },
           {
-            "title": "Reuters global markets",
-            "url": "https://www.lse.co.uk/news/global-markets-stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-xd4ve38har1vtdf.html"
+            "title": "Yahoo Finance XOP",
+            "url": "https://finance.yahoo.com/quote/XOP/history/"
           },
           {
-            "title": "Yahoo Finance market coverage",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+            "title": "Bloomberg insurance coverage via gCaptain",
+            "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261224-1130-rare-earth-truce-reversal"
+        "supersedes": "scout-20261224-1130-gulf-export-clarification"
+      },
+      {
+        "id": "scout-20261224-1330-pharming-supply",
+        "observed_at": "2026-12-24T13:34:18-05:00",
+        "title": "Pharming maintains RUCONEST manufacturing pause; January update expected",
+        "summary": "Pharming disclosed December 23 that RUCONEST manufacturing remains paused while it works with its third-party facility to requalify the process. The company expects an update by mid-January on a possible restart and release of held inventory. RTTNews covered the development Thursday. No confirmed restart date or current share-price reaction was established.",
+        "tickers": [
+          "PHAR"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biotechnology"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Manufacturing",
+            "value": "Pause ongoing; FDA notified, according to company."
+          },
+          {
+            "label": "Next milestone",
+            "value": "Mid-January 2027 update on investigation, possible restart and held inventory."
+          },
+          {
+            "label": "Market reaction",
+            "value": "No verified contemporaneous quote obtained."
+          }
+        ],
+        "key_finding": "Monitor regulatory communication, qualified manufacturing restart, supply continuity and revenue exposure; the January update is not a commitment to restart.",
+        "sources": [
+          {
+            "title": "Pharming release",
+            "url": "https://rss.globenewswire.com/news-release/2026/12/23/3427012/0/en/pharming-provides-update-on-ruconest-manufacturing-and-u-s-supply.html"
+          },
+          {
+            "title": "6-K filing summary",
+            "url": "https://www.stocktitan.net/sec-filings/PHAR/6-k-pharming-group-n-v-current-report-foreign-issuer-aeb047266f3a.html"
+          },
+          {
+            "title": "RTTNews industry coverage",
+            "url": "https://www.rttnews.com/CONTENT/IndustryNews.aspx?Industry=Biotechnology+%26+Drugs"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
