@@ -1,8 +1,93 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T14:30:27-05:00",
-  "as_of_et": "December 24, 2026 at 02:30 PM UTC-05:00",
+  "generated_at": "2026-12-24T15:34:19-05:00",
+  "as_of_et": "December 24, 2026 at 03:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-1530-generac-grid-rule",
+      "observed_at": "2026-12-24T15:34:19-05:00",
+      "title": "Generac gains about 7% as proposed DOE grid review excludes standalone backup systems",
+      "summary": "Generac shares rose about 7% near Thursday's early close after analysts highlighted the scope of DOE's December 23 proposed foreign grid-equipment review. Standalone backup systems serving only on-site needs and not bulk-power functions are outside the proposal's scope. This could reduce procurement uncertainty for data-center generators, but it is not a final rule and supplier reviews could still delay grid-connected equipment.",
+      "tickers": [
+        "GNRC",
+        "AMZN"
+      ],
+      "sectors": [
+        "Power and grid",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:59 PM ET snapshot",
+          "value": "GNRC up about 7%, Stocktwits via Yahoo Finance; separate 11:34 AM report also cited a 7% rise."
+        },
+        {
+          "label": "Regulatory status",
+          "value": "Proposed risk-based review, not final; 60-day comment period following Federal Register publication."
+        }
+      ],
+      "key_finding": "Monitor the final definition of bulk-power functions, comment period, generator deliveries and order conversion; grid-connected installations may remain exposed to review delays.",
+      "sources": [
+        {
+          "title": "DOE primary announcement",
+          "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
+        },
+        {
+          "title": "Stocktwits via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/generac-bulk-power-overhang-over-175931386.html"
+        },
+        {
+          "title": "Crypto Briefing market report",
+          "url": "https://cryptobriefing.com/generac-shares-doe-backup-generator-exemption/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261224-1530-india-equity-divergence",
+      "observed_at": "2026-12-24T15:34:19-05:00",
+      "title": "India equities fall nearly 1% despite broader global holiday rally",
+      "summary": "India's Nifty 50 fell 0.96% and Sensex fell 0.95% Thursday, contrasting with gains in major U.S. and Asian indexes. Local reporting identified broad selling led by IT and consumer staples, with U.S. rate-hike expectations and elevated oil prices weighing on sentiment. The divergence highlights sensitivity to global financing costs and imported energy, rather than a verified deterioration in company fundamentals.",
+      "tickers": [
+        "FLIN",
+        "INDA"
+      ],
+      "sectors": [
+        "International markets",
+        "Software",
+        "Macro and markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "India market close",
+          "value": "Nifty 50 25,280.40 (-0.96%); Sensex 82,179.20 (-0.95%), Moneycontrol and Business Standard."
+        },
+        {
+          "label": "Sector pressure",
+          "value": "Nifty IT down 2.4%, Financial Express; all constituents fell."
+        }
+      ],
+      "key_finding": "Watch foreign portfolio flows, rupee, crude and U.S. rate expectations after holiday trading; one low-volume session is not a sustained rotation signal.",
+      "sources": [
+        {
+          "title": "Moneycontrol closing report",
+          "url": "https://www.moneycontrol.com/news/business/stocks/taking-stock-no-santa-rally-on-d-st-sensex-plunges-786-pts-nifty-below-25-300-14110859.html"
+        },
+        {
+          "title": "Business Standard closing report",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+        },
+        {
+          "title": "Financial Express sector close",
+          "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-us-markets-nikkei-kospi-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-4418233/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-1430-chip-bill-signature-intent",
       "observed_at": "2026-12-24T14:30:27-05:00",
@@ -152,107 +237,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1330-oil-equity-divergence",
-      "observed_at": "2026-12-24T13:34:18-05:00",
-      "title": "Energy shares hold gains despite softer crude ahead of holiday",
-      "summary": "Reuters reported Brent at $90.53 and WTI at $80.88 at 11:24 AM ET, both lower. Yahoo Finance subsequently showed XLE and XOP above Wednesday's close. A separate UKMTO warning reported another tanker incident off Oman; no environmental impact was reported. The equity and crude observations are not synchronized and do not establish additional physical supply losses.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Reuters futures snapshot, 11:24 AM ET",
-          "value": "Brent $90.53 (-0.1%); WTI $80.88 (-0.5%)."
-        },
-        {
-          "label": "Late-session equity snapshots",
-          "value": "XLE $62.02 (+0.77%) at 12:50 PM ET; XOP $165.23 (+1.00%) at 12:35 PM ET, Yahoo Finance."
-        },
-        {
-          "label": "Shipping",
-          "value": "UKMTO warning 268-26 reports a separate tanker incident on Dec 24; no new volume loss quantified."
-        }
-      ],
-      "key_finding": "Monitor actual loadings and deliveries, insurance costs, freight and next inventory report; do not interpret relative equity strength as confirmation of a supply disruption.",
-      "sources": [
-        {
-          "title": "Reuters oil report via GV Wire",
-          "url": "https://gvwire.com/2026/12/24/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain/"
-        },
-        {
-          "title": "UKMTO warning",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf"
-        },
-        {
-          "title": "Yahoo Finance XLE",
-          "url": "https://finance.yahoo.com/quote/XLE/history/"
-        },
-        {
-          "title": "Yahoo Finance XOP",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        },
-        {
-          "title": "Bloomberg insurance coverage via gCaptain",
-          "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261224-1130-gulf-export-clarification"
-    },
-    {
-      "id": "scout-20261224-1330-pharming-supply",
-      "observed_at": "2026-12-24T13:34:18-05:00",
-      "title": "Pharming maintains RUCONEST manufacturing pause; January update expected",
-      "summary": "Pharming disclosed December 23 that RUCONEST manufacturing remains paused while it works with its third-party facility to requalify the process. The company expects an update by mid-January on a possible restart and release of held inventory. RTTNews covered the development Thursday. No confirmed restart date or current share-price reaction was established.",
-      "tickers": [
-        "PHAR"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Manufacturing",
-          "value": "Pause ongoing; FDA notified, according to company."
-        },
-        {
-          "label": "Next milestone",
-          "value": "Mid-January 2027 update on investigation, possible restart and held inventory."
-        },
-        {
-          "label": "Market reaction",
-          "value": "No verified contemporaneous quote obtained."
-        }
-      ],
-      "key_finding": "Monitor regulatory communication, qualified manufacturing restart, supply continuity and revenue exposure; the January update is not a commitment to restart.",
-      "sources": [
-        {
-          "title": "Pharming release",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/23/3427012/0/en/pharming-provides-update-on-ruconest-manufacturing-and-u-s-supply.html"
-        },
-        {
-          "title": "6-K filing summary",
-          "url": "https://www.stocktitan.net/sec-filings/PHAR/6-k-pharming-group-n-v-current-report-foreign-issuer-aeb047266f3a.html"
-        },
-        {
-          "title": "RTTNews industry coverage",
-          "url": "https://www.rttnews.com/CONTENT/IndustryNews.aspx?Industry=Biotechnology+%26+Drugs"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T14:30:27-05:00",
+  "last_checked_at": "2026-12-24T15:34:19-05:00",
   "last_check_status": "new_findings"
 }

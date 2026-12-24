@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "531a5291240849fb9f5fe54bf583c3e2",
+  "started_at": "2026-12-24T15:33:52-05:00",
+  "completed_at": "2026-12-24T15:34:19-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "323a28710afedd1386d31ec4c29bc5e9931ded65",
+  "feed_blob_sha": "5f0b14038b64b51eec42125e9766ebfe80279ed1",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-1530-generac-grid-rule",
+      "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+      "final_url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261224-1530-india-equity-divergence",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+      "final_url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
