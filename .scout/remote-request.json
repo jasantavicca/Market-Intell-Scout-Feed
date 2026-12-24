@@ -1,84 +1,107 @@
 {
-  "base": "56b4b0643a6ad04ea457b82bb52b63d8bb9bd147",
+  "base": "05c291c368310f8175e831b491590cfbb4b70380",
   "sweep": {
-    "slot": "2026-12-24T11:30:00-05:00",
+    "slot": "2026-12-24T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T11:33:15-05:00",
-    "completed_at": "2026-12-24T11:34:04-05:00",
+    "started_at": "2026-12-24T12:32:37-05:00",
+    "completed_at": "2026-12-24T12:33:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and AP on chip-export legislation, Nvidia and broader chip gains, Nexqual on active AI stocks and WhiteFiber warning already in feed; no new enacted restriction identified.",
-      "software_networking": "Checked Palo Alto Terra acquisition announcement, Rapid7 and Arqit coverage, and current software movers; Meta ruling already in feed; no distinct new verified catalyst identified.",
-      "power_grid": "Checked PJM capacity shortfall and watchdog comments, S&P Global utility financing structures, XPLR transaction and Generac move without identified catalyst; no fresh binding policy identified.",
-      "healthcare": "Reviewed StockTitan biotech movers, Abivax already in feed, FDA decision calendar and Gilead and Mineralys approvals dated Dec 22 and Dec 21; no new milestone identified since prior sweep.",
-      "international": "Reviewed Reuters Asia and Europe and global market coverage, Yahoo Finance and MarketWatch rare-earth reactions and Nexqual regular-session snapshot; selected rare-earth reversal.",
-      "oil_shipping": "Reviewed Reuters and Dow Jones Brent/WTI, XLE and XOP timestamped quotes, MARAD Red Sea and Gulf advisories, UKMTO correction, IMO incidents, Iraq conflicting export reports, commodity freight coverage, EIA crude and refined products, Baker Hughes Dec 23 rig count and MEES IEA/OPEC balance discussion. Searched OFAC, SPR, pipeline and CFTC updates without establishing a new verified development. Selected export-status clarification.",
-      "macro_markets": "Reviewed Reuters 10:29 AM ET global market report, AP first half-hour snapshot, Schwab holiday schedule, StockNews sector and index snapshot, VIX and Treasury yield coverage; broad gains in thin holiday trade, no separate material macro catalyst selected."
+      "semiconductors_ai": "Reviewed AP, Reuters, Schwab and StockTitan chip and AI infrastructure performance, trade truce and unresolved export bill; selected NY infrastructure policy and rare-earth update.",
+      "software_networking": "Reviewed PANW Terra announcement, StockTitan Commerce buyout and WhiteFiber regular-session recovery; previous catalysts already reported, no distinct new software/networking announcement qualified.",
+      "power_grid": "Reviewed PJM capacity shortfall, watchdog proposal, New York governor announcement and independent reporting, LIS regulatory release and market snapshot; selected NY and LIS.",
+      "healthcare": "Reviewed RTTNews biotech movers, Nasdaq weekly regulatory roundup, StockTitan and prior CLRB/RLMD/ABVX items; no distinct new verified healthcare catalyst selected.",
+      "international": "Reviewed Reuters, AP, AFP and Yahoo Finance global markets and trade truce, Imperial Brands offer context and rare-earth relative moves; selected rare-earth update.",
+      "oil_shipping": "Reviewed Reuters morning oil, Dow Jones inventory and refinery details, AP and Barron's later quotes (Brent snapshots differ), Baker Hughes holiday rig count and insurance context; searched MARAD/UKMTO, Hormuz/Red Sea, tanker freight, pipeline/refinery, SPR, OFAC, CFTC, IEA and OPEC. No additional quantified physical-flow change or fresh comparable XLE/XOP quote verified; IEA current full report subscription-restricted. Prior Iraq clarification remains relevant.",
+      "macro_markets": "Reviewed AP, Reuters, Schwab, Yahoo Finance, StockTitan market breadth (SPY/RSP/IWM), Treasury yields and holiday early close. No new distinct macro catalyst qualified."
     },
     "items": [
       {
-        "id": "scout-20261224-1130-gulf-export-clarification",
-        "observed_at": "2026-12-24T11:34:04-05:00",
-        "title": "Iraqi export halt reports disputed as Gulf shipping risk persists",
-        "summary": "Reuters reported Thursday that four port and industry sources said southern Iraqi oil exports continued despite Wednesday's tanker attacks, contradicting an earlier security-source report of a halt. Iraq's oil ministry spokesman also said exports continued. UKMTO separately corrected an Oman incident report: a tug, rather than its attached tanker, was struck. Shipping delays remain possible, but a sustained export loss is not established.",
-        "tickers": [
-          "XLE",
-          "XOP"
-        ],
+        "id": "scout-20261224-1230-ny-data-center-rules",
+        "observed_at": "2026-12-24T12:33:19-05:00",
+        "title": "New York signs expanded data-center restrictions",
+        "summary": "Governor Hochul signed legislation late December 23 expanding New York's data-center moratorium. The governor's announced compromise extends the pause for projects of at least 36 MW and calls for community investments of at least $1 million per MW. Changes to the signed legislation are expected in January; project-specific cost and schedule impacts remain uncertain.",
+        "tickers": [],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "AI infrastructure",
+          "Utilities",
+          "Data-center power"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Iraq export status",
-            "value": "Reuters and Iraqi oil ministry spokesman report continued crude exports; Al Jazeera reported a halt on Dec 23."
+            "label": "Policy",
+            "value": "Signed Dec 23; governor announcement Dec 24."
           },
           {
-            "label": "Oman correction",
-            "value": "UKMTO warning 267-26 update 001 identifies a tug, not the tanker, as the damaged vessel."
+            "label": "Announced compromise",
+            "value": "36 MW moratorium threshold; community investment of at least $1 million per MW."
           },
           {
-            "label": "Energy equities",
-            "value": "XLE $62 (+0.75%) at 10:02 AM ET, Twelve Data; XOP $165.17 (+0.97%) at 10:30:46 AM ET, Yahoo Finance. Different observation times."
+            "label": "Implementation",
+            "value": "Chapter amendments expected in January; final details pending."
           }
         ],
-        "key_finding": "Watch verified terminal loadings, tanker arrivals, insurance and freight. Conflicting reports and thin holiday trading make price moves unreliable evidence of physical supply losses.",
+        "key_finding": "Monitor final amendment language, permitting schedules and whether developers redirect capital to other states; no quantified issuer-specific impact established.",
         "sources": [
           {
-            "title": "Reuters on Iraqi export operations",
-            "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
+            "title": "Governor's announcement via Public",
+            "url": "https://pubt.io/view/54C1DEA3FDFAAEC121F1C615809A2B2DA50E3C96"
           },
           {
-            "title": "Shafaq News quoting Iraqi oil ministry spokesman",
-            "url": "https://shafaq.com/en/Economy/Iraqi-oil-exports-continue-despite-Basra-tanker-attacks-5"
+            "title": "Politico independent reporting",
+            "url": "https://www.politico.com/news/2026/12/24/hochul-data-center-bill-01227491"
           },
           {
-            "title": "Al Jazeera earlier halt report",
-            "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-          },
-          {
-            "title": "UKMTO correction reported by Reuters",
-            "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
-          },
-          {
-            "title": "XLE quote",
-            "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
-          },
-          {
-            "title": "XOP quote",
-            "url": "https://finance.yahoo.com/quote/XOP/history/"
+            "title": "New York Public News Network",
+            "url": "https://www.wxxinews.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261224-1130-rare-earth-truce-reversal",
-        "observed_at": "2026-12-24T11:34:04-05:00",
-        "title": "Rare-earth stocks remain volatile after U.S.-China trade truce extension",
-        "summary": "MarketWatch reported MP Materials down roughly 5.4% and USA Rare Earth down more than 9% early Thursday after the trade truce extension. Nexqual's 10:24 AM ET snapshot showed USA Rare Earth down 2.29% and Critical Metals down 5.73%. The six-month extension reduces immediate export-restriction fears, but proposed U.S. chip curbs remain unresolved.",
+        "id": "scout-20261224-1230-lis-licensing",
+        "observed_at": "2026-12-24T12:33:19-05:00",
+        "title": "LIS Technologies gains 17% after limited NRC filing exemption",
+        "summary": "LIS Technologies announced December 24 that the Nuclear Regulatory Commission granted a temporary exemption permitting early submission of an environmental report for its proposed Tennessee facility. StockTitan reported shares up 17.20% at 11:33 AM ET. This is a procedural milestone, not a license or approval to operate.",
+        "tickers": [
+          "LIS"
+        ],
+        "sectors": [
+          "Nuclear fuel",
+          "Power infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Regular session",
+            "value": "LIS +17.20% at 11:33 AM ET, StockTitan."
+          },
+          {
+            "label": "Regulatory status",
+            "value": "Early environmental filing permitted; full licensing review remains pending."
+          }
+        ],
+        "key_finding": "Monitor the full licensing process, financing and commercial execution; a procedural exemption does not establish future production or earnings.",
+        "sources": [
+          {
+            "title": "Company announcement",
+            "url": "https://www.globenewswire.com/news-release/2026/12/24/3427292/0/en/lis-technologies-inc-receives-exemption-grant-from-the-u-s-nuclear-regulatory-commission-for-early-environmental-report-submission-for-its-u-s-origin-laser-enrichment-technology-li.html"
+          },
+          {
+            "title": "StockTitan regular-session coverage",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261224-1230-rare-earth-recovery",
+        "observed_at": "2026-12-24T12:33:19-05:00",
+        "title": "MP and USA Rare Earth recover most early losses as Critical Metals lags",
+        "summary": "StockTitan reported that from 10:01 to 11:33 AM ET, MP Materials' decline narrowed from 3.41% to 0.12% and USA Rare Earth's from 4.21% to 0.34%, while Critical Metals fell 6.60%. Reuters and Yahoo Finance reported the trade-truce extension and unresolved chip-export legislation. The exact later quotes are from one market-data provider.",
         "tickers": [
           "MP",
           "USAR",
@@ -86,41 +109,36 @@
         ],
         "sectors": [
           "Critical minerals",
-          "Semiconductors",
           "International markets"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket",
-            "value": "MP roughly -5%; USAR and CRML approximately -8%, Yahoo Finance 8:51 AM ET report."
+            "label": "11:33 AM ET",
+            "value": "MP -0.12%; USAR -0.34%; CRML -6.60%, StockTitan."
           },
           {
-            "label": "10:24 AM ET snapshot",
-            "value": "USAR $5.69 (-2.29%); CRML $2.72 (-5.73%), Nexqual."
+            "label": "Policy",
+            "value": "Trade truce extended through July 10, 2027; proposed chip restrictions remain unresolved."
           }
         ],
-        "key_finding": "Watch official export rules, project financing and commercial production milestones; the policy-driven volatility does not establish any change in underlying mine economics.",
+        "key_finding": "Watch official policy decisions and project funding; holiday-session price reversals do not establish changes in underlying business value.",
         "sources": [
           {
-            "title": "MarketWatch rare-earth coverage",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/rare-earth-stocks-slide-on-extension-of-u-s-china-trade-truce-AoFesLc9LykI91B5RgqV"
+            "title": "StockTitan regular-session snapshot",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+          },
+          {
+            "title": "Reuters global markets",
+            "url": "https://www.lse.co.uk/news/global-markets-stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-xd4ve38har1vtdf.html"
           },
           {
             "title": "Yahoo Finance market coverage",
-            "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html"
-          },
-          {
-            "title": "Nexqual intraday snapshot",
-            "url": "https://nexqual.com/discover/movers"
-          },
-          {
-            "title": "Reuters trade truce context",
-            "url": "https://live.euronext.com/en/financial-news/us-china-trade-truce-lends-christmas-lift-stocks"
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261224-1130-rare-earth-truce-reversal"
       }
     ]
   }
