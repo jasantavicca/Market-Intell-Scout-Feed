@@ -1,118 +1,101 @@
 {
-  "base": "cc6f4642fe51265c1dabe1dd75ab7add1aeb1498",
+  "base": "323a28710afedd1386d31ec4c29bc5e9931ded65",
   "sweep": {
-    "slot": "2026-12-24T14:30:00-05:00",
+    "slot": "2026-12-24T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T14:30:02-05:00",
-    "completed_at": "2026-12-24T14:30:27-05:00",
+    "started_at": "2026-12-24T15:33:52-05:00",
+    "completed_at": "2026-12-24T15:34:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and AP market reports, CBS/NBC signature-intent reporting, Yahoo Finance and StockTitan late-session reversal; selected material policy development.",
-      "software_networking": "Reviewed Palo Alto Terra announcement and TechCrunch coverage, Fortra/Shinobi and WhiteFiber contract guidance and financing coverage; no distinct newer catalyst selected.",
-      "power_grid": "Reviewed XPLR/Ares primary announcement and RTTNews price reaction, PJM auction search and existing NY data-center and LIS findings; XPLR previously covered, no distinct newer event selected.",
-      "healthcare": "Reviewed RTTNews biotech roundups, FDA decision calendar, Relmada SEC filing, Pharming existing finding and same-day biotech summaries; no distinct new material catalyst selected.",
-      "international": "Reviewed Reuters European close, Asia and truce reports, AP and rare-earth stock reversal; included export-policy interaction in chip finding.",
-      "oil_shipping": "Reviewed Reuters futures snapshots, MARAD alerts, UKMTO-related reporting and Windward, Kpler primary transit counts, EIA/SPR and refinery figures, Baker Hughes, IEA and EIA outlook, and XLE/XOP quote history. Searched tanker freight, insurance, OFAC, pipeline, CFTC and OPEC updates; no fresh comparable close or newly quantified supply loss verified. Selected transit-data interpretation.",
-      "macro_markets": "Reviewed AP and Reuters shortened-session close, StockTitan equal-weight and small-cap snapshots, Schwab and Nasdaq coverage of yields, volatility and holiday liquidity; index close already in feed."
+      "semiconductors_ai": "Reviewed Schwab/AP closing reports, chip-export signature-intent and Synopsys/Cadence AI competition coverage; no newly confirmed enactment or distinct material development since prior feed.",
+      "software_networking": "Checked Palo Alto Terra acquisition announcement and EDA software competition reporting; prior announcements and no distinct newer catalyst selected.",
+      "power_grid": "Reviewed DOE December 23 risk-based bulk-power rule proposal and December 24 Generac market reaction from multiple reports; selected.",
+      "healthcare": "Reviewed RTTNews December 24 weekly FDA, clinical and licensing roundup and previously published Pharming supply item; no distinct new afternoon catalyst selected.",
+      "international": "Reviewed India local closing reports, Reuters rate context, Asian market and U.S.-China coverage; selected India divergence.",
+      "oil_shipping": "Reviewed Reuters and Bloomberg Hormuz/shipping reports, DTN inventory and crude snapshots, WSJ holiday settlement coverage and searches for UKMTO, MARAD, EIA and OFAC updates; no verified incremental physical-flow loss or distinct new advisory found.",
+      "macro_markets": "Reviewed AP and Yahoo closing reports, MarketWatch rates, Nasdaq breadth and VIX context and holiday hours; no distinct new macro catalyst selected."
     },
     "items": [
       {
-        "id": "scout-20261224-1430-chip-bill-signature-intent",
-        "observed_at": "2026-12-24T14:30:27-05:00",
-        "title": "Trump says he will sign chip-export bill; rare-earth shares reverse losses",
-        "summary": "President Trump told NBC News he intends to sign the Export Controls Modernization Act, despite potential trade consequences. Reuters reported the decision and noted that the extended trade truce does not cover export controls. StockTitan reported a late-session reversal in rare-earth shares after the interview. The bill has not yet been signed in the retrieved reports, and Chinese retaliation remains prospective.",
+        "id": "scout-20261224-1530-generac-grid-rule",
+        "observed_at": "2026-12-24T15:34:19-05:00",
+        "title": "Generac gains about 7% as proposed DOE grid review excludes standalone backup systems",
+        "summary": "Generac shares rose about 7% near Thursday's early close after analysts highlighted the scope of DOE's December 23 proposed foreign grid-equipment review. Standalone backup systems serving only on-site needs and not bulk-power functions are outside the proposal's scope. This could reduce procurement uncertainty for data-center generators, but it is not a final rule and supplier reviews could still delay grid-connected equipment.",
         "tickers": [
-          "NVDA",
-          "AMD",
-          "ASML",
-          "MP",
-          "USAR",
-          "CRML"
+          "GNRC",
+          "AMZN"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "Critical minerals",
-          "International markets"
+          "Power and grid",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
             "label": "12:59 PM ET snapshot",
-            "value": "USAR +4.73%, MP +3.78%, CRML +2.08%; all were negative at 12:37 PM ET, StockTitan."
+            "value": "GNRC up about 7%, Stocktwits via Yahoo Finance; separate 11:34 AM report also cited a 7% rise."
           },
           {
-            "label": "Chip sector",
-            "value": "Philadelphia Semiconductor Index fell 4.4% for the week, Reuters closing report."
-          },
-          {
-            "label": "Policy status",
-            "value": "Intent to sign announced; enactment and implementation not verified."
+            "label": "Regulatory status",
+            "value": "Proposed risk-based review, not final; 60-day comment period following Federal Register publication."
           }
         ],
-        "key_finding": "Monitor actual signature, implementation notices and Chinese countermeasures. Exposure to China and domestic critical-mineral financing are distinct risks; the late rally does not establish new earnings.",
+        "key_finding": "Monitor the final definition of bulk-power functions, comment period, generator deliveries and order conversion; grid-connected installations may remain exposed to review delays.",
         "sources": [
           {
-            "title": "Reuters policy report",
-            "url": "https://www.marketscreener.com/news/trump-to-sign-china-ai-chip-crackdown-bill-despite-retaliation-threat-ce7959dbdb8dff23"
+            "title": "DOE primary announcement",
+            "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric"
           },
           {
-            "title": "CBS News report",
-            "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+            "title": "Stocktwits via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/generac-bulk-power-overhang-over-175931386.html"
           },
           {
-            "title": "StockTitan late-session snapshots",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-          },
-          {
-            "title": "Reuters closing market report",
-            "url": "https://ca.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+            "title": "Crypto Briefing market report",
+            "url": "https://cryptobriefing.com/generac-shares-doe-backup-generator-exemption/"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261224-1430-hormuz-transit-comparison",
-        "observed_at": "2026-12-24T14:30:27-05:00",
-        "title": "Hormuz transit data show why preliminary counts need caution",
-        "summary": "MarineTraffic/Kpler recorded 126 preliminary Hormuz crossings for December 14–20, up 5% versus 120 at the comparable reporting stage but down 41.4% versus the prior week's revised 215. The National highlighted the latter comparison Thursday. Kpler cautions that delayed confirmations may lift the current count substantially. Continuing shipping attacks and uncertain routing remain risks; vessel counts alone do not establish lost oil volumes.",
+        "id": "scout-20261224-1530-india-equity-divergence",
+        "observed_at": "2026-12-24T15:34:19-05:00",
+        "title": "India equities fall nearly 1% despite broader global holiday rally",
+        "summary": "India's Nifty 50 fell 0.96% and Sensex fell 0.95% Thursday, contrasting with gains in major U.S. and Asian indexes. Local reporting identified broad selling led by IT and consumer staples, with U.S. rate-hike expectations and elevated oil prices weighing on sentiment. The divergence highlights sensitivity to global financing costs and imported energy, rather than a verified deterioration in company fundamentals.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "FLIN",
+          "INDA"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "International markets",
+          "Software",
+          "Macro and markets"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Comparable preliminary counts",
-            "value": "126 versus 120, +5%, Kpler December 21 monitor updated December 22."
+            "label": "India market close",
+            "value": "Nifty 50 25,280.40 (-0.96%); Sensex 82,179.20 (-0.95%), Moneycontrol and Business Standard."
           },
           {
-            "label": "Prior revised count",
-            "value": "215; last week's count was revised upward by 79%."
-          },
-          {
-            "label": "Red Sea context",
-            "value": "Bab el-Mandeb preliminary crossings 299 versus 270, +10.7%, Kpler."
+            "label": "Sector pressure",
+            "value": "Nifty IT down 2.4%, Financial Express; all constituents fell."
           }
         ],
-        "key_finding": "Monitor revisions, actual cargo loadings and delivery volumes. Avoid treating a preliminary-to-final crossing comparison as a verified 41% physical supply decline.",
+        "key_finding": "Watch foreign portfolio flows, rupee, crude and U.S. rate expectations after holiday trading; one low-volume session is not a sustained rotation signal.",
         "sources": [
           {
-            "title": "MarineTraffic/Kpler primary transit monitor",
-            "url": "https://www.marinetraffic.com/en/maritime-news/34/risk-and%20compliance/2026/13506/weekly-chokepoints-risk-and-transit-monitor-december-21"
+            "title": "Moneycontrol closing report",
+            "url": "https://www.moneycontrol.com/news/business/stocks/taking-stock-no-santa-rally-on-d-st-sensex-plunges-786-pts-nifty-below-25-300-14110859.html"
           },
           {
-            "title": "The National shipping coverage",
-            "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+            "title": "Business Standard closing report",
+            "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
           },
           {
-            "title": "Windward maritime intelligence",
-            "url": "https://insights.windward.ai/?_bhlid=4e7df2dad81e178c60308e25644dc37316562c8d"
+            "title": "Financial Express sector close",
+            "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-us-markets-nikkei-kospi-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-4418233/"
           }
         ],
         "status": "new",
