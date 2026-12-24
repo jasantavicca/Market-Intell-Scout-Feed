@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "99f3238501ae42719cba5efb4648980a",
+  "started_at": "2026-12-24T17:30:00-05:00",
+  "completed_at": "2026-12-24T17:30:15-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "1c36974b75ef5893dc71566512ef674a35877937",
+  "feed_blob_sha": "cf57823ae0e19c2ba7266c420e35ee6fb90cccf3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-1730-ercot-load-forecast",
+      "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+      "final_url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261224-1730-us-rig-count",
+      "url": "https://boereport.com/2026/12/23/us-energy-firms-add-drilling-rigs-for-third-week-in-a-row-baker-hughes-says/amp/",
+      "final_url": "https://boereport.com/2026/12/23/us-energy-firms-add-drilling-rigs-for-third-week-in-a-row-baker-hughes-says/amp/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
