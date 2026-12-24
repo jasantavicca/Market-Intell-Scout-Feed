@@ -1,202 +1,66 @@
 {
-  "base": "520d8afc819ea0a27549564febfbba7ec29c9e78",
+  "base": "7643b7109b465ff7ab10b983da4c506698c7d351",
   "sweep": {
-    "slot": "2026-12-23T11:30:00-05:00",
+    "slot": "2026-12-24T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-23T11:30:00-05:00",
-    "completed_at": "2026-12-23T11:31:28-05:00",
+    "started_at": "2026-12-24T07:30:21-05:00",
+    "completed_at": "2026-12-24T07:32:01-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Compared the S&P Global Ratings downgrade with Reuters on export legislation and AP on Wednesday chip trading. MarketWatch’s SpaceX order coverage attributes the figure to a report, with no signed order established.",
-      "software_networking": "Checked recent Arista networking disclosures, SpaceX connectivity and orbital-compute reporting, and searches for current Oracle, Cisco and security catalysts. No distinct, corroborated same-day earnings, M&A or policy catalyst qualified.",
-      "power_grid": "Checked PJM’s auction report, Maryland’s response and Vistra’s filing. The 16.3 GW reliability shortfall and Vistra’s 12.5 GW clearing were already represented in the feed. No separate new auction finding qualified.",
-      "healthcare": "Compared Compass’s filing-acceptance announcement with Reuters and independent coverage. Checked the FDA calendar and coverage of Merck/Moderna, Gilead/Kite and NeOnc. The existing Merck/Moderna item already covers that filing.",
-      "international": "Reviewed Reuters coverage of Asian/European shares, the dollar and chip-export uncertainty, and the existing China rare-earth/MP Materials finding. No enacted retaliatory restriction or independently corroborated ADR dislocation qualified.",
-      "oil_shipping": "Checked Brent and WTI, the API estimate against EIA crude/product and SPR data, refinery runs and net imports, and XLE/XOP coverage without a verified comparable intraday quote. Reviewed Hormuz and Red Sea warnings from MARAD/UKMTO, Gulf tanker notices, Treasury’s OFAC shipping action, and CFTC positioning, Baker Hughes rigs, and IEA/OPEC supply context. No confirmed new route closure or specific pipeline outage was established in the sweep.",
-      "macro_markets": "Checked BEA’s November PCE and real spending release against Dow Jones coverage and AP’s 10:30 a.m. equity snapshot. Reviewed Treasury yields, stock-index direction and holiday liquidity. No verified breadth or volatility break qualified."
+      "semiconductors_ai": "Checked reports on Nvidia and chip futures, U.S.–China trade truce and persistent chip export restrictions.",
+      "software_networking": "Reviewed premarket AI software and infrastructure moves, including Anthropic, and compared with recent closing action.",
+      "power_grid": "Checked PJM auction results and follow-up on the 16.3 GW shortage tied partly to data center load.",
+      "healthcare": "Reviewed FDA oncology updates and Gilead’s accelerated approval, plus the reported Moderna and Merck regulatory review.",
+      "international": "Checked Asian and European shares, the yuan and trade-truce coverage against the existing rare-earth finding.",
+      "oil_shipping": "Checked Brent and WTI, latest EIA and API inventory reporting, refinery utilization, Hormuz and Red Sea transit reporting and MARAD/UKMTO advisory context, war-risk updates, current sanctions and SPR coverage, and available CFTC, rig-count, IEA and OPEC context. Comparable December 24 XLE/XOP observations were unavailable.",
+      "macro_markets": "Checked holiday U.S. futures, Treasury yield reaction to the PCE release, and published Christmas Eve exchange hours."
     },
     "items": [
       {
-        "id": "scout-20261223-1130-eia-crude-build",
-        "observed_at": "2026-12-23T11:31:28-05:00",
-        "title": "EIA confirms a smaller U.S. crude build as oil gives back gains",
-        "summary": "EIA reported commercial crude stocks rose 828,000 barrels in the week ended December 18, less than API’s 2.48 million-barrel estimate and against survey expectations of a draw. Gasoline and distillate stocks also rose as refineries ran at 98.2% utilization. Earlier, Dow Jones reported WTI and Brent down about 3% at 9:32 a.m. ET after U.S. comments eased immediate escalation concerns.",
+        "id": "scout-20261224-0730-crude-holds-holiday-inventory-build",
+        "observed_at": "2026-12-24T07:32:01-05:00",
+        "title": "Crude steadies after Wednesday’s drop as U.S. inventories rise",
+        "summary": "Reuters reported Brent near $90.60 and WTI near $81.10 early Thursday after both lost more than 3% Wednesday. U.S. commercial crude inventories rose 800,000 barrels in the week ending December 18, with gasoline and distillate stocks also higher. The inventory build adds a domestic supply signal while tanker incidents keep Middle East shipping risk elevated.",
         "tickers": [
           "XLE",
           "XOP"
         ],
         "sectors": [
-          "Oil",
+          "Oil and energy",
           "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Commercial crude",
-            "value": "Up 828,000 barrels to 423.3 million"
+            "label": "Futures at 5:53 a.m. ET",
+            "value": "Reuters reported Brent at $90.61 and WTI at $81.12."
           },
           {
-            "label": "Product stocks",
-            "value": "Gasoline up 877,000 barrels and distillates up 1.7 million"
-          },
-          {
-            "label": "9:32 a.m. ET futures snapshot",
-            "value": "WTI $81.74 and Brent $91.10"
+            "label": "U.S. crude inventories",
+            "value": "Commercial crude rose 800,000 barrels to 423.3 million barrels for the week ending December 18."
           }
         ],
-        "key_finding": "Watch for sustained Gulf transit or export losses and whether U.S. product inventories keep building. The early price decline alone does not establish restored shipping flows.",
+        "key_finding": "Watch whether further U.S. inventory builds and actual Gulf loading or arrival data reinforce the softer price trend after the holiday.",
         "sources": [
           {
-            "title": "EIA Weekly Petroleum Status Report",
+            "title": "Reuters via Euronext | Thursday futures and shipment risk",
+            "url": "https://live.euronext.com/en/financial-news/oil-steadies-trump-eases-iran-fears-amid-tanker-attacks"
+          },
+          {
+            "title": "Oil & Gas Journal | EIA weekly crude inventory figures",
+            "url": "https://www.ogj.com/general-interest/economics-markets/news/55427056/eia-us-crude-oil-inventories-up-800000-bbl"
+          },
+          {
+            "title": "Dow Jones | Early price weakness and inventory build",
+            "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1"
+          },
+          {
+            "title": "U.S. Energy Information Administration | Weekly Petroleum Status Report",
             "url": "https://www.eia.gov/petroleum/supply/weekly/"
-          },
-          {
-            "title": "Dow Jones reporting on the EIA release",
-            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8"
-          },
-          {
-            "title": "Dow Jones 9:32 a.m. ET futures snapshot",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a"
-          },
-          {
-            "title": "Invezz morning oil and shipping coverage",
-            "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261223-0730-oil-inventory-reversal"
-      },
-      {
-        "id": "scout-20261223-1130-pce-yields",
-        "observed_at": "2026-12-23T11:31:28-05:00",
-        "title": "November PCE inflation holds at 3.8% as Treasury yields stay elevated",
-        "summary": "BEA reported headline PCE inflation of 3.8% year over year, versus 3.7% expected in a Wall Street Journal survey. Core PCE rose 0.2% from October and 3.4% from a year earlier, while real spending rose 0.3% on the month. AP reported the 10-year Treasury yield near 5.02% during the morning session.",
-        "tickers": [
-          "SPY",
-          "QQQ"
-        ],
-        "sectors": [
-          "Macro",
-          "Rates"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Headline PCE",
-            "value": "0.1% month over month; 3.8% year over year"
-          },
-          {
-            "label": "Core PCE",
-            "value": "0.2% month over month; 3.4% year over year"
-          },
-          {
-            "label": "Morning 10-year Treasury yield",
-            "value": "About 5.02%, per AP"
-          }
-        ],
-        "key_finding": "Steady spending and inflation above the Fed target keep pressure on rate-sensitive valuations. Watch where Treasury yields settle after holiday-thinned trading.",
-        "sources": [
-          {
-            "title": "BEA November personal income and outlays",
-            "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
-          },
-          {
-            "title": "Associated Press morning market coverage",
-            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
-          },
-          {
-            "title": "Dow Jones coverage of bond yields and PCE consensus",
-            "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261223-1130-nvidia-rating",
-        "observed_at": "2026-12-23T11:31:28-05:00",
-        "title": "Nvidia steadies after S&P cuts issuer rating to AA−",
-        "summary": "S&P Global Ratings lowered Nvidia to AA− from AA on Tuesday, citing governance and control concerns while continuing to describe its competitive and financial position as strong. Chip-export legislation also weighed on Tuesday’s session. AP reported Nvidia up about 0.5% at 10:30 a.m. ET Wednesday after earlier weakness.",
-        "tickers": [
-          "NVDA"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Issuer rating",
-            "value": "AA−, down from AA"
-          },
-          {
-            "label": "10:30 a.m. ET share move",
-            "value": "About +0.5%, per AP"
-          }
-        ],
-        "key_finding": "Watch Nvidia’s response to the governance concerns and the fate of the export bill. The rating remains investment grade and the agency did not forecast a material operating deterioration from the governance issues.",
-        "sources": [
-          {
-            "title": "S&P Global Ratings action",
-            "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945"
-          },
-          {
-            "title": "Reuters on the prior session and chip-export legislation",
-            "url": "https://www.marketscreener.com/news/wall-st-retreats-on-chip-export-curbs-nvidia-extends-losses-on-s-p-move-ce7959dad980f322"
-          },
-          {
-            "title": "Associated Press morning market coverage",
-            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261223-1130-compass-fda-review",
-        "observed_at": "2026-12-23T11:31:28-05:00",
-        "title": "Compass Pathways says FDA accepted COMP360 for priority review",
-        "summary": "Compass Pathways said the FDA accepted its COMP360 application for treatment-resistant depression, granted priority review, and indicated it plans to act before the customary July 4, 2027 target under an expedited review. Investing.com reported Compass shares were up 4.3% in premarket trading.",
-        "tickers": [
-          "CMPS"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Biotech"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Review milestone",
-            "value": "FDA accepted the application for priority review, according to Compass"
-          },
-          {
-            "label": "Customary FDA action date",
-            "value": "July 4, 2027; the agency indicated it plans to act earlier"
-          },
-          {
-            "label": "Premarket share move",
-            "value": "+4.3%, per Investing.com"
-          }
-        ],
-        "key_finding": "The acceptance brings forward a potential regulatory catalyst. Watch for an actual FDA decision, any label or safety requirements, and scheduling or rollout constraints if approved.",
-        "sources": [
-          {
-            "title": "Compass Pathways release",
-            "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
-          },
-          {
-            "title": "Reuters report",
-            "url": "https://kfgo.com/2026/12/23/us-fda-grants-priority-review-to-compass-psychedelic-depression-drug/"
-          },
-          {
-            "title": "Investing.com premarket coverage",
-            "url": "https://www.investing.com/news/stock-market-news/compass-pathways-jumps-as-fda-accepts-comp360-nda-for-depression-93CH-5102430"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
+        "supersedes": "scout-20261223-1730-oil-settlement-reversal"
       }
     ]
   }
