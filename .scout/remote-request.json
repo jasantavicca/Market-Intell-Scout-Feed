@@ -1,61 +1,108 @@
 {
-  "base": "0aba088b161a17d1ef23c71b9b6eae7d13243bd4",
+  "base": "a399adc4322ac50c8d0685908a38c58ef9a02492",
   "sweep": {
-    "slot": "2026-12-25T09:30:00-05:00",
+    "slot": "2026-12-25T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-25T09:30:03-05:00",
-    "completed_at": "2026-12-25T09:30:20-05:00",
+    "started_at": "2026-12-25T10:30:18-05:00",
+    "completed_at": "2026-12-25T10:30:51-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP, Reuters and AFP Dec 25 chip-control follow-up; signing intention already reported; no confirmed enactment or implemented new rare-earth restrictions found.",
-      "software_networking": "Red Hat Dec 25, Cloudflare Dec 24, Canadian Cyber Centre and SecurityWeek ServiceNow advisories checked; federal remediation deadline today.",
-      "power_grid": "Dec 24 Entergy litigation, Dec 23 Maine advisory council, PJM capacity auction reports reviewed; no new implementation or quantified order change.",
-      "healthcare": "FDA novel drug list, Dec 25 FDA decision tracker and Dec 24 January PDUFA calendar checked; no new tracked decision today.",
-      "international": "AP and AFP holiday session and Reuters FX coverage; Japan CPI and fiscal budget already covered; no additional material catalyst.",
-      "oil_shipping": "UKMTO Dec 24 updates, Reuters Saudi claims and Iraqi flow context, AIS tracker limitations, MARAD active advisories, OFAC recent actions, Dec 23 EIA stocks and Reuters holiday oil closure checked; no new verified incremental physical supply loss.",
-      "macro_markets": "AP Dec 24 US close and Dec 25 Asian holiday trade, Reuters dollar and oil market reports; US and European markets closed."
+      "semiconductors_ai": "AP, Reuters and Al Jazeera Dec 24–25 chip restrictions and Chinese response; signing intention previously reported, no actual enactment identified.",
+      "software_networking": "BleepingComputer, MS-ISAC and Dec 24 Security.io ServiceNow reports reviewed; no incremental material disclosure beyond prior slot.",
+      "power_grid": "Jacksonville Today Dec 24 and WUSF Dec 25 JEA capacity and speculative project requests; NY moratorium and PJM shortfall already covered.",
+      "healthcare": "Dec 25 tracked PDUFA calendar at 9:18 ET no new decisions; Taiwan TCM proposed Phase 3 IND submission noted, not approval.",
+      "international": "AP, AFP and Reuters Japan/China holiday trading and currency context; Japan budget and CPI previously reported.",
+      "oil_shipping": "Reuters, Shafaq and Iran International Iraq damage estimate and subsequent parliamentary challenge; UKMTO incident coverage, MARAD active advisories, EIA Dec 23 inventory, Baker Hughes Dec 23 rigs reviewed; no new verified physical volume loss.",
+      "macro_markets": "AP and Schwab Dec 24–25 US indices and holiday schedule; US and European markets closed, no new US macro release identified."
     },
     "items": [
       {
-        "id": "scout-20261225-0930-servicenow-remediation",
-        "observed_at": "2026-12-25T09:30:20-05:00",
-        "title": "ServiceNow federal remediation deadline highlights enterprise software security risk",
-        "summary": "December 25 is the federal civilian agency remediation deadline for an actively exploited ServiceNow AI Platform vulnerability added to CISA's catalog December 22. The company reported limited exploitation before remediation and deployed updates to hosted instances. The Canadian Cyber Centre and independent security reporting corroborate the issue. Financial impact, customer losses and any incremental market reaction remain unquantified.",
+        "id": "scout-20261225-1030-iraq-tanker-loss-dispute",
+        "observed_at": "2026-12-25T10:30:51-05:00",
+        "title": "Iraq tanker loss estimate disputed as shipping costs threaten crude demand",
+        "summary": "Iraq's government spokesperson estimated more than $700 million in tanker-related damage on December 24, without a loss breakdown. On December 25, the Badr parliamentary bloc disputed state losses, citing buyer risk after loading. Reuters previously reported southern exports continuing. The government spokesperson warned of higher shipping and insurance costs and buyer reluctance; an Iraqi delegation is expected to visit Iran.",
         "tickers": [
-          "NOW"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Enterprise software",
-          "Cybersecurity"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Federal deadline",
-            "value": "December 25, 2026; patching and forensic triage."
+            "label": "Government estimate",
+            "value": "More than $700 million; disputed, not audited."
           },
           {
-            "label": "Vendor response",
-            "value": "Hosted instances updated; self-hosted customers advised to update."
+            "label": "Physical flows",
+            "value": "No independently verified incremental volume loss; Reuters Dec 24 reported southern exports continuing."
           },
           {
-            "label": "Market context",
-            "value": "US equity markets closed for Christmas; no live price reaction."
+            "label": "Next catalyst",
+            "value": "Reported Iraqi delegation to Iran within two days of December 24."
           }
         ],
-        "key_finding": "Monitor customer remediation, further incident disclosures and management commentary on retention or remediation costs. A vulnerability disclosure alone does not establish earnings damage.",
+        "key_finding": "Rising freight and insurance costs may impair export economics even if physical flows continue. Monitor actual loadings, tanker insurance, and diplomatic talks; do not equate the disputed damage estimate with lost crude supply.",
         "sources": [
           {
-            "title": "Canadian Centre for Cyber Security advisory",
-            "url": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+            "title": "Reuters government estimate via Arab News",
+            "url": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719"
           },
           {
-            "title": "SecurityWeek federal deadline and vendor response",
-            "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+            "title": "Shafaq parliamentary challenge",
+            "url": "https://www.shafaq.com/en/Iraq/Badr-bloc-challenges-Iraq-s-700-million-tanker-loss-estimate"
           },
           {
-            "title": "MS-ISAC advisory",
-            "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164"
+            "title": "Shafaq government statement",
+            "url": "https://www.shafaq.com/en/Iraq/Tanker-attacks-cost-Iraq-700-million-government-says"
+          },
+          {
+            "title": "Reuters export operations",
+            "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261225-1030-jea-capacity",
+        "observed_at": "2026-12-25T10:30:51-05:00",
+        "title": "Jacksonville utility reports speculative data-center demand and transformer constraints",
+        "summary": "Jacksonville Today's December 24 analysis, republished December 25 by WUSF, identified at least 35 hyperscale project inquiries over two years. JEA officials said none are currently moving forward in its territory and spare generation is insufficient. JEA also reports transformer price increases of 77–95% since 2019 and component lead times of 2.5–4 years. A proposed local moratorium faces January committee review.",
+        "tickers": [
+          "ETN",
+          "VRT"
+        ],
+        "sectors": [
+          "Power and grid",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Hyperscale inquiries",
+            "value": "At least 35; none proceeding in JEA territory, per utility officials."
+          },
+          {
+            "label": "Equipment pressure",
+            "value": "JEA reports transformer prices up 77–95% since 2019; lead times 2.5–4 years."
+          },
+          {
+            "label": "Next catalyst",
+            "value": "Proposed moratorium committee hearings January 4–5, 2027."
+          }
+        ],
+        "key_finding": "Equipment scarcity can support supplier demand while delaying individual projects. Distinguish inquiries from firm orders and monitor utility procurement and local permitting.",
+        "sources": [
+          {
+            "title": "Jacksonville Today analysis and JEA interviews",
+            "url": "https://jaxtoday.org/2026/12/24/jea-energy-not-ready-data-centers/"
+          },
+          {
+            "title": "WUSF republication of same reporting",
+            "url": "https://www.wusf.org/economy-business/2026-12-25/huge-data-centers-face-tough-road-ahead-in-jacksonville"
           }
         ],
         "status": "new",
