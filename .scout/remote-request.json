@@ -1,66 +1,113 @@
 {
-  "base": "e8e365d6022b1edffba22c5c0e1d29c0b464ce5f",
+  "base": "80704556b97435c77fa2ccc4fec655ce22af21db",
   "sweep": {
-    "slot": "2026-12-24T20:30:00-05:00",
+    "slot": "2026-12-25T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T20:31:43-05:00",
-    "completed_at": "2026-12-24T20:32:24-05:00",
+    "started_at": "2026-12-25T07:31:48-05:00",
+    "completed_at": "2026-12-25T07:32:20-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Dec 24 Nvidia closing coverage and Reuters chip export legislation; previously reported catalysts, no incremental material change.",
-      "software_networking": "Checked Dec 24 Oracle investor quote, Cloudflare closing and after-hours data, and infrastructure software sector close; no new material catalyst.",
-      "power_grid": "Checked Dec 24 Texas grid report and PJM capacity coverage; existing findings unchanged.",
-      "healthcare": "Checked Dec 24 biotech weekly review and FDA decision tracker; Viatris and Mineralys approvals announced earlier in week, no new decision identified.",
-      "international": "Checked Reuters European close, AP Asian and US market coverage; trade-truce moves already covered.",
-      "oil_shipping": "Checked UKMTO warnings 267-26, 268-26 and reported 269-26, MARAD Red Sea advisory, Reuters shipping report, DTN and Dow Jones oil price coverage; new outbound tanker incident merits warning.",
-      "macro_markets": "Checked AP holiday close, Reuters market coverage and volatility, AFP global market reporting; quiet shortened session."
+      "semiconductors_ai": "Reuters and AP Dec 25 follow-up: planned US chip bill signature and China retaliation threat previously reported; no verified enactment or new purchase order.",
+      "software_networking": "Red Hat Dec 25 weekly security review and Reuters Christmas Eve megacap recap; no distinct new material catalyst identified.",
+      "power_grid": "Politico, WXXI and governor release on New York hyperscale moratorium; PJM watchdog and Louisiana transmission litigation checked.",
+      "healthcare": "PDUFA calendar as of 2:58 AM ET shows no tracked FDA decision today; Nasdaq RTTNews Dec 24 approvals, licensing and trial recap reviewed.",
+      "international": "AP Tokyo/Shanghai holiday trading, Reuters India closure, Reuters and Jiji Japan cabinet budget approval.",
+      "oil_shipping": "UKMTO-related warnings, Reuters Basra reporting, Iran International Dec 25 analysis and National live updates reviewed; southern Iraq exports reported continuing, no verified incremental physical supply loss; oil trading closed, prior EIA/rig data remains latest located; no new MARAD/OFAC/Red Sea or inventory catalyst surfaced in searches.",
+      "macro_markets": "AP, Reuters, Schwab and WSJ holiday session recap, rates and Christmas closure; Japan fiscal and bond risk checked."
     },
     "items": [
       {
-        "id": "scout-20261224-2030-hormuz-outbound-incident",
-        "observed_at": "2026-12-24T20:32:24-05:00",
-        "title": "New outbound Hormuz tanker incident adds to Christmas Eve shipping warnings",
-        "summary": "UKMTO Warning 269-26 reports a maritime security incident involving an outbound tanker near Oman on December 24. Crew were reported safe, with no reported environmental impact. Earlier UKMTO warnings described a separate tanker strike and corrected another report to identify a tug, not its attached tanker, as the vessel struck. These reports raise holiday shipping risk but do not establish a new loss of oil supply.",
+        "id": "scout-20261225-0730-japan-budget",
+        "observed_at": "2026-12-25T07:32:20-05:00",
+        "title": "Japan cabinet approves record fiscal 2027 budget as bond-market risks persist",
+        "summary": "Japan's cabinet approved a 151.7 trillion yen draft budget on December 25, with new bond issuance around 39.5 trillion yen. Reuters and Jiji report the spending increase partly reflects moving supplementary-budget expenditures into the initial plan. Strong projected tax receipts limit near-term borrowing, but rising debt-service costs expose fiscal risks as rates rise. The draft still requires legislative approval.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "EWJ",
+          "DXJ"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "International markets",
+          "Macro and rates"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Latest warning",
-            "value": "UKMTO 269-26, December 24; nature and damage not established."
+            "label": "Draft spending",
+            "value": "151.7 trillion yen; cabinet approval December 25."
           },
           {
-            "label": "Other warnings",
-            "value": "UKMTO 267-26 update and 268-26; separate incidents."
+            "label": "New bond issuance",
+            "value": "Approximately 39.5 trillion yen."
           },
           {
-            "label": "Price context",
-            "value": "Brent $90.80 (+0.2%) and WTI $80.93 (-0.4%) at settlement, per Dow Jones; not a reaction to the latest warning."
+            "label": "Market context",
+            "value": "Nikkei down approximately 0.6% in holiday trading, AP; not a demonstrated budget reaction."
           }
         ],
-        "key_finding": "Monitor confirmed vessel damage, updated official advisories, tanker insurance, actual transit and export volumes and oil futures when trading resumes. Iranian mine-strike claims remain independently unverified.",
+        "key_finding": "Monitor JGB yields, yen, tax receipts and parliamentary approval; higher rates and currency volatility may affect Japanese equities and global funding markets.",
         "sources": [
           {
-            "title": "AFP report on UKMTO outbound tanker warning",
-            "url": "https://www.dawn.com/news/2053511/ukmto-reports-maritime-security-incident-off-oman"
+            "title": "Reuters budget report",
+            "url": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052"
           },
           {
-            "title": "SeaNews coverage of three UKMTO warnings",
-            "url": "https://www.seanews.com.tr/article/another-tanker-attacked-leaving-hormuz-third-alert-in-a-day"
+            "title": "Jiji cabinet approval",
+            "url": "https://www.nippon.com/en/articles/-/59522"
           },
           {
-            "title": "Reuters report on earlier warnings",
-            "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+            "title": "Japan Finance Ministry debt service budget",
+            "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html"
           },
           {
-            "title": "Dow Jones oil settlement",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132"
+            "title": "AP holiday market report",
+            "url": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261225-0730-ny-data-center-moratorium",
+        "observed_at": "2026-12-25T07:32:20-05:00",
+        "title": "New York expands hyperscale data-center moratorium and cost requirements",
+        "summary": "New York Governor Kathy Hochul signed a compromise bill late December 23, reported December 24–25, extending the pause on new hyperscale data centers of 36 MW or more through 2027. The governor's release also describes a minimum $1 million per MW community investment requirement. The measure adds to project timing and cost risks but does not prohibit all data-center investment nationwide.",
+        "tickers": [
+          "ETN",
+          "VRT",
+          "CEG"
+        ],
+        "sectors": [
+          "Power and grid",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Covered project threshold",
+            "value": "36 MW or more for extended moratorium."
+          },
+          {
+            "label": "Community investment",
+            "value": "Minimum $1 million per MW per governor release."
+          },
+          {
+            "label": "Timing",
+            "value": "Signed late December 23; additional six-month pause follows environmental review."
+          }
+        ],
+        "key_finding": "Watch implementation details, permits and geographic relocation of projects. This is a regional execution risk, not a verified reduction in national equipment demand or a live share-price move.",
+        "sources": [
+          {
+            "title": "Governor's release republished by Public",
+            "url": "https://pubt.io/view/54C1DEA3FDFAAEC121F1C615809A2B2DA50E3C96"
+          },
+          {
+            "title": "WXXI reporting",
+            "url": "https://www.wxxinews.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+          },
+          {
+            "title": "Times Union coverage",
+            "url": "https://www.timesunion.com/capitol/article/hochul-approves-data-center-moratorium-22591271.php"
           }
         ],
         "status": "new",
