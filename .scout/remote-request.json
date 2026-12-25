@@ -1,113 +1,20 @@
 {
-  "base": "a399adc4322ac50c8d0685908a38c58ef9a02492",
+  "base": "078c6f1a9da5c60423d193778e71a3e02a803984",
   "sweep": {
-    "slot": "2026-12-25T10:30:00-05:00",
+    "slot": "2026-12-25T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-25T10:30:18-05:00",
-    "completed_at": "2026-12-25T10:30:51-05:00",
+    "started_at": "2026-12-25T11:31:16-05:00",
+    "completed_at": "2026-12-25T11:31:41-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP, Reuters and Al Jazeera Dec 24–25 chip restrictions and Chinese response; signing intention previously reported, no actual enactment identified.",
-      "software_networking": "BleepingComputer, MS-ISAC and Dec 24 Security.io ServiceNow reports reviewed; no incremental material disclosure beyond prior slot.",
-      "power_grid": "Jacksonville Today Dec 24 and WUSF Dec 25 JEA capacity and speculative project requests; NY moratorium and PJM shortfall already covered.",
-      "healthcare": "Dec 25 tracked PDUFA calendar at 9:18 ET no new decisions; Taiwan TCM proposed Phase 3 IND submission noted, not approval.",
-      "international": "AP, AFP and Reuters Japan/China holiday trading and currency context; Japan budget and CPI previously reported.",
-      "oil_shipping": "Reuters, Shafaq and Iran International Iraq damage estimate and subsequent parliamentary challenge; UKMTO incident coverage, MARAD active advisories, EIA Dec 23 inventory, Baker Hughes Dec 23 rigs reviewed; no new verified physical volume loss.",
-      "macro_markets": "AP and Schwab Dec 24–25 US indices and holiday schedule; US and European markets closed, no new US macro release identified."
+      "semiconductors_ai": "Reuters Dec 25 signing-intention chronology and SCMP Dec 25 selective chip curbs reviewed; no confirmed enactment or new countermeasure identified.",
+      "software_networking": "Dec 24 Hacker News and Dec 25 threat intelligence digest checked; no newly established material listed issuer impact beyond previously reported ServiceNow deadline.",
+      "power_grid": "WUSF Jacksonville and FT PJM updates reviewed; Entergy Meta transmission litigation reported Dec 23–24 concerns previously filed suits, no fresh ruling identified.",
+      "healthcare": "Dec 25 PDUFA calendar and AJMC December approvals roundup checked; no new tracked FDA decision today as of latest calendar update.",
+      "international": "AP and AFP holiday market reports checked: Japan and China weak, most regional markets closed; previously reported inflation and export-control risks persist.",
+      "oil_shipping": "The National, ABC and UKMTO Dec 24 incident reports, Iraqi ministry export statement, MARAD alerts and Baker Hughes Dec 23 rig count reviewed; no independently verified incremental physical supply loss or fresh incident identified.",
+      "macro_markets": "AP, Reuters and Schwab Dec 24–25 closing and holiday calendar reports reviewed; US equities and bonds closed and no new major domestic macro release identified."
     },
-    "items": [
-      {
-        "id": "scout-20261225-1030-iraq-tanker-loss-dispute",
-        "observed_at": "2026-12-25T10:30:51-05:00",
-        "title": "Iraq tanker loss estimate disputed as shipping costs threaten crude demand",
-        "summary": "Iraq's government spokesperson estimated more than $700 million in tanker-related damage on December 24, without a loss breakdown. On December 25, the Badr parliamentary bloc disputed state losses, citing buyer risk after loading. Reuters previously reported southern exports continuing. The government spokesperson warned of higher shipping and insurance costs and buyer reluctance; an Iraqi delegation is expected to visit Iran.",
-        "tickers": [
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Government estimate",
-            "value": "More than $700 million; disputed, not audited."
-          },
-          {
-            "label": "Physical flows",
-            "value": "No independently verified incremental volume loss; Reuters Dec 24 reported southern exports continuing."
-          },
-          {
-            "label": "Next catalyst",
-            "value": "Reported Iraqi delegation to Iran within two days of December 24."
-          }
-        ],
-        "key_finding": "Rising freight and insurance costs may impair export economics even if physical flows continue. Monitor actual loadings, tanker insurance, and diplomatic talks; do not equate the disputed damage estimate with lost crude supply.",
-        "sources": [
-          {
-            "title": "Reuters government estimate via Arab News",
-            "url": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719"
-          },
-          {
-            "title": "Shafaq parliamentary challenge",
-            "url": "https://www.shafaq.com/en/Iraq/Badr-bloc-challenges-Iraq-s-700-million-tanker-loss-estimate"
-          },
-          {
-            "title": "Shafaq government statement",
-            "url": "https://www.shafaq.com/en/Iraq/Tanker-attacks-cost-Iraq-700-million-government-says"
-          },
-          {
-            "title": "Reuters export operations",
-            "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261225-1030-jea-capacity",
-        "observed_at": "2026-12-25T10:30:51-05:00",
-        "title": "Jacksonville utility reports speculative data-center demand and transformer constraints",
-        "summary": "Jacksonville Today's December 24 analysis, republished December 25 by WUSF, identified at least 35 hyperscale project inquiries over two years. JEA officials said none are currently moving forward in its territory and spare generation is insufficient. JEA also reports transformer price increases of 77–95% since 2019 and component lead times of 2.5–4 years. A proposed local moratorium faces January committee review.",
-        "tickers": [
-          "ETN",
-          "VRT"
-        ],
-        "sectors": [
-          "Power and grid",
-          "AI infrastructure"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Hyperscale inquiries",
-            "value": "At least 35; none proceeding in JEA territory, per utility officials."
-          },
-          {
-            "label": "Equipment pressure",
-            "value": "JEA reports transformer prices up 77–95% since 2019; lead times 2.5–4 years."
-          },
-          {
-            "label": "Next catalyst",
-            "value": "Proposed moratorium committee hearings January 4–5, 2027."
-          }
-        ],
-        "key_finding": "Equipment scarcity can support supplier demand while delaying individual projects. Distinguish inquiries from firm orders and monitor utility procurement and local permitting.",
-        "sources": [
-          {
-            "title": "Jacksonville Today analysis and JEA interviews",
-            "url": "https://jaxtoday.org/2026/12/24/jea-energy-not-ready-data-centers/"
-          },
-          {
-            "title": "WUSF republication of same reporting",
-            "url": "https://www.wusf.org/economy-business/2026-12-25/huge-data-centers-face-tough-road-ahead-in-jacksonville"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      }
-    ]
+    "items": []
   }
 }
