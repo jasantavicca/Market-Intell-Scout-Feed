@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-25T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "a570951364804d248094288b9110898c",
+  "started_at": "2026-12-25T08:33:50-05:00",
+  "completed_at": "2026-12-25T08:34:21-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "a4989feb8680b59552fc5cf20f8c392f61f8bb36",
+  "feed_blob_sha": "22992dd9a9b3ee862d672ff24e7de301ce1c35b3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261225-0830-tokyo-inflation",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/",
+      "final_url": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261225-0830-al-tarf-crew",
+      "url": "https://ddindia.co.in/2026/12/india-condemns-attack-on-nicaragua-flagged-tanker-off-oman-8-indian-sailors-rescued-2-missing/",
+      "final_url": "https://ddindia.co.in/2026/12/india-condemns-attack-on-nicaragua-flagged-tanker-off-oman-8-indian-sailors-rescued-2-missing/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

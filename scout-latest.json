@@ -1,8 +1,100 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-25T07:32:20-05:00",
-  "as_of_et": "December 25, 2026 at 07:32 AM UTC-05:00",
+  "generated_at": "2026-12-25T08:34:21-05:00",
+  "as_of_et": "December 25, 2026 at 08:34 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261225-0830-tokyo-inflation",
+      "observed_at": "2026-12-25T08:34:21-05:00",
+      "title": "Tokyo inflation reaches 18-month high, reinforcing Japan rate risk",
+      "summary": "December 25 data show Tokyo CPI excluding fresh food rose 3.1% year over year, below the 3.2% consensus but the fastest since June 2025. Inflation excluding fresh food and energy was 2.6%. Reuters and Bloomberg independently reported the data. The figures add rate and currency risk to the separately reported fiscal expansion, although another immediate rate hike is not assured.",
+      "tickers": [
+        "EWJ",
+        "DXJ"
+      ],
+      "sectors": [
+        "International markets",
+        "Macro and rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Tokyo core CPI",
+          "value": "3.1% year over year; consensus 3.2%."
+        },
+        {
+          "label": "Excluding fresh food and energy",
+          "value": "2.6% year over year."
+        },
+        {
+          "label": "Next BOJ meeting",
+          "value": "January 21–22, 2027, per Reuters."
+        }
+      ],
+      "key_finding": "Watch Japanese bond yields, yen and BOJ forecasts; tighter financing may affect global carry trades and Japanese equity valuations. Below-consensus CPI tempers the immediate tightening signal.",
+      "sources": [
+        {
+          "title": "Reuters Tokyo inflation report",
+          "url": "https://ca.marketscreener.com/news/core-inflation-in-japan-s-capital-hits-1-1-2-year-high-cements-case-for-more-boj-hikes-ce7959dbdb8eff20"
+        },
+        {
+          "title": "Bloomberg via Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/"
+        },
+        {
+          "title": "Investing.com economic indicators",
+          "url": "https://ph.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-2768678"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261225-0830-al-tarf-crew",
+      "observed_at": "2026-12-25T08:34:21-05:00",
+      "title": "India confirms serious crew impacts in separate Oman tanker incident",
+      "summary": "December 25 coverage of India's official statements confirms two Indian crew members remain missing and three are receiving treatment following the December 24 attack on MT AL TARF. Eight were evacuated safely. This anchored tanker incident is distinct from the previously reported outbound tanker warning. Reuters separately reported Iraqi southern exports continuing on December 24; no incremental physical oil loss is established.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Crew status",
+          "value": "Two missing, three injured, eight safely evacuated, per Indian authorities."
+        },
+        {
+          "label": "Oil flows",
+          "value": "Reuters Dec 24 reported southern Iraqi exports continuing; no new verified volume loss."
+        },
+        {
+          "label": "Market context",
+          "value": "US oil futures closed Christmas Day; no live price confirmation."
+        }
+      ],
+      "key_finding": "Monitor rescue updates, insurer and shipping advisories and verified exports. Human and maritime risk is elevated but does not establish an incremental oil supply outage.",
+      "sources": [
+        {
+          "title": "DD India foreign ministry statement",
+          "url": "https://ddindia.co.in/2026/12/india-condemns-attack-on-nicaragua-flagged-tanker-off-oman-8-indian-sailors-rescued-2-missing/"
+        },
+        {
+          "title": "AFP report via Arab News",
+          "url": "https://www.arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
+        },
+        {
+          "title": "Reuters southern Iraq exports",
+          "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261225-0730-japan-budget",
       "observed_at": "2026-12-25T07:32:20-05:00",
@@ -149,100 +241,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1830-nvidia-spacex-demand",
-      "observed_at": "2026-12-24T18:32:57-05:00",
-      "title": "Nvidia ends holiday session higher as reported SpaceX chip demand raises concentration questions",
-      "summary": "Nvidia closed at $141.83, up 0.72%, according to a 5:04 PM ET market report. A December 23 New York Times report citing an unnamed source estimated SpaceX could purchase approximately $250 billion of Nvidia chips in 2027. Neither company has verified the amount. Potential demand is substantial, but reported discounts, financing requirements, customer concentration and export controls complicate the revenue and margin outlook.",
-      "tickers": [
-        "NVDA",
-        "SPCX",
-        "AVGO",
-        "AMD"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "NVDA close, 1 PM ET Dec 24",
-          "value": "$141.83, +0.72%; Motley Fool closing report."
-        },
-        {
-          "label": "Reported 2027 procurement",
-          "value": "Approximately $250 billion; NYT unnamed-source estimate, not a verified purchase order."
-        },
-        {
-          "label": "Session volume",
-          "value": "116.5 million shares, about 48% below three-month average; shortened session."
-        }
-      ],
-      "key_finding": "Monitor formal purchase commitments, financing and actual deliveries, Nvidia customer concentration and gross margins, and export-rule implementation. The estimate is not booked revenue.",
-      "sources": [
-        {
-          "title": "Motley Fool Dec 24 closing report",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
-        },
-        {
-          "title": "MarketWatch Dec 23 reporting on NYT estimate",
-          "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
-        },
-        {
-          "title": "24/7 Wall St. Dec 24 financing analysis",
-          "url": "https://247wallst.com/investing/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1730-ercot-load-forecast",
-      "observed_at": "2026-12-24T17:30:15-05:00",
-      "title": "Texas grid load verification delays expose data-center demand uncertainty",
-      "summary": "Texas Tribune reported December 23 that ERCOT now targets October 2027 to determine power allocations for additional data-center projects, six months behind the prior schedule. Another 136 projects seek 107 GW, not yet established as deliverable. ERCOT's December 18 notice confirms its December capacity and demand report was waived because a finalized long-term load forecast was unavailable. This underscores the gap between requested and committed power demand.",
-      "tickers": [
-        "ETN",
-        "VRT",
-        "CEG",
-        "VST"
-      ],
-      "sectors": [
-        "Power and grid",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Additional project requests",
-          "value": "136 projects requesting 107 GW, Texas Tribune; not committed demand."
-        },
-        {
-          "label": "Planning status",
-          "value": "ERCOT targets October 2027 for allocation clarity; December capacity report waived, ERCOT notice Dec 18."
-        }
-      ],
-      "key_finding": "Watch actual interconnection commitments, transmission upgrades and ERCOT's finalized load forecast. Delayed or cancelled projects could temper equipment orders even as infrastructure needs remain substantial.",
-      "sources": [
-        {
-          "title": "ERCOT market notice on capacity forecast",
-          "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01"
-        },
-        {
-          "title": "Texas Tribune reporting",
-          "url": "https://www.texastribune.org/2026/12/23/how-many-data-centers-are-coming-to-texas/"
-        },
-        {
-          "title": "ERCOT energization notice",
-          "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-25T07:32:20-05:00",
+  "last_checked_at": "2026-12-25T08:34:21-05:00",
   "last_check_status": "new_findings"
 }
