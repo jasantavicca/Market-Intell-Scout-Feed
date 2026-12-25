@@ -1,20 +1,67 @@
 {
-  "base": "902ad96f5c3486c8693f4bb2df08839f794affc8",
+  "base": "d083826aa9f044bdc9f1dfc3aed0e6e668e03315",
   "sweep": {
-    "slot": "2026-12-25T14:30:00-05:00",
+    "slot": "2026-12-25T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-25T14:30:02-05:00",
-    "completed_at": "2026-12-25T14:30:12-05:00",
+    "started_at": "2026-12-25T15:35:02-05:00",
+    "completed_at": "2026-12-25T15:35:39-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP, Reuters and Al Jazeera December 25 coverage reviewed; export-control signing intention and Chinese response remain known, no verified enactment.",
-      "software_networking": "December 24 cybersecurity archive and December 25 technology roundup checked; ServiceNow remediation deadline already in feed, no fresh material listed-company catalyst.",
-      "power_grid": "Jacksonville WUSF, PJM auction coverage and Florida governor-elect December 25 conditions checked; no newly enacted Florida measure or verified project milestone.",
-      "healthcare": "December 25 PDUFA tracker and Cabaletta December 23 filing reviewed; no tracked decision today as of tracker update, no new material issuer event located.",
-      "international": "AP and AFP Christmas trading reports checked; Japan and China declines, trade truce and chip-control tension already assessed.",
-      "oil_shipping": "The National, MARAD advisory and UKMTO reporting via GlobeWake checked; December 25 MENA Today traffic report describes earlier weekend data; no verified incremental physical-flow loss. Searches for new OFAC, SPR and EIA changes yielded no fresh material event.",
-      "macro_markets": "AP holiday markets and Reuters Christmas Eve European close reviewed; US and European equities and oil trading closed, no new material macro catalyst."
+      "semiconductors_ai": "Reuters, AP and CBS December 25/24 reports checked; signing intention and China response already monitored, no verified enactment.",
+      "software_networking": "Red Hat Friday roundup, SecurityWeek-related December 25 digest and ServiceNow remediation reporting checked; no fresh material issuer-specific catalyst beyond existing coverage.",
+      "power_grid": "WUSF Jacksonville and Guardian New York data-center moratorium coverage checked; previously reported capacity and regulatory constraints.",
+      "healthcare": "December 25 FDA decision tracker and PR Newswire approval releases checked; no tracked FDA decision today and no material new US listed issuer catalyst found.",
+      "international": "AP Japan and China closes and Reuters India holiday closure checked; prior Japan inflation and trade risks remain.",
+      "oil_shipping": "UKMTO warning 270-26 reported by Anadolu, Dawn and Clearwater checked; separate Saudi coastal tanker incident, no verified incremental physical-flow loss. Searches for new MARAD, EIA, OFAC and SPR changes found no additional material catalyst.",
+      "macro_markets": "AP Christmas market review and site market levels checked; US equities and oil futures closed, no fresh macro release found."
     },
-    "items": []
+    "items": [
+      {
+        "id": "scout-20261225-1530-saudi-tanker-warning",
+        "observed_at": "2026-12-25T15:35:39-05:00",
+        "title": "New Saudi coastal tanker warning extends Gulf shipping risk",
+        "summary": "UKMTO warning 270-26 on December 25 cited a third-party report of a tanker struck off Saudi Arabia. The resulting fire was extinguished, all crew were reported safe and no environmental impact was reported. The incident adds to recent Gulf shipping disruptions, but vessel damage and any effect on physical crude supply remain unverified.",
+        "tickers": [
+          "XLE",
+          "XOP"
+        ],
+        "sectors": [
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Maritime warning",
+            "value": "UKMTO 270-26, December 25; third-party report."
+          },
+          {
+            "label": "Crew and environment",
+            "value": "Crew reported safe; fire extinguished; no environmental impact reported."
+          },
+          {
+            "label": "Market confirmation",
+            "value": "US oil futures closed for Christmas; no new verified physical supply loss."
+          }
+        ],
+        "key_finding": "Monitor official incident updates, actual export loadings, freight and insurance quotes and oil futures on reopening. The warning raises shipping risk but does not establish a crude supply outage.",
+        "sources": [
+          {
+            "title": "Anadolu reporting of UKMTO warning",
+            "url": "https://mobil.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179"
+          },
+          {
+            "title": "Dawn report of UKMTO advisory",
+            "url": "https://www.dawn.com/news/2053735/ukmto-reports-incident-off-saudi-coast-says-crew-safe"
+          },
+          {
+            "title": "Clearwater Dynamics maritime advisory",
+            "url": "https://www.cwdynamics.com/alerts/alert/33786?page=11"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      }
+    ]
   }
 }
