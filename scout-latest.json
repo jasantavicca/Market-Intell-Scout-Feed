@@ -1,8 +1,53 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-25T08:34:21-05:00",
-  "as_of_et": "December 25, 2026 at 08:34 AM UTC-05:00",
+  "generated_at": "2026-12-25T09:30:20-05:00",
+  "as_of_et": "December 25, 2026 at 09:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261225-0930-servicenow-remediation",
+      "observed_at": "2026-12-25T09:30:20-05:00",
+      "title": "ServiceNow federal remediation deadline highlights enterprise software security risk",
+      "summary": "December 25 is the federal civilian agency remediation deadline for an actively exploited ServiceNow AI Platform vulnerability added to CISA's catalog December 22. The company reported limited exploitation before remediation and deployed updates to hosted instances. The Canadian Cyber Centre and independent security reporting corroborate the issue. Financial impact, customer losses and any incremental market reaction remain unquantified.",
+      "tickers": [
+        "NOW"
+      ],
+      "sectors": [
+        "Enterprise software",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Federal deadline",
+          "value": "December 25, 2026; patching and forensic triage."
+        },
+        {
+          "label": "Vendor response",
+          "value": "Hosted instances updated; self-hosted customers advised to update."
+        },
+        {
+          "label": "Market context",
+          "value": "US equity markets closed for Christmas; no live price reaction."
+        }
+      ],
+      "key_finding": "Monitor customer remediation, further incident disclosures and management commentary on retention or remediation costs. A vulnerability disclosure alone does not establish earnings damage.",
+      "sources": [
+        {
+          "title": "Canadian Centre for Cyber Security advisory",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+        },
+        {
+          "title": "SecurityWeek federal deadline and vendor response",
+          "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+        },
+        {
+          "title": "MS-ISAC advisory",
+          "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261225-0830-tokyo-inflation",
       "observed_at": "2026-12-25T08:34:21-05:00",
@@ -191,58 +236,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-2030-hormuz-outbound-incident",
-      "observed_at": "2026-12-24T20:32:24-05:00",
-      "title": "New outbound Hormuz tanker incident adds to Christmas Eve shipping warnings",
-      "summary": "UKMTO Warning 269-26 reports a maritime security incident involving an outbound tanker near Oman on December 24. Crew were reported safe, with no reported environmental impact. Earlier UKMTO warnings described a separate tanker strike and corrected another report to identify a tug, not its attached tanker, as the vessel struck. These reports raise holiday shipping risk but do not establish a new loss of oil supply.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Latest warning",
-          "value": "UKMTO 269-26, December 24; nature and damage not established."
-        },
-        {
-          "label": "Other warnings",
-          "value": "UKMTO 267-26 update and 268-26; separate incidents."
-        },
-        {
-          "label": "Price context",
-          "value": "Brent $90.80 (+0.2%) and WTI $80.93 (-0.4%) at settlement, per Dow Jones; not a reaction to the latest warning."
-        }
-      ],
-      "key_finding": "Monitor confirmed vessel damage, updated official advisories, tanker insurance, actual transit and export volumes and oil futures when trading resumes. Iranian mine-strike claims remain independently unverified.",
-      "sources": [
-        {
-          "title": "AFP report on UKMTO outbound tanker warning",
-          "url": "https://www.dawn.com/news/2053511/ukmto-reports-maritime-security-incident-off-oman"
-        },
-        {
-          "title": "SeaNews coverage of three UKMTO warnings",
-          "url": "https://www.seanews.com.tr/article/another-tanker-attacked-leaving-hormuz-third-alert-in-a-day"
-        },
-        {
-          "title": "Reuters report on earlier warnings",
-          "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
-        },
-        {
-          "title": "Dow Jones oil settlement",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-25T08:34:21-05:00",
+  "last_checked_at": "2026-12-25T09:30:20-05:00",
   "last_check_status": "new_findings"
 }
