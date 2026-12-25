@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-25T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "cb3f32cce0f1439882068786d2e32011",
+  "started_at": "2026-12-25T10:30:18-05:00",
+  "completed_at": "2026-12-25T10:30:51-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "a399adc4322ac50c8d0685908a38c58ef9a02492",
+  "feed_blob_sha": "e7901cef817dea5c6eaeaebba2feb831e9a680d3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261225-1030-iraq-tanker-loss-dispute",
+      "url": "https://www.shafaq.com/en/Iraq/Badr-bloc-challenges-Iraq-s-700-million-tanker-loss-estimate",
+      "final_url": "https://www.shafaq.com/en/Iraq/Badr-bloc-challenges-Iraq-s-700-million-tanker-loss-estimate",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261225-1030-jea-capacity",
+      "url": "https://jaxtoday.org/2026/12/24/jea-energy-not-ready-data-centers/",
+      "final_url": "https://jaxtoday.org/2026/12/24/jea-energy-not-ready-data-centers/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
