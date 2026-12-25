@@ -1,8 +1,58 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-24T19:34:37-05:00",
-  "as_of_et": "December 24, 2026 at 07:34 PM UTC-05:00",
+  "generated_at": "2026-12-24T20:32:24-05:00",
+  "as_of_et": "December 24, 2026 at 08:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261224-2030-hormuz-outbound-incident",
+      "observed_at": "2026-12-24T20:32:24-05:00",
+      "title": "New outbound Hormuz tanker incident adds to Christmas Eve shipping warnings",
+      "summary": "UKMTO Warning 269-26 reports a maritime security incident involving an outbound tanker near Oman on December 24. Crew were reported safe, with no reported environmental impact. Earlier UKMTO warnings described a separate tanker strike and corrected another report to identify a tug, not its attached tanker, as the vessel struck. These reports raise holiday shipping risk but do not establish a new loss of oil supply.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Latest warning",
+          "value": "UKMTO 269-26, December 24; nature and damage not established."
+        },
+        {
+          "label": "Other warnings",
+          "value": "UKMTO 267-26 update and 268-26; separate incidents."
+        },
+        {
+          "label": "Price context",
+          "value": "Brent $90.80 (+0.2%) and WTI $80.93 (-0.4%) at settlement, per Dow Jones; not a reaction to the latest warning."
+        }
+      ],
+      "key_finding": "Monitor confirmed vessel damage, updated official advisories, tanker insurance, actual transit and export volumes and oil futures when trading resumes. Iranian mine-strike claims remain independently unverified.",
+      "sources": [
+        {
+          "title": "AFP report on UKMTO outbound tanker warning",
+          "url": "https://www.dawn.com/news/2053511/ukmto-reports-maritime-security-incident-off-oman"
+        },
+        {
+          "title": "SeaNews coverage of three UKMTO warnings",
+          "url": "https://www.seanews.com.tr/article/another-tanker-attacked-leaving-hormuz-third-alert-in-a-day"
+        },
+        {
+          "title": "Reuters report on earlier warnings",
+          "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+        },
+        {
+          "title": "Dow Jones oil settlement",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261224-1830-nvidia-spacex-demand",
       "observed_at": "2026-12-24T18:32:57-05:00",
@@ -190,50 +240,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261224-1630-oil-settlement",
-      "observed_at": "2026-12-24T16:31:41-05:00",
-      "title": "Crude settles mixed ahead of Christmas despite shipping risks",
-      "summary": "Dow Jones reported at 2:12 PM ET that Brent finished near $90.80, up 0.2%, while WTI settled at $80.93, down 0.4%. Both posted small weekly gains despite Wednesday's sharp selloff. Earlier Reuters reporting showed both benchmarks lower intraday. The mixed settlement suggests immediate escalation fears have eased without eliminating Gulf shipping risks.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Dec 24 settlement, Dow Jones",
-          "value": "Brent approximately $90.80 (+0.2%); WTI $80.93 (-0.4%). Settlement figures from one originating source."
-        },
-        {
-          "label": "Weekly change",
-          "value": "Brent +0.9%; WTI +0.3%, same source."
-        }
-      ],
-      "key_finding": "Monitor weekend shipping advisories, export loadings and inventory changes; a mixed price settlement does not confirm restored physical flows.",
-      "sources": [
-        {
-          "title": "Dow Jones settlement report",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132"
-        },
-        {
-          "title": "Dow Jones alternate settlement coverage",
-          "url": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1"
-        },
-        {
-          "title": "Reuters earlier context",
-          "url": "https://live.euronext.com/en/financial-news/oil-slips-trump-eases-iran-fears-set-big-annual-gain"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-24T19:34:37-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-24T20:32:24-05:00",
+  "last_check_status": "new_findings"
 }

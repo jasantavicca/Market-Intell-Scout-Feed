@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-24T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "70563691fe3044168d3fbc34556e2f95",
+  "started_at": "2026-12-24T20:31:43-05:00",
+  "completed_at": "2026-12-24T20:32:24-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "e8e365d6022b1edffba22c5c0e1d29c0b464ce5f",
+  "feed_blob_sha": "d3899c84817288fefd603b76a584380907f195fd",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261224-2030-hormuz-outbound-incident",
+      "url": "https://www.dawn.com/news/2053511/ukmto-reports-maritime-security-incident-off-oman",
+      "final_url": "https://www.dawn.com/news/2053511/ukmto-reports-maritime-security-incident-off-oman",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
