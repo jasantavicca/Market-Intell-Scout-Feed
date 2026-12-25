@@ -1,69 +1,20 @@
 {
-  "base": "93ca896bf67ef00b7fd8761645e219f1b781826a",
+  "base": "a527b8a656819273330d605de4d72ea75d2fa9dc",
   "sweep": {
-    "slot": "2026-12-24T18:30:00-05:00",
+    "slot": "2026-12-24T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-24T18:32:20-05:00",
-    "completed_at": "2026-12-24T18:32:57-05:00",
+    "started_at": "2026-12-24T19:34:08-05:00",
+    "completed_at": "2026-12-24T19:34:37-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Dec 24 5:04 PM Motley Fool closing report and Dec 23 NYT-derived SpaceX procurement reporting; NVDA +0.72%, proposed export controls remain a risk.",
-      "software_networking": "Reviewed cloud/cybersecurity premarket sector snapshots and Broadcom closing coverage; no new verified software/networking corporate catalyst identified.",
-      "power_grid": "Reviewed ERCOT planning coverage, PJM watchdog proposal and DOE foreign-equipment rule coverage; prior feed already captures main capacity and backup-power developments.",
-      "healthcare": "Reviewed Dec 24 biotech weekly news and Viatris Dec 22 FDA announcement; approval of KLADGLO and early Q1 launch expectation, no fresh post-close material update located.",
-      "international": "Reviewed AP Asian market report and India/global trade truce coverage; Taiwan tech strength and India divergence, no fresh material update.",
-      "oil_shipping": "Reviewed Reuters UKMTO tanker/tug clarification, Hormuz risks, Reuters and Bloomberg crude reports, prior EIA and Baker Hughes findings; no new quantified physical flow loss identified.",
-      "macro_markets": "Reviewed AP Christmas Eve close and Yahoo market report; S&P +0.7%, Nasdaq +0.6%, shortened session, 10-year yield 5.03% per AP; no fresh macro surprise."
+      "semiconductors_ai": "Reviewed Dec 24 Nvidia closing coverage and Reuters chip export legislation; no material change from earlier findings.",
+      "software_networking": "Checked Dec 24 CSO coverage and Dec 23 TechCrunch reporting of PANW Terra acquisition; prior-day announcement, no newly verified late-session catalyst.",
+      "power_grid": "Reviewed Dec 24 ERCOT and Generac coverage; already covered earlier today.",
+      "healthcare": "Reviewed RTTNews biotech and FDA decisions, weekly approvals and ABVX/PHAR updates; no new late-session decision verified.",
+      "international": "Reviewed Reuters Europe, AP Asia and US-China trade truce reports; no new material change.",
+      "oil_shipping": "Reviewed MARAD Hormuz and Red Sea advisories, UKMTO-derived reports including 269-26, Dow Jones oil settlement, EIA stocks and SPR, prior rig count and searches for freight, pipeline/refinery, OFAC, CFTC, IEA/OPEC; no new verified physical supply change or material late update found.",
+      "macro_markets": "Reviewed AP closing indices, Treasury context and holiday trading schedules; regular market closed at 1 PM, no new meaningful macro catalyst."
     },
-    "items": [
-      {
-        "id": "scout-20261224-1830-nvidia-spacex-demand",
-        "observed_at": "2026-12-24T18:32:57-05:00",
-        "title": "Nvidia ends holiday session higher as reported SpaceX chip demand raises concentration questions",
-        "summary": "Nvidia closed at $141.83, up 0.72%, according to a 5:04 PM ET market report. A December 23 New York Times report citing an unnamed source estimated SpaceX could purchase approximately $250 billion of Nvidia chips in 2027. Neither company has verified the amount. Potential demand is substantial, but reported discounts, financing requirements, customer concentration and export controls complicate the revenue and margin outlook.",
-        "tickers": [
-          "NVDA",
-          "SPCX",
-          "AVGO",
-          "AMD"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "NVDA close, 1 PM ET Dec 24",
-            "value": "$141.83, +0.72%; Motley Fool closing report."
-          },
-          {
-            "label": "Reported 2027 procurement",
-            "value": "Approximately $250 billion; NYT unnamed-source estimate, not a verified purchase order."
-          },
-          {
-            "label": "Session volume",
-            "value": "116.5 million shares, about 48% below three-month average; shortened session."
-          }
-        ],
-        "key_finding": "Monitor formal purchase commitments, financing and actual deliveries, Nvidia customer concentration and gross margins, and export-rule implementation. The estimate is not booked revenue.",
-        "sources": [
-          {
-            "title": "Motley Fool Dec 24 closing report",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
-          },
-          {
-            "title": "MarketWatch Dec 23 reporting on NYT estimate",
-            "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
-          },
-          {
-            "title": "24/7 Wall St. Dec 24 financing analysis",
-            "url": "https://247wallst.com/investing/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      }
-    ]
+    "items": []
   }
 }
