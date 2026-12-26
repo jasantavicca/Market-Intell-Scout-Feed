@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-25T19:32:11-05:00",
-  "as_of_et": "December 25, 2026 at 07:32 PM UTC-05:00",
+  "generated_at": "2026-12-25T20:30:16-05:00",
+  "as_of_et": "December 25, 2026 at 08:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261225-2030-memory-spot-divergence",
+      "observed_at": "2026-12-25T20:30:16-05:00",
+      "title": "DDR5 spot prices weaken as memory contract negotiations remain firmer",
+      "summary": "TrendForce's December 23 report found DDR5 2Gx8 spot prices fell 16% between early December and December 22 amid year-end inventory clearance and muted transactions. Its separate December 23 bulletin reports suppliers seeking modest first-quarter PC and server DRAM contract price increases. December 24 spot quotes continued to weaken. The divergence is a memory-cycle risk indicator, not evidence of an equivalent decline in manufacturer realized prices.",
+      "tickers": [
+        "MU",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Memory"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "DDR5 spot move",
+          "value": "Down 16% from early December to December 22, per TrendForce."
+        },
+        {
+          "label": "Contract pricing",
+          "value": "Suppliers seeking modest Q1 2027 PC/server DRAM increases; negotiations ongoing."
+        },
+        {
+          "label": "Market context",
+          "value": "December 25 US market holiday; no new equity-price confirmation."
+        }
+      ],
+      "key_finding": "Watch Q1 contract settlements, transaction volumes and Micron's realized pricing; spot weakness alone does not establish a broad memory-demand collapse.",
+      "sources": [
+        {
+          "title": "TrendForce December 23 memory spot update",
+          "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
+        },
+        {
+          "title": "TrendForce December 23 DRAM bulletin",
+          "url": "https://www.trendforce.com/research/download/RP261223GF"
+        },
+        {
+          "title": "TrendForce December 24 DRAM price trends",
+          "url": "https://www.trendforce.com/price/dram/mobileDram_contract"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261225-1530-saudi-tanker-warning",
       "observed_at": "2026-12-25T15:35:39-05:00",
@@ -185,54 +231,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261225-0830-tokyo-inflation",
-      "observed_at": "2026-12-25T08:34:21-05:00",
-      "title": "Tokyo inflation reaches 18-month high, reinforcing Japan rate risk",
-      "summary": "December 25 data show Tokyo CPI excluding fresh food rose 3.1% year over year, below the 3.2% consensus but the fastest since June 2025. Inflation excluding fresh food and energy was 2.6%. Reuters and Bloomberg independently reported the data. The figures add rate and currency risk to the separately reported fiscal expansion, although another immediate rate hike is not assured.",
-      "tickers": [
-        "EWJ",
-        "DXJ"
-      ],
-      "sectors": [
-        "International markets",
-        "Macro and rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Tokyo core CPI",
-          "value": "3.1% year over year; consensus 3.2%."
-        },
-        {
-          "label": "Excluding fresh food and energy",
-          "value": "2.6% year over year."
-        },
-        {
-          "label": "Next BOJ meeting",
-          "value": "January 21–22, 2027, per Reuters."
-        }
-      ],
-      "key_finding": "Watch Japanese bond yields, yen and BOJ forecasts; tighter financing may affect global carry trades and Japanese equity valuations. Below-consensus CPI tempers the immediate tightening signal.",
-      "sources": [
-        {
-          "title": "Reuters Tokyo inflation report",
-          "url": "https://ca.marketscreener.com/news/core-inflation-in-japan-s-capital-hits-1-1-2-year-high-cements-case-for-more-boj-hikes-ce7959dbdb8eff20"
-        },
-        {
-          "title": "Bloomberg via Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/"
-        },
-        {
-          "title": "Investing.com economic indicators",
-          "url": "https://ph.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-2768678"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-25T19:32:11-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-25T20:30:16-05:00",
+  "last_check_status": "new_findings"
 }
