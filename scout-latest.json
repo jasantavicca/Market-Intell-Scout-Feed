@@ -1,8 +1,57 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-25T20:30:16-05:00",
-  "as_of_et": "December 25, 2026 at 08:30 PM UTC-05:00",
+  "generated_at": "2026-12-26T07:34:33-05:00",
+  "as_of_et": "December 26, 2026 at 07:34 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261226-0730-ny-data-center-permit-rules",
+      "observed_at": "2026-12-26T07:34:33-05:00",
+      "title": "New York data-center permit pause adds development and power-cost uncertainty",
+      "summary": "New York signed the Responsible Data Center Development Act on December 23 (Chapter 595), imposing a one-year permit pause for covered facilities. A negotiated amendment announced December 24 would change the threshold to 36 MW and extend the pause under revised terms; legislative action remains pending. Separate utility cost allocation and community obligations could alter project economics. No company-specific order cancellation or revenue impact is established.",
+      "tickers": [
+        "ETN",
+        "VRT",
+        "EQIX",
+        "DLR"
+      ],
+      "sectors": [
+        "Power and grid",
+        "AI infrastructure",
+        "Data centers"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Enacted law",
+          "value": "Chapter 595 signed December 23; current text includes one-year permit pause."
+        },
+        {
+          "label": "Negotiated amendment",
+          "value": "36 MW threshold and revised extension; legislative vote expected in January."
+        },
+        {
+          "label": "Market confirmation",
+          "value": "US markets closed Saturday; no new price reaction."
+        }
+      ],
+      "key_finding": "Watch January amendment votes, permit exceptions and developer project schedules. Geographic redistribution of investment is possible; a statewide pause does not establish a nationwide equipment demand decline.",
+      "sources": [
+        {
+          "title": "New York legislative record and enacted text",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
+        },
+        {
+          "title": "WAMC reporting on pending changes",
+          "url": "https://www.northcountrypublicradio.org/news/npr/g-s297-105165/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+        },
+        {
+          "title": "FingerLakes1 comparison of enacted text and agreement",
+          "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261225-2030-memory-spot-divergence",
       "observed_at": "2026-12-25T20:30:16-05:00",
@@ -186,53 +235,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261225-0930-servicenow-remediation",
-      "observed_at": "2026-12-25T09:30:20-05:00",
-      "title": "ServiceNow federal remediation deadline highlights enterprise software security risk",
-      "summary": "December 25 is the federal civilian agency remediation deadline for an actively exploited ServiceNow AI Platform vulnerability added to CISA's catalog December 22. The company reported limited exploitation before remediation and deployed updates to hosted instances. The Canadian Cyber Centre and independent security reporting corroborate the issue. Financial impact, customer losses and any incremental market reaction remain unquantified.",
-      "tickers": [
-        "NOW"
-      ],
-      "sectors": [
-        "Enterprise software",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Federal deadline",
-          "value": "December 25, 2026; patching and forensic triage."
-        },
-        {
-          "label": "Vendor response",
-          "value": "Hosted instances updated; self-hosted customers advised to update."
-        },
-        {
-          "label": "Market context",
-          "value": "US equity markets closed for Christmas; no live price reaction."
-        }
-      ],
-      "key_finding": "Monitor customer remediation, further incident disclosures and management commentary on retention or remediation costs. A vulnerability disclosure alone does not establish earnings damage.",
-      "sources": [
-        {
-          "title": "Canadian Centre for Cyber Security advisory",
-          "url": "https://www.cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
-        },
-        {
-          "title": "SecurityWeek federal deadline and vendor response",
-          "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
-        },
-        {
-          "title": "MS-ISAC advisory",
-          "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-25T20:30:16-05:00",
+  "last_checked_at": "2026-12-26T07:34:33-05:00",
   "last_check_status": "new_findings"
 }
