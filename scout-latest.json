@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-26T07:34:33-05:00",
-  "as_of_et": "December 26, 2026 at 07:34 AM UTC-05:00",
+  "generated_at": "2026-12-26T08:30:19-05:00",
+  "as_of_et": "December 26, 2026 at 08:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261226-0830-iraq-tehran-talks",
+      "observed_at": "2026-12-26T08:30:19-05:00",
+      "title": "Iraqi delegation reaches Tehran for tanker-security talks",
+      "summary": "A senior Iraqi delegation arrived in Tehran December 26 on the prime minister's instructions, Iraq's ambassador confirmed. AFP separately reported that tanker attacks and Baghdad's efforts to bring armed groups under state control are on the agenda, citing an Iraqi security source. The visit advances the diplomatic catalyst flagged December 25, but no agreement, reduction in attacks, or incremental physical crude supply loss has been verified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Diplomatic catalyst",
+          "value": "Delegation arrived December 26; talks planned with senior Iranian officials."
+        },
+        {
+          "label": "Physical flows",
+          "value": "No verified incremental supply loss or restoration attributable to the visit."
+        },
+        {
+          "label": "Market confirmation",
+          "value": "US markets closed Saturday; no new equity or futures settlement."
+        }
+      ],
+      "key_finding": "Watch official statements after talks, verified tanker transit and export loadings, insurance and freight costs, and oil futures on reopening. The visit is a potential de-escalation indicator, not proof of an agreement.",
+      "sources": [
+        {
+          "title": "Anadolu: ambassador confirms delegation arrival",
+          "url": "https://www.aa.com.tr/en/middle-east/high-level-iraqi-political-security-delegation-in-tehran-for-talks-on-regional-developments/4171629"
+        },
+        {
+          "title": "AFP via Arab News: Iraqi security source on agenda",
+          "url": "https://www.arabnews.com/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3017835"
+        },
+        {
+          "title": "Shafaq: delegation arrives over tanker attacks",
+          "url": "https://www.shafaq.com/en/Iraq/Iraqi-delegation-arrives-in-Tehran-over-tanker-attacks"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261225-1030-iraq-tanker-loss-dispute"
+    },
     {
       "id": "scout-20261226-0730-ny-data-center-permit-rules",
       "observed_at": "2026-12-26T07:34:33-05:00",
@@ -193,50 +239,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261225-1030-jea-capacity",
-      "observed_at": "2026-12-25T10:30:51-05:00",
-      "title": "Jacksonville utility reports speculative data-center demand and transformer constraints",
-      "summary": "Jacksonville Today's December 24 analysis, republished December 25 by WUSF, identified at least 35 hyperscale project inquiries over two years. JEA officials said none are currently moving forward in its territory and spare generation is insufficient. JEA also reports transformer price increases of 77–95% since 2019 and component lead times of 2.5–4 years. A proposed local moratorium faces January committee review.",
-      "tickers": [
-        "ETN",
-        "VRT"
-      ],
-      "sectors": [
-        "Power and grid",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Hyperscale inquiries",
-          "value": "At least 35; none proceeding in JEA territory, per utility officials."
-        },
-        {
-          "label": "Equipment pressure",
-          "value": "JEA reports transformer prices up 77–95% since 2019; lead times 2.5–4 years."
-        },
-        {
-          "label": "Next catalyst",
-          "value": "Proposed moratorium committee hearings January 4–5, 2027."
-        }
-      ],
-      "key_finding": "Equipment scarcity can support supplier demand while delaying individual projects. Distinguish inquiries from firm orders and monitor utility procurement and local permitting.",
-      "sources": [
-        {
-          "title": "Jacksonville Today analysis and JEA interviews",
-          "url": "https://jaxtoday.org/2026/12/24/jea-energy-not-ready-data-centers/"
-        },
-        {
-          "title": "WUSF republication of same reporting",
-          "url": "https://www.wusf.org/economy-business/2026-12-25/huge-data-centers-face-tough-road-ahead-in-jacksonville"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-26T07:34:33-05:00",
+  "last_checked_at": "2026-12-26T08:30:19-05:00",
   "last_check_status": "new_findings"
 }

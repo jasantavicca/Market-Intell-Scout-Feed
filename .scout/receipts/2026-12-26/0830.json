@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-26T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "8052c9aea9f1491bb41cc1c5cc972168",
+  "started_at": "2026-12-26T08:30:03-05:00",
+  "completed_at": "2026-12-26T08:30:19-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "509d70a8f07745e7791da0ef685f78da17d5d79f",
+  "feed_blob_sha": "fd4e639dcfa64aee995b735dd3fc874d5dd00467",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261226-0830-iraq-tehran-talks",
+      "url": "https://www.aa.com.tr/en/middle-east/high-level-iraqi-political-security-delegation-in-tehran-for-talks-on-regional-developments/4171629",
+      "final_url": "https://www.aa.com.tr/en/middle-east/high-level-iraqi-political-security-delegation-in-tehran-for-talks-on-regional-developments/4171629",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
