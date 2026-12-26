@@ -1,69 +1,66 @@
 {
-  "base": "78bbbb1710a830b25cc8d3da8a19d9a9a8382768",
+  "base": "509d70a8f07745e7791da0ef685f78da17d5d79f",
   "sweep": {
-    "slot": "2026-12-26T07:30:00-05:00",
+    "slot": "2026-12-26T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-26T07:33:56-05:00",
-    "completed_at": "2026-12-26T07:34:33-05:00",
+    "started_at": "2026-12-26T08:30:03-05:00",
+    "completed_at": "2026-12-26T08:30:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters Dec 24 updated Dec 25 and Axios Dec 25 on export bill and retaliation; TrendForce memory divergence retained; no verified signing or new price confirmation.",
-      "software_networking": "PANW Dec 23 Terra acquisition announcement and recent enterprise security coverage reviewed; ServiceNow prior item retained; no new material catalyst.",
-      "power_grid": "New York signed chapter 595 Dec 23 and negotiated amendment reported Dec 24-26; checked legislative record, WAMC and independent coverage; PJM capacity auction context.",
-      "healthcare": "Dec 26 FDA decision calendar, Q4 eye-care FDA recap and Dec 22 Cabaletta SEC clinical hold reviewed; no fresh decision identified.",
-      "international": "AP Dec 25 Tokyo/Shanghai session, BNY ADR recap Dec 24, China trade truce and chip restrictions reviewed; holiday liquidity limits.",
-      "oil_shipping": "UKMTO-related tanker reports, MARAD Red Sea advisory, Iraq damage dispute, EIA Dec 23 inventory/refinery data, API build and IEA surplus outlook reviewed; no verified new physical-flow loss. Weekend futures and equity markets closed.",
-      "macro_markets": "AP and Reuters Dec 24 closes, Dec 26 AP Fed minutes preview, holiday calendar and rates reviewed; no new US session."
+      "semiconductors_ai": "Reuters December 24 updated December 25, Axios December 25 and Times December 26 on chip export legislation; no confirmed signature or new retaliation measures. Existing DRAM spot divergence retained.",
+      "software_networking": "Palo Alto December 23 Terra release, TechCrunch and CSO December 24, Fortra December 22 and December 23 Nodeware deal reviewed; no fresh material issuer catalyst.",
+      "power_grid": "New York moratorium coverage December 25, enacted-versus-proposed changes already tracked; PJM December 22 capacity auction and December 23 watchdog appeal reviewed; no newly verified decision.",
+      "healthcare": "December 26 PDUFA calendar, December 25 AJMC year-end review and Cabaletta December 22 SEC clinical hold checked; no fresh tracked FDA decision.",
+      "international": "AP December 25 Japan/China holiday session, AFP coverage and BNY December 24 ADR recap; China trade truce versus export bill risk; no new US ADR session.",
+      "oil_shipping": "Iraqi delegation arrival confirmed by ambassador and separately reported by AFP security source; Shafaq and Anadolu December 26. Reviewed Iranian mine-strike claims, prior UKMTO Saudi warning and searched MARAD/EIA updates; no verified incremental physical supply loss or new settlement.",
+      "macro_markets": "AP December 24 close and December 26 Fed minutes preview, Reuters holiday trade recap and market calendar reviewed; US markets closed Saturday."
     },
     "items": [
       {
-        "id": "scout-20261226-0730-ny-data-center-permit-rules",
-        "observed_at": "2026-12-26T07:34:33-05:00",
-        "title": "New York data-center permit pause adds development and power-cost uncertainty",
-        "summary": "New York signed the Responsible Data Center Development Act on December 23 (Chapter 595), imposing a one-year permit pause for covered facilities. A negotiated amendment announced December 24 would change the threshold to 36 MW and extend the pause under revised terms; legislative action remains pending. Separate utility cost allocation and community obligations could alter project economics. No company-specific order cancellation or revenue impact is established.",
+        "id": "scout-20261226-0830-iraq-tehran-talks",
+        "observed_at": "2026-12-26T08:30:19-05:00",
+        "title": "Iraqi delegation reaches Tehran for tanker-security talks",
+        "summary": "A senior Iraqi delegation arrived in Tehran December 26 on the prime minister's instructions, Iraq's ambassador confirmed. AFP separately reported that tanker attacks and Baghdad's efforts to bring armed groups under state control are on the agenda, citing an Iraqi security source. The visit advances the diplomatic catalyst flagged December 25, but no agreement, reduction in attacks, or incremental physical crude supply loss has been verified.",
         "tickers": [
-          "ETN",
-          "VRT",
-          "EQIX",
-          "DLR"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Power and grid",
-          "AI infrastructure",
-          "Data centers"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Enacted law",
-            "value": "Chapter 595 signed December 23; current text includes one-year permit pause."
+            "label": "Diplomatic catalyst",
+            "value": "Delegation arrived December 26; talks planned with senior Iranian officials."
           },
           {
-            "label": "Negotiated amendment",
-            "value": "36 MW threshold and revised extension; legislative vote expected in January."
+            "label": "Physical flows",
+            "value": "No verified incremental supply loss or restoration attributable to the visit."
           },
           {
             "label": "Market confirmation",
-            "value": "US markets closed Saturday; no new price reaction."
+            "value": "US markets closed Saturday; no new equity or futures settlement."
           }
         ],
-        "key_finding": "Watch January amendment votes, permit exceptions and developer project schedules. Geographic redistribution of investment is possible; a statewide pause does not establish a nationwide equipment demand decline.",
+        "key_finding": "Watch official statements after talks, verified tanker transit and export loadings, insurance and freight costs, and oil futures on reopening. The visit is a potential de-escalation indicator, not proof of an agreement.",
         "sources": [
           {
-            "title": "New York legislative record and enacted text",
-            "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
+            "title": "Anadolu: ambassador confirms delegation arrival",
+            "url": "https://www.aa.com.tr/en/middle-east/high-level-iraqi-political-security-delegation-in-tehran-for-talks-on-regional-developments/4171629"
           },
           {
-            "title": "WAMC reporting on pending changes",
-            "url": "https://www.northcountrypublicradio.org/news/npr/g-s297-105165/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+            "title": "AFP via Arab News: Iraqi security source on agenda",
+            "url": "https://www.arabnews.com/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3017835"
           },
           {
-            "title": "FingerLakes1 comparison of enacted text and agreement",
-            "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/"
+            "title": "Shafaq: delegation arrives over tanker attacks",
+            "url": "https://www.shafaq.com/en/Iraq/Iraqi-delegation-arrives-in-Tehran-over-tanker-attacks"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261225-1030-iraq-tanker-loss-dispute"
       }
     ]
   }
