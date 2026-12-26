@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-26T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "c09313c3452c45ceb74b05b2d8659d3c",
+  "started_at": "2026-12-26T18:33:00-05:00",
+  "completed_at": "2026-12-26T18:33:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "1e754a70b9cc39a7eadd29f44abd0f3c151be93f",
+  "feed_blob_sha": "633a2cbfeae8d07cddd0cf7838ae6f2fedef7153",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261226-1830-coinbase-exploit-materiality",
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "final_url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-26T17:31:17-05:00",
-  "as_of_et": "December 26, 2026 at 05:31 PM UTC-05:00",
+  "generated_at": "2026-12-26T18:33:27-05:00",
+  "as_of_et": "December 26, 2026 at 06:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261226-1830-coinbase-exploit-materiality",
+      "observed_at": "2026-12-26T18:33:27-05:00",
+      "title": "Coinbase confirms corporate cash theft; independent analysis points to material loss",
+      "summary": "Coinbase confirmed a December 25 deposit-processing exploit, saying the bug was fixed and customer funds and operations were unaffected. On December 26, The Block independently analyzed blockchain withdrawals totaling roughly $86 million, exceeding the $61.7 million operating income it reported for Coinbase's latest quarter. Coinbase has not confirmed the loss amount. US equity markets are closed; no regular-session price reaction is available.",
+      "tickers": [
+        "COIN"
+      ],
+      "sectors": [
+        "Financial technology",
+        "Cryptocurrency infrastructure",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Incident",
+          "value": "Company confirmed corporate cash theft and patch; says customer funds unaffected."
+        },
+        {
+          "label": "Estimated withdrawals",
+          "value": "Approximately $80–86 million from blockchain analyses; company has not verified exact loss."
+        },
+        {
+          "label": "Financial scale",
+          "value": "The Block compares $86 million estimate with $61.7 million last-quarter operating income; recoveries and accounting impact unknown."
+        }
+      ],
+      "key_finding": "Watch company disclosure, recoveries, any regulatory or control remediation, and Monday's equity reopening. Onchain withdrawals are not a confirmed net accounting loss; market reaction and ongoing earnings impact are unknown.",
+      "sources": [
+        {
+          "title": "The Block December 26 independent onchain analysis and financial comparison",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+        },
+        {
+          "title": "CoinDesk December 25 company confirmation and blockchain estimates",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+        },
+        {
+          "title": "BleepingComputer December 26 corporate statement and analyst estimates",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261226-1730-iraq-talks-outcome",
       "observed_at": "2026-12-26T17:31:17-05:00",
@@ -198,57 +244,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261225-1030-iraq-tanker-loss-dispute"
-    },
-    {
-      "id": "scout-20261226-0730-ny-data-center-permit-rules",
-      "observed_at": "2026-12-26T07:34:33-05:00",
-      "title": "New York data-center permit pause adds development and power-cost uncertainty",
-      "summary": "New York signed the Responsible Data Center Development Act on December 23 (Chapter 595), imposing a one-year permit pause for covered facilities. A negotiated amendment announced December 24 would change the threshold to 36 MW and extend the pause under revised terms; legislative action remains pending. Separate utility cost allocation and community obligations could alter project economics. No company-specific order cancellation or revenue impact is established.",
-      "tickers": [
-        "ETN",
-        "VRT",
-        "EQIX",
-        "DLR"
-      ],
-      "sectors": [
-        "Power and grid",
-        "AI infrastructure",
-        "Data centers"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Enacted law",
-          "value": "Chapter 595 signed December 23; current text includes one-year permit pause."
-        },
-        {
-          "label": "Negotiated amendment",
-          "value": "36 MW threshold and revised extension; legislative vote expected in January."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "US markets closed Saturday; no new price reaction."
-        }
-      ],
-      "key_finding": "Watch January amendment votes, permit exceptions and developer project schedules. Geographic redistribution of investment is possible; a statewide pause does not establish a nationwide equipment demand decline.",
-      "sources": [
-        {
-          "title": "New York legislative record and enacted text",
-          "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
-        },
-        {
-          "title": "WAMC reporting on pending changes",
-          "url": "https://www.northcountrypublicradio.org/news/npr/g-s297-105165/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
-        },
-        {
-          "title": "FingerLakes1 comparison of enacted text and agreement",
-          "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-26T17:31:17-05:00",
+  "last_checked_at": "2026-12-26T18:33:27-05:00",
   "last_check_status": "new_findings"
 }
