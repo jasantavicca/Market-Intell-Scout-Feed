@@ -1,70 +1,20 @@
 {
-  "base": "2bbdbe049affe7fca9ca3ada7b1f4551d3a5eb96",
+  "base": "336331cbcd25ff4f42e1e4976e548f2448230084",
   "sweep": {
-    "slot": "2026-12-26T15:30:00-05:00",
+    "slot": "2026-12-26T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-26T15:34:06-05:00",
-    "completed_at": "2026-12-26T15:34:36-05:00",
+    "started_at": "2026-12-26T16:32:10-05:00",
+    "completed_at": "2026-12-26T16:32:37-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked S.6088 legislative record and December 25 AP reporting; no verified signing or implemented retaliation. Reviewed Nvidia SEC CFO commentary on Ohio guarantee; conditional exposure supports financing-risk finding.",
-      "software_networking": "Checked December 23 Palo Alto/Terra acquisition announcement and TechCrunch coverage; older catalyst, no fresh networking or software event meeting threshold.",
-      "power_grid": "Checked NY moratorium coverage against existing finding, CoreWeave Ellisville project and PJM capacity coverage; identified SB Energy funding risk, not confirmed construction delay.",
-      "healthcare": "Checked December 26 PDUFA decision calendar: no newly tracked decision; December 22 VTRS approval and December 30 COGT date already dated catalysts.",
-      "international": "Reviewed AP December 25 Tokyo/Shanghai closes, Reuters India holiday and December 24 close; SoftBank financing report warrants cross-market watch, no Saturday US ADR price.",
-      "oil_shipping": "Reviewed AFP, Iraqi and Iranian foreign-ministry readouts via EINA, Tasnim and Shafaq, UKMTO reporting and EIA December 23 inventory release via Reuters. Restraint statements relate to Iraqi domestic tensions; no tanker-security agreement or independently confirmed incremental physical supply loss. Iranian tanker claims remain unverified.",
-      "macro_markets": "AP and Reuters December 24 US closes and trade truce, holiday closure December 25, no new Saturday settlement; rates/financing risk remains."
+      "semiconductors_ai": "Checked enrolled S.6088 text and AP December 24 reporting; no confirmed signing. The Times December 26 reports an Nvidia internal inquiry into chip sales; no independently originating corroboration, established diversion or financial effect; monitoring rather than publishing allegations.",
+      "software_networking": "Checked PANW December 23 Terra Security announcement and independent TechCrunch reporting; already reviewed catalyst, no fresh qualifying event.",
+      "power_grid": "Reviewed December 26 FERC compliance analysis against existing regulatory and financing findings; discusses older grid orders, no new confirmed project delay or order cancellation.",
+      "healthcare": "Checked December 26 PDUFA calendar; no new tracked decision, next COGT December 30 subject to expected extension.",
+      "international": "Checked AP December 25 Japan/China closes and Indian exchange holiday notice and reopening report; no new Saturday ADR settlement. FT Mexico semiconductor ecosystem report describes longer-term policy, not a new issuer catalyst.",
+      "oil_shipping": "Checked AFP and Shafaq December 26 Tehran delegation coverage, ABC UKMTO-linked December 25 incident reporting, Iranian claims and Marine Insight retrospective December 24 damage estimate. No independently verified new physical supply loss or tanker-security agreement; no new settlement.",
+      "macro_markets": "Reviewed Reuters December 26 republication of Christmas Eve market recap and AP December 25 Asian markets; no new US market settlement Saturday or material change to trade truce and rate backdrop."
     },
-    "items": [
-      {
-        "id": "scout-20261226-1530-sb-energy-financing",
-        "observed_at": "2026-12-26T15:34:36-05:00",
-        "title": "Reported SB Energy IPO pause highlights Ohio AI infrastructure financing risk",
-        "summary": "Bloomberg reported December 25 that SoftBank has put SB Energy's listing plans on hold, potentially complicating funding for its planned $500 billion Ohio campus. Nvidia's SEC-filed commentary describes up to $105 billion of credit support that becomes effective in phases only as buildings are ready for service. SB Energy told Bloomberg its first phase remains on track for 2028. A project delay or cancellation is not established.",
-        "tickers": [
-          "SFTBY",
-          "NVDA",
-          "ETN",
-          "VRT"
-        ],
-        "sectors": [
-          "AI infrastructure",
-          "Power and grid",
-          "Data centers"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "IPO status",
-            "value": "Reported pause, Bloomberg citing unnamed sources; SoftBank declined comment."
-          },
-          {
-            "label": "Nvidia credit support",
-            "value": "Up to $105 billion, conditional on phased building completion; SEC CFO commentary."
-          },
-          {
-            "label": "Schedule",
-            "value": "SB Energy says first phase remains on track for 2028."
-          }
-        ],
-        "key_finding": "Watch financing commitments, the IPO timetable, building completion and supplier orders. The report signals financing execution risk, not a confirmed drop in AI demand or booked equipment revenue.",
-        "sources": [
-          {
-            "title": "Bloomberg via Energy Connects December 25",
-            "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
-          },
-          {
-            "title": "Nvidia SEC-filed CFO commentary, guarantee terms",
-            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
-          },
-          {
-            "title": "Bloomberg Law December 25",
-            "url": "https://news.bloomberglaw.com/in-house-counsel/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      }
-    ]
+    "items": []
   }
 }
