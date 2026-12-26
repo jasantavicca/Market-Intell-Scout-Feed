@@ -1,8 +1,58 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-26T16:32:37-05:00",
-  "as_of_et": "December 26, 2026 at 04:32 PM UTC-05:00",
+  "generated_at": "2026-12-26T17:31:17-05:00",
+  "as_of_et": "December 26, 2026 at 05:31 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261226-1730-iraq-talks-outcome",
+      "observed_at": "2026-12-26T17:31:17-05:00",
+      "title": "Iraqi tanker-security talks conclude without disclosed agreement as domestic risks rise",
+      "summary": "Iraq's delegation returned from Tehran December 26 after meetings described as constructive by its leader's office, without details of an agreement. Shafaq separately cited a source describing mixed results, and AFP reported limited progress on disarming armed groups. Reuters reported Iraq raised nationwide security readiness after militia threats. These are escalation and diplomatic-risk indicators; no incremental physical oil supply loss is verified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Diplomatic outcome",
+          "value": "Delegation returned; no disclosed tanker-security agreement."
+        },
+        {
+          "label": "Domestic security",
+          "value": "Reuters reports highest nationwide security readiness."
+        },
+        {
+          "label": "Physical flows",
+          "value": "No verified additional supply loss or restoration; US markets closed Saturday."
+        }
+      ],
+      "key_finding": "Watch subsequent official commitments, tanker transit and Basra export loadings, freight and insurance costs, and oil futures on reopening. Mixed diplomatic outcomes and heightened security do not establish a new supply shock.",
+      "sources": [
+        {
+          "title": "Shafaq December 26: delegation return and mixed results",
+          "url": "https://www.shafaq.com/en/Iraq/Al-Amiri-returns-from-Tehran-with-fifty-fifty-results"
+        },
+        {
+          "title": "Iran International December 26: delegation returns",
+          "url": "https://www.iranintl.com/en/202612261288"
+        },
+        {
+          "title": "AFP December 26: tanker talks and limited progress",
+          "url": "https://www.landbeyondbeyond.com/reports/261226205559.bcusj16j.html"
+        },
+        {
+          "title": "Reuters December 26: nationwide security alert",
+          "url": "https://theprint.in/world/iraq-puts-nationwide-security-forces-on-highest-alert-after-militia-threat/3137204/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261226-0830-iraq-tehran-talks"
+    },
     {
       "id": "scout-20261226-1530-sb-energy-financing",
       "observed_at": "2026-12-26T15:34:36-05:00",
@@ -197,54 +247,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261225-2030-memory-spot-divergence",
-      "observed_at": "2026-12-25T20:30:16-05:00",
-      "title": "DDR5 spot prices weaken as memory contract negotiations remain firmer",
-      "summary": "TrendForce's December 23 report found DDR5 2Gx8 spot prices fell 16% between early December and December 22 amid year-end inventory clearance and muted transactions. Its separate December 23 bulletin reports suppliers seeking modest first-quarter PC and server DRAM contract price increases. December 24 spot quotes continued to weaken. The divergence is a memory-cycle risk indicator, not evidence of an equivalent decline in manufacturer realized prices.",
-      "tickers": [
-        "MU",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Memory"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "DDR5 spot move",
-          "value": "Down 16% from early December to December 22, per TrendForce."
-        },
-        {
-          "label": "Contract pricing",
-          "value": "Suppliers seeking modest Q1 2027 PC/server DRAM increases; negotiations ongoing."
-        },
-        {
-          "label": "Market context",
-          "value": "December 25 US market holiday; no new equity-price confirmation."
-        }
-      ],
-      "key_finding": "Watch Q1 contract settlements, transaction volumes and Micron's realized pricing; spot weakness alone does not establish a broad memory-demand collapse.",
-      "sources": [
-        {
-          "title": "TrendForce December 23 memory spot update",
-          "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
-        },
-        {
-          "title": "TrendForce December 23 DRAM bulletin",
-          "url": "https://www.trendforce.com/research/download/RP261223GF"
-        },
-        {
-          "title": "TrendForce December 24 DRAM price trends",
-          "url": "https://www.trendforce.com/price/dram/mobileDram_contract"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-26T16:32:37-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-26T17:31:17-05:00",
+  "last_check_status": "new_findings"
 }

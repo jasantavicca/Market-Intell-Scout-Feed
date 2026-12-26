@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-26T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "c85d65d1eff54c7e9b71082b41144ff8",
+  "started_at": "2026-12-26T17:30:42-05:00",
+  "completed_at": "2026-12-26T17:31:17-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "257113bd5ede46e2c8c38f1ae9b381c21dce95cc",
+  "feed_blob_sha": "feb9e2efe56def733f7c64b8d4baa8b72d83f175",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261226-1730-iraq-talks-outcome",
+      "url": "https://www.shafaq.com/en/Iraq/Al-Amiri-returns-from-Tehran-with-fifty-fifty-results",
+      "final_url": "https://www.shafaq.com/en/Iraq/Al-Amiri-returns-from-Tehran-with-fifty-fifty-results",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
