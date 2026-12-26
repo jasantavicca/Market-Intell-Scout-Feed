@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-26T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "666cd372610e4ff2b5979f525842a7e9",
+  "started_at": "2026-12-26T15:34:06-05:00",
+  "completed_at": "2026-12-26T15:34:36-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "2bbdbe049affe7fca9ca3ada7b1f4551d3a5eb96",
+  "feed_blob_sha": "4557807585ca94ffc66e05e7288fb5be6546cdac",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261226-1530-sb-energy-financing",
+      "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "final_url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

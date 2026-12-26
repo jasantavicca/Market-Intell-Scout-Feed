@@ -1,8 +1,57 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-26T14:34:17-05:00",
-  "as_of_et": "December 26, 2026 at 02:34 PM UTC-05:00",
+  "generated_at": "2026-12-26T15:34:36-05:00",
+  "as_of_et": "December 26, 2026 at 03:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261226-1530-sb-energy-financing",
+      "observed_at": "2026-12-26T15:34:36-05:00",
+      "title": "Reported SB Energy IPO pause highlights Ohio AI infrastructure financing risk",
+      "summary": "Bloomberg reported December 25 that SoftBank has put SB Energy's listing plans on hold, potentially complicating funding for its planned $500 billion Ohio campus. Nvidia's SEC-filed commentary describes up to $105 billion of credit support that becomes effective in phases only as buildings are ready for service. SB Energy told Bloomberg its first phase remains on track for 2028. A project delay or cancellation is not established.",
+      "tickers": [
+        "SFTBY",
+        "NVDA",
+        "ETN",
+        "VRT"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Power and grid",
+        "Data centers"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "IPO status",
+          "value": "Reported pause, Bloomberg citing unnamed sources; SoftBank declined comment."
+        },
+        {
+          "label": "Nvidia credit support",
+          "value": "Up to $105 billion, conditional on phased building completion; SEC CFO commentary."
+        },
+        {
+          "label": "Schedule",
+          "value": "SB Energy says first phase remains on track for 2028."
+        }
+      ],
+      "key_finding": "Watch financing commitments, the IPO timetable, building completion and supplier orders. The report signals financing execution risk, not a confirmed drop in AI demand or booked equipment revenue.",
+      "sources": [
+        {
+          "title": "Bloomberg via Energy Connects December 25",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+        },
+        {
+          "title": "Nvidia SEC-filed CFO commentary, guarantee terms",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+        },
+        {
+          "title": "Bloomberg Law December 25",
+          "url": "https://news.bloomberglaw.com/in-house-counsel/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261226-0930-hockley-data-center-filings",
       "observed_at": "2026-12-26T09:30:16-05:00",
@@ -194,54 +243,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261225-1530-saudi-tanker-warning",
-      "observed_at": "2026-12-25T15:35:39-05:00",
-      "title": "New Saudi coastal tanker warning extends Gulf shipping risk",
-      "summary": "UKMTO warning 270-26 on December 25 cited a third-party report of a tanker struck off Saudi Arabia. The resulting fire was extinguished, all crew were reported safe and no environmental impact was reported. The incident adds to recent Gulf shipping disruptions, but vessel damage and any effect on physical crude supply remain unverified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Maritime warning",
-          "value": "UKMTO 270-26, December 25; third-party report."
-        },
-        {
-          "label": "Crew and environment",
-          "value": "Crew reported safe; fire extinguished; no environmental impact reported."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "US oil futures closed for Christmas; no new verified physical supply loss."
-        }
-      ],
-      "key_finding": "Monitor official incident updates, actual export loadings, freight and insurance quotes and oil futures on reopening. The warning raises shipping risk but does not establish a crude supply outage.",
-      "sources": [
-        {
-          "title": "Anadolu reporting of UKMTO warning",
-          "url": "https://mobil.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179"
-        },
-        {
-          "title": "Dawn report of UKMTO advisory",
-          "url": "https://www.dawn.com/news/2053735/ukmto-reports-incident-off-saudi-coast-says-crew-safe"
-        },
-        {
-          "title": "Clearwater Dynamics maritime advisory",
-          "url": "https://www.cwdynamics.com/alerts/alert/33786?page=11"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-26T14:34:17-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-26T15:34:36-05:00",
+  "last_check_status": "new_findings"
 }
