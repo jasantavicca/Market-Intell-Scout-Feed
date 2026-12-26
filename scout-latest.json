@@ -1,8 +1,59 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-26T08:30:19-05:00",
-  "as_of_et": "December 26, 2026 at 08:30 AM UTC-05:00",
+  "generated_at": "2026-12-26T09:30:16-05:00",
+  "as_of_et": "December 26, 2026 at 09:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261226-0930-hockley-data-center-filings",
+      "observed_at": "2026-12-26T09:30:16-05:00",
+      "title": "Texas registrations reveal eight proposed data-center shells amid permitting uncertainty",
+      "summary": "Eight Anchor Twin Sisters data-center buildings were registered with Texas regulators December 24, according to December 25–26 reporting and individual state records. Reported aggregate shell construction estimates are $687.7 million across roughly 4.58 million square feet, with planned construction spanning 2027–29. Individual filings show registered projects, not completed financing, power agreements or equipment orders. Proposed Texas permitting restrictions remain a risk.",
+      "tickers": [
+        "ETN",
+        "VRT"
+      ],
+      "sectors": [
+        "Power and grid",
+        "AI infrastructure",
+        "Data centers"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Registered scope",
+          "value": "Eight proposed shell buildings; estimated $687.7 million across 4.58 million square feet per trade reporting."
+        },
+        {
+          "label": "Primary filing example",
+          "value": "TDLR TABS2027008884: 503,259 square feet, $75.49 million estimated, tenant not assigned."
+        },
+        {
+          "label": "Timing",
+          "value": "2027–29 planned construction; no confirmed supplier awards."
+        }
+      ],
+      "key_finding": "Watch utility interconnection, tenant commitments, permits and actual procurement. Building registration is a pipeline indicator, not booked supplier revenue.",
+      "sources": [
+        {
+          "title": "Texas TDLR project registration TABS2027008884",
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008884"
+        },
+        {
+          "title": "Texas Construction Hub December 25 aggregate filing analysis",
+          "url": "https://www.texasconstructionhub.com/stories/anchor-twin-sisters-688m-hockley-data-center"
+        },
+        {
+          "title": "Chron December 26 project reporting",
+          "url": "https://www.chron.com/news/article/texas-data-center-anchor-twin-sisters-22597334.php"
+        },
+        {
+          "title": "Texas TDLR project registration TABS2027008887",
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2027008887"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261226-0830-iraq-tehran-talks",
       "observed_at": "2026-12-26T08:30:19-05:00",
@@ -189,58 +240,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261225-1030-iraq-tanker-loss-dispute",
-      "observed_at": "2026-12-25T10:30:51-05:00",
-      "title": "Iraq tanker loss estimate disputed as shipping costs threaten crude demand",
-      "summary": "Iraq's government spokesperson estimated more than $700 million in tanker-related damage on December 24, without a loss breakdown. On December 25, the Badr parliamentary bloc disputed state losses, citing buyer risk after loading. Reuters previously reported southern exports continuing. The government spokesperson warned of higher shipping and insurance costs and buyer reluctance; an Iraqi delegation is expected to visit Iran.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Government estimate",
-          "value": "More than $700 million; disputed, not audited."
-        },
-        {
-          "label": "Physical flows",
-          "value": "No independently verified incremental volume loss; Reuters Dec 24 reported southern exports continuing."
-        },
-        {
-          "label": "Next catalyst",
-          "value": "Reported Iraqi delegation to Iran within two days of December 24."
-        }
-      ],
-      "key_finding": "Rising freight and insurance costs may impair export economics even if physical flows continue. Monitor actual loadings, tanker insurance, and diplomatic talks; do not equate the disputed damage estimate with lost crude supply.",
-      "sources": [
-        {
-          "title": "Reuters government estimate via Arab News",
-          "url": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719"
-        },
-        {
-          "title": "Shafaq parliamentary challenge",
-          "url": "https://www.shafaq.com/en/Iraq/Badr-bloc-challenges-Iraq-s-700-million-tanker-loss-estimate"
-        },
-        {
-          "title": "Shafaq government statement",
-          "url": "https://www.shafaq.com/en/Iraq/Tanker-attacks-cost-Iraq-700-million-government-says"
-        },
-        {
-          "title": "Reuters export operations",
-          "url": "https://www.zawya.com/en/world/iraqs-southern-oil-exports-continue-despite-attacks-sources-say-3181058"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-26T08:30:19-05:00",
+  "last_checked_at": "2026-12-26T09:30:16-05:00",
   "last_check_status": "new_findings"
 }

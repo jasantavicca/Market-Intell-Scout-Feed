@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-26T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "53803728fdaf481393ffb922a0b5560c",
+  "started_at": "2026-12-26T09:30:01-05:00",
+  "completed_at": "2026-12-26T09:30:16-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "460521b0bdda8cdb67b8b5a22fe052c22864d75d",
+  "feed_blob_sha": "8d63829ecf8b09c6eebeec6260bba7f1a72fa7b2",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261226-0930-hockley-data-center-filings",
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008884",
+      "final_url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008884",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
