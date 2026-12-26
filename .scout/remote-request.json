@@ -1,70 +1,66 @@
 {
-  "base": "257113bd5ede46e2c8c38f1ae9b381c21dce95cc",
+  "base": "1e754a70b9cc39a7eadd29f44abd0f3c151be93f",
   "sweep": {
-    "slot": "2026-12-26T17:30:00-05:00",
+    "slot": "2026-12-26T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-26T17:30:42-05:00",
-    "completed_at": "2026-12-26T17:31:17-05:00",
+    "started_at": "2026-12-26T18:33:00-05:00",
+    "completed_at": "2026-12-26T18:33:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP and Politico export-control bill coverage and December 26 Times report on Nvidia inquiry; no verified enactment or independent confirmation of new allegations.",
-      "software_networking": "Checked December 23 PANW Terra announcement and TechCrunch; previously reviewed, no fresh material catalyst.",
-      "power_grid": "Checked December 26 energy management analysis; no fresh confirmed project commitment or cancellation beyond existing findings.",
-      "healthcare": "Checked December 26 PDUFA calendar and recent FDA decisions; no tracked decision today.",
-      "international": "Checked AP December 25 Asian closes and BNY December 24 ADR recap; no Saturday US ADR settlement.",
-      "oil_shipping": "Checked UKMTO and MARAD portals, ABC December 26 live updates, EIA December 23 inventory release and AFP, Reuters, Iran International and Shafaq reports on Iraqi delegation return; new diplomatic outcome and domestic security escalation, no verified incremental physical supply loss.",
-      "macro_markets": "Checked AP holiday market recap and Fed minutes preview; no new US equity or oil settlement Saturday."
+      "semiconductors_ai": "Reviewed Reuters and AP on chip bill and December 26 status check; no verified signing or implemented Chinese countermeasures.",
+      "software_networking": "Reviewed PANW Terra December 23 release and CoinDesk, BleepingComputer and The Block on Coinbase's confirmed deposit-processing incident; new independent onchain analysis and financial materiality assessment.",
+      "power_grid": "Reviewed December 26 reporting on nuclear uprates (EIA December 18 baseline) and data center energy management; no fresh material project commitment or cancellation established.",
+      "healthcare": "Checked FDA novel approvals and December 26 PDUFA calendar; no newly reported tracked decision today.",
+      "international": "Reviewed AP and AFP on December 25 Asia closes and FT on Korean market dislocation; no new US ADR settlement Saturday.",
+      "oil_shipping": "Reviewed IMO confirmed incidents, UKMTO reports via ABC and World Ports, MARAD Red Sea advisory, Reuters EIA December 23 inventory report, Iranian tanker claims and FT on Iraq security; no independently verified incremental physical supply volume loss or new settlement. Searched OFAC, SPR, OPEC, IEA, rig count and CFTC for new updates; none surfaced.",
+      "macro_markets": "Reviewed AP December 24 close and Fed minutes preview, Reuters holiday recap and December 26 market brief; US markets closed Saturday."
     },
     "items": [
       {
-        "id": "scout-20261226-1730-iraq-talks-outcome",
-        "observed_at": "2026-12-26T17:31:17-05:00",
-        "title": "Iraqi tanker-security talks conclude without disclosed agreement as domestic risks rise",
-        "summary": "Iraq's delegation returned from Tehran December 26 after meetings described as constructive by its leader's office, without details of an agreement. Shafaq separately cited a source describing mixed results, and AFP reported limited progress on disarming armed groups. Reuters reported Iraq raised nationwide security readiness after militia threats. These are escalation and diplomatic-risk indicators; no incremental physical oil supply loss is verified.",
+        "id": "scout-20261226-1830-coinbase-exploit-materiality",
+        "observed_at": "2026-12-26T18:33:27-05:00",
+        "title": "Coinbase confirms corporate cash theft; independent analysis points to material loss",
+        "summary": "Coinbase confirmed a December 25 deposit-processing exploit, saying the bug was fixed and customer funds and operations were unaffected. On December 26, The Block independently analyzed blockchain withdrawals totaling roughly $86 million, exceeding the $61.7 million operating income it reported for Coinbase's latest quarter. Coinbase has not confirmed the loss amount. US equity markets are closed; no regular-session price reaction is available.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "COIN"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "Financial technology",
+          "Cryptocurrency infrastructure",
+          "Cybersecurity"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Diplomatic outcome",
-            "value": "Delegation returned; no disclosed tanker-security agreement."
+            "label": "Incident",
+            "value": "Company confirmed corporate cash theft and patch; says customer funds unaffected."
           },
           {
-            "label": "Domestic security",
-            "value": "Reuters reports highest nationwide security readiness."
+            "label": "Estimated withdrawals",
+            "value": "Approximately $80–86 million from blockchain analyses; company has not verified exact loss."
           },
           {
-            "label": "Physical flows",
-            "value": "No verified additional supply loss or restoration; US markets closed Saturday."
+            "label": "Financial scale",
+            "value": "The Block compares $86 million estimate with $61.7 million last-quarter operating income; recoveries and accounting impact unknown."
           }
         ],
-        "key_finding": "Watch subsequent official commitments, tanker transit and Basra export loadings, freight and insurance costs, and oil futures on reopening. Mixed diplomatic outcomes and heightened security do not establish a new supply shock.",
+        "key_finding": "Watch company disclosure, recoveries, any regulatory or control remediation, and Monday's equity reopening. Onchain withdrawals are not a confirmed net accounting loss; market reaction and ongoing earnings impact are unknown.",
         "sources": [
           {
-            "title": "Shafaq December 26: delegation return and mixed results",
-            "url": "https://www.shafaq.com/en/Iraq/Al-Amiri-returns-from-Tehran-with-fifty-fifty-results"
+            "title": "The Block December 26 independent onchain analysis and financial comparison",
+            "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
           },
           {
-            "title": "Iran International December 26: delegation returns",
-            "url": "https://www.iranintl.com/en/202612261288"
+            "title": "CoinDesk December 25 company confirmation and blockchain estimates",
+            "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
           },
           {
-            "title": "AFP December 26: tanker talks and limited progress",
-            "url": "https://www.landbeyondbeyond.com/reports/261226205559.bcusj16j.html"
-          },
-          {
-            "title": "Reuters December 26: nationwide security alert",
-            "url": "https://theprint.in/world/iraq-puts-nationwide-security-forces-on-highest-alert-after-militia-threat/3137204/"
+            "title": "BleepingComputer December 26 corporate statement and analyst estimates",
+            "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261226-0830-iraq-tehran-talks"
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
