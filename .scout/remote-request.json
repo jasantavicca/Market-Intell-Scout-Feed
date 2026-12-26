@@ -1,72 +1,20 @@
 {
-  "base": "460521b0bdda8cdb67b8b5a22fe052c22864d75d",
+  "base": "d8a6d8e283f3610674e49c452fc8e3816c0972a7",
   "sweep": {
-    "slot": "2026-12-26T09:30:00-05:00",
+    "slot": "2026-12-26T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-26T09:30:01-05:00",
-    "completed_at": "2026-12-26T09:30:16-05:00",
+    "started_at": "2026-12-26T10:30:04-05:00",
+    "completed_at": "2026-12-26T10:30:22-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters Dec 24/25, Axios and Times Dec 25/26 on pending chip export legislation; no confirmed signing or new retaliatory action located.",
-      "software_networking": "PANW Dec 23 release, TechCrunch and CSO Dec 23/24 on Terra acquisition; no new material deal update located.",
-      "power_grid": "Dec 24 Texas TDLR registrations and Dec 25/26 independent reporting on Hockley data-center shells; PJM Dec 22 auction and POWER analysis cross-checked.",
-      "healthcare": "Dec 26 PDUFA calendar and Dec 25 AJMC FDA recap; no new tracked decision today.",
-      "international": "AP/AFP Dec 25 Asia session and Financial Express Dec 24 India foreign flows; no new Saturday equity session.",
-      "oil_shipping": "UKMTO weekly overview and Clearwater Dec 25/26 update, MARAD alerts, AFP/RFE Dec 26 Tehran talks and DTN Dec 24 settlements and Hormuz shipment context; no verified new physical loss or diplomatic agreement.",
-      "macro_markets": "AP Dec 25 Fed minutes outlook and IBD Dec 26 weekly market recap; Saturday markets closed, no new US settlement."
+      "semiconductors_ai": "Reuters Dec 24–25, official S.6088 text and House Dec 23 release, AP Dec 25; intended signature but no newly verified signing or retaliation.",
+      "software_networking": "PANW Dec 23 release and TechCrunch deal reporting on Terra; no material new acquisition or networking catalyst located.",
+      "power_grid": "Dec 24 Data Center Knowledge PJM 16.3 GW shortage reporting; prior Texas and New York development findings retained; no fresh supplier award found.",
+      "healthcare": "FDA novel approvals list and Dec 26 PDUFA.bio updated calendar; previously decided December cases distinguished from pending COGT target, no new decision located.",
+      "international": "AP Dec 25 Tokyo/Shanghai closing report; Financial Express and NSE-derived Upstox December 24 India flows; no new Saturday cash session.",
+      "oil_shipping": "IMO Dec 24 confirmed incident list, MARAD active alerts, Dec 26 AFP/RFE and Iran International Tehran talks and additional unverified mine claims; WSJ and CME Dec 24 oil settlements, inventory reporting. No independently verified incremental physical supply loss or new agreement.",
+      "macro_markets": "AP Dec 26 Fed minutes and jobless claims outlook, IBD Dec 26 holiday week recap; US markets closed Saturday, no new settlement."
     },
-    "items": [
-      {
-        "id": "scout-20261226-0930-hockley-data-center-filings",
-        "observed_at": "2026-12-26T09:30:16-05:00",
-        "title": "Texas registrations reveal eight proposed data-center shells amid permitting uncertainty",
-        "summary": "Eight Anchor Twin Sisters data-center buildings were registered with Texas regulators December 24, according to December 25–26 reporting and individual state records. Reported aggregate shell construction estimates are $687.7 million across roughly 4.58 million square feet, with planned construction spanning 2027–29. Individual filings show registered projects, not completed financing, power agreements or equipment orders. Proposed Texas permitting restrictions remain a risk.",
-        "tickers": [
-          "ETN",
-          "VRT"
-        ],
-        "sectors": [
-          "Power and grid",
-          "AI infrastructure",
-          "Data centers"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Registered scope",
-            "value": "Eight proposed shell buildings; estimated $687.7 million across 4.58 million square feet per trade reporting."
-          },
-          {
-            "label": "Primary filing example",
-            "value": "TDLR TABS2027008884: 503,259 square feet, $75.49 million estimated, tenant not assigned."
-          },
-          {
-            "label": "Timing",
-            "value": "2027–29 planned construction; no confirmed supplier awards."
-          }
-        ],
-        "key_finding": "Watch utility interconnection, tenant commitments, permits and actual procurement. Building registration is a pipeline indicator, not booked supplier revenue.",
-        "sources": [
-          {
-            "title": "Texas TDLR project registration TABS2027008884",
-            "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008884"
-          },
-          {
-            "title": "Texas Construction Hub December 25 aggregate filing analysis",
-            "url": "https://www.texasconstructionhub.com/stories/anchor-twin-sisters-688m-hockley-data-center"
-          },
-          {
-            "title": "Chron December 26 project reporting",
-            "url": "https://www.chron.com/news/article/texas-data-center-anchor-twin-sisters-22597334.php"
-          },
-          {
-            "title": "Texas TDLR project registration TABS2027008887",
-            "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2027008887"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      }
-    ]
+    "items": []
   }
 }
