@@ -1,62 +1,65 @@
 {
-  "base": "e3f3438c74f3da2ec02a6909b3ccf730e8cbece3",
+  "base": "78bbbb1710a830b25cc8d3da8a19d9a9a8382768",
   "sweep": {
-    "slot": "2026-12-25T20:30:00-05:00",
+    "slot": "2026-12-26T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-25T20:30:03-05:00",
-    "completed_at": "2026-12-25T20:30:16-05:00",
+    "started_at": "2026-12-26T07:33:56-05:00",
+    "completed_at": "2026-12-26T07:34:33-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP chip export legislation, TrendForce Dec 25 MiniMax EDA partnerships and Dec 23 memory spot and contract bulletin, Dec 24 price update; memory spot divergence flagged.",
-      "software_networking": "Checked Palo Alto Networks Dec 23 acquisition announcement, Dec 25 Red Hat update and ServiceNow remediation coverage already in feed; no incremental material catalyst.",
-      "power_grid": "Reviewed Dec 25 WUSF Jacksonville report already in feed and Dec 23 SpaceX/Bloom grid procurement analysis; no confirmed incremental order.",
-      "healthcare": "Reviewed Dec 25 FDA decision tracker and AJMC year-end approval review; no newly published tracked decision today.",
-      "international": "Reviewed AP and Reuters holiday Asian market and US-China trade truce reporting, including chip export restrictions; no incremental material catalyst.",
-      "oil_shipping": "Reviewed MARAD alert listing, UKMTO 270 reporting, AP/ABC Gulf developments, Reuters Dec 24 oil and EIA Dec 23 inventory coverage; no incremental independently verified physical flow loss.",
-      "macro_markets": "Reviewed AP and Reuters holiday market coverage, rates, currencies and oil; US equities and oil futures closed for Christmas."
+      "semiconductors_ai": "Reuters Dec 24 updated Dec 25 and Axios Dec 25 on export bill and retaliation; TrendForce memory divergence retained; no verified signing or new price confirmation.",
+      "software_networking": "PANW Dec 23 Terra acquisition announcement and recent enterprise security coverage reviewed; ServiceNow prior item retained; no new material catalyst.",
+      "power_grid": "New York signed chapter 595 Dec 23 and negotiated amendment reported Dec 24-26; checked legislative record, WAMC and independent coverage; PJM capacity auction context.",
+      "healthcare": "Dec 26 FDA decision calendar, Q4 eye-care FDA recap and Dec 22 Cabaletta SEC clinical hold reviewed; no fresh decision identified.",
+      "international": "AP Dec 25 Tokyo/Shanghai session, BNY ADR recap Dec 24, China trade truce and chip restrictions reviewed; holiday liquidity limits.",
+      "oil_shipping": "UKMTO-related tanker reports, MARAD Red Sea advisory, Iraq damage dispute, EIA Dec 23 inventory/refinery data, API build and IEA surplus outlook reviewed; no verified new physical-flow loss. Weekend futures and equity markets closed.",
+      "macro_markets": "AP and Reuters Dec 24 closes, Dec 26 AP Fed minutes preview, holiday calendar and rates reviewed; no new US session."
     },
     "items": [
       {
-        "id": "scout-20261225-2030-memory-spot-divergence",
-        "observed_at": "2026-12-25T20:30:16-05:00",
-        "title": "DDR5 spot prices weaken as memory contract negotiations remain firmer",
-        "summary": "TrendForce's December 23 report found DDR5 2Gx8 spot prices fell 16% between early December and December 22 amid year-end inventory clearance and muted transactions. Its separate December 23 bulletin reports suppliers seeking modest first-quarter PC and server DRAM contract price increases. December 24 spot quotes continued to weaken. The divergence is a memory-cycle risk indicator, not evidence of an equivalent decline in manufacturer realized prices.",
+        "id": "scout-20261226-0730-ny-data-center-permit-rules",
+        "observed_at": "2026-12-26T07:34:33-05:00",
+        "title": "New York data-center permit pause adds development and power-cost uncertainty",
+        "summary": "New York signed the Responsible Data Center Development Act on December 23 (Chapter 595), imposing a one-year permit pause for covered facilities. A negotiated amendment announced December 24 would change the threshold to 36 MW and extend the pause under revised terms; legislative action remains pending. Separate utility cost allocation and community obligations could alter project economics. No company-specific order cancellation or revenue impact is established.",
         "tickers": [
-          "MU",
-          "SMH"
+          "ETN",
+          "VRT",
+          "EQIX",
+          "DLR"
         ],
         "sectors": [
-          "Semiconductors",
-          "Memory"
+          "Power and grid",
+          "AI infrastructure",
+          "Data centers"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "DDR5 spot move",
-            "value": "Down 16% from early December to December 22, per TrendForce."
+            "label": "Enacted law",
+            "value": "Chapter 595 signed December 23; current text includes one-year permit pause."
           },
           {
-            "label": "Contract pricing",
-            "value": "Suppliers seeking modest Q1 2027 PC/server DRAM increases; negotiations ongoing."
+            "label": "Negotiated amendment",
+            "value": "36 MW threshold and revised extension; legislative vote expected in January."
           },
           {
-            "label": "Market context",
-            "value": "December 25 US market holiday; no new equity-price confirmation."
+            "label": "Market confirmation",
+            "value": "US markets closed Saturday; no new price reaction."
           }
         ],
-        "key_finding": "Watch Q1 contract settlements, transaction volumes and Micron's realized pricing; spot weakness alone does not establish a broad memory-demand collapse.",
+        "key_finding": "Watch January amendment votes, permit exceptions and developer project schedules. Geographic redistribution of investment is possible; a statewide pause does not establish a nationwide equipment demand decline.",
         "sources": [
           {
-            "title": "TrendForce December 23 memory spot update",
-            "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
+            "title": "New York legislative record and enacted text",
+            "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
           },
           {
-            "title": "TrendForce December 23 DRAM bulletin",
-            "url": "https://www.trendforce.com/research/download/RP261223GF"
+            "title": "WAMC reporting on pending changes",
+            "url": "https://www.northcountrypublicradio.org/news/npr/g-s297-105165/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
           },
           {
-            "title": "TrendForce December 24 DRAM price trends",
-            "url": "https://www.trendforce.com/price/dram/mobileDram_contract"
+            "title": "FingerLakes1 comparison of enacted text and agreement",
+            "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/"
           }
         ],
         "status": "new",
