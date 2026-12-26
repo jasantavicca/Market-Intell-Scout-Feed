@@ -1,20 +1,67 @@
 {
-  "base": "465f6b27fa5a2ff4ffc0b05775e5a3af87e9f532",
+  "base": "e3f3438c74f3da2ec02a6909b3ccf730e8cbece3",
   "sweep": {
-    "slot": "2026-12-25T19:30:00-05:00",
+    "slot": "2026-12-25T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-25T19:31:35-05:00",
-    "completed_at": "2026-12-25T19:32:11-05:00",
+    "started_at": "2026-12-25T20:30:03-05:00",
+    "completed_at": "2026-12-25T20:30:16-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP, Reuters and Axios December 24–25 chip export bill coverage; signature still not verified, retaliation threats previously monitored; no new implemented restrictions.",
-      "software_networking": "Checked SecurityWeek and MS-ISAC ServiceNow remediation coverage (already in feed), Palo Alto Networks December 23 Terra Security acquisition announcement; no fresh material incremental catalyst.",
-      "power_grid": "Reviewed WUSF Jacksonville report already in feed and December 25 Jefferies/Bloom Energy reporting; speculative SpaceX demand not a confirmed order.",
-      "healthcare": "Reviewed December 25 FDA decision tracker and AJMC retrospective, December 24 biotech roundup; no fresh tracked FDA action identified.",
-      "international": "Reviewed AP holiday session in Tokyo and Shanghai, China chip restrictions response and Japan inflation already tracked; no new material market catalyst.",
-      "oil_shipping": "Reviewed ABC/UKMTO Saudi tanker update already in feed, MARAD alerts, Iranian mine claims and December 24 maritime advisory noting lack of confirmation, WSJ holiday settlements and EIA inventory coverage; no independently verified incremental physical crude supply loss.",
-      "macro_markets": "Reviewed AP holiday global market update and WSJ oil settlements; US equities and oil futures closed Christmas, no new US price confirmation."
+      "semiconductors_ai": "Checked AP chip export legislation, TrendForce Dec 25 MiniMax EDA partnerships and Dec 23 memory spot and contract bulletin, Dec 24 price update; memory spot divergence flagged.",
+      "software_networking": "Checked Palo Alto Networks Dec 23 acquisition announcement, Dec 25 Red Hat update and ServiceNow remediation coverage already in feed; no incremental material catalyst.",
+      "power_grid": "Reviewed Dec 25 WUSF Jacksonville report already in feed and Dec 23 SpaceX/Bloom grid procurement analysis; no confirmed incremental order.",
+      "healthcare": "Reviewed Dec 25 FDA decision tracker and AJMC year-end approval review; no newly published tracked decision today.",
+      "international": "Reviewed AP and Reuters holiday Asian market and US-China trade truce reporting, including chip export restrictions; no incremental material catalyst.",
+      "oil_shipping": "Reviewed MARAD alert listing, UKMTO 270 reporting, AP/ABC Gulf developments, Reuters Dec 24 oil and EIA Dec 23 inventory coverage; no incremental independently verified physical flow loss.",
+      "macro_markets": "Reviewed AP and Reuters holiday market coverage, rates, currencies and oil; US equities and oil futures closed for Christmas."
     },
-    "items": []
+    "items": [
+      {
+        "id": "scout-20261225-2030-memory-spot-divergence",
+        "observed_at": "2026-12-25T20:30:16-05:00",
+        "title": "DDR5 spot prices weaken as memory contract negotiations remain firmer",
+        "summary": "TrendForce's December 23 report found DDR5 2Gx8 spot prices fell 16% between early December and December 22 amid year-end inventory clearance and muted transactions. Its separate December 23 bulletin reports suppliers seeking modest first-quarter PC and server DRAM contract price increases. December 24 spot quotes continued to weaken. The divergence is a memory-cycle risk indicator, not evidence of an equivalent decline in manufacturer realized prices.",
+        "tickers": [
+          "MU",
+          "SMH"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "Memory"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "DDR5 spot move",
+            "value": "Down 16% from early December to December 22, per TrendForce."
+          },
+          {
+            "label": "Contract pricing",
+            "value": "Suppliers seeking modest Q1 2027 PC/server DRAM increases; negotiations ongoing."
+          },
+          {
+            "label": "Market context",
+            "value": "December 25 US market holiday; no new equity-price confirmation."
+          }
+        ],
+        "key_finding": "Watch Q1 contract settlements, transaction volumes and Micron's realized pricing; spot weakness alone does not establish a broad memory-demand collapse.",
+        "sources": [
+          {
+            "title": "TrendForce December 23 memory spot update",
+            "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
+          },
+          {
+            "title": "TrendForce December 23 DRAM bulletin",
+            "url": "https://www.trendforce.com/research/download/RP261223GF"
+          },
+          {
+            "title": "TrendForce December 24 DRAM price trends",
+            "url": "https://www.trendforce.com/price/dram/mobileDram_contract"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      }
+    ]
   }
 }
