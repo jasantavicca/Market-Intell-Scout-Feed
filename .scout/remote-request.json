@@ -1,71 +1,20 @@
 {
-  "base": "c48aed21ed3ecc57386925c339d0800a34560f36",
+  "base": "2d4ff8ca6606bf7a332c9c0bbfb54f2f933f89f0",
   "sweep": {
-    "slot": "2026-12-27T08:30:00-05:00",
+    "slot": "2026-12-27T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-27T08:30:02-05:00",
-    "completed_at": "2026-12-27T08:30:17-05:00",
+    "started_at": "2026-12-27T09:31:12-05:00",
+    "completed_at": "2026-12-27T09:31:51-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters Dec 24–25 chip export bill, Dec 27 reporting and Dec 23 SpaceX/Nvidia order report reviewed; no enactment or new order confirmation identified.",
-      "software_networking": "Reuters Dec 26 and Dec 27 Coinbase follow-up, PANW Dec 23 Terra acquisition and Fortra Dec 22 announcement checked; no materially new disclosed loss or transaction.",
-      "power_grid": "Dec 27 FT Quebec hydropower constraints and utility litigation reviewed; no newly verified supplier award or changed project commitment identified.",
-      "healthcare": "Dec 27 7:18 AM ET FDA decision tracker and December PDUFA previews reviewed; no new tracked decision today.",
-      "international": "China Commerce Ministry Dec 27 confirmation of two completed trade probes and Reuters reporting reviewed; findings withheld and no new trade measure announced.",
-      "oil_shipping": "UKMTO 272-26, Dec 27 AP coverage of existing warnings, active MARAD Hormuz/Red Sea advisories, Dec 24 WSJ settlements and EIA/IEA figures reviewed; no additional independently verified physical supply loss.",
-      "macro_markets": "Reuters week ahead, AP Fed minutes preview, Dec 27 market calendar and futures reopening checked; US cash markets closed, no fresh price confirmation."
+      "semiconductors_ai": "Dec 27 reporting on chip export bill traced to Dec 24 presidential remarks; AP and CBS checked, no newly verified enactment.",
+      "software_networking": "Reuters Dec 26 Coinbase disclosure and syndication checked; no new confirmed loss figure or new material networking/software catalyst found.",
+      "power_grid": "Dec 27 FT Quebec hydro report and September/Dec 3 utility litigation coverage checked; PJM Dec 24 capacity shortfall reviewed; no new supplier award or changed commitment identified.",
+      "healthcare": "Dec 27 FDA calendar, Praxis Dec 21 8-K and Viatris decision tracker checked; earlier relutrigine CRL and Dec 22 meloxicam approval announcement predate sweep; no new decision found.",
+      "international": "Dec 27 Reuters China trade probes follow-up checked against current feed; no new conclusions or tariffs announced.",
+      "oil_shipping": "Dec 27 UKMTO 272-26 reporting, MARAD active Hormuz/Red Sea advisories, AIS tracker, EIA Dec 23 inventory and IEA/API context checked; Iraq port-delivery statement repeats September FOB policy per Rudaw; no new verified incremental physical loss or restoration.",
+      "macro_markets": "Reuters Dec 24 week-ahead repeated Dec 27, Dec 23 PCE/rate reporting and holiday calendar context reviewed; Sunday cash markets closed, no fresh market confirmation."
     },
-    "items": [
-      {
-        "id": "scout-20261227-0830-china-trade-probes",
-        "observed_at": "2026-12-27T08:30:17-05:00",
-        "title": "China completes two US trade-barrier probes but withholds conclusions",
-        "summary": "China's Commerce Ministry announced December 27 that it completed investigations into US practices affecting industrial supply chains and green-product trade, but will disclose conclusions later. Reuters reports the probes were reciprocal responses to US Section 301 investigations and come days after the bilateral trade truce was extended to July 10, 2027. No new tariff or retaliatory measure was announced; US equity markets are closed.",
-        "tickers": [
-          "FXI",
-          "KWEB",
-          "SMH",
-          "TAN"
-        ],
-        "sectors": [
-          "International markets",
-          "Semiconductors",
-          "Clean energy",
-          "Industrial supply chains"
-        ],
-        "evidence_grade": "confirmed",
-        "observations": [
-          {
-            "label": "Official status",
-            "value": "Both investigations completed on their extended deadline; final conclusions not yet released."
-          },
-          {
-            "label": "Trade policy",
-            "value": "Six-month truce extension to July 10, 2027 per Reuters; no new countermeasure disclosed."
-          },
-          {
-            "label": "Market confirmation",
-            "value": "Sunday cash markets closed; no observed fresh equity price reaction."
-          }
-        ],
-        "key_finding": "Monitor publication of the conclusions, any specific countermeasures and US chip-bill enactment, then Asian and US market reactions. Completion is a policy-risk signal, not evidence of new tariffs or immediate supply-chain disruption.",
-        "sources": [
-          {
-            "title": "China Commerce Ministry December 27 statement",
-            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html"
-          },
-          {
-            "title": "Reuters December 27 trade investigation reporting",
-            "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
-          },
-          {
-            "title": "Reuters via Yahoo December 27",
-            "url": "https://malaysia.news.yahoo.com/china-completes-us-trade-barrier-101517582.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      }
-    ]
+    "items": []
   }
 }
