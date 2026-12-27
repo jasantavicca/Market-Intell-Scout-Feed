@@ -1,74 +1,70 @@
 {
-  "base": "ebe5513c5fb597677adee447af672615fd26b150",
+  "base": "9af29ca27bf59212e4c7d3658573b977e8c5d52a",
   "sweep": {
-    "slot": "2026-12-27T17:30:00-05:00",
+    "slot": "2026-12-27T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-27T17:30:01-05:00",
-    "completed_at": "2026-12-27T17:30:23-05:00",
+    "started_at": "2026-12-27T18:34:55-05:00",
+    "completed_at": "2026-12-27T18:35:44-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters 16:38 ET and AP Dec 27 confirm Trump reversed signing intention but will allow chip export bill to become law; new trade-risk catalyst. Congress text access blocked; prior ABC report confirms license tiers; SK hynix Dec 24 investment not a new event.",
-      "software_networking": "AP, Reuters and Guardian Dec 27 Vodafone breach coverage: no communications interruption, limited customer exposure; Coinbase Reuters and Benzinga coverage confirms prior incident, no new loss confirmation.",
-      "power_grid": "FT Dec 27 Quebec hydro constraints and DCD Dec 24 PJM 16.3GW capacity shortfall already reviewed; no new project award or financing commitment identified.",
-      "healthcare": "PDUFA tracker Dec 27 reports no newly published tracked decision; Biotech Reporter identifies PRAX relutrigine CRL Dec 14, not a fresh decision.",
-      "international": "Reuters China probes already in feed; new presidential chip-bill statement separately assessed; Yonhap Dec 24 and Seoul Economic Daily Dec 27 reflect prior market closes, not a new post-announcement move.",
-      "oil_shipping": "Reviewed Dec 27 JMIC/UKMTO reporting and gCaptain Red Sea coalition action against four vessels accused of Houthi support; no incremental quantified oil loss. AIS-visible Hormuz counts incomplete; Dec 24 Bloomberg crude reporting and Dec 23 EIA figures via WSJ (including SPR and refinery utilization) predate current slot. No new oil price confirmation before futures reopen.",
-      "macro_markets": "Reuters Dec 27 week-ahead repeats Dec 24 column, Fed minutes Wednesday; TheStreet Dec 27 breadth review uses prior closes. Sunday US equities closed; no post-announcement cash-market move."
+      "semiconductors_ai": "Yahoo Finance Dec 27 confirms presidential chip bill reversal already in feed; no further implementation or market reaction verified.",
+      "software_networking": "Reuters/AP Vodafone breach Dec 27 repeats earlier review; no communications outage or quantified loss; PYMNTS Coinbase report adds no confirmed loss amount.",
+      "power_grid": "FT Dec 27 Quebec hydro constraints previously reviewed; POWER Dec 27 speed-to-power review is outlook not new award.",
+      "healthcare": "Dec 27 PDUFA tracker shows no new tracked FDA decision; next listed COGT Dec 30 may be extended.",
+      "international": "Reuters Dec 27 updated China trade probes coverage retains withheld conclusions; no new countermeasure disclosed.",
+      "oil_shipping": "UKMTO 273-26 distinct Dec 27 tanker strike report, primary warning verified; JMIC Dec 27 advisory records prior flow levels; Red Sea coalition action previously reviewed; Reuters Dec 24 settlement republished Dec 27 is stale, weekend perps not official reopening prices; no confirmed incremental supply loss.",
+      "macro_markets": "US cash markets closed; scheduled futures reopen 18:00 ET; search result purporting to report live futures has inconsistent Friday close and dates, so rejected; no reliable post-open quote verified; Fed minutes Dec 30."
     },
     "items": [
       {
-        "id": "scout-20261227-1730-chip-bill-no-signature",
-        "observed_at": "2026-12-27T17:30:23-05:00",
-        "title": "Trump reverses signing stance but says advanced-chip export bill can proceed",
-        "summary": "Reuters and AP reported December 27 that President Trump no longer intends to sign the Export Controls Modernization Act, reversing his Christmas Eve statement, but says he will let it become law. AP reports January 1 enactment if neither signed nor vetoed. The measure restricts advanced chip exports and strengthens licensing oversight. The change signals renewed trade-policy friction, not removal of the restrictions; no fresh US equity price reaction is available.",
+        "id": "scout-20261227-1830-hormuz-273",
+        "observed_at": "2026-12-27T18:35:44-05:00",
+        "title": "Additional Hormuz tanker strike reported as oil futures reopen",
+        "summary": "UKMTO warning 273-26 reports a separate December 27 projectile strike on an inbound tanker in the Strait of Hormuz. All crew were reported safe, with no environmental impact reported. JMIC's earlier advisory recorded roughly 35 US-facilitated daily transits December 24–26 versus 36 in the preceding period. The new incident reinforces shipping risk; additional oil supply loss and reliable post-reopening futures prices remain unverified.",
         "tickers": [
-          "NVDA",
-          "AMD",
-          "SMH",
-          "ASML",
-          "FXI"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "International markets"
+          "Oil and energy",
+          "Shipping"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Policy status",
-            "value": "Dec 27 statement: no signature planned; intends to allow legislation to proceed. Not yet enacted."
+            "label": "New incident",
+            "value": "UKMTO 273-26, distinct from prior warnings 271-26 and 272-26; vessel-master report."
           },
           {
-            "label": "Timing",
-            "value": "AP reports Jan 1 enactment if neither signed nor vetoed."
+            "label": "Physical flows",
+            "value": "Earlier JMIC data: approximately 35 US-facilitated daily transits versus 36 previously; no new quantified supply loss."
           },
           {
             "label": "Market confirmation",
-            "value": "Sunday US cash markets closed; no observed post-statement equity move."
+            "value": "Official futures scheduled to reopen at 6 PM ET; reliable post-open quotes not verified in this sweep."
           }
         ],
-        "key_finding": "Watch actual enactment, Commerce licensing and implementation, Beijing's response, and semiconductor/Asian market reopening. The change in presidential stance does not itself alter the bill; revenue effects depend on final restrictions, enforcement and company exposure.",
+        "key_finding": "Monitor cargo loading, transit volumes, freight and insurance costs, and verified Brent and WTI futures moves. The incident raises risk but does not establish a new supply outage or identify the attacker.",
         "sources": [
           {
-            "title": "Reuters December 27 presidential statement via MarketScreener",
-            "url": "https://ca.marketscreener.com/news/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-ce7959dbdc8afe23"
+            "title": "UKMTO official warning 273-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_273-26.pdf?rev=158d85e291c647c7bd4182dc493081cb"
           },
           {
-            "title": "Associated Press December 27 enactment and policy details",
-            "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+            "title": "UKMTO warning reproduced by Defcon Level",
+            "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
           },
           {
-            "title": "Axios December 27 reversal",
-            "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+            "title": "MSCIO 244/26 report reproduced by MySeaTime",
+            "url": "https://security.myseatime.app/incidents/2063c64503/"
           },
           {
-            "title": "Reuters December 27 via Yahoo",
-            "url": "https://malaysia.news.yahoo.com/trump-says-let-export-control-213945775.html"
+            "title": "JMIC official advisory 126, December 27",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261227-0730-ukmto-tanker-warnings"
       }
     ]
   }
