@@ -1,67 +1,20 @@
 {
-  "base": "1e754a70b9cc39a7eadd29f44abd0f3c151be93f",
+  "base": "efc742b5241eea9d9f75dc3163670606be508c6c",
   "sweep": {
-    "slot": "2026-12-26T18:30:00-05:00",
+    "slot": "2026-12-26T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-26T18:33:00-05:00",
-    "completed_at": "2026-12-26T18:33:27-05:00",
+    "started_at": "2026-12-26T19:34:43-05:00",
+    "completed_at": "2026-12-26T19:35:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and AP on chip bill and December 26 status check; no verified signing or implemented Chinese countermeasures.",
-      "software_networking": "Reviewed PANW Terra December 23 release and CoinDesk, BleepingComputer and The Block on Coinbase's confirmed deposit-processing incident; new independent onchain analysis and financial materiality assessment.",
-      "power_grid": "Reviewed December 26 reporting on nuclear uprates (EIA December 18 baseline) and data center energy management; no fresh material project commitment or cancellation established.",
-      "healthcare": "Checked FDA novel approvals and December 26 PDUFA calendar; no newly reported tracked decision today.",
-      "international": "Reviewed AP and AFP on December 25 Asia closes and FT on Korean market dislocation; no new US ADR settlement Saturday.",
-      "oil_shipping": "Reviewed IMO confirmed incidents, UKMTO reports via ABC and World Ports, MARAD Red Sea advisory, Reuters EIA December 23 inventory report, Iranian tanker claims and FT on Iraq security; no independently verified incremental physical supply volume loss or new settlement. Searched OFAC, SPR, OPEC, IEA, rig count and CFTC for new updates; none surfaced.",
-      "macro_markets": "Reviewed AP December 24 close and Fed minutes preview, Reuters holiday recap and December 26 market brief; US markets closed Saturday."
+      "semiconductors_ai": "Reuters Dec 24–25 and AP checked chip export bill and China response; no new signing confirmed; SB Energy financing report already in feed.",
+      "software_networking": "Reuters Dec 26 confirms already-published Coinbase incident; PANW Dec 23 Terra acquisition checked, not a new event.",
+      "power_grid": "Dec 25 Bloomberg SB Energy financing and Dec 26 data-center utility cost coverage checked; no new project cancellation confirmed.",
+      "healthcare": "FDA Dec 21 approval, Dec 26 eye-care recap and updated PDUFA calendar checked; no new material decision identified.",
+      "international": "AP Dec 25/26 Japan and China holiday trading and BNY Dec 24 ADR recap checked; no new US session or incremental trade-policy action.",
+      "oil_shipping": "MARAD 2026-011/013 advisories, UKMTO Basra warning, Iraq export and tanker-security reporting, Dec 23 EIA/API builds and Dec 24 oil settlements reviewed; no incremental verified physical supply loss.",
+      "macro_markets": "AP holiday market recap and WSJ Dec 24 settlements/rates and inventory context reviewed; US markets closed, no new price confirmation."
     },
-    "items": [
-      {
-        "id": "scout-20261226-1830-coinbase-exploit-materiality",
-        "observed_at": "2026-12-26T18:33:27-05:00",
-        "title": "Coinbase confirms corporate cash theft; independent analysis points to material loss",
-        "summary": "Coinbase confirmed a December 25 deposit-processing exploit, saying the bug was fixed and customer funds and operations were unaffected. On December 26, The Block independently analyzed blockchain withdrawals totaling roughly $86 million, exceeding the $61.7 million operating income it reported for Coinbase's latest quarter. Coinbase has not confirmed the loss amount. US equity markets are closed; no regular-session price reaction is available.",
-        "tickers": [
-          "COIN"
-        ],
-        "sectors": [
-          "Financial technology",
-          "Cryptocurrency infrastructure",
-          "Cybersecurity"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Incident",
-            "value": "Company confirmed corporate cash theft and patch; says customer funds unaffected."
-          },
-          {
-            "label": "Estimated withdrawals",
-            "value": "Approximately $80–86 million from blockchain analyses; company has not verified exact loss."
-          },
-          {
-            "label": "Financial scale",
-            "value": "The Block compares $86 million estimate with $61.7 million last-quarter operating income; recoveries and accounting impact unknown."
-          }
-        ],
-        "key_finding": "Watch company disclosure, recoveries, any regulatory or control remediation, and Monday's equity reopening. Onchain withdrawals are not a confirmed net accounting loss; market reaction and ongoing earnings impact are unknown.",
-        "sources": [
-          {
-            "title": "The Block December 26 independent onchain analysis and financial comparison",
-            "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
-          },
-          {
-            "title": "CoinDesk December 25 company confirmation and blockchain estimates",
-            "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
-          },
-          {
-            "title": "BleepingComputer December 26 corporate statement and analyst estimates",
-            "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      }
-    ]
+    "items": []
   }
 }
