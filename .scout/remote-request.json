@@ -1,20 +1,75 @@
 {
-  "base": "a6171fa80b7d1ae0e0ae22ccc7cebbd9f608647f",
+  "base": "ebe5513c5fb597677adee447af672615fd26b150",
   "sweep": {
-    "slot": "2026-12-27T16:30:00-05:00",
+    "slot": "2026-12-27T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-27T16:30:02-05:00",
-    "completed_at": "2026-12-27T16:30:18-05:00",
+    "started_at": "2026-12-27T17:30:01-05:00",
+    "completed_at": "2026-12-27T17:30:23-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "SK hynix official Dec 27 HBM4E mass-production release and Reuters Dec 26 ET coverage are already known in the Sunday daily edition; San Jose pilot facility reported from job postings, no material incremental customer order. Reuters Dec 24/25 chip bill signing intent remains previously reported, enactment not verified.",
-      "software_networking": "AP and Reuters Dec 27 Vodafone incident: no communications outage. Stocktwits reports investigator estimate of $604k linked Coinbase funds frozen, less than 1% of estimated withdrawals and not company-confirmed recovery; no material change to existing alert.",
-      "power_grid": "FT Dec 27 Quebec hydro constraints and DCD Dec 24 PJM 16.3GW auction shortfall previously reviewed; SK hynix pilot 1–5MW reported from job postings, no confirmed material supplier award.",
-      "healthcare": "Dec 27 PDUFA tracker reports no new tracked decision; oncology roundup covers earlier approvals and filing changes, no new decision verified.",
-      "international": "Reuters Dec 27 China trade probe conclusions withheld already in feed; Japan Sunday weekly reviews reflect prior closes, no fresh regular-session price confirmation.",
-      "oil_shipping": "JMIC Dec 27 advisory repeats previously assessed transit levels and warnings; Dec 27 Iraq delivery policy report reiterates earlier practice; GMT Eight report of deferred November cargoes and 12m barrels offered outside Hormuz lacks corroboration and current loss quantification. Reuters Dec 24 southern terminals operating; Dec 23 inventory/SPR release previously reported; no confirmed fresh outage or new futures quote before reopening.",
-      "macro_markets": "Reuters Dec 27 week-ahead column explicitly repeats Dec 24, Fed minutes due Dec 30; US cash markets closed, no reliable fresh futures quote before reopening."
+      "semiconductors_ai": "Reuters 16:38 ET and AP Dec 27 confirm Trump reversed signing intention but will allow chip export bill to become law; new trade-risk catalyst. Congress text access blocked; prior ABC report confirms license tiers; SK hynix Dec 24 investment not a new event.",
+      "software_networking": "AP, Reuters and Guardian Dec 27 Vodafone breach coverage: no communications interruption, limited customer exposure; Coinbase Reuters and Benzinga coverage confirms prior incident, no new loss confirmation.",
+      "power_grid": "FT Dec 27 Quebec hydro constraints and DCD Dec 24 PJM 16.3GW capacity shortfall already reviewed; no new project award or financing commitment identified.",
+      "healthcare": "PDUFA tracker Dec 27 reports no newly published tracked decision; Biotech Reporter identifies PRAX relutrigine CRL Dec 14, not a fresh decision.",
+      "international": "Reuters China probes already in feed; new presidential chip-bill statement separately assessed; Yonhap Dec 24 and Seoul Economic Daily Dec 27 reflect prior market closes, not a new post-announcement move.",
+      "oil_shipping": "Reviewed Dec 27 JMIC/UKMTO reporting and gCaptain Red Sea coalition action against four vessels accused of Houthi support; no incremental quantified oil loss. AIS-visible Hormuz counts incomplete; Dec 24 Bloomberg crude reporting and Dec 23 EIA figures via WSJ (including SPR and refinery utilization) predate current slot. No new oil price confirmation before futures reopen.",
+      "macro_markets": "Reuters Dec 27 week-ahead repeats Dec 24 column, Fed minutes Wednesday; TheStreet Dec 27 breadth review uses prior closes. Sunday US equities closed; no post-announcement cash-market move."
     },
-    "items": []
+    "items": [
+      {
+        "id": "scout-20261227-1730-chip-bill-no-signature",
+        "observed_at": "2026-12-27T17:30:23-05:00",
+        "title": "Trump reverses signing stance but says advanced-chip export bill can proceed",
+        "summary": "Reuters and AP reported December 27 that President Trump no longer intends to sign the Export Controls Modernization Act, reversing his Christmas Eve statement, but says he will let it become law. AP reports January 1 enactment if neither signed nor vetoed. The measure restricts advanced chip exports and strengthens licensing oversight. The change signals renewed trade-policy friction, not removal of the restrictions; no fresh US equity price reaction is available.",
+        "tickers": [
+          "NVDA",
+          "AMD",
+          "SMH",
+          "ASML",
+          "FXI"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "AI infrastructure",
+          "International markets"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Policy status",
+            "value": "Dec 27 statement: no signature planned; intends to allow legislation to proceed. Not yet enacted."
+          },
+          {
+            "label": "Timing",
+            "value": "AP reports Jan 1 enactment if neither signed nor vetoed."
+          },
+          {
+            "label": "Market confirmation",
+            "value": "Sunday US cash markets closed; no observed post-statement equity move."
+          }
+        ],
+        "key_finding": "Watch actual enactment, Commerce licensing and implementation, Beijing's response, and semiconductor/Asian market reopening. The change in presidential stance does not itself alter the bill; revenue effects depend on final restrictions, enforcement and company exposure.",
+        "sources": [
+          {
+            "title": "Reuters December 27 presidential statement via MarketScreener",
+            "url": "https://ca.marketscreener.com/news/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-ce7959dbdc8afe23"
+          },
+          {
+            "title": "Associated Press December 27 enactment and policy details",
+            "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+          },
+          {
+            "title": "Axios December 27 reversal",
+            "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+          },
+          {
+            "title": "Reuters December 27 via Yahoo",
+            "url": "https://malaysia.news.yahoo.com/trump-says-let-export-control-213945775.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      }
+    ]
   }
 }
