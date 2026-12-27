@@ -1,8 +1,58 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-27T07:31:16-05:00",
-  "as_of_et": "December 27, 2026 at 07:31 AM UTC-05:00",
+  "generated_at": "2026-12-27T08:30:17-05:00",
+  "as_of_et": "December 27, 2026 at 08:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261227-0830-china-trade-probes",
+      "observed_at": "2026-12-27T08:30:17-05:00",
+      "title": "China completes two US trade-barrier probes but withholds conclusions",
+      "summary": "China's Commerce Ministry announced December 27 that it completed investigations into US practices affecting industrial supply chains and green-product trade, but will disclose conclusions later. Reuters reports the probes were reciprocal responses to US Section 301 investigations and come days after the bilateral trade truce was extended to July 10, 2027. No new tariff or retaliatory measure was announced; US equity markets are closed.",
+      "tickers": [
+        "FXI",
+        "KWEB",
+        "SMH",
+        "TAN"
+      ],
+      "sectors": [
+        "International markets",
+        "Semiconductors",
+        "Clean energy",
+        "Industrial supply chains"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Official status",
+          "value": "Both investigations completed on their extended deadline; final conclusions not yet released."
+        },
+        {
+          "label": "Trade policy",
+          "value": "Six-month truce extension to July 10, 2027 per Reuters; no new countermeasure disclosed."
+        },
+        {
+          "label": "Market confirmation",
+          "value": "Sunday cash markets closed; no observed fresh equity price reaction."
+        }
+      ],
+      "key_finding": "Monitor publication of the conclusions, any specific countermeasures and US chip-bill enactment, then Asian and US market reactions. Completion is a policy-risk signal, not evidence of new tariffs or immediate supply-chain disruption.",
+      "sources": [
+        {
+          "title": "China Commerce Ministry December 27 statement",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html"
+        },
+        {
+          "title": "Reuters December 27 trade investigation reporting",
+          "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
+        },
+        {
+          "title": "Reuters via Yahoo December 27",
+          "url": "https://malaysia.news.yahoo.com/china-completes-us-trade-barrier-101517582.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261227-0730-ukmto-tanker-warnings",
       "observed_at": "2026-12-27T07:31:16-05:00",
@@ -197,59 +247,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261226-0930-hockley-data-center-filings",
-      "observed_at": "2026-12-26T09:30:16-05:00",
-      "title": "Texas registrations reveal eight proposed data-center shells amid permitting uncertainty",
-      "summary": "Eight Anchor Twin Sisters data-center buildings were registered with Texas regulators December 24, according to December 25–26 reporting and individual state records. Reported aggregate shell construction estimates are $687.7 million across roughly 4.58 million square feet, with planned construction spanning 2027–29. Individual filings show registered projects, not completed financing, power agreements or equipment orders. Proposed Texas permitting restrictions remain a risk.",
-      "tickers": [
-        "ETN",
-        "VRT"
-      ],
-      "sectors": [
-        "Power and grid",
-        "AI infrastructure",
-        "Data centers"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Registered scope",
-          "value": "Eight proposed shell buildings; estimated $687.7 million across 4.58 million square feet per trade reporting."
-        },
-        {
-          "label": "Primary filing example",
-          "value": "TDLR TABS2027008884: 503,259 square feet, $75.49 million estimated, tenant not assigned."
-        },
-        {
-          "label": "Timing",
-          "value": "2027–29 planned construction; no confirmed supplier awards."
-        }
-      ],
-      "key_finding": "Watch utility interconnection, tenant commitments, permits and actual procurement. Building registration is a pipeline indicator, not booked supplier revenue.",
-      "sources": [
-        {
-          "title": "Texas TDLR project registration TABS2027008884",
-          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008884"
-        },
-        {
-          "title": "Texas Construction Hub December 25 aggregate filing analysis",
-          "url": "https://www.texasconstructionhub.com/stories/anchor-twin-sisters-688m-hockley-data-center"
-        },
-        {
-          "title": "Chron December 26 project reporting",
-          "url": "https://www.chron.com/news/article/texas-data-center-anchor-twin-sisters-22597334.php"
-        },
-        {
-          "title": "Texas TDLR project registration TABS2027008887",
-          "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2027008887"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-27T07:31:16-05:00",
+  "last_checked_at": "2026-12-27T08:30:17-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-27T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "64ec696b1f5c412ea860d2eb94c00753",
+  "started_at": "2026-12-27T08:30:02-05:00",
+  "completed_at": "2026-12-27T08:30:17-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "c48aed21ed3ecc57386925c339d0800a34560f36",
+  "feed_blob_sha": "db69bf1c1e2c8b71831f7bb9fa550fa0eb2be818",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261227-0830-china-trade-probes",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+      "final_url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
