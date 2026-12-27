@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-27T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "696ce01cc047466c94a2da3e36eb36f7",
+  "started_at": "2026-12-27T07:30:33-05:00",
+  "completed_at": "2026-12-27T07:31:16-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "4171439b1ef1634bb2f0ccbbec199824ef0d7c19",
+  "feed_blob_sha": "5b01e56318624f873c94d6a494217d341992cba7",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261227-0730-ukmto-tanker-warnings",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+      "final_url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
