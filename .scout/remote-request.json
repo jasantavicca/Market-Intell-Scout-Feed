@@ -1,66 +1,66 @@
 {
-  "base": "4171439b1ef1634bb2f0ccbbec199824ef0d7c19",
+  "base": "c48aed21ed3ecc57386925c339d0800a34560f36",
   "sweep": {
-    "slot": "2026-12-27T07:30:00-05:00",
+    "slot": "2026-12-27T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-27T07:30:33-05:00",
-    "completed_at": "2026-12-27T07:31:16-05:00",
+    "started_at": "2026-12-27T08:30:02-05:00",
+    "completed_at": "2026-12-27T08:30:17-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters Dec 24–25 export-control bill and Dec 27 week-ahead coverage checked; no signing verified.",
-      "software_networking": "Reuters Coinbase confirmation and Dec 27 follow-up, PANW Dec 23 Terra acquisition reviewed; no new material update.",
-      "power_grid": "Dec 27 FT Quebec hydro report and earlier CommonWealth Beacon litigation, Houston Chronicle Hockley update and PJM shortfall reviewed; no new order or financing commitment verified.",
-      "healthcare": "Dec 26 updated FDA calendar shows PRAX and VTRS decisions occurred earlier; no new Dec 27 result verified.",
-      "international": "Reuters Dec 24 trade-truce and European close, Dec 27 FT ECB outlook and Asia policy calendar checked; no new trade measure verified.",
-      "oil_shipping": "UKMTO 271-26 and 272-26 reports, MARAD active Hormuz/Red Sea advisories, Iranian claims, Reuters EIA Dec 23 inventories and WSJ Dec 24 settlements reviewed; no quantified incremental physical supply loss.",
-      "macro_markets": "AP Fed minutes outlook, Dec 27 futures reopening and holiday market recap checked; US cash markets closed, no new session price confirmation."
+      "semiconductors_ai": "Reuters Dec 24–25 chip export bill, Dec 27 reporting and Dec 23 SpaceX/Nvidia order report reviewed; no enactment or new order confirmation identified.",
+      "software_networking": "Reuters Dec 26 and Dec 27 Coinbase follow-up, PANW Dec 23 Terra acquisition and Fortra Dec 22 announcement checked; no materially new disclosed loss or transaction.",
+      "power_grid": "Dec 27 FT Quebec hydropower constraints and utility litigation reviewed; no newly verified supplier award or changed project commitment identified.",
+      "healthcare": "Dec 27 7:18 AM ET FDA decision tracker and December PDUFA previews reviewed; no new tracked decision today.",
+      "international": "China Commerce Ministry Dec 27 confirmation of two completed trade probes and Reuters reporting reviewed; findings withheld and no new trade measure announced.",
+      "oil_shipping": "UKMTO 272-26, Dec 27 AP coverage of existing warnings, active MARAD Hormuz/Red Sea advisories, Dec 24 WSJ settlements and EIA/IEA figures reviewed; no additional independently verified physical supply loss.",
+      "macro_markets": "Reuters week ahead, AP Fed minutes preview, Dec 27 market calendar and futures reopening checked; US cash markets closed, no fresh price confirmation."
     },
     "items": [
       {
-        "id": "scout-20261227-0730-ukmto-tanker-warnings",
-        "observed_at": "2026-12-27T07:31:16-05:00",
-        "title": "Two new UKMTO tanker warnings raise oil shipping risk ahead of futures reopening",
-        "summary": "UKMTO warnings 271-26 and 272-26, released December 27, relay vessel-master reports of separate projectile strikes on December 25–26 in the Gulf and Strait of Hormuz. Both crews were safe; one tanker continued its voyage. Separately, Iranian forces claimed further mine strikes Sunday, without independent verification. No quantified incremental oil supply loss or fresh market price reaction is established.",
+        "id": "scout-20261227-0830-china-trade-probes",
+        "observed_at": "2026-12-27T08:30:17-05:00",
+        "title": "China completes two US trade-barrier probes but withholds conclusions",
+        "summary": "China's Commerce Ministry announced December 27 that it completed investigations into US practices affecting industrial supply chains and green-product trade, but will disclose conclusions later. Reuters reports the probes were reciprocal responses to US Section 301 investigations and come days after the bilateral trade truce was extended to July 10, 2027. No new tariff or retaliatory measure was announced; US equity markets are closed.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "FXI",
+          "KWEB",
+          "SMH",
+          "TAN"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "International markets",
+          "Semiconductors",
+          "Clean energy",
+          "Industrial supply chains"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "UKMTO warnings",
-            "value": "Two newly disclosed vessel-master reports; one is a late report of a December 25 incident."
+            "label": "Official status",
+            "value": "Both investigations completed on their extended deadline; final conclusions not yet released."
           },
           {
-            "label": "Physical flows",
-            "value": "No environmental impact reported; one vessel continued its voyage. Cargo loss and export impact unverified."
+            "label": "Trade policy",
+            "value": "Six-month truce extension to July 10, 2027 per Reuters; no new countermeasure disclosed."
           },
           {
             "label": "Market confirmation",
-            "value": "US futures reopen Sunday evening; no fresh regular-session price reaction."
+            "value": "Sunday cash markets closed; no observed fresh equity price reaction."
           }
         ],
-        "key_finding": "Monitor verified export loadings, vessel delays, freight and insurance costs, and Brent/WTI at reopening. UKMTO warnings reinforce transit risk but do not establish a new supply outage; Iranian mine claims remain unverified.",
+        "key_finding": "Monitor publication of the conclusions, any specific countermeasures and US chip-bill enactment, then Asian and US market reactions. Completion is a policy-risk signal, not evidence of new tariffs or immediate supply-chain disruption.",
         "sources": [
           {
-            "title": "Al Jazeera December 27 reporting on UKMTO warning and Iranian claims",
-            "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+            "title": "China Commerce Ministry December 27 statement",
+            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html"
           },
           {
-            "title": "UKMTO 271-26 warning reproduced December 27",
-            "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-struck-by-unknown-projectile-northeast-of-jubail-saudi-arabia"
+            "title": "Reuters December 27 trade investigation reporting",
+            "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
           },
           {
-            "title": "UKMTO 272-26 warning reproduced December 27",
-            "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
-          },
-          {
-            "title": "Iran International December 27 Iranian navy claims",
-            "url": "https://www.iranintl.com/en/202612273644"
+            "title": "Reuters via Yahoo December 27",
+            "url": "https://malaysia.news.yahoo.com/china-completes-us-trade-barrier-101517582.html"
           }
         ],
         "status": "new",
