@@ -1,20 +1,71 @@
 {
-  "base": "7ac18316948ea29abc43dae280dab85d0ddbdd4d",
+  "base": "4171439b1ef1634bb2f0ccbbec199824ef0d7c19",
   "sweep": {
-    "slot": "2026-12-26T20:30:00-05:00",
+    "slot": "2026-12-27T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-26T20:32:40-05:00",
-    "completed_at": "2026-12-26T20:33:09-05:00",
+    "started_at": "2026-12-27T07:30:33-05:00",
+    "completed_at": "2026-12-27T07:31:16-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters Dec 24–25 chip legislation and Dec 26 coverage checked; no signing verified. The Times Nvidia allegations remain single-source and unconfirmed; no incremental finding.",
-      "software_networking": "Reuters Dec 26 Coinbase corroboration already covered; PANW Dec 23 Terra acquisition reviewed, no new announcement identified.",
-      "power_grid": "DOE Dec 23 proposed foreign grid equipment review, Dec 24 Utility Dive and Dec 25–26 Bloomberg SB Energy financing checked; no new final rule or project delay.",
-      "healthcare": "Dec 26 updated PDUFA calendar and eye-care review checked; no newly announced tracked FDA decision.",
-      "international": "Dec 24 European and Dec 25 Asian holiday market reports checked; no incremental trade policy action verified.",
-      "oil_shipping": "MARAD Red Sea advisory, UKMTO Basra reports, Dec 26 Iraq delegation and security alert, Reuters EIA and WSJ API/IEA inventory and supply context reviewed; no verified additional physical flow loss.",
-      "macro_markets": "AP Dec 24 closing recap and next-week Fed minutes outlook, Reuters oil holiday trading checked; US markets closed Saturday; no new session price confirmation."
+      "semiconductors_ai": "Reuters Dec 24–25 export-control bill and Dec 27 week-ahead coverage checked; no signing verified.",
+      "software_networking": "Reuters Coinbase confirmation and Dec 27 follow-up, PANW Dec 23 Terra acquisition reviewed; no new material update.",
+      "power_grid": "Dec 27 FT Quebec hydro report and earlier CommonWealth Beacon litigation, Houston Chronicle Hockley update and PJM shortfall reviewed; no new order or financing commitment verified.",
+      "healthcare": "Dec 26 updated FDA calendar shows PRAX and VTRS decisions occurred earlier; no new Dec 27 result verified.",
+      "international": "Reuters Dec 24 trade-truce and European close, Dec 27 FT ECB outlook and Asia policy calendar checked; no new trade measure verified.",
+      "oil_shipping": "UKMTO 271-26 and 272-26 reports, MARAD active Hormuz/Red Sea advisories, Iranian claims, Reuters EIA Dec 23 inventories and WSJ Dec 24 settlements reviewed; no quantified incremental physical supply loss.",
+      "macro_markets": "AP Fed minutes outlook, Dec 27 futures reopening and holiday market recap checked; US cash markets closed, no new session price confirmation."
     },
-    "items": []
+    "items": [
+      {
+        "id": "scout-20261227-0730-ukmto-tanker-warnings",
+        "observed_at": "2026-12-27T07:31:16-05:00",
+        "title": "Two new UKMTO tanker warnings raise oil shipping risk ahead of futures reopening",
+        "summary": "UKMTO warnings 271-26 and 272-26, released December 27, relay vessel-master reports of separate projectile strikes on December 25–26 in the Gulf and Strait of Hormuz. Both crews were safe; one tanker continued its voyage. Separately, Iranian forces claimed further mine strikes Sunday, without independent verification. No quantified incremental oil supply loss or fresh market price reaction is established.",
+        "tickers": [
+          "XLE",
+          "XOP"
+        ],
+        "sectors": [
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "UKMTO warnings",
+            "value": "Two newly disclosed vessel-master reports; one is a late report of a December 25 incident."
+          },
+          {
+            "label": "Physical flows",
+            "value": "No environmental impact reported; one vessel continued its voyage. Cargo loss and export impact unverified."
+          },
+          {
+            "label": "Market confirmation",
+            "value": "US futures reopen Sunday evening; no fresh regular-session price reaction."
+          }
+        ],
+        "key_finding": "Monitor verified export loadings, vessel delays, freight and insurance costs, and Brent/WTI at reopening. UKMTO warnings reinforce transit risk but do not establish a new supply outage; Iranian mine claims remain unverified.",
+        "sources": [
+          {
+            "title": "Al Jazeera December 27 reporting on UKMTO warning and Iranian claims",
+            "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+          },
+          {
+            "title": "UKMTO 271-26 warning reproduced December 27",
+            "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-struck-by-unknown-projectile-northeast-of-jubail-saudi-arabia"
+          },
+          {
+            "title": "UKMTO 272-26 warning reproduced December 27",
+            "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
+          },
+          {
+            "title": "Iran International December 27 Iranian navy claims",
+            "url": "https://www.iranintl.com/en/202612273644"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      }
+    ]
   }
 }
