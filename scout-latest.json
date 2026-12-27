@@ -1,8 +1,58 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-27T17:30:23-05:00",
-  "as_of_et": "December 27, 2026 at 05:30 PM UTC-05:00",
+  "generated_at": "2026-12-27T18:35:44-05:00",
+  "as_of_et": "December 27, 2026 at 06:35 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261227-1830-hormuz-273",
+      "observed_at": "2026-12-27T18:35:44-05:00",
+      "title": "Additional Hormuz tanker strike reported as oil futures reopen",
+      "summary": "UKMTO warning 273-26 reports a separate December 27 projectile strike on an inbound tanker in the Strait of Hormuz. All crew were reported safe, with no environmental impact reported. JMIC's earlier advisory recorded roughly 35 US-facilitated daily transits December 24–26 versus 36 in the preceding period. The new incident reinforces shipping risk; additional oil supply loss and reliable post-reopening futures prices remain unverified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "New incident",
+          "value": "UKMTO 273-26, distinct from prior warnings 271-26 and 272-26; vessel-master report."
+        },
+        {
+          "label": "Physical flows",
+          "value": "Earlier JMIC data: approximately 35 US-facilitated daily transits versus 36 previously; no new quantified supply loss."
+        },
+        {
+          "label": "Market confirmation",
+          "value": "Official futures scheduled to reopen at 6 PM ET; reliable post-open quotes not verified in this sweep."
+        }
+      ],
+      "key_finding": "Monitor cargo loading, transit volumes, freight and insurance costs, and verified Brent and WTI futures moves. The incident raises risk but does not establish a new supply outage or identify the attacker.",
+      "sources": [
+        {
+          "title": "UKMTO official warning 273-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_273-26.pdf?rev=158d85e291c647c7bd4182dc493081cb"
+        },
+        {
+          "title": "UKMTO warning reproduced by Defcon Level",
+          "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
+        },
+        {
+          "title": "MSCIO 244/26 report reproduced by MySeaTime",
+          "url": "https://security.myseatime.app/incidents/2063c64503/"
+        },
+        {
+          "title": "JMIC official advisory 126, December 27",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261227-0730-ukmto-tanker-warnings"
+    },
     {
       "id": "scout-20261227-1730-chip-bill-no-signature",
       "observed_at": "2026-12-27T17:30:23-05:00",
@@ -202,58 +252,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261226-1730-iraq-talks-outcome",
-      "observed_at": "2026-12-26T17:31:17-05:00",
-      "title": "Iraqi tanker-security talks conclude without disclosed agreement as domestic risks rise",
-      "summary": "Iraq's delegation returned from Tehran December 26 after meetings described as constructive by its leader's office, without details of an agreement. Shafaq separately cited a source describing mixed results, and AFP reported limited progress on disarming armed groups. Reuters reported Iraq raised nationwide security readiness after militia threats. These are escalation and diplomatic-risk indicators; no incremental physical oil supply loss is verified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Diplomatic outcome",
-          "value": "Delegation returned; no disclosed tanker-security agreement."
-        },
-        {
-          "label": "Domestic security",
-          "value": "Reuters reports highest nationwide security readiness."
-        },
-        {
-          "label": "Physical flows",
-          "value": "No verified additional supply loss or restoration; US markets closed Saturday."
-        }
-      ],
-      "key_finding": "Watch subsequent official commitments, tanker transit and Basra export loadings, freight and insurance costs, and oil futures on reopening. Mixed diplomatic outcomes and heightened security do not establish a new supply shock.",
-      "sources": [
-        {
-          "title": "Shafaq December 26: delegation return and mixed results",
-          "url": "https://www.shafaq.com/en/Iraq/Al-Amiri-returns-from-Tehran-with-fifty-fifty-results"
-        },
-        {
-          "title": "Iran International December 26: delegation returns",
-          "url": "https://www.iranintl.com/en/202612261288"
-        },
-        {
-          "title": "AFP December 26: tanker talks and limited progress",
-          "url": "https://www.landbeyondbeyond.com/reports/261226205559.bcusj16j.html"
-        },
-        {
-          "title": "Reuters December 26: nationwide security alert",
-          "url": "https://theprint.in/world/iraq-puts-nationwide-security-forces-on-highest-alert-after-militia-threat/3137204/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261226-0830-iraq-tehran-talks"
     }
   ],
-  "last_checked_at": "2026-12-27T17:30:23-05:00",
+  "last_checked_at": "2026-12-27T18:35:44-05:00",
   "last_check_status": "new_findings"
 }
