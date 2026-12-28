@@ -1,71 +1,20 @@
 {
-  "base": "9af29ca27bf59212e4c7d3658573b977e8c5d52a",
+  "base": "c94ec4a7ea9117ffff7763d566cb48e0781b190d",
   "sweep": {
-    "slot": "2026-12-27T18:30:00-05:00",
+    "slot": "2026-12-27T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-27T18:34:55-05:00",
-    "completed_at": "2026-12-27T18:35:44-05:00",
+    "started_at": "2026-12-27T19:30:02-05:00",
+    "completed_at": "2026-12-27T19:30:17-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Yahoo Finance Dec 27 confirms presidential chip bill reversal already in feed; no further implementation or market reaction verified.",
-      "software_networking": "Reuters/AP Vodafone breach Dec 27 repeats earlier review; no communications outage or quantified loss; PYMNTS Coinbase report adds no confirmed loss amount.",
-      "power_grid": "FT Dec 27 Quebec hydro constraints previously reviewed; POWER Dec 27 speed-to-power review is outlook not new award.",
-      "healthcare": "Dec 27 PDUFA tracker shows no new tracked FDA decision; next listed COGT Dec 30 may be extended.",
-      "international": "Reuters Dec 27 updated China trade probes coverage retains withheld conclusions; no new countermeasure disclosed.",
-      "oil_shipping": "UKMTO 273-26 distinct Dec 27 tanker strike report, primary warning verified; JMIC Dec 27 advisory records prior flow levels; Red Sea coalition action previously reviewed; Reuters Dec 24 settlement republished Dec 27 is stale, weekend perps not official reopening prices; no confirmed incremental supply loss.",
-      "macro_markets": "US cash markets closed; scheduled futures reopen 18:00 ET; search result purporting to report live futures has inconsistent Friday close and dates, so rejected; no reliable post-open quote verified; Fed minutes Dec 30."
+      "semiconductors_ai": "AP and Reuters Dec 27 presidential export-bill stance already published; no new enactment, confirmed countermeasure or equity move.",
+      "software_networking": "AP/Reuters/Guardian Dec 27 Vodafone breach, fewer than 25,000 customers per Guardian, communications unaffected, no quantified financial impact; no new confirmed Coinbase loss.",
+      "power_grid": "FT Dec 27 Quebec hydro shortfall and utility litigation already reviewed; no new power award or grid catalyst verified.",
+      "healthcare": "Dec 27 PDUFA tracker no new tracked decision; PRAX relutrigine CRL reported last week; COGT Dec 30 expected extension.",
+      "international": "Reuters Dec 27 China trade probe conclusions remain withheld; no specific new countermeasure, Asian cash markets not yet open.",
+      "oil_shipping": "JMIC severe threat and 105 US-facilitated transits Dec 24–26 already covered; no new verified physical outage or warning beyond 273-26. WSJ 23:48 GMT WTI $80.37 (-0.7%), Brent $90.06 (-0.8%); Investing.com delayed Feb WTI $80.48 and Bullquill 23:24 GMT Feb WTI $80.46, March Brent $87.52 (-0.79%) corroborate direction, contracts differ; modest early decline despite shipping risk, no alert-scale dislocation. Red Sea Saudi tanker action already reviewed.",
+      "macro_markets": "InsiderFinance CME-sourced 18:24 ET ES -0.26%, NQ -0.39%, Dow -0.16%, Russell -0.19%; CNBC via Veytics 18:06 ET also modestly lower. Thin Sunday trading, no outsized move; Fed minutes Dec 30."
     },
-    "items": [
-      {
-        "id": "scout-20261227-1830-hormuz-273",
-        "observed_at": "2026-12-27T18:35:44-05:00",
-        "title": "Additional Hormuz tanker strike reported as oil futures reopen",
-        "summary": "UKMTO warning 273-26 reports a separate December 27 projectile strike on an inbound tanker in the Strait of Hormuz. All crew were reported safe, with no environmental impact reported. JMIC's earlier advisory recorded roughly 35 US-facilitated daily transits December 24–26 versus 36 in the preceding period. The new incident reinforces shipping risk; additional oil supply loss and reliable post-reopening futures prices remain unverified.",
-        "tickers": [
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "New incident",
-            "value": "UKMTO 273-26, distinct from prior warnings 271-26 and 272-26; vessel-master report."
-          },
-          {
-            "label": "Physical flows",
-            "value": "Earlier JMIC data: approximately 35 US-facilitated daily transits versus 36 previously; no new quantified supply loss."
-          },
-          {
-            "label": "Market confirmation",
-            "value": "Official futures scheduled to reopen at 6 PM ET; reliable post-open quotes not verified in this sweep."
-          }
-        ],
-        "key_finding": "Monitor cargo loading, transit volumes, freight and insurance costs, and verified Brent and WTI futures moves. The incident raises risk but does not establish a new supply outage or identify the attacker.",
-        "sources": [
-          {
-            "title": "UKMTO official warning 273-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_273-26.pdf?rev=158d85e291c647c7bd4182dc493081cb"
-          },
-          {
-            "title": "UKMTO warning reproduced by Defcon Level",
-            "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
-          },
-          {
-            "title": "MSCIO 244/26 report reproduced by MySeaTime",
-            "url": "https://security.myseatime.app/incidents/2063c64503/"
-          },
-          {
-            "title": "JMIC official advisory 126, December 27",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261227-0730-ukmto-tanker-warnings"
-      }
-    ]
+    "items": []
   }
 }
