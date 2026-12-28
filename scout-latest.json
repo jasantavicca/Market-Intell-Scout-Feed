@@ -1,8 +1,106 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T15:34:39-05:00",
-  "as_of_et": "December 28, 2026 at 03:34 PM UTC-05:00",
+  "generated_at": "2026-12-28T16:30:22-05:00",
+  "as_of_et": "December 28, 2026 at 04:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1630-oil-settlement",
+      "observed_at": "2026-12-28T16:30:22-05:00",
+      "title": "Oil settles lower despite continuing maritime risk",
+      "summary": "December 28 futures settlement reports put Brent at $90.15, down 0.72%, and WTI at $79.89, down 1.29%. The initial geopolitical price reaction faded. Afternoon XLE and XOP snapshots were mixed, and no additional physical supply loss was verified. Thin holiday trading may amplify moves.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Futures settlement",
+          "value": "December 28: Brent $90.15 (-0.72%); WTI $79.89 (-1.29%), per FinancialJuice 2:53 PM ET and WSJ."
+        },
+        {
+          "label": "Energy equities, intraday",
+          "value": "XLE $62.26 (+0.29%) at 2:23 PM ET; XOP $164.34 (-0.35%) at 3:20 PM ET; non-synchronous."
+        }
+      ],
+      "key_finding": "Crude prices did not confirm a new supply shock; monitor verified Hormuz export flows, freight, insurance and inventory data before interpreting maritime alerts as physical shortages.",
+      "sources": [
+        {
+          "title": "Wall Street Journal December 28 oil settlement",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff"
+        },
+        {
+          "title": "FinancialJuice December 28 futures settlements",
+          "url": "https://beta.financialjuice.com/news/0zqXNM/brent-crude-futures-settle-at-90-15-bbl-down-65-cents-0-72"
+        },
+        {
+          "title": "Yahoo Finance XLE intraday quote",
+          "url": "https://finance.yahoo.com/quote/XLE/history/?p=XLE"
+        },
+        {
+          "title": "FinancialContent XOP intraday quote",
+          "url": "https://www.financialcontent.com/quote/NY%3AXOP/historical"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261228-1430-hormuz-warning-275"
+    },
+    {
+      "id": "scout-20261228-1630-india-relative-resilience",
+      "observed_at": "2026-12-28T16:30:22-05:00",
+      "title": "India equities recover as South Korean market falls on chip concerns",
+      "summary": "India's Nifty 50 rose 0.44% and Sensex gained 0.41% at Monday's close, recovering from early weakness as bank and realty shares advanced. South Korea's KOSPI fell 2.05% amid chip-export concerns. Financial Express reported net foreign institutional purchases of approximately 1,298 crore rupees in India, but small-cap breadth remained weak.",
+      "tickers": [
+        "FLIN",
+        "INDA",
+        "EWY"
+      ],
+      "sectors": [
+        "International markets",
+        "India",
+        "Semiconductors"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "India December 28 close",
+          "value": "Nifty 50 25,390.65 (+0.44%); Sensex 82,519.08 (+0.41%)."
+        },
+        {
+          "label": "South Korea December 28 close",
+          "value": "KOSPI 5,139.09 (-2.05%)."
+        },
+        {
+          "label": "Foreign institutional flows",
+          "value": "Financial Express reported net purchases of INR 1,297.94 crore."
+        }
+      ],
+      "key_finding": "Relative resilience warrants monitoring, not a conclusion of lasting rotation; watch foreign flows, currency, crude costs, earnings and breadth.",
+      "sources": [
+        {
+          "title": "Business Standard India market close",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+        },
+        {
+          "title": "Moneycontrol India close",
+          "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-28-12-2026-liveblog-alpha-liveblog-14112078.html"
+        },
+        {
+          "title": "Yonhap Korea market close",
+          "url": "https://en.yna.co.kr/view/AEN20261228006152320"
+        },
+        {
+          "title": "Financial Express India flows",
+          "url": "https://www.financialexpress.com/market/fiis-net-buy-rs-1298-crore-diis-sell-rs-442-crore-amid-cautious-year-end-trade-4420880/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1530-sealsq-capital-plan",
       "observed_at": "2026-12-28T15:34:39-05:00",
@@ -137,92 +235,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1430-moderna-pullback",
-      "observed_at": "2026-12-28T14:32:00-05:00",
-      "title": "Moderna drops more than 8% despite recent clinical progress",
-      "summary": "Moderna's investor-relations quote showed shares at $228.94, down 8.74%, at 11:32 AM ET. Benzinga reported a sharp pullback after a large annual rally, while StreetInsider reported divergent analyst views following positive propionic acidemia trial results. No new adverse clinical outcome was verified; valuation and profit-taking are possible explanations, not established causes.",
-      "tickers": [
-        "MRNA",
-        "XBI"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Company quote",
-          "value": "11:32 AM ET: $228.94 (-8.74%), delayed quote."
-        },
-        {
-          "label": "Clinical context",
-          "value": "Recent positive pivotal mRNA-3927 data; analysts disagree on near-term commercial significance."
-        }
-      ],
-      "key_finding": "Monitor company disclosures, oncology regulatory milestones, revenue expectations and whether the decline persists; a large price drop does not establish undervaluation.",
-      "sources": [
-        {
-          "title": "Moderna investor relations stock quote",
-          "url": "https://investors.modernatx.com/stock-info"
-        },
-        {
-          "title": "Benzinga December 28, 12:24 PM ET",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64458366/moderna-stock-moves-lower-whats-happening"
-        },
-        {
-          "title": "StreetInsider December 28, 9:39 AM ET",
-          "url": "https://www.streetinsider.com/Investing/Moderna%2Bshares%2Bslip%2Bas%2Bvaluation%2Bconcerns%2Bweigh/27516296.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1330-coinbase-exploit",
-      "observed_at": "2026-12-28T13:33:57-05:00",
-      "title": "Coinbase falls in first cash session after corporate-cash exploit",
-      "summary": "Coinbase disclosed a December 25 deposit-processing exploit affecting corporate cash and said customer funds were unaffected and the flaw patched. Bitcoin Magazine reported COIN at $97.57, down 4.1%, at 10:13 AM ET on December 28; IBD also reported a decline exceeding 4%. Blockchain trackers estimate about $80–86 million in withdrawals, but Coinbase has not verified that amount.",
-      "tickers": [
-        "COIN"
-      ],
-      "sectors": [
-        "Financial technology",
-        "Cybersecurity",
-        "Digital assets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Cash market",
-          "value": "Bitcoin Magazine: $97.57 (-4.1%) at 10:13 AM ET, Dec 28."
-        },
-        {
-          "label": "Loss estimate",
-          "value": "Third-party trackers estimate $80–86 million; company has not confirmed the figure."
-        }
-      ],
-      "key_finding": "Monitor official loss disclosure, recovery progress, control remediation and customer retention; crypto-market weakness also complicates attribution.",
-      "sources": [
-        {
-          "title": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224"
-        },
-        {
-          "title": "Bitcoin Magazine December 28",
-          "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
-        },
-        {
-          "title": "Investor's Business Daily December 28",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-strike-cuba-nvidia-stock-nvda/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T15:34:39-05:00",
+  "last_checked_at": "2026-12-28T16:30:22-05:00",
   "last_check_status": "new_findings"
 }

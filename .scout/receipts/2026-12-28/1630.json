@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T16:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "0338440db540423cab29fd19a885d452",
+  "started_at": "2026-12-28T16:30:04-05:00",
+  "completed_at": "2026-12-28T16:30:22-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "7ce1b5d0b27418b55bb4664f9509e358f425d0df",
+  "feed_blob_sha": "1617bcffb8301e3786d85453784559aa592b466b",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-1630-oil-settlement",
+      "url": "https://beta.financialjuice.com/news/0zqXNM/brent-crude-futures-settle-at-90-15-bbl-down-65-cents-0-72",
+      "final_url": "https://beta.financialjuice.com/news/0zqXNM/brent-crude-futures-settle-at-90-15-bbl-down-65-cents-0-72",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261228-1630-india-relative-resilience",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+      "final_url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
