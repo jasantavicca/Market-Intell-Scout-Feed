@@ -1,20 +1,76 @@
 {
-  "base": "c94ec4a7ea9117ffff7763d566cb48e0781b190d",
+  "base": "e2d37559772ee5f98f08557480c001deba2d3b3d",
   "sweep": {
-    "slot": "2026-12-27T19:30:00-05:00",
+    "slot": "2026-12-27T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-27T19:30:02-05:00",
-    "completed_at": "2026-12-27T19:30:17-05:00",
+    "started_at": "2026-12-27T20:34:32-05:00",
+    "completed_at": "2026-12-27T20:34:56-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP and Reuters Dec 27 presidential export-bill stance already published; no new enactment, confirmed countermeasure or equity move.",
-      "software_networking": "AP/Reuters/Guardian Dec 27 Vodafone breach, fewer than 25,000 customers per Guardian, communications unaffected, no quantified financial impact; no new confirmed Coinbase loss.",
-      "power_grid": "FT Dec 27 Quebec hydro shortfall and utility litigation already reviewed; no new power award or grid catalyst verified.",
-      "healthcare": "Dec 27 PDUFA tracker no new tracked decision; PRAX relutrigine CRL reported last week; COGT Dec 30 expected extension.",
-      "international": "Reuters Dec 27 China trade probe conclusions remain withheld; no specific new countermeasure, Asian cash markets not yet open.",
-      "oil_shipping": "JMIC severe threat and 105 US-facilitated transits Dec 24–26 already covered; no new verified physical outage or warning beyond 273-26. WSJ 23:48 GMT WTI $80.37 (-0.7%), Brent $90.06 (-0.8%); Investing.com delayed Feb WTI $80.48 and Bullquill 23:24 GMT Feb WTI $80.46, March Brent $87.52 (-0.79%) corroborate direction, contracts differ; modest early decline despite shipping risk, no alert-scale dislocation. Red Sea Saudi tanker action already reviewed.",
-      "macro_markets": "InsiderFinance CME-sourced 18:24 ET ES -0.26%, NQ -0.39%, Dow -0.16%, Russell -0.19%; CNBC via Veytics 18:06 ET also modestly lower. Thin Sunday trading, no outsized move; Fed minutes Dec 30."
+      "semiconductors_ai": "Reuters/AP export bill stance unchanged; first Korean cash-session reaction: KOSPI opened -1.40%, Samsung and SK Hynix weak, Chosunbiz and Newsis. No new enactment.",
+      "software_networking": "DeepMind Dec 27 primary post and Reuters report cryptanalysis safeguards; no quantified revenue impact or new acute catalyst; Cisco/Broadcom current quarterly results dated earlier.",
+      "power_grid": "Power magazine Dec 27 year-ahead grid constraints; DCD Dec 24 PJM 16.3 GW shortfall previously announced; no new award or capacity event verified.",
+      "healthcare": "Dec 27 PDUFA calendar no new tracked FDA decisions; COGT Dec 30 expected extension; prior approvals dated Dec 21–22.",
+      "international": "Chosunbiz and Yonhap/Newsis show Korean reopening down more than 1%, Japan modestly lower; no fresh Chinese countermeasure confirmed.",
+      "oil_shipping": "JMIC Dec 27 severe threat and 105 facilitated transits already covered; MARAD active Gulf and Red Sea warnings unchanged. WSJ WTI $80.37 (-0.7%) and Brent $90.06 (-0.8%) earlier opening quotes, no newer reliable price or quantified outage; Saudi Red Sea tanker action previously reviewed. EIA next standard slot Dec 30.",
+      "macro_markets": "CME-sourced InsiderFinance at 19:39 ET ES -0.27%, NQ -0.49%, Dow -0.13%, Russell -0.22%; Investing.com earlier similar; Fed minutes Dec 30, no new policy release."
     },
-    "items": []
+    "items": [
+      {
+        "id": "scout-20261227-2030-korea-chip-reopening",
+        "observed_at": "2026-12-27T20:34:56-05:00",
+        "title": "Korean semiconductor shares weaken at first cash-market reopening after US chip bill reversal",
+        "summary": "South Korea’s KOSPI opened 1.40% lower on December 28 local time and was down 1.04% at 9:06 a.m. Seoul time, with Samsung Electronics and SK Hynix weaker. Local reports linked the move to US advanced-chip export restrictions and year-end positioning. US equity futures were also modestly lower. The first Asian cash-session reaction is now observable, but does not establish a lasting earnings impact.",
+        "tickers": [
+          "SMH",
+          "EWY",
+          "NVDA",
+          "AMD",
+          "005930.KS",
+          "000660.KS"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "International markets",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "KOSPI",
+            "value": "Opened -1.40%; -1.04% at 9:06 AM KST Dec 28 (7:06 PM ET Dec 27)."
+          },
+          {
+            "label": "Chipmakers",
+            "value": "Newsis reported Samsung down about 1% and SK Hynix down about 2% at the open."
+          },
+          {
+            "label": "US futures",
+            "value": "At 7:39 PM ET, S&P 500 -0.27%, Nasdaq-100 -0.49% (CME-sourced InsiderFinance)."
+          }
+        ],
+        "key_finding": "Watch whether Korean chip weakness persists through the session and spreads to Taiwan and US semiconductor shares. Export licensing and any Chinese countermeasures determine fundamental exposure; thin year-end trading and positioning complicate attribution.",
+        "sources": [
+          {
+            "title": "Chosunbiz December 28 Korean opening",
+            "url": "https://biz.chosun.com/en/en-finance/2026/12/28/UIGHL637XJGMZHJYJATDOMFSYU/"
+          },
+          {
+            "title": "Newsis December 28 opening and chip shares",
+            "url": "https://www.newsis.com/view/NISX20261228_0003925313"
+          },
+          {
+            "title": "Opinion News December 28 intraday Korean chip shares",
+            "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148917"
+          },
+          {
+            "title": "InsiderFinance CME-sourced futures",
+            "url": "https://www.insiderfinance.io/stock-futures"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261227-1730-chip-bill-no-signature"
+      }
+    ]
   }
 }
