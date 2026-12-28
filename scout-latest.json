@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T12:30:27-05:00",
-  "as_of_et": "December 28, 2026 at 12:30 PM UTC-05:00",
+  "generated_at": "2026-12-28T13:33:57-05:00",
+  "as_of_et": "December 28, 2026 at 01:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1330-coinbase-exploit",
+      "observed_at": "2026-12-28T13:33:57-05:00",
+      "title": "Coinbase falls in first cash session after corporate-cash exploit",
+      "summary": "Coinbase disclosed a December 25 deposit-processing exploit affecting corporate cash and said customer funds were unaffected and the flaw patched. Bitcoin Magazine reported COIN at $97.57, down 4.1%, at 10:13 AM ET on December 28; IBD also reported a decline exceeding 4%. Blockchain trackers estimate about $80–86 million in withdrawals, but Coinbase has not verified that amount.",
+      "tickers": [
+        "COIN"
+      ],
+      "sectors": [
+        "Financial technology",
+        "Cybersecurity",
+        "Digital assets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Cash market",
+          "value": "Bitcoin Magazine: $97.57 (-4.1%) at 10:13 AM ET, Dec 28."
+        },
+        {
+          "label": "Loss estimate",
+          "value": "Third-party trackers estimate $80–86 million; company has not confirmed the figure."
+        }
+      ],
+      "key_finding": "Monitor official loss disclosure, recovery progress, control remediation and customer retention; crypto-market weakness also complicates attribution.",
+      "sources": [
+        {
+          "title": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224"
+        },
+        {
+          "title": "Bitcoin Magazine December 28",
+          "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
+        },
+        {
+          "title": "Investor's Business Daily December 28",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-strike-cuba-nvidia-stock-nvda/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1230-iran-talks-conditions",
       "observed_at": "2026-12-28T12:30:27-05:00",
@@ -188,49 +230,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1030-alpha-tau-israel",
-      "observed_at": "2026-12-28T10:30:17-05:00",
-      "title": "Alpha Tau receives Israeli marketing approval for pancreatic cancer therapy",
-      "summary": "Alpha Tau disclosed Israeli marketing approval for Alpha DaRT in locally advanced or metastatic pancreatic cancer, its first authorization for an internal-organ tumor indication. StockTitan reported DRTS up 2.54% premarket at 9:01 AM ET. The authorization is geographically limited and does not establish US approval or commercial uptake.",
-      "tickers": [
-        "DRTS"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regulatory",
-          "value": "Company SEC exhibit dated December 28: Israeli marketing approval for specified pancreatic cancer indication."
-        },
-        {
-          "label": "Premarket",
-          "value": "StockTitan 9:01 AM ET: +2.54%."
-        }
-      ],
-      "key_finding": "Monitor Israeli commercialization, clinical follow-up, reimbursement, other regulatory decisions and financing needs.",
-      "sources": [
-        {
-          "title": "SEC exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/ea031664701ex99-1.htm"
-        },
-        {
-          "title": "MarketScreener December 28",
-          "url": "https://www.marketscreener.com/news/alpha-tau-medical-says-it-received-israel-s-marketing-approval-for-pancreatic-cancer-treatment-ce7959dbd18af320"
-        },
-        {
-          "title": "StockTitan December 28",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T12:30:27-05:00",
+  "last_checked_at": "2026-12-28T13:33:57-05:00",
   "last_check_status": "new_findings"
 }
