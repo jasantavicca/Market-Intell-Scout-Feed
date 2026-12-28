@@ -1,58 +1,101 @@
 {
-  "base": "8f65cb69d3eaf77d5b5d3b166729801bd6858d5e",
+  "base": "2f9201d2eed534199fd4d882048ac3083f1cb2a5",
   "sweep": {
-    "slot": "2026-12-28T13:30:00-05:00",
+    "slot": "2026-12-28T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T13:33:23-05:00",
-    "completed_at": "2026-12-28T13:33:57-05:00",
+    "started_at": "2026-12-28T14:31:14-05:00",
+    "completed_at": "2026-12-28T14:32:00-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP and IBD report continued NVDA and AMD weakness; Morfit 11 AM reports Cerebras down 8.8%; export-policy risk already covered, no new verified catalyst.",
-      "software_networking": "Reuters Dec 26 and Bitcoin Magazine Dec 28 confirm Coinbase deposit-processing exploit and first cash-session selling; checked IBD late-morning technology and networking coverage.",
-      "power_grid": "Finabase ETN $335.07 (-0.06%) at 12:48 PM ET; Morfit 11 AM data-center weakness and today's power-sector commentary; no fresh issuer catalyst established.",
-      "healthcare": "Checked Rafael SEC filing and Alpha Tau morning cash-market follow-up; DRTS up roughly 7% at 11:21–11:23 AM per Stocktwits and Investing.com; previously reported catalyst.",
-      "international": "AP Asia session and Yonhap closing review show broad Asian chip weakness; Reuters European energy gains offset technology weakness; no additional distinct policy action verified.",
-      "oil_shipping": "Reuters morning Brent/WTI and MoneyTimes 9:15 AM checked against current feed; searched UKMTO/MARAD and Hormuz updates, no new independently verified physical-flow loss; AP/IBD later crude weakness but quotes not synchronized.",
-      "macro_markets": "AP/IBD late-morning and MarketWatch midday show equity indexes off lows, Nasdaq still weaker, 10-year around 5.02–5.04%; Fed minutes Wednesday; no fresh distinct macro release beyond earlier Dallas Fed item."
+      "semiconductors_ai": "Reuters 10:33 ET chip index -1.1%; WiseView 12:45 ET Dell -4.82%, Supermicro -4.14%; existing export-control theme, no verified fresh policy change.",
+      "software_networking": "Arista $234.16 (-0.16%) at 12:37 ET (StockAnalysis); no fresh material networking catalyst identified.",
+      "power_grid": "Eaton $335.49 (+0.063%) at 13:31 ET (ChartExchange); Vistra opening quote -0.63%, no fresh material power catalyst identified.",
+      "healthcare": "Moderna company stock quote and Benzinga midday commentary show outsized decline; clinical and valuation context reviewed.",
+      "international": "AP and Yonhap reported Asian declines amid existing chip-control theme; Shanghai closed -0.11%; Reuters reported early European tech weakness.",
+      "oil_shipping": "Reuters oil and diplomatic reports, WSJ later reversal, UKMTO alert page checked (dynamic incident list unavailable); XLE +0.32% 13:37 ET and XOP -0.34% 13:12 ET. No fresh verified physical flow loss; conflicting Brent contract levels not directly compared. No fresh inventory or sanctions change verified.",
+      "macro_markets": "Barron's 1 PM volume below averages; Dow Jones and RTTNews report softer two- and five-year Treasury auction demand."
     },
     "items": [
       {
-        "id": "scout-20261228-1330-coinbase-exploit",
-        "observed_at": "2026-12-28T13:33:57-05:00",
-        "title": "Coinbase falls in first cash session after corporate-cash exploit",
-        "summary": "Coinbase disclosed a December 25 deposit-processing exploit affecting corporate cash and said customer funds were unaffected and the flaw patched. Bitcoin Magazine reported COIN at $97.57, down 4.1%, at 10:13 AM ET on December 28; IBD also reported a decline exceeding 4%. Blockchain trackers estimate about $80–86 million in withdrawals, but Coinbase has not verified that amount.",
+        "id": "scout-20261228-1430-treasury-auction-demand",
+        "observed_at": "2026-12-28T14:32:00-05:00",
+        "title": "Treasury auctions draw softer demand as yields remain elevated",
+        "summary": "December 28 auctions of $69 billion in two-year notes and $70 billion in five-year notes drew bid-to-cover ratios of 2.47 and 2.26, below November's 2.65 and 2.37. The five-year auction cleared at 4.888%, slightly above its prevailing market yield. Foreign-inclusive indirect bidder participation improved, tempering the weak-demand signal.",
         "tickers": [
-          "COIN"
+          "IEF",
+          "SHY",
+          "TLT"
         ],
         "sectors": [
-          "Financial technology",
-          "Cybersecurity",
-          "Digital assets"
+          "Macro and markets",
+          "Fixed income"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Cash market",
-            "value": "Bitcoin Magazine: $97.57 (-4.1%) at 10:13 AM ET, Dec 28."
+            "label": "Two-year auction",
+            "value": "11:30 AM ET: 4.864% high yield; 2.47 bid-to-cover."
           },
           {
-            "label": "Loss estimate",
-            "value": "Third-party trackers estimate $80–86 million; company has not confirmed the figure."
+            "label": "Five-year auction",
+            "value": "1 PM ET: 4.888% high yield; 2.26 bid-to-cover; indirect bidders 61.4%."
           }
         ],
-        "key_finding": "Monitor official loss disclosure, recovery progress, control remediation and customer retention; crypto-market weakness also complicates attribution.",
+        "key_finding": "Watch Tuesday's seven-year auction and Wednesday's Fed minutes; softer auction demand is a rate-risk signal, not proof of a sustained funding stress.",
         "sources": [
           {
-            "title": "Reuters via Investing.com",
-            "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224"
+            "title": "RTTNews December 28, 1:09 PM ET",
+            "url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx"
           },
           {
-            "title": "Bitcoin Magazine December 28",
-            "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
+            "title": "Dow Jones December 28, 1:37 PM ET",
+            "url": "https://www.marketscreener.com/news/u-s-treasury-auction-of-5-year-note-shows-signs-of-slightly-weaker-demand-ce7959dbd08afe20"
           },
           {
-            "title": "Investor's Business Daily December 28",
-            "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-strike-cuba-nvidia-stock-nvda/"
+            "title": "Nasdaq syndication of RTTNews",
+            "url": "https://www.nasdaq.com/articles/two-five-five-year-note-auctions-attract-below-average-demand"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261228-1430-moderna-pullback",
+        "observed_at": "2026-12-28T14:32:00-05:00",
+        "title": "Moderna drops more than 8% despite recent clinical progress",
+        "summary": "Moderna's investor-relations quote showed shares at $228.94, down 8.74%, at 11:32 AM ET. Benzinga reported a sharp pullback after a large annual rally, while StreetInsider reported divergent analyst views following positive propionic acidemia trial results. No new adverse clinical outcome was verified; valuation and profit-taking are possible explanations, not established causes.",
+        "tickers": [
+          "MRNA",
+          "XBI"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biotechnology"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Company quote",
+            "value": "11:32 AM ET: $228.94 (-8.74%), delayed quote."
+          },
+          {
+            "label": "Clinical context",
+            "value": "Recent positive pivotal mRNA-3927 data; analysts disagree on near-term commercial significance."
+          }
+        ],
+        "key_finding": "Monitor company disclosures, oncology regulatory milestones, revenue expectations and whether the decline persists; a large price drop does not establish undervaluation.",
+        "sources": [
+          {
+            "title": "Moderna investor relations stock quote",
+            "url": "https://investors.modernatx.com/stock-info"
+          },
+          {
+            "title": "Benzinga December 28, 12:24 PM ET",
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64458366/moderna-stock-moves-lower-whats-happening"
+          },
+          {
+            "title": "StreetInsider December 28, 9:39 AM ET",
+            "url": "https://www.streetinsider.com/Investing/Moderna%2Bshares%2Bslip%2Bas%2Bvaluation%2Bconcerns%2Bweigh/27516296.html"
           }
         ],
         "status": "new",
