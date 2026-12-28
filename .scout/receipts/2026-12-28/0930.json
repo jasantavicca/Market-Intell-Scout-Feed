@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "7abb3716ccfd44289b3a24da72ef221c",
+  "started_at": "2026-12-28T09:30:06-05:00",
+  "completed_at": "2026-12-28T09:30:26-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "8b11169083e31e0db01f165b2be6a0264db6e8b5",
+  "feed_blob_sha": "2d9552d82803a2f12af553710dcf069c91da66a6",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-0930-hormuz-late-report",
+      "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
+      "final_url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261228-0930-cuba-risk-off",
+      "url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12",
+      "final_url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261228-0930-optical-fiber-consolidation",
+      "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
+      "final_url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261228-0930-rfl-priority-review",
+      "url": "https://www.stocktitan.net/news/RFL/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-os2037crcuif.html",
+      "final_url": "https://www.stocktitan.net/news/RFL/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-os2037crcuif.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

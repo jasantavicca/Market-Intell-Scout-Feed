@@ -1,8 +1,187 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T08:30:34-05:00",
-  "as_of_et": "December 28, 2026 at 08:30 AM UTC-05:00",
+  "generated_at": "2026-12-28T09:30:26-05:00",
+  "as_of_et": "December 28, 2026 at 09:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-0930-hormuz-late-report",
+      "observed_at": "2026-12-28T09:30:26-05:00",
+      "title": "UKMTO issues additional late-reported Hormuz tanker warning",
+      "summary": "UKMTO warning 274-26, issued December 28, describes a separate December 26 outbound tanker incident. The crew was safe, the vessel continued its voyage and no environmental impact was reported. Reuters reported oil near prior settlement after a brief geopolitical spike. The new warning adds evidence of maritime risk, not verified incremental supply loss.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "New warning",
+          "value": "274-26 issued Dec 28; incident occurred Dec 26, not a fresh attack today."
+        },
+        {
+          "label": "Futures",
+          "value": "Reuters at 6:09 AM ET: Brent $90.63 (-0.19%); WTI $80.97 (+0.05%)."
+        }
+      ],
+      "key_finding": "Monitor actual transit and export loadings, insurance and freight costs, and the US-Iran diplomatic response. The new report does not establish an outage.",
+      "sources": [
+        {
+          "title": "UKMTO warning 274-26 reproduced by Defcon Level",
+          "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+        },
+        {
+          "title": "UKMTO original warning 274-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_274-26.pdf?rev=e61f9cb7ae6741998ec5640bf7297080"
+        },
+        {
+          "title": "Reuters December 28 oil market report",
+          "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261227-1830-hormuz-273"
+    },
+    {
+      "id": "scout-20261228-0930-cuba-risk-off",
+      "observed_at": "2026-12-28T09:30:26-05:00",
+      "title": "US strikes Cuba; equity futures weaken while oil pares spike",
+      "summary": "The US announced military action against Cuba on December 28, adding geopolitical uncertainty to existing chip-policy concerns. Reuters and Business Insider reported weaker US futures; Reuters also reported that oil gave back most of its initial spike. The market reaction does not establish a persistent energy supply disruption or isolated causal impact from Cuba.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "XLE"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Oil and energy",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket",
+          "value": "Business Insider shortly after 5:30 AM ET: Nasdaq futures -0.93%, S&P 500 -0.5%, Dow -0.29%."
+        },
+        {
+          "label": "Oil",
+          "value": "Reuters at 6:09 AM ET: Brent $90.63, WTI $80.97; little changed from prior settlement."
+        }
+      ],
+      "key_finding": "Watch cash-market breadth, risk premiums, any further official developments and oil supply indicators. Existing AI concerns and thin year-end liquidity complicate attribution.",
+      "sources": [
+        {
+          "title": "Reuters December 28 futures report",
+          "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+        },
+        {
+          "title": "Business Insider December 28 market report",
+          "url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12"
+        },
+        {
+          "title": "Associated Press December 28 live coverage",
+          "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+        },
+        {
+          "title": "Reuters oil market update",
+          "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261228-0930-optical-fiber-consolidation",
+      "observed_at": "2026-12-28T09:30:26-05:00",
+      "title": "Prysmian agrees to buy TKH optical fiber business for EUR 225 million",
+      "summary": "TKH announced a cash divestment of its optical fiber activities to Prysmian at EUR 225 million enterprise value. The acquired business expects EUR 126 million revenue and EUR 33 million adjusted EBITDA in 2026. Reuters corroborated the deal, which expands hyperscaler supply capacity despite near-term AI equity weakness. Closing is expected in the first half of 2027, subject to approvals.",
+      "tickers": [
+        "PRY.MI",
+        "TWEKA.AS",
+        "GLW"
+      ],
+      "sectors": [
+        "Networking",
+        "AI infrastructure",
+        "International markets"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Transaction",
+          "value": "EUR 225 million enterprise value; approximately 6.8 times expected 2026 adjusted EBITDA (calculated)."
+        },
+        {
+          "label": "Conditions",
+          "value": "Regulatory approvals, employee consultation and customary closing conditions; expected H1 2027."
+        }
+      ],
+      "key_finding": "Track closing, optical fiber pricing and capacity utilization, customer commitments and integration; the acquisition signals investment, not guaranteed future revenue.",
+      "sources": [
+        {
+          "title": "TKH official release December 28",
+          "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities"
+        },
+        {
+          "title": "Reuters December 28 via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/prysmian-acquire-tkh-groups-optical-fibre-business-240-million"
+        },
+        {
+          "title": "Dow Jones December 28",
+          "url": "https://www.marketscreener.com/news/prysmian-to-buy-tkh-s-fiber-optic-business-for-215-million-ce7959dbdf8bf426"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261228-0930-rfl-priority-review",
+      "observed_at": "2026-12-28T09:30:26-05:00",
+      "title": "Rafael Holdings rises premarket after FDA accepts rare-disease drug application",
+      "summary": "Rafael Holdings disclosed FDA filing acceptance and Priority Review for remibetadex, with a June 28, 2027 decision goal. MarketScreener showed shares up 20.02% at 7:26 AM ET. The pivotal Phase 3 trial missed its primary endpoint, so acceptance does not imply approval. The company is a speculative, binary-event biotech with material clinical and financing risk.",
+      "tickers": [
+        "RFL"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket",
+          "value": "MarketScreener 7:26 AM ET: $1.06, +20.02%; volatile low-priced shares."
+        },
+        {
+          "label": "Regulatory",
+          "value": "SEC 8-K filed 7:23 AM ET; PDUFA June 28, 2027; no approval."
+        }
+      ],
+      "key_finding": "Watch the forthcoming FDA filing communication, review issues, complete clinical data and cash runway. Thin trading and dilution can overwhelm the catalyst.",
+      "sources": [
+        {
+          "title": "SEC Form 8-K December 28",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea0316629-8k_rafael.htm"
+        },
+        {
+          "title": "MarketScreener December 28",
+          "url": "https://www.marketscreener.com/news/rafael-holdings-says-fda-accepts-remibetadex-nda-and-grants-priority-review-ce7959dbde8ffe24"
+        },
+        {
+          "title": "Investing.com December 28",
+          "url": "https://www.investing.com/news/company-news/fda-accepts-rafael-holdings-nda-for-remibetadex-with-priority-review-93CH-5104464"
+        },
+        {
+          "title": "Company announcement via StockTitan",
+          "url": "https://www.stocktitan.net/news/RFL/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-os2037crcuif.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-0830-singapore-chip-enforcement",
       "observed_at": "2026-12-28T08:30:34-05:00",
@@ -45,203 +224,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-0830-chip-mineral-divergence",
-      "observed_at": "2026-12-28T08:30:34-05:00",
-      "title": "Rare-earth miners buck premarket semiconductor weakness",
-      "summary": "US-listed critical-mineral shares gained before Monday's open while chipmakers fell amid impending US export restrictions and potential Chinese countermeasures. Crypto Briefing reported CRML up 10.9%, USAR 8.2%, UUUU 6.2% and MP 3.0%; Investing.com and Reuters also reported the divergence. The gains reflect expectations rather than verified new Chinese restrictions or new supplier revenue.",
-      "tickers": [
-        "CRML",
-        "USAR",
-        "UUUU",
-        "MP",
-        "NVDA",
-        "SMH"
-      ],
-      "sectors": [
-        "Critical minerals",
-        "Semiconductors"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket report",
-          "value": "Crypto Briefing 6:41 AM ET: CRML +10.9%, USAR +8.2%, UUUU +6.2%, MP +3.0%."
-        },
-        {
-          "label": "Chip context",
-          "value": "Briefing.com 6:30 AM ET: NVDA -2.6%, AMD -2.5%."
-        }
-      ],
-      "key_finding": "Monitor actual Chinese policy, domestic production capacity, cash-market follow-through and company disclosures; holiday liquidity may exaggerate moves.",
-      "sources": [
-        {
-          "title": "Crypto Briefing Dec 28",
-          "url": "https://cryptobriefing.com/rare-earth-stocks-rise-trump-ai-chip-bill/"
-        },
-        {
-          "title": "Investing.com Dec 28 premarket movers",
-          "url": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
-        },
-        {
-          "title": "Reuters Dec 28 via MarketScreener",
-          "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261227-2030-korea-chip-reopening"
-    },
-    {
-      "id": "scout-20261228-0730-cloud-counterparty",
-      "observed_at": "2026-12-28T07:30:33-05:00",
-      "title": "AI cloud suppliers fall on report of OpenAI revenue target shortfall",
-      "summary": "The Financial Times reported that OpenAI missed internal fourth-quarter targets amid slowing revenue growth and substantial infrastructure commitments. Stocktwits and FinanceFeeds reported premarket declines in CoreWeave, Nebius and Oracle. These observations raise counterparty and capital-spending risks for AI infrastructure suppliers, but the reported private-company metrics are not independently confirmed and no contract cancellation has been announced in the reviewed sources.",
-      "tickers": [
-        "CRWV",
-        "NBIS",
-        "ORCL",
-        "MSFT"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Cloud computing"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Catalyst",
-          "value": "Financial Times Dec 28 report, citing people familiar with private-company results; not independently verified."
-        },
-        {
-          "label": "Premarket",
-          "value": "Stocktwits report published 04:04 ET: CRWV -5.6%, NBIS -5.1%, ORCL -3.6%; FinanceFeeds reports comparable declines."
-        }
-      ],
-      "key_finding": "Monitor supplier disclosures, contract execution, financing costs, customer diversification and cash conversion. Premarket moves and reported internal targets do not establish a cancellation or revised supplier guidance.",
-      "sources": [
-        {
-          "title": "Financial Times Dec 28 OpenAI report",
-          "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
-        },
-        {
-          "title": "Stocktwits via Yahoo Finance Dec 28",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html"
-        },
-        {
-          "title": "FinanceFeeds Dec 28 cloud supplier premarket quotes",
-          "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261227-2030-korea-chip-reopening",
-      "observed_at": "2026-12-27T20:34:56-05:00",
-      "title": "Korean semiconductor shares weaken at first cash-market reopening after US chip bill reversal",
-      "summary": "South Korea’s KOSPI opened 1.40% lower on December 28 local time and was down 1.04% at 9:06 a.m. Seoul time, with Samsung Electronics and SK Hynix weaker. Local reports linked the move to US advanced-chip export restrictions and year-end positioning. US equity futures were also modestly lower. The first Asian cash-session reaction is now observable, but does not establish a lasting earnings impact.",
-      "tickers": [
-        "SMH",
-        "EWY",
-        "NVDA",
-        "AMD",
-        "005930.KS",
-        "000660.KS"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "International markets",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "KOSPI",
-          "value": "Opened -1.40%; -1.04% at 9:06 AM KST Dec 28 (7:06 PM ET Dec 27)."
-        },
-        {
-          "label": "Chipmakers",
-          "value": "Newsis reported Samsung down about 1% and SK Hynix down about 2% at the open."
-        },
-        {
-          "label": "US futures",
-          "value": "At 7:39 PM ET, S&P 500 -0.27%, Nasdaq-100 -0.49% (CME-sourced InsiderFinance)."
-        }
-      ],
-      "key_finding": "Watch whether Korean chip weakness persists through the session and spreads to Taiwan and US semiconductor shares. Export licensing and any Chinese countermeasures determine fundamental exposure; thin year-end trading and positioning complicate attribution.",
-      "sources": [
-        {
-          "title": "Chosunbiz December 28 Korean opening",
-          "url": "https://biz.chosun.com/en/en-finance/2026/12/28/UIGHL637XJGMZHJYJATDOMFSYU/"
-        },
-        {
-          "title": "Newsis December 28 opening and chip shares",
-          "url": "https://www.newsis.com/view/NISX20261228_0003925313"
-        },
-        {
-          "title": "Opinion News December 28 intraday Korean chip shares",
-          "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148917"
-        },
-        {
-          "title": "InsiderFinance CME-sourced futures",
-          "url": "https://www.insiderfinance.io/stock-futures"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261227-1730-chip-bill-no-signature"
-    },
-    {
-      "id": "scout-20261227-1830-hormuz-273",
-      "observed_at": "2026-12-27T18:35:44-05:00",
-      "title": "Additional Hormuz tanker strike reported as oil futures reopen",
-      "summary": "UKMTO warning 273-26 reports a separate December 27 projectile strike on an inbound tanker in the Strait of Hormuz. All crew were reported safe, with no environmental impact reported. JMIC's earlier advisory recorded roughly 35 US-facilitated daily transits December 24–26 versus 36 in the preceding period. The new incident reinforces shipping risk; additional oil supply loss and reliable post-reopening futures prices remain unverified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "New incident",
-          "value": "UKMTO 273-26, distinct from prior warnings 271-26 and 272-26; vessel-master report."
-        },
-        {
-          "label": "Physical flows",
-          "value": "Earlier JMIC data: approximately 35 US-facilitated daily transits versus 36 previously; no new quantified supply loss."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "Official futures scheduled to reopen at 6 PM ET; reliable post-open quotes not verified in this sweep."
-        }
-      ],
-      "key_finding": "Monitor cargo loading, transit volumes, freight and insurance costs, and verified Brent and WTI futures moves. The incident raises risk but does not establish a new supply outage or identify the attacker.",
-      "sources": [
-        {
-          "title": "UKMTO official warning 273-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_273-26.pdf?rev=158d85e291c647c7bd4182dc493081cb"
-        },
-        {
-          "title": "UKMTO warning reproduced by Defcon Level",
-          "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
-        },
-        {
-          "title": "MSCIO 244/26 report reproduced by MySeaTime",
-          "url": "https://security.myseatime.app/incidents/2063c64503/"
-        },
-        {
-          "title": "JMIC official advisory 126, December 27",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261227-0730-ukmto-tanker-warnings"
     }
   ],
-  "last_checked_at": "2026-12-28T08:30:34-05:00",
+  "last_checked_at": "2026-12-28T09:30:26-05:00",
   "last_check_status": "new_findings"
 }
