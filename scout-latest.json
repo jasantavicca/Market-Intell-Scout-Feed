@@ -1,8 +1,57 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T17:30:21-05:00",
-  "as_of_et": "December 28, 2026 at 05:30 PM UTC-05:00",
+  "generated_at": "2026-12-28T18:34:37-05:00",
+  "as_of_et": "December 28, 2026 at 06:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1830-rafael-volume-followthrough",
+      "observed_at": "2026-12-28T18:34:37-05:00",
+      "title": "Rafael Holdings rally draws extraordinary volume after FDA filing acceptance",
+      "summary": "Yahoo Finance's timestamped closing quote showed RFL at $1.17 (+32.47%) with 22.85 million shares traded versus 302,500 on December 24, about 76 times prior-session volume. Other late price snapshots differ but corroborate a large gain. FDA priority review sets a June 28, 2027 decision goal, not approval. The pivotal trial missed its primary endpoint.",
+      "tickers": [
+        "RFL"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Closing and extended session quote",
+          "value": "Yahoo Finance 4:00:02 PM ET: $1.17 (+32.47%); 5:02:59 PM ET: $1.1858 (+1.35% versus close). Other vendors show different late prices; exact close not independently confirmed."
+        },
+        {
+          "label": "Trading volume",
+          "value": "Yahoo Finance: 22.85M shares versus 302,500 Dec 24; Investing.com separately displayed 22.11M shares."
+        },
+        {
+          "label": "Clinical risk",
+          "value": "Company SEC exhibit: primary endpoint p=0.19; serious adverse events 35.9% versus 16.7% placebo."
+        }
+      ],
+      "key_finding": "Strong participation confirms heightened market interest, not clinical efficacy or intrinsic value. Watch the FDA filing communication, financing and June 28 decision; thin float and regulatory risk can drive sharp reversals.",
+      "sources": [
+        {
+          "title": "Yahoo Finance timestamped RFL closing and after-hours data",
+          "url": "https://ca.finance.yahoo.com/quote/RFL/history/"
+        },
+        {
+          "title": "Investing.com RFL historical price and volume snapshots",
+          "url": "https://ng.investing.com/equities/rafael-b-historical-data"
+        },
+        {
+          "title": "Rafael SEC-filed December 28 release",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea031662901ex99-1.htm"
+        },
+        {
+          "title": "Rafael December 28 company release via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1730-rare-earth-follow-through",
       "observed_at": "2026-12-28T17:30:21-05:00",
@@ -185,50 +234,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1530-sealsq-capital-plan",
-      "observed_at": "2026-12-28T15:34:39-05:00",
-      "title": "SEALSQ declines despite $150 million quantum and US expansion plan",
-      "summary": "SEALSQ announced a 2027 allocation of $100 million for US industrial expansion and $50 million for quantum investments and acquisitions. StockTitan reported LAES down 5.42% at 11:01 AM ET. The company expects approximately $430 million in liquidity after the planned allocation, but describes its growth strategy as predominantly equity-funded, leaving dilution and execution risks.",
-      "tickers": [
-        "LAES"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Quantum technology",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regular session",
-          "value": "StockTitan 11:01 AM ET, December 28: -5.42% versus December 24 close."
-        },
-        {
-          "label": "Capital plan",
-          "value": "$100 million US expansion; $50 million quantum investments; approximately $430 million remaining liquidity per company."
-        }
-      ],
-      "key_finding": "Monitor acquisition terms, share count, cash consumption and commercial milestones; announced capital deployment is not proof of future returns or undervaluation.",
-      "sources": [
-        {
-          "title": "SEALSQ investor release, December 28",
-          "url": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy"
-        },
-        {
-          "title": "StockTitan December 28 market live coverage",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
-        },
-        {
-          "title": "Investing.com via Yahoo Finance December 28 premarket coverage",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-stock-falls-150m-capital-140510920.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T17:30:21-05:00",
+  "last_checked_at": "2026-12-28T18:34:37-05:00",
   "last_check_status": "new_findings"
 }

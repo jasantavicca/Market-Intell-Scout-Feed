@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "05cf0c3a10ad49b1a55d3de71b28ac21",
+  "started_at": "2026-12-28T18:34:05-05:00",
+  "completed_at": "2026-12-28T18:34:37-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "13f8ef864a495c3df6dd4be353ac3a6ab38f0bed",
+  "feed_blob_sha": "17665ba61fdd87441ad28279dd539b15e09eb79e",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-1830-rafael-volume-followthrough",
+      "url": "https://ca.finance.yahoo.com/quote/RFL/history/",
+      "final_url": "https://ca.finance.yahoo.com/quote/RFL/history/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
