@@ -1,75 +1,122 @@
 {
-  "base": "e2d37559772ee5f98f08557480c001deba2d3b3d",
+  "base": "94621335f63ec76946aac321c2b39544d21a492a",
   "sweep": {
-    "slot": "2026-12-27T20:30:00-05:00",
+    "slot": "2026-12-28T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-27T20:34:32-05:00",
-    "completed_at": "2026-12-27T20:34:56-05:00",
+    "started_at": "2026-12-28T07:30:03-05:00",
+    "completed_at": "2026-12-28T07:30:33-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters/AP export bill stance unchanged; first Korean cash-session reaction: KOSPI opened -1.40%, Samsung and SK Hynix weak, Chosunbiz and Newsis. No new enactment.",
-      "software_networking": "DeepMind Dec 27 primary post and Reuters report cryptanalysis safeguards; no quantified revenue impact or new acute catalyst; Cisco/Broadcom current quarterly results dated earlier.",
-      "power_grid": "Power magazine Dec 27 year-ahead grid constraints; DCD Dec 24 PJM 16.3 GW shortfall previously announced; no new award or capacity event verified.",
-      "healthcare": "Dec 27 PDUFA calendar no new tracked FDA decisions; COGT Dec 30 expected extension; prior approvals dated Dec 21–22.",
-      "international": "Chosunbiz and Yonhap/Newsis show Korean reopening down more than 1%, Japan modestly lower; no fresh Chinese countermeasure confirmed.",
-      "oil_shipping": "JMIC Dec 27 severe threat and 105 facilitated transits already covered; MARAD active Gulf and Red Sea warnings unchanged. WSJ WTI $80.37 (-0.7%) and Brent $90.06 (-0.8%) earlier opening quotes, no newer reliable price or quantified outage; Saudi Red Sea tanker action previously reviewed. EIA next standard slot Dec 30.",
-      "macro_markets": "CME-sourced InsiderFinance at 19:39 ET ES -0.27%, NQ -0.49%, Dow -0.13%, Russell -0.22%; Investing.com earlier similar; Fed minutes Dec 30, no new policy release."
+      "semiconductors_ai": "Reuters 06:41 ET futures and premarket chip moves; Investing.com 06:32 ET chip quotes; AP policy implications; FT OpenAI report and supplier exposure.",
+      "software_networking": "Reuters Mistral sandbox disclosure, premarket hyperscaler weakness, and FT/Stocktwits cloud supplier news; no separate verified listed-networking catalyst identified.",
+      "power_grid": "Checked PJM official capacity auction (Dec 22, not new), current utility/grid coverage and ERCOT Dec 22 curtailment coverage; no new dated material issuer catalyst verified.",
+      "healthcare": "Checked RTTNews biotech/FDA headlines and Santhera Dec 28 release on Japanese orphan designation dated Dec 24; no broad watch-list mover verified.",
+      "international": "Reuters Asia KOSPI/Nikkei weakness, yen five-month low, India market coverage, AP China export-policy risks, and Reuters rare-earth countermeasure reporting.",
+      "oil_shipping": "Checked MARAD active advisory, UKMTO/JMIC weekend warning reporting and Red Sea coverage, Reuters Brent/WTI and Iran diplomacy, EIA release schedule and prior inventory context; no new verified incremental physical-flow loss or outsized oil move. No fresh confirmed SPR, OFAC, rig-count, CFTC or OPEC catalyst found in search.",
+      "macro_markets": "Reuters 06:41 ET S&P/Nasdaq/Dow futures, rates and year-end liquidity, Cuba strikes and geopolitical risk; premarket rare-earth relative strength."
     },
     "items": [
       {
-        "id": "scout-20261227-2030-korea-chip-reopening",
-        "observed_at": "2026-12-27T20:34:56-05:00",
-        "title": "Korean semiconductor shares weaken at first cash-market reopening after US chip bill reversal",
-        "summary": "South Korea’s KOSPI opened 1.40% lower on December 28 local time and was down 1.04% at 9:06 a.m. Seoul time, with Samsung Electronics and SK Hynix weaker. Local reports linked the move to US advanced-chip export restrictions and year-end positioning. US equity futures were also modestly lower. The first Asian cash-session reaction is now observable, but does not establish a lasting earnings impact.",
+        "id": "scout-20261228-0730-us-chip-premarket",
+        "observed_at": "2026-12-28T07:30:33-05:00",
+        "title": "US chip shares slide while rare-earth miners rally before Monday open",
+        "summary": "US semiconductor weakness spread to premarket trading Monday as tighter China export controls loom. Reuters reported Nvidia and Intel down 2.7%, Micron down 3.3%, and rare-earth miners gaining on possible Chinese retaliation. Investing.com independently reported similar chip declines. Nasdaq-100 futures were down 1.01% at 6:41 AM ET. Proposed retaliation remains unconfirmed; geopolitical risk and thin holiday liquidity also complicate attribution.",
         "tickers": [
-          "SMH",
-          "EWY",
           "NVDA",
           "AMD",
-          "005930.KS",
-          "000660.KS"
+          "MU",
+          "INTC",
+          "AVGO",
+          "SMH",
+          "MP",
+          "USAR",
+          "CRML"
         ],
         "sectors": [
           "Semiconductors",
-          "International markets",
-          "AI infrastructure"
+          "AI infrastructure",
+          "Critical minerals"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "KOSPI",
-            "value": "Opened -1.40%; -1.04% at 9:06 AM KST Dec 28 (7:06 PM ET Dec 27)."
+            "label": "US premarket",
+            "value": "Reuters Dec 28: NVDA and INTC -2.7%, MU -3.3%; Investing.com 06:32 ET: AMD -2.6%, AVGO -1%."
           },
           {
-            "label": "Chipmakers",
-            "value": "Newsis reported Samsung down about 1% and SK Hynix down about 2% at the open."
+            "label": "Relative strength",
+            "value": "Reuters: MP +3.1%, CRML +10.5%, USAR +9.1% premarket; single-origin quotes."
           },
           {
-            "label": "US futures",
-            "value": "At 7:39 PM ET, S&P 500 -0.27%, Nasdaq-100 -0.49% (CME-sourced InsiderFinance)."
+            "label": "Futures",
+            "value": "06:41 AM ET: Nasdaq-100 -1.01%, S&P 500 -0.55%."
           }
         ],
-        "key_finding": "Watch whether Korean chip weakness persists through the session and spreads to Taiwan and US semiconductor shares. Export licensing and any Chinese countermeasures determine fundamental exposure; thin year-end trading and positioning complicate attribution.",
+        "key_finding": "Watch cash-market breadth, enacted export rules, actual Chinese rare-earth measures and company guidance. Premarket pricing shows divergence but does not quantify lost sales or new mining revenue.",
         "sources": [
           {
-            "title": "Chosunbiz December 28 Korean opening",
-            "url": "https://biz.chosun.com/en/en-finance/2026/12/28/UIGHL637XJGMZHJYJATDOMFSYU/"
+            "title": "Reuters via StreetInsider, Dec 28 premarket",
+            "url": "https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bdip%2Bas%2BChina%2Bchip%2Bcurbs%2C%2Bstrikes%2Bon%2BCuba%2Bweigh/27515129.html"
           },
           {
-            "title": "Newsis December 28 opening and chip shares",
-            "url": "https://www.newsis.com/view/NISX20261228_0003925313"
+            "title": "Investing.com Dec 28 chip shares",
+            "url": "https://ca.investing.com/news/stock-market-news/chip-shares-fall-as-strict-new-us-chip-export-curbs-loom-5029337"
           },
           {
-            "title": "Opinion News December 28 intraday Korean chip shares",
-            "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148917"
+            "title": "Reuters via MarketScreener Dec 28",
+            "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
           },
           {
-            "title": "InsiderFinance CME-sourced futures",
-            "url": "https://www.insiderfinance.io/stock-futures"
+            "title": "AP chip export policy implications",
+            "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261227-1730-chip-bill-no-signature"
+        "supersedes": "scout-20261227-2030-korea-chip-reopening"
+      },
+      {
+        "id": "scout-20261228-0730-cloud-counterparty",
+        "observed_at": "2026-12-28T07:30:33-05:00",
+        "title": "AI cloud suppliers fall on report of OpenAI revenue target shortfall",
+        "summary": "The Financial Times reported that OpenAI missed internal fourth-quarter targets amid slowing revenue growth and substantial infrastructure commitments. Stocktwits and FinanceFeeds reported premarket declines in CoreWeave, Nebius and Oracle. These observations raise counterparty and capital-spending risks for AI infrastructure suppliers, but the reported private-company metrics are not independently confirmed and no contract cancellation has been announced in the reviewed sources.",
+        "tickers": [
+          "CRWV",
+          "NBIS",
+          "ORCL",
+          "MSFT"
+        ],
+        "sectors": [
+          "AI infrastructure",
+          "Cloud computing"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Catalyst",
+            "value": "Financial Times Dec 28 report, citing people familiar with private-company results; not independently verified."
+          },
+          {
+            "label": "Premarket",
+            "value": "Stocktwits report published 04:04 ET: CRWV -5.6%, NBIS -5.1%, ORCL -3.6%; FinanceFeeds reports comparable declines."
+          }
+        ],
+        "key_finding": "Monitor supplier disclosures, contract execution, financing costs, customer diversification and cash conversion. Premarket moves and reported internal targets do not establish a cancellation or revised supplier guidance.",
+        "sources": [
+          {
+            "title": "Financial Times Dec 28 OpenAI report",
+            "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
+          },
+          {
+            "title": "Stocktwits via Yahoo Finance Dec 28",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html"
+          },
+          {
+            "title": "FinanceFeeds Dec 28 cloud supplier premarket quotes",
+            "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
