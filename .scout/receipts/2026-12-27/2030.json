@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-27T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "e7927f48ad2a425da9efcd2dbafb1b9d",
+  "started_at": "2026-12-27T20:34:32-05:00",
+  "completed_at": "2026-12-27T20:34:56-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "e2d37559772ee5f98f08557480c001deba2d3b3d",
+  "feed_blob_sha": "e4fdb0c80dbdce779e58873711294e6939b6d007",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261227-2030-korea-chip-reopening",
+      "url": "https://biz.chosun.com/en/en-finance/2026/12/28/UIGHL637XJGMZHJYJATDOMFSYU/",
+      "final_url": "https://biz.chosun.com/en/en-finance/2026/12/28/UIGHL637XJGMZHJYJATDOMFSYU/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

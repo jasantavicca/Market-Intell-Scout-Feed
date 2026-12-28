@@ -1,8 +1,63 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-27T19:30:17-05:00",
-  "as_of_et": "December 27, 2026 at 07:30 PM UTC-05:00",
+  "generated_at": "2026-12-27T20:34:56-05:00",
+  "as_of_et": "December 27, 2026 at 08:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261227-2030-korea-chip-reopening",
+      "observed_at": "2026-12-27T20:34:56-05:00",
+      "title": "Korean semiconductor shares weaken at first cash-market reopening after US chip bill reversal",
+      "summary": "South Korea’s KOSPI opened 1.40% lower on December 28 local time and was down 1.04% at 9:06 a.m. Seoul time, with Samsung Electronics and SK Hynix weaker. Local reports linked the move to US advanced-chip export restrictions and year-end positioning. US equity futures were also modestly lower. The first Asian cash-session reaction is now observable, but does not establish a lasting earnings impact.",
+      "tickers": [
+        "SMH",
+        "EWY",
+        "NVDA",
+        "AMD",
+        "005930.KS",
+        "000660.KS"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "International markets",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "KOSPI",
+          "value": "Opened -1.40%; -1.04% at 9:06 AM KST Dec 28 (7:06 PM ET Dec 27)."
+        },
+        {
+          "label": "Chipmakers",
+          "value": "Newsis reported Samsung down about 1% and SK Hynix down about 2% at the open."
+        },
+        {
+          "label": "US futures",
+          "value": "At 7:39 PM ET, S&P 500 -0.27%, Nasdaq-100 -0.49% (CME-sourced InsiderFinance)."
+        }
+      ],
+      "key_finding": "Watch whether Korean chip weakness persists through the session and spreads to Taiwan and US semiconductor shares. Export licensing and any Chinese countermeasures determine fundamental exposure; thin year-end trading and positioning complicate attribution.",
+      "sources": [
+        {
+          "title": "Chosunbiz December 28 Korean opening",
+          "url": "https://biz.chosun.com/en/en-finance/2026/12/28/UIGHL637XJGMZHJYJATDOMFSYU/"
+        },
+        {
+          "title": "Newsis December 28 opening and chip shares",
+          "url": "https://www.newsis.com/view/NISX20261228_0003925313"
+        },
+        {
+          "title": "Opinion News December 28 intraday Korean chip shares",
+          "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148917"
+        },
+        {
+          "title": "InsiderFinance CME-sourced futures",
+          "url": "https://www.insiderfinance.io/stock-futures"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261227-1730-chip-bill-no-signature"
+    },
     {
       "id": "scout-20261227-1830-hormuz-273",
       "observed_at": "2026-12-27T18:35:44-05:00",
@@ -206,54 +261,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261226-1830-coinbase-exploit-materiality",
-      "observed_at": "2026-12-26T18:33:27-05:00",
-      "title": "Coinbase confirms corporate cash theft; independent analysis points to material loss",
-      "summary": "Coinbase confirmed a December 25 deposit-processing exploit, saying the bug was fixed and customer funds and operations were unaffected. On December 26, The Block independently analyzed blockchain withdrawals totaling roughly $86 million, exceeding the $61.7 million operating income it reported for Coinbase's latest quarter. Coinbase has not confirmed the loss amount. US equity markets are closed; no regular-session price reaction is available.",
-      "tickers": [
-        "COIN"
-      ],
-      "sectors": [
-        "Financial technology",
-        "Cryptocurrency infrastructure",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Incident",
-          "value": "Company confirmed corporate cash theft and patch; says customer funds unaffected."
-        },
-        {
-          "label": "Estimated withdrawals",
-          "value": "Approximately $80–86 million from blockchain analyses; company has not verified exact loss."
-        },
-        {
-          "label": "Financial scale",
-          "value": "The Block compares $86 million estimate with $61.7 million last-quarter operating income; recoveries and accounting impact unknown."
-        }
-      ],
-      "key_finding": "Watch company disclosure, recoveries, any regulatory or control remediation, and Monday's equity reopening. Onchain withdrawals are not a confirmed net accounting loss; market reaction and ongoing earnings impact are unknown.",
-      "sources": [
-        {
-          "title": "The Block December 26 independent onchain analysis and financial comparison",
-          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
-        },
-        {
-          "title": "CoinDesk December 25 company confirmation and blockchain estimates",
-          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
-        },
-        {
-          "title": "BleepingComputer December 26 corporate statement and analyst estimates",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-27T19:30:17-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-27T20:34:56-05:00",
+  "last_check_status": "new_findings"
 }
