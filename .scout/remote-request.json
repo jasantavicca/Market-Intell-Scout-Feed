@@ -1,147 +1,112 @@
 {
-  "base": "0eea7eec07b846bcc1cc0e060a09ebb69e477216",
+  "base": "7a16e5e716048ce1b18ab4330e33be256dbc136a",
   "sweep": {
-    "slot": "2026-12-28T10:30:00-05:00",
+    "slot": "2026-12-28T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T10:30:00-05:00",
-    "completed_at": "2026-12-28T10:30:17-05:00",
+    "started_at": "2026-12-28T12:30:04-05:00",
+    "completed_at": "2026-12-28T12:30:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP 10 AM cash session NVDA -2.3%, MU -3.2%, AMD -2.4%; SK hynix official HBM4E release and Reuters; US listing down 4.66% premarket at 9:01 ET.",
-      "software_networking": "Checked Arista premarket -2.37% at 5:39 ET, cybersecurity premarket report, and existing optical fiber transaction; no independently corroborated new networking catalyst.",
-      "power_grid": "Public.com ETN -0.85% at 4 AM ET and VST -1.80% at 9 AM ET; no new verified issuer-specific catalyst.",
-      "healthcare": "Alpha Tau SEC exhibit and MarketScreener Israeli pancreatic cancer marketing approval; Rafael finding already published.",
-      "international": "AP Asian mixed close, European mostly higher, chip weakness; Dow Jones travel disruption and AP cash-market follow-through.",
-      "oil_shipping": "Reviewed Reuters Brent $90.59 and WTI $80.97 at 0728 GMT, earlier UKMTO warning and maritime search; no newly quantified physical loss or new verified inventory release; AP later Brent quote differs, contract comparability not established.",
-      "macro_markets": "AP 10 AM ET S&P -0.5%, Nasdaq -0.9%, Dow -0.4%, 10-year 5.02%; Dallas Fed December survey scheduled 10:30, result not verified; travel sector cash losses."
+      "semiconductors_ai": "NDTV premarket weakness in MU/NVDA/AMD; Reuters Europe ASML -1.7%; existing chip controls and HBM4E reports; no new independently corroborated issuer catalyst.",
+      "software_networking": "Arista $234.20 (-0.14%) at 9:58 ET, StockAnalysis; checked AI cybersecurity reporting and prior optical fiber deal, no new independently corroborated material catalyst.",
+      "power_grid": "ChartExchange ETN $335.64 (+0.106%) 11:36 ET, VST $146.73 (-1.351%) 11:40 ET; no new verified issuer catalyst.",
+      "healthcare": "Checked SEC exhibits for Rafael and Alpha Tau; prior alerts cover both; no new qualifying independently supported event identified.",
+      "international": "Reuters STOXX 600 +0.09% 0819 GMT, tech -0.6%, ASML -1.7%; US-China trade and Cuba developments checked.",
+      "oil_shipping": "Reuters Iran response, JMIC severe threat report via Gulf News, prior UKMTO tanker warning, searched MARAD/Red Sea and inventory updates; no incremental physical supply loss verified. MoneyTimes citing Reuters Brent $90.88 and WTI $80.97 9:15 ET; XLE +0.35% 11:53 ET, XOP -0.15% 11:04 ET, non-synchronous. No new official inventory/SPR/OFAC/rig data verified.",
+      "macro_markets": "Dallas Fed December survey and Dow Jones; Census advance goods deficit $162.7B vs $149.7B prior; AP and Reuters cash market declines, thin holiday trading."
     },
     "items": [
       {
-        "id": "scout-20261228-1030-hbm4e-dislocation",
-        "observed_at": "2026-12-28T10:30:17-05:00",
-        "title": "SK hynix starts HBM4E production early as chip shares weaken",
-        "summary": "SK hynix announced early production of its 32GB eight-layer HBM4E on December 27, citing more than 20% better power efficiency than HBM4. StockTitan reported its US listing down 4.66% premarket at 9:01 AM ET. Reuters reported an analyst cautioned that initial production may serve qualification rather than large-volume shipments. The operational advance contrasts with broader export-policy selling.",
+        "id": "scout-20261228-1230-iran-talks-conditions",
+        "observed_at": "2026-12-28T12:30:27-05:00",
+        "title": "Iran conditions direct talks on sanctions and blockade relief; oil little changed",
+        "summary": "Reuters reported Iran's foreign ministry said it would not enter direct US talks without sanctions relief and an end to the naval blockade. Gulf News reported JMIC's December 27 maritime threat assessment remains severe. Brent and WTI were near prior levels at 9:15 AM ET, according to MoneyTimes citing Reuters. No new physical supply loss is established.",
         "tickers": [
-          "SKHY",
-          "000660.KS",
-          "MU",
-          "NVDA",
-          "SMH"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Oil and energy",
+          "Shipping"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Technology",
-            "value": "Company reports >16 Gbps per pin and >20% improved power efficiency; no firm large-volume shipment date."
+            "label": "Diplomacy",
+            "value": "Reuters 5:22 AM ET: Iran rejects talks absent sanctions relief and an end to the blockade."
           },
           {
-            "label": "Premarket",
-            "value": "StockTitan 9:01 AM ET: SKHY -4.66%."
+            "label": "Oil",
+            "value": "MoneyTimes citing Reuters, 9:15 AM ET: Brent $90.88, WTI $80.97."
+          },
+          {
+            "label": "Energy ETFs",
+            "value": "XLE +0.35% at 11:53 AM ET (Finabase); XOP -0.15% at 11:04 AM ET (Yahoo), non-synchronous."
           }
         ],
-        "key_finding": "Watch customer qualification, volume orders, competitive Samsung and Micron roadmaps, and policy exposure; early production is not a revenue guarantee.",
+        "key_finding": "Monitor confirmed transit and export volumes, changes in sanctions or blockade policy, and sustained futures and energy-equity confirmation; diplomatic conditions do not themselves establish incremental supply losses.",
         "sources": [
           {
-            "title": "SK hynix newsroom December 27",
-            "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            "title": "Reuters December 28 via Investing.com",
+            "url": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322"
           },
           {
-            "title": "Reuters via GV Wire",
-            "url": "https://gvwire.com/2026/12/27/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/"
+            "title": "Reuters via gCaptain",
+            "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/"
           },
           {
-            "title": "StockTitan December 28",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+            "title": "Gulf News JMIC advisory",
+            "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+          },
+          {
+            "title": "MoneyTimes December 28 oil",
+            "url": "https://www.moneytimes.com/articles/60849/20261228/oil-holds-near-91-iran-rejects-talks-us-terms-tanker-attacks-continue.htm"
+          },
+          {
+            "title": "Finabase XLE",
+            "url": "https://finabase.io/symbol/xle/history"
+          },
+          {
+            "title": "Yahoo Finance XOP",
+            "url": "https://finance.yahoo.com/quote/XOP/history/"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261228-0930-hormuz-late-report"
       },
       {
-        "id": "scout-20261228-1030-travel-disruption",
-        "observed_at": "2026-12-28T10:30:17-05:00",
-        "title": "Caribbean travel shares extend declines after Cuba airspace restrictions",
-        "summary": "US cruise and airline shares fell in early cash trading following US military action against Cuba. AP reported Norwegian Cruise Line down 5.1%, Royal Caribbean 2.9% and Carnival 2.3% around 10 AM ET. Dow Jones reported a temporary FAA airspace restriction and 24 American Airlines flight cancellations. The direct disruption is observable, but sustained bookings or earnings damage has not been quantified.",
+        "id": "scout-20261228-1230-manufacturing-mixed",
+        "observed_at": "2026-12-28T12:30:27-05:00",
+        "title": "Dallas Fed survey shows weaker sentiment but faster factory output",
+        "summary": "December Texas manufacturing general business activity dropped to -1.9 from +6.8 in November, while production accelerated to 20.2 from 4.4 and new orders improved to 5.1 from -1.0. The Dallas Fed reported stronger raw-material price pressure. This is a mixed regional signal, not evidence of a nationwide manufacturing contraction.",
         "tickers": [
-          "NCLH",
-          "RCL",
-          "CCL",
-          "AAL",
-          "DAL"
+          "XLI",
+          "IWM"
         ],
         "sectors": [
-          "Travel",
-          "International markets"
+          "Macro and markets",
+          "Industrials"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Cash market",
-            "value": "AP around 10 AM ET: NCLH -5.1%, RCL -2.9%, CCL -2.3%; AAL -2%, DAL -1%."
+            "label": "10:30 AM ET release",
+            "value": "General business activity -1.9 vs +6.8; production 20.2 vs 4.4."
           },
           {
-            "label": "Operations",
-            "value": "Dow Jones 7:21 AM ET: temporary FAA restriction and 24 AAL cancellations."
+            "label": "Input prices",
+            "value": "Raw-material prices index 45.8 vs 41.7; finished-goods prices index 25.7 vs 29.4."
           }
         ],
-        "key_finding": "Monitor airspace reopening, itinerary adjustments, booking trends and company guidance; broader risk-off trading complicates attribution.",
+        "key_finding": "Watch national manufacturing surveys, input costs, orders and Wednesday's Fed minutes; regional activity and sentiment can diverge.",
         "sources": [
           {
-            "title": "Associated Press December 28",
-            "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe"
+            "title": "Federal Reserve Bank of Dallas December survey",
+            "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
           },
           {
-            "title": "Dow Jones via MarketScreener",
-            "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-update-ce7959dbde8ef021"
-          },
-          {
-            "title": "StockAnalysis at 9:44 AM ET",
-            "url": "https://stockanalysis.com/news/cruise-airline-stocks-fall-cuba-strike/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261228-1030-alpha-tau-israel",
-        "observed_at": "2026-12-28T10:30:17-05:00",
-        "title": "Alpha Tau receives Israeli marketing approval for pancreatic cancer therapy",
-        "summary": "Alpha Tau disclosed Israeli marketing approval for Alpha DaRT in locally advanced or metastatic pancreatic cancer, its first authorization for an internal-organ tumor indication. StockTitan reported DRTS up 2.54% premarket at 9:01 AM ET. The authorization is geographically limited and does not establish US approval or commercial uptake.",
-        "tickers": [
-          "DRTS"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Biotechnology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Regulatory",
-            "value": "Company SEC exhibit dated December 28: Israeli marketing approval for specified pancreatic cancer indication."
-          },
-          {
-            "label": "Premarket",
-            "value": "StockTitan 9:01 AM ET: +2.54%."
-          }
-        ],
-        "key_finding": "Monitor Israeli commercialization, clinical follow-up, reimbursement, other regulatory decisions and financing needs.",
-        "sources": [
-          {
-            "title": "SEC exhibit",
-            "url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/ea031664701ex99-1.htm"
-          },
-          {
-            "title": "MarketScreener December 28",
-            "url": "https://www.marketscreener.com/news/alpha-tau-medical-says-it-received-israel-s-marketing-approval-for-pancreatic-cancer-treatment-ce7959dbd18af320"
-          },
-          {
-            "title": "StockTitan December 28",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+            "title": "Dow Jones 11:01 AM ET via MarketScreener",
+            "url": "https://www.marketscreener.com/news/texas-factory-business-activity-fell-in-december-ce7959dbd180f524"
           }
         ],
         "status": "new",
