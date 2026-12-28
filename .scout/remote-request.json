@@ -1,109 +1,199 @@
 {
-  "base": "6dc21c0874d8b206da6640974bc9a5a327ceed6c",
+  "base": "8b11169083e31e0db01f165b2be6a0264db6e8b5",
   "sweep": {
-    "slot": "2026-12-28T08:30:00-05:00",
+    "slot": "2026-12-28T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T08:30:08-05:00",
-    "completed_at": "2026-12-28T08:30:34-05:00",
+    "started_at": "2026-12-28T09:30:06-05:00",
+    "completed_at": "2026-12-28T09:30:26-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Singapore police charges, Reuters/AP corroboration, US chip premarket and rare-earth divergence; reviewed existing cloud counterparty alert.",
-      "software_networking": "Reviewed Benzinga/Yahoo and Briefing.com premarket reports including SMCI dilution concern, NET -2.9%, ZS -2.0%; no independently verified separate networking catalyst.",
-      "power_grid": "PJM Dec 22 capacity deficit and ERCOT December notices remain relevant but not fresh; checked current grid coverage.",
-      "healthcare": "Rafael Holdings December 28 7 AM release and SEC 8-K: priority review, June 28 2027 goal date; primary endpoint missed; no reliable premarket quote found.",
-      "international": "Reuters India close +0.44% Nifty, +0.41% Sensex, Reuters/AP Asian chip weakness; Singapore enforcement.",
-      "oil_shipping": "Reviewed active MARAD Hormuz/Red Sea advisories, Dec 27 JMIC and UKMTO reporting, Reuters Brent/WTI and Iran talks, EIA release calendar and searched for new SPR/OFAC, refinery, pipeline, CFTC, rig count and OPEC developments; no new quantified physical flow loss verified.",
-      "macro_markets": "Reuters, AP and Investing.com premarket futures, dollar/yen, geopolitical developments and thin year-end liquidity; prior chip and Cuba risks remain."
+      "semiconductors_ai": "Checked Reuters and Yahoo futures and chip export concerns; existing Singapore, rare-earth and cloud counterparty findings remain relevant.",
+      "software_networking": "Arista -2.37% at 5:39 AM ET (StockAnalysis); reviewed TKH/Prysmian official divestment and Reuters coverage.",
+      "power_grid": "ETN -1.84% at 7:11 AM ET and VST -1.9% at 4:40 AM ET; PJM December 22 capacity shortfall 16,313 MW remains structural background, no new company catalyst established.",
+      "healthcare": "Checked RTTNews and FDA calendar; Rafael Holdings SEC filing and premarket quotes, Tonix PBM agreement and Sumitomo trial update.",
+      "international": "Reuters European STOXX 600 +0.1% and tech -0.6% at 4:27 AM ET; Asian chip losses and yen five-month low; Cuba developments.",
+      "oil_shipping": "Checked UKMTO 274-26 late report and prior 273-26, Reuters oil price and US-Iran talks, maritime and inventory-related searches; no new verified flow loss or new official EIA/API reading found.",
+      "macro_markets": "Reuters and Business Insider futures on Cuba and chips; WSJ trade deficit $162.7bn vs $149.7bn October, 10-year around 5.02%; Fed minutes due Wednesday."
     },
     "items": [
       {
-        "id": "scout-20261228-0830-singapore-chip-enforcement",
-        "observed_at": "2026-12-28T08:30:34-05:00",
-        "title": "Singapore charges cloud company over alleged $162 million Nvidia-server transfers",
-        "summary": "Singapore police announced two charges against Megaspeed on December 28 over alleged unlawful transfers of 576 Nvidia-chip servers worth approximately $161.84 million. Reuters and AP corroborated the charges. The case adds concrete enforcement risk to the already pressured semiconductor distribution channel. Nvidia is not accused in the Singapore charges, which do not themselves concern US export-control violations.",
+        "id": "scout-20261228-0930-hormuz-late-report",
+        "observed_at": "2026-12-28T09:30:26-05:00",
+        "title": "UKMTO issues additional late-reported Hormuz tanker warning",
+        "summary": "UKMTO warning 274-26, issued December 28, describes a separate December 26 outbound tanker incident. The crew was safe, the vessel continued its voyage and no environmental impact was reported. Reuters reported oil near prior settlement after a brief geopolitical spike. The new warning adds evidence of maritime risk, not verified incremental supply loss.",
         "tickers": [
-          "NVDA",
-          "DELL",
-          "SMH"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
+          "Oil and energy",
+          "Shipping"
         ],
-        "evidence_grade": "confirmed",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Official announcement",
-            "value": "Singapore Police Force, Dec 28, 10:20 AM local time: 576 servers valued at approximately US$161.84 million; allegations remain pending."
+            "label": "New warning",
+            "value": "274-26 issued Dec 28; incident occurred Dec 26, not a fresh attack today."
           },
           {
-            "label": "Premarket context",
-            "value": "Briefing.com at 6:30 AM ET: NVDA -2.6%; broader chip-policy and macro risks also present."
+            "label": "Futures",
+            "value": "Reuters at 6:09 AM ET: Brent $90.63 (-0.19%); WTI $80.97 (+0.05%)."
           }
         ],
-        "key_finding": "Watch distributor compliance, US licensing enforcement, customer disclosures and cash-market reaction. No isolated price impact or change to Nvidia revenue guidance established.",
+        "key_finding": "Monitor actual transit and export loadings, insurance and freight costs, and the US-Iran diplomatic response. The new report does not establish an outage.",
         "sources": [
           {
-            "title": "Singapore Police Force Dec 28 statement",
-            "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+            "title": "UKMTO warning 274-26 reproduced by Defcon Level",
+            "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
           },
           {
-            "title": "Associated Press Dec 28",
-            "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2"
+            "title": "UKMTO original warning 274-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_274-26.pdf?rev=e61f9cb7ae6741998ec5640bf7297080"
           },
           {
-            "title": "Reuters Dec 28 via Investing.com",
-            "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+            "title": "Reuters December 28 oil market report",
+            "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261227-1830-hormuz-273"
+      },
+      {
+        "id": "scout-20261228-0930-cuba-risk-off",
+        "observed_at": "2026-12-28T09:30:26-05:00",
+        "title": "US strikes Cuba; equity futures weaken while oil pares spike",
+        "summary": "The US announced military action against Cuba on December 28, adding geopolitical uncertainty to existing chip-policy concerns. Reuters and Business Insider reported weaker US futures; Reuters also reported that oil gave back most of its initial spike. The market reaction does not establish a persistent energy supply disruption or isolated causal impact from Cuba.",
+        "tickers": [
+          "SPY",
+          "QQQ",
+          "XLE"
+        ],
+        "sectors": [
+          "Macro and markets",
+          "Oil and energy",
+          "International markets"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Premarket",
+            "value": "Business Insider shortly after 5:30 AM ET: Nasdaq futures -0.93%, S&P 500 -0.5%, Dow -0.29%."
+          },
+          {
+            "label": "Oil",
+            "value": "Reuters at 6:09 AM ET: Brent $90.63, WTI $80.97; little changed from prior settlement."
+          }
+        ],
+        "key_finding": "Watch cash-market breadth, risk premiums, any further official developments and oil supply indicators. Existing AI concerns and thin year-end liquidity complicate attribution.",
+        "sources": [
+          {
+            "title": "Reuters December 28 futures report",
+            "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+          },
+          {
+            "title": "Business Insider December 28 market report",
+            "url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12"
+          },
+          {
+            "title": "Associated Press December 28 live coverage",
+            "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+          },
+          {
+            "title": "Reuters oil market update",
+            "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261228-0830-chip-mineral-divergence",
-        "observed_at": "2026-12-28T08:30:34-05:00",
-        "title": "Rare-earth miners buck premarket semiconductor weakness",
-        "summary": "US-listed critical-mineral shares gained before Monday's open while chipmakers fell amid impending US export restrictions and potential Chinese countermeasures. Crypto Briefing reported CRML up 10.9%, USAR 8.2%, UUUU 6.2% and MP 3.0%; Investing.com and Reuters also reported the divergence. The gains reflect expectations rather than verified new Chinese restrictions or new supplier revenue.",
+        "id": "scout-20261228-0930-optical-fiber-consolidation",
+        "observed_at": "2026-12-28T09:30:26-05:00",
+        "title": "Prysmian agrees to buy TKH optical fiber business for EUR 225 million",
+        "summary": "TKH announced a cash divestment of its optical fiber activities to Prysmian at EUR 225 million enterprise value. The acquired business expects EUR 126 million revenue and EUR 33 million adjusted EBITDA in 2026. Reuters corroborated the deal, which expands hyperscaler supply capacity despite near-term AI equity weakness. Closing is expected in the first half of 2027, subject to approvals.",
         "tickers": [
-          "CRML",
-          "USAR",
-          "UUUU",
-          "MP",
-          "NVDA",
-          "SMH"
+          "PRY.MI",
+          "TWEKA.AS",
+          "GLW"
         ],
         "sectors": [
-          "Critical minerals",
-          "Semiconductors"
+          "Networking",
+          "AI infrastructure",
+          "International markets"
+        ],
+        "evidence_grade": "confirmed",
+        "observations": [
+          {
+            "label": "Transaction",
+            "value": "EUR 225 million enterprise value; approximately 6.8 times expected 2026 adjusted EBITDA (calculated)."
+          },
+          {
+            "label": "Conditions",
+            "value": "Regulatory approvals, employee consultation and customary closing conditions; expected H1 2027."
+          }
+        ],
+        "key_finding": "Track closing, optical fiber pricing and capacity utilization, customer commitments and integration; the acquisition signals investment, not guaranteed future revenue.",
+        "sources": [
+          {
+            "title": "TKH official release December 28",
+            "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities"
+          },
+          {
+            "title": "Reuters December 28 via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/prysmian-acquire-tkh-groups-optical-fibre-business-240-million"
+          },
+          {
+            "title": "Dow Jones December 28",
+            "url": "https://www.marketscreener.com/news/prysmian-to-buy-tkh-s-fiber-optic-business-for-215-million-ce7959dbdf8bf426"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261228-0930-rfl-priority-review",
+        "observed_at": "2026-12-28T09:30:26-05:00",
+        "title": "Rafael Holdings rises premarket after FDA accepts rare-disease drug application",
+        "summary": "Rafael Holdings disclosed FDA filing acceptance and Priority Review for remibetadex, with a June 28, 2027 decision goal. MarketScreener showed shares up 20.02% at 7:26 AM ET. The pivotal Phase 3 trial missed its primary endpoint, so acceptance does not imply approval. The company is a speculative, binary-event biotech with material clinical and financing risk.",
+        "tickers": [
+          "RFL"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket report",
-            "value": "Crypto Briefing 6:41 AM ET: CRML +10.9%, USAR +8.2%, UUUU +6.2%, MP +3.0%."
+            "label": "Premarket",
+            "value": "MarketScreener 7:26 AM ET: $1.06, +20.02%; volatile low-priced shares."
           },
           {
-            "label": "Chip context",
-            "value": "Briefing.com 6:30 AM ET: NVDA -2.6%, AMD -2.5%."
+            "label": "Regulatory",
+            "value": "SEC 8-K filed 7:23 AM ET; PDUFA June 28, 2027; no approval."
           }
         ],
-        "key_finding": "Monitor actual Chinese policy, domestic production capacity, cash-market follow-through and company disclosures; holiday liquidity may exaggerate moves.",
+        "key_finding": "Watch the forthcoming FDA filing communication, review issues, complete clinical data and cash runway. Thin trading and dilution can overwhelm the catalyst.",
         "sources": [
           {
-            "title": "Crypto Briefing Dec 28",
-            "url": "https://cryptobriefing.com/rare-earth-stocks-rise-trump-ai-chip-bill/"
+            "title": "SEC Form 8-K December 28",
+            "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea0316629-8k_rafael.htm"
           },
           {
-            "title": "Investing.com Dec 28 premarket movers",
-            "url": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+            "title": "MarketScreener December 28",
+            "url": "https://www.marketscreener.com/news/rafael-holdings-says-fda-accepts-remibetadex-nda-and-grants-priority-review-ce7959dbde8ffe24"
           },
           {
-            "title": "Reuters Dec 28 via MarketScreener",
-            "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
+            "title": "Investing.com December 28",
+            "url": "https://www.investing.com/news/company-news/fda-accepts-rafael-holdings-nda-for-remibetadex-with-priority-review-93CH-5104464"
+          },
+          {
+            "title": "Company announcement via StockTitan",
+            "url": "https://www.stocktitan.net/news/RFL/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-os2037crcuif.html"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261227-2030-korea-chip-reopening"
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
