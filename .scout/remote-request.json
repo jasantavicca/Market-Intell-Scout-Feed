@@ -1,101 +1,65 @@
 {
-  "base": "e90549ae8288d298e871770fd79250b3205c8a65",
+  "base": "13f8ef864a495c3df6dd4be353ac3a6ab38f0bed",
   "sweep": {
-    "slot": "2026-12-28T17:30:00-05:00",
+    "slot": "2026-12-28T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T17:30:03-05:00",
-    "completed_at": "2026-12-28T17:30:21-05:00",
+    "started_at": "2026-12-28T18:34:05-05:00",
+    "completed_at": "2026-12-28T18:34:37-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters and WSJ December 28 chip-export selloff and Barchart 4:24 PM quotes checked; mixed late recovery and rare-earth divergence.",
-      "software_networking": "Arista investor quote 2:29 PM and Yahoo Finance, AI-cloud intraday coverage reviewed; no distinct new catalyst confirmed.",
-      "power_grid": "Vistra afternoon quotes and Cadeler SEC filing and independently reported share response checked.",
-      "healthcare": "Alpha Tau release, Rafael SEC exhibit, and today's biotech mover coverage reviewed; previously reported catalysts, no incremental material update located.",
-      "international": "AP Asian close and prior India/Korea closing finding checked against December 28 reports; no additional regional trigger identified.",
-      "oil_shipping": "UKMTO warning 275 reporting, JMIC advisory reporting and WSJ oil settlement checked; no additional supply loss confirmed.",
-      "macro_markets": "AP and WSJ closing indices, Reuters afternoon breadth and StocksXray 5:12 PM market close checked."
+      "semiconductors_ai": "Reviewed AP/MarketWatch closing coverage: chip shares reversed early weakness, Nvidia little changed; export licensing risks remain; no new enacted countermeasure identified.",
+      "software_networking": "Checked optical equipment export-control implications via MarketWatch and Arista ChartExchange close $234.72 (+0.077%); no new confirmed issuer catalyst identified.",
+      "power_grid": "Reviewed PJM 4:57 PM conditions and Dec 22 capacity shortfall report; Cadeler contract already published. No incremental grid announcement identified.",
+      "healthcare": "Reviewed SEC Rafael filing, independent reporting and Yahoo/Investing/MarketBeat price snapshots; Alpha Tau approval previously covered; material Rafael volume follow-through selected.",
+      "international": "Reviewed AP Asia coverage and US close; India relative resilience and Korean weakness already published; no material incremental development identified.",
+      "oil_shipping": "Reviewed UKMTO/JMIC Dec 27 advisory coverage, Dec 28 tanker reports, WSJ settlement, EIA release calendar and Baker Hughes Dec 23 rig count; no additional physical supply loss verified. No fresh API/EIA inventory release or verified new pipeline/refinery/SPR/OFAC action identified in search; slower indicators checked for material changes.",
+      "macro_markets": "AP closing S&P 7418.97 (-0.2%), Nasdaq 25090.63 (-0.4%), Dow 50481.92 (-0.1%); mixed Treasury yields; no incremental macro catalyst identified."
     },
     "items": [
       {
-        "id": "scout-20261228-1730-rare-earth-follow-through",
-        "observed_at": "2026-12-28T17:30:21-05:00",
-        "title": "Rare-earth stocks extend outsized gains as chip-export tensions persist",
-        "summary": "Reuters reported Critical Metals up 23.6% and USA Rare Earth up 13.3% at 2:34 PM ET; Barchart's 4:24 PM ET snapshots showed gains of 19.39% and 13.13%, respectively. The moves followed renewed concerns about Chinese mineral-export countermeasures. No additional enacted Chinese restrictions or incremental customer orders were verified.",
+        "id": "scout-20261228-1830-rafael-volume-followthrough",
+        "observed_at": "2026-12-28T18:34:37-05:00",
+        "title": "Rafael Holdings rally draws extraordinary volume after FDA filing acceptance",
+        "summary": "Yahoo Finance's timestamped closing quote showed RFL at $1.17 (+32.47%) with 22.85 million shares traded versus 302,500 on December 24, about 76 times prior-session volume. Other late price snapshots differ but corroborate a large gain. FDA priority review sets a June 28, 2027 decision goal, not approval. The pivotal trial missed its primary endpoint.",
         "tickers": [
-          "CRML",
-          "USAR",
-          "MP",
-          "SMH"
+          "RFL"
         ],
         "sectors": [
-          "Critical minerals",
-          "Semiconductors"
+          "Healthcare",
+          "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Afternoon snapshot",
-            "value": "Reuters 2:34 PM ET: CRML +23.6%; USAR +13.3%."
+            "label": "Closing and extended session quote",
+            "value": "Yahoo Finance 4:00:02 PM ET: $1.17 (+32.47%); 5:02:59 PM ET: $1.1858 (+1.35% versus close). Other vendors show different late prices; exact close not independently confirmed."
           },
           {
-            "label": "Late quote snapshot",
-            "value": "Barchart 4:24 PM ET: CRML $3.51 (+19.39%); USAR $6.89 (+13.13%); not certified closing prints."
+            "label": "Trading volume",
+            "value": "Yahoo Finance: 22.85M shares versus 302,500 Dec 24; Investing.com separately displayed 22.11M shares."
+          },
+          {
+            "label": "Clinical risk",
+            "value": "Company SEC exhibit: primary endpoint p=0.19; serious adverse events 35.9% versus 16.7% placebo."
           }
         ],
-        "key_finding": "The rare-earth divergence persisted beyond premarket; watch actual Chinese export rules, supply agreements and financing. Speculative positioning can reverse rapidly.",
+        "key_finding": "Strong participation confirms heightened market interest, not clinical efficacy or intrinsic value. Watch the FDA filing communication, financing and June 28 decision; thin float and regulatory risk can drive sharp reversals.",
         "sources": [
           {
-            "title": "Reuters via Fidelity, December 28 afternoon",
-            "url": "https://www.fidelity.com/news/article/us-markets/202612281434RTRSNEWSCOMBINED_L6N4830OD_1"
+            "title": "Yahoo Finance timestamped RFL closing and after-hours data",
+            "url": "https://ca.finance.yahoo.com/quote/RFL/history/"
           },
           {
-            "title": "Wall Street Journal December 28 closing coverage",
-            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a"
+            "title": "Investing.com RFL historical price and volume snapshots",
+            "url": "https://ng.investing.com/equities/rafael-b-historical-data"
           },
           {
-            "title": "Barchart via Raymond James most-active quotes",
-            "url": "https://raymondjames.websol.barchart.com/%3Fmodule%3DtopNews%26selected%3Dnews%26region%3D%26D%3D27558853?chk=1&module=screener&override=1&pagination=1&preset=volume&region=US&selected=news"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261228-1730-cadeler-contract",
-        "observed_at": "2026-12-28T17:30:21-05:00",
-        "title": "Cadeler gains on conditional European offshore wind installation contract",
-        "summary": "Cadeler disclosed an expected EUR 200–300 million contract for transport and installation of European offshore wind foundations. The company expects installation to begin in the first half of 2028, subject to final investment decision. StockTitan reported CDLR up 4.79% at 11:01 AM ET; RTTNews separately reported a similar gain.",
-        "tickers": [
-          "CDLR"
-        ],
-        "sectors": [
-          "Power infrastructure",
-          "Offshore wind"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Contract",
-            "value": "EUR 200–300 million expected value; installation planned H1 2028, subject to final investment decision."
+            "title": "Rafael SEC-filed December 28 release",
+            "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea031662901ex99-1.htm"
           },
           {
-            "label": "Intraday quote",
-            "value": "StockTitan 11:01 AM ET: +4.79%; RTTNews $5.69 (+4.78%), separately reported."
-          }
-        ],
-        "key_finding": "Specialist installation demand is a tangible infrastructure signal, but the undisclosed customer, final investment decision, execution and vessel utilization remain key risks.",
-        "sources": [
-          {
-            "title": "Cadeler SEC-filed December 28 press release",
-            "url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000031/a6-kcadelerpressreleasexca.htm"
-          },
-          {
-            "title": "RTTNews Cadeler share reaction",
-            "url": "https://www.rttnews.com/3725709/cadeler-shares-rise-5-after-securing-200-300-mln-offshore-wind-contract.aspx"
-          },
-          {
-            "title": "StockTitan December 28 market coverage",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+            "title": "Rafael December 28 company release via GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html"
           }
         ],
         "status": "new",
