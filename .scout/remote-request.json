@@ -1,162 +1,118 @@
 {
-  "base": "8b11169083e31e0db01f165b2be6a0264db6e8b5",
+  "base": "0eea7eec07b846bcc1cc0e060a09ebb69e477216",
   "sweep": {
-    "slot": "2026-12-28T09:30:00-05:00",
+    "slot": "2026-12-28T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T09:30:06-05:00",
-    "completed_at": "2026-12-28T09:30:26-05:00",
+    "started_at": "2026-12-28T10:30:00-05:00",
+    "completed_at": "2026-12-28T10:30:17-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Reuters and Yahoo futures and chip export concerns; existing Singapore, rare-earth and cloud counterparty findings remain relevant.",
-      "software_networking": "Arista -2.37% at 5:39 AM ET (StockAnalysis); reviewed TKH/Prysmian official divestment and Reuters coverage.",
-      "power_grid": "ETN -1.84% at 7:11 AM ET and VST -1.9% at 4:40 AM ET; PJM December 22 capacity shortfall 16,313 MW remains structural background, no new company catalyst established.",
-      "healthcare": "Checked RTTNews and FDA calendar; Rafael Holdings SEC filing and premarket quotes, Tonix PBM agreement and Sumitomo trial update.",
-      "international": "Reuters European STOXX 600 +0.1% and tech -0.6% at 4:27 AM ET; Asian chip losses and yen five-month low; Cuba developments.",
-      "oil_shipping": "Checked UKMTO 274-26 late report and prior 273-26, Reuters oil price and US-Iran talks, maritime and inventory-related searches; no new verified flow loss or new official EIA/API reading found.",
-      "macro_markets": "Reuters and Business Insider futures on Cuba and chips; WSJ trade deficit $162.7bn vs $149.7bn October, 10-year around 5.02%; Fed minutes due Wednesday."
+      "semiconductors_ai": "AP 10 AM cash session NVDA -2.3%, MU -3.2%, AMD -2.4%; SK hynix official HBM4E release and Reuters; US listing down 4.66% premarket at 9:01 ET.",
+      "software_networking": "Checked Arista premarket -2.37% at 5:39 ET, cybersecurity premarket report, and existing optical fiber transaction; no independently corroborated new networking catalyst.",
+      "power_grid": "Public.com ETN -0.85% at 4 AM ET and VST -1.80% at 9 AM ET; no new verified issuer-specific catalyst.",
+      "healthcare": "Alpha Tau SEC exhibit and MarketScreener Israeli pancreatic cancer marketing approval; Rafael finding already published.",
+      "international": "AP Asian mixed close, European mostly higher, chip weakness; Dow Jones travel disruption and AP cash-market follow-through.",
+      "oil_shipping": "Reviewed Reuters Brent $90.59 and WTI $80.97 at 0728 GMT, earlier UKMTO warning and maritime search; no newly quantified physical loss or new verified inventory release; AP later Brent quote differs, contract comparability not established.",
+      "macro_markets": "AP 10 AM ET S&P -0.5%, Nasdaq -0.9%, Dow -0.4%, 10-year 5.02%; Dallas Fed December survey scheduled 10:30, result not verified; travel sector cash losses."
     },
     "items": [
       {
-        "id": "scout-20261228-0930-hormuz-late-report",
-        "observed_at": "2026-12-28T09:30:26-05:00",
-        "title": "UKMTO issues additional late-reported Hormuz tanker warning",
-        "summary": "UKMTO warning 274-26, issued December 28, describes a separate December 26 outbound tanker incident. The crew was safe, the vessel continued its voyage and no environmental impact was reported. Reuters reported oil near prior settlement after a brief geopolitical spike. The new warning adds evidence of maritime risk, not verified incremental supply loss.",
+        "id": "scout-20261228-1030-hbm4e-dislocation",
+        "observed_at": "2026-12-28T10:30:17-05:00",
+        "title": "SK hynix starts HBM4E production early as chip shares weaken",
+        "summary": "SK hynix announced early production of its 32GB eight-layer HBM4E on December 27, citing more than 20% better power efficiency than HBM4. StockTitan reported its US listing down 4.66% premarket at 9:01 AM ET. Reuters reported an analyst cautioned that initial production may serve qualification rather than large-volume shipments. The operational advance contrasts with broader export-policy selling.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "SKHY",
+          "000660.KS",
+          "MU",
+          "NVDA",
+          "SMH"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "Semiconductors",
+          "AI infrastructure"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "New warning",
-            "value": "274-26 issued Dec 28; incident occurred Dec 26, not a fresh attack today."
+            "label": "Technology",
+            "value": "Company reports >16 Gbps per pin and >20% improved power efficiency; no firm large-volume shipment date."
           },
           {
-            "label": "Futures",
-            "value": "Reuters at 6:09 AM ET: Brent $90.63 (-0.19%); WTI $80.97 (+0.05%)."
+            "label": "Premarket",
+            "value": "StockTitan 9:01 AM ET: SKHY -4.66%."
           }
         ],
-        "key_finding": "Monitor actual transit and export loadings, insurance and freight costs, and the US-Iran diplomatic response. The new report does not establish an outage.",
+        "key_finding": "Watch customer qualification, volume orders, competitive Samsung and Micron roadmaps, and policy exposure; early production is not a revenue guarantee.",
         "sources": [
           {
-            "title": "UKMTO warning 274-26 reproduced by Defcon Level",
-            "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+            "title": "SK hynix newsroom December 27",
+            "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
           },
           {
-            "title": "UKMTO original warning 274-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_274-26.pdf?rev=e61f9cb7ae6741998ec5640bf7297080"
+            "title": "Reuters via GV Wire",
+            "url": "https://gvwire.com/2026/12/27/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/"
           },
           {
-            "title": "Reuters December 28 oil market report",
-            "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
+            "title": "StockTitan December 28",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261227-1830-hormuz-273"
+        "status": "new",
+        "supersedes": null
       },
       {
-        "id": "scout-20261228-0930-cuba-risk-off",
-        "observed_at": "2026-12-28T09:30:26-05:00",
-        "title": "US strikes Cuba; equity futures weaken while oil pares spike",
-        "summary": "The US announced military action against Cuba on December 28, adding geopolitical uncertainty to existing chip-policy concerns. Reuters and Business Insider reported weaker US futures; Reuters also reported that oil gave back most of its initial spike. The market reaction does not establish a persistent energy supply disruption or isolated causal impact from Cuba.",
+        "id": "scout-20261228-1030-travel-disruption",
+        "observed_at": "2026-12-28T10:30:17-05:00",
+        "title": "Caribbean travel shares extend declines after Cuba airspace restrictions",
+        "summary": "US cruise and airline shares fell in early cash trading following US military action against Cuba. AP reported Norwegian Cruise Line down 5.1%, Royal Caribbean 2.9% and Carnival 2.3% around 10 AM ET. Dow Jones reported a temporary FAA airspace restriction and 24 American Airlines flight cancellations. The direct disruption is observable, but sustained bookings or earnings damage has not been quantified.",
         "tickers": [
-          "SPY",
-          "QQQ",
-          "XLE"
+          "NCLH",
+          "RCL",
+          "CCL",
+          "AAL",
+          "DAL"
         ],
         "sectors": [
-          "Macro and markets",
-          "Oil and energy",
+          "Travel",
           "International markets"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket",
-            "value": "Business Insider shortly after 5:30 AM ET: Nasdaq futures -0.93%, S&P 500 -0.5%, Dow -0.29%."
+            "label": "Cash market",
+            "value": "AP around 10 AM ET: NCLH -5.1%, RCL -2.9%, CCL -2.3%; AAL -2%, DAL -1%."
           },
           {
-            "label": "Oil",
-            "value": "Reuters at 6:09 AM ET: Brent $90.63, WTI $80.97; little changed from prior settlement."
+            "label": "Operations",
+            "value": "Dow Jones 7:21 AM ET: temporary FAA restriction and 24 AAL cancellations."
           }
         ],
-        "key_finding": "Watch cash-market breadth, risk premiums, any further official developments and oil supply indicators. Existing AI concerns and thin year-end liquidity complicate attribution.",
+        "key_finding": "Monitor airspace reopening, itinerary adjustments, booking trends and company guidance; broader risk-off trading complicates attribution.",
         "sources": [
           {
-            "title": "Reuters December 28 futures report",
-            "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+            "title": "Associated Press December 28",
+            "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe"
           },
           {
-            "title": "Business Insider December 28 market report",
-            "url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12"
+            "title": "Dow Jones via MarketScreener",
+            "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-update-ce7959dbde8ef021"
           },
           {
-            "title": "Associated Press December 28 live coverage",
-            "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
-          },
-          {
-            "title": "Reuters oil market update",
-            "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
+            "title": "StockAnalysis at 9:44 AM ET",
+            "url": "https://stockanalysis.com/news/cruise-airline-stocks-fall-cuba-strike/"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261228-0930-optical-fiber-consolidation",
-        "observed_at": "2026-12-28T09:30:26-05:00",
-        "title": "Prysmian agrees to buy TKH optical fiber business for EUR 225 million",
-        "summary": "TKH announced a cash divestment of its optical fiber activities to Prysmian at EUR 225 million enterprise value. The acquired business expects EUR 126 million revenue and EUR 33 million adjusted EBITDA in 2026. Reuters corroborated the deal, which expands hyperscaler supply capacity despite near-term AI equity weakness. Closing is expected in the first half of 2027, subject to approvals.",
+        "id": "scout-20261228-1030-alpha-tau-israel",
+        "observed_at": "2026-12-28T10:30:17-05:00",
+        "title": "Alpha Tau receives Israeli marketing approval for pancreatic cancer therapy",
+        "summary": "Alpha Tau disclosed Israeli marketing approval for Alpha DaRT in locally advanced or metastatic pancreatic cancer, its first authorization for an internal-organ tumor indication. StockTitan reported DRTS up 2.54% premarket at 9:01 AM ET. The authorization is geographically limited and does not establish US approval or commercial uptake.",
         "tickers": [
-          "PRY.MI",
-          "TWEKA.AS",
-          "GLW"
-        ],
-        "sectors": [
-          "Networking",
-          "AI infrastructure",
-          "International markets"
-        ],
-        "evidence_grade": "confirmed",
-        "observations": [
-          {
-            "label": "Transaction",
-            "value": "EUR 225 million enterprise value; approximately 6.8 times expected 2026 adjusted EBITDA (calculated)."
-          },
-          {
-            "label": "Conditions",
-            "value": "Regulatory approvals, employee consultation and customary closing conditions; expected H1 2027."
-          }
-        ],
-        "key_finding": "Track closing, optical fiber pricing and capacity utilization, customer commitments and integration; the acquisition signals investment, not guaranteed future revenue.",
-        "sources": [
-          {
-            "title": "TKH official release December 28",
-            "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities"
-          },
-          {
-            "title": "Reuters December 28 via Euronext",
-            "url": "https://live.euronext.com/en/financial-news/prysmian-acquire-tkh-groups-optical-fibre-business-240-million"
-          },
-          {
-            "title": "Dow Jones December 28",
-            "url": "https://www.marketscreener.com/news/prysmian-to-buy-tkh-s-fiber-optic-business-for-215-million-ce7959dbdf8bf426"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261228-0930-rfl-priority-review",
-        "observed_at": "2026-12-28T09:30:26-05:00",
-        "title": "Rafael Holdings rises premarket after FDA accepts rare-disease drug application",
-        "summary": "Rafael Holdings disclosed FDA filing acceptance and Priority Review for remibetadex, with a June 28, 2027 decision goal. MarketScreener showed shares up 20.02% at 7:26 AM ET. The pivotal Phase 3 trial missed its primary endpoint, so acceptance does not imply approval. The company is a speculative, binary-event biotech with material clinical and financing risk.",
-        "tickers": [
-          "RFL"
+          "DRTS"
         ],
         "sectors": [
           "Healthcare",
@@ -165,31 +121,27 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket",
-            "value": "MarketScreener 7:26 AM ET: $1.06, +20.02%; volatile low-priced shares."
+            "label": "Regulatory",
+            "value": "Company SEC exhibit dated December 28: Israeli marketing approval for specified pancreatic cancer indication."
           },
           {
-            "label": "Regulatory",
-            "value": "SEC 8-K filed 7:23 AM ET; PDUFA June 28, 2027; no approval."
+            "label": "Premarket",
+            "value": "StockTitan 9:01 AM ET: +2.54%."
           }
         ],
-        "key_finding": "Watch the forthcoming FDA filing communication, review issues, complete clinical data and cash runway. Thin trading and dilution can overwhelm the catalyst.",
+        "key_finding": "Monitor Israeli commercialization, clinical follow-up, reimbursement, other regulatory decisions and financing needs.",
         "sources": [
           {
-            "title": "SEC Form 8-K December 28",
-            "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea0316629-8k_rafael.htm"
+            "title": "SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/ea031664701ex99-1.htm"
           },
           {
             "title": "MarketScreener December 28",
-            "url": "https://www.marketscreener.com/news/rafael-holdings-says-fda-accepts-remibetadex-nda-and-grants-priority-review-ce7959dbde8ffe24"
+            "url": "https://www.marketscreener.com/news/alpha-tau-medical-says-it-received-israel-s-marketing-approval-for-pancreatic-cancer-treatment-ce7959dbd18af320"
           },
           {
-            "title": "Investing.com December 28",
-            "url": "https://www.investing.com/news/company-news/fda-accepts-rafael-holdings-nda-for-remibetadex-with-priority-review-93CH-5104464"
-          },
-          {
-            "title": "Company announcement via StockTitan",
-            "url": "https://www.stocktitan.net/news/RFL/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-os2037crcuif.html"
+            "title": "StockTitan December 28",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
           }
         ],
         "status": "new",
