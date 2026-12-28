@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "164f22a2c9be46c4b683b934ff51fcd3",
+  "started_at": "2026-12-28T17:30:03-05:00",
+  "completed_at": "2026-12-28T17:30:21-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "e90549ae8288d298e871770fd79250b3205c8a65",
+  "feed_blob_sha": "0e040e4f7d94c10f4a415e743b3b993df1dab85f",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-1730-rare-earth-follow-through",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612281434RTRSNEWSCOMBINED_L6N4830OD_1",
+      "final_url": "https://www.fidelity.com/news/article/us-markets/202612281434RTRSNEWSCOMBINED_L6N4830OD_1",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261228-1730-cadeler-contract",
+      "url": "https://www.rttnews.com/3725709/cadeler-shares-rise-5-after-securing-200-300-mln-offshore-wind-contract.aspx",
+      "final_url": "https://www.rttnews.com/3725709/cadeler-shares-rise-5-after-securing-200-300-mln-offshore-wind-contract.aspx",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

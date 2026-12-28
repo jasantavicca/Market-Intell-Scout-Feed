@@ -1,8 +1,93 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T16:30:22-05:00",
-  "as_of_et": "December 28, 2026 at 04:30 PM UTC-05:00",
+  "generated_at": "2026-12-28T17:30:21-05:00",
+  "as_of_et": "December 28, 2026 at 05:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1730-rare-earth-follow-through",
+      "observed_at": "2026-12-28T17:30:21-05:00",
+      "title": "Rare-earth stocks extend outsized gains as chip-export tensions persist",
+      "summary": "Reuters reported Critical Metals up 23.6% and USA Rare Earth up 13.3% at 2:34 PM ET; Barchart's 4:24 PM ET snapshots showed gains of 19.39% and 13.13%, respectively. The moves followed renewed concerns about Chinese mineral-export countermeasures. No additional enacted Chinese restrictions or incremental customer orders were verified.",
+      "tickers": [
+        "CRML",
+        "USAR",
+        "MP",
+        "SMH"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "Semiconductors"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Afternoon snapshot",
+          "value": "Reuters 2:34 PM ET: CRML +23.6%; USAR +13.3%."
+        },
+        {
+          "label": "Late quote snapshot",
+          "value": "Barchart 4:24 PM ET: CRML $3.51 (+19.39%); USAR $6.89 (+13.13%); not certified closing prints."
+        }
+      ],
+      "key_finding": "The rare-earth divergence persisted beyond premarket; watch actual Chinese export rules, supply agreements and financing. Speculative positioning can reverse rapidly.",
+      "sources": [
+        {
+          "title": "Reuters via Fidelity, December 28 afternoon",
+          "url": "https://www.fidelity.com/news/article/us-markets/202612281434RTRSNEWSCOMBINED_L6N4830OD_1"
+        },
+        {
+          "title": "Wall Street Journal December 28 closing coverage",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a"
+        },
+        {
+          "title": "Barchart via Raymond James most-active quotes",
+          "url": "https://raymondjames.websol.barchart.com/%3Fmodule%3DtopNews%26selected%3Dnews%26region%3D%26D%3D27558853?chk=1&module=screener&override=1&pagination=1&preset=volume&region=US&selected=news"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261228-1730-cadeler-contract",
+      "observed_at": "2026-12-28T17:30:21-05:00",
+      "title": "Cadeler gains on conditional European offshore wind installation contract",
+      "summary": "Cadeler disclosed an expected EUR 200–300 million contract for transport and installation of European offshore wind foundations. The company expects installation to begin in the first half of 2028, subject to final investment decision. StockTitan reported CDLR up 4.79% at 11:01 AM ET; RTTNews separately reported a similar gain.",
+      "tickers": [
+        "CDLR"
+      ],
+      "sectors": [
+        "Power infrastructure",
+        "Offshore wind"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Contract",
+          "value": "EUR 200–300 million expected value; installation planned H1 2028, subject to final investment decision."
+        },
+        {
+          "label": "Intraday quote",
+          "value": "StockTitan 11:01 AM ET: +4.79%; RTTNews $5.69 (+4.78%), separately reported."
+        }
+      ],
+      "key_finding": "Specialist installation demand is a tangible infrastructure signal, but the undisclosed customer, final investment decision, execution and vessel utilization remain key risks.",
+      "sources": [
+        {
+          "title": "Cadeler SEC-filed December 28 press release",
+          "url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000031/a6-kcadelerpressreleasexca.htm"
+        },
+        {
+          "title": "RTTNews Cadeler share reaction",
+          "url": "https://www.rttnews.com/3725709/cadeler-shares-rise-5-after-securing-200-300-mln-offshore-wind-contract.aspx"
+        },
+        {
+          "title": "StockTitan December 28 market coverage",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1630-oil-settlement",
       "observed_at": "2026-12-28T16:30:22-05:00",
@@ -142,101 +227,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1430-hormuz-warning-275",
-      "observed_at": "2026-12-28T14:32:52-05:00",
-      "title": "New Hormuz tanker incident reported; vessel continues voyage",
-      "summary": "UKMTO warning 275-26 reported a separate December 28 incident involving an outbound tanker in the Strait of Hormuz. One crew member was reported injured; the vessel continued under its own power and no environmental impact was reported. Reuters and other reproductions trace to the same UKMTO report. No incremental physical oil supply loss has been established.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Maritime warning",
-          "value": "UKMTO 275-26, December 28; time-late vessel-master report."
-        },
-        {
-          "label": "Energy equity snapshot",
-          "value": "XLE +0.32% at 1:37 PM ET; XOP -0.34% at 1:12 PM ET (non-synchronous)."
-        }
-      ],
-      "key_finding": "Monitor confirmed export flows, freight and insurance costs, and sustained crude and energy-equity confirmation; the reported incident does not establish an incremental supply loss.",
-      "sources": [
-        {
-          "title": "Reuters via Dawn, December 28",
-          "url": "https://www.dawn.com/news/2054377"
-        },
-        {
-          "title": "UKMTO warning 275-26 reproduced by Defcon Level",
-          "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-projectile-east-of-kumzar-oman"
-        },
-        {
-          "title": "Maritime Security Map, UKMTO 275-26",
-          "url": "https://security.myseatime.app/incidents/b2dbd3b3a3/"
-        },
-        {
-          "title": "XLE quote, Twelve Data",
-          "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
-        },
-        {
-          "title": "XOP quote, Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261228-1230-iran-talks-conditions"
-    },
-    {
-      "id": "scout-20261228-1430-treasury-auction-demand",
-      "observed_at": "2026-12-28T14:32:00-05:00",
-      "title": "Treasury auctions draw softer demand as yields remain elevated",
-      "summary": "December 28 auctions of $69 billion in two-year notes and $70 billion in five-year notes drew bid-to-cover ratios of 2.47 and 2.26, below November's 2.65 and 2.37. The five-year auction cleared at 4.888%, slightly above its prevailing market yield. Foreign-inclusive indirect bidder participation improved, tempering the weak-demand signal.",
-      "tickers": [
-        "IEF",
-        "SHY",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Fixed income"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Two-year auction",
-          "value": "11:30 AM ET: 4.864% high yield; 2.47 bid-to-cover."
-        },
-        {
-          "label": "Five-year auction",
-          "value": "1 PM ET: 4.888% high yield; 2.26 bid-to-cover; indirect bidders 61.4%."
-        }
-      ],
-      "key_finding": "Watch Tuesday's seven-year auction and Wednesday's Fed minutes; softer auction demand is a rate-risk signal, not proof of a sustained funding stress.",
-      "sources": [
-        {
-          "title": "RTTNews December 28, 1:09 PM ET",
-          "url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx"
-        },
-        {
-          "title": "Dow Jones December 28, 1:37 PM ET",
-          "url": "https://www.marketscreener.com/news/u-s-treasury-auction-of-5-year-note-shows-signs-of-slightly-weaker-demand-ce7959dbd08afe20"
-        },
-        {
-          "title": "Nasdaq syndication of RTTNews",
-          "url": "https://www.nasdaq.com/articles/two-five-five-year-note-auctions-attract-below-average-demand"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T16:30:22-05:00",
+  "last_checked_at": "2026-12-28T17:30:21-05:00",
   "last_check_status": "new_findings"
 }
