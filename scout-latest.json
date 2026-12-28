@@ -1,8 +1,143 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T13:33:57-05:00",
-  "as_of_et": "December 28, 2026 at 01:33 PM UTC-05:00",
+  "generated_at": "2026-12-28T14:32:52-05:00",
+  "as_of_et": "December 28, 2026 at 02:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1430-hormuz-warning-275",
+      "observed_at": "2026-12-28T14:32:52-05:00",
+      "title": "New Hormuz tanker incident reported; vessel continues voyage",
+      "summary": "UKMTO warning 275-26 reported a separate December 28 incident involving an outbound tanker in the Strait of Hormuz. One crew member was reported injured; the vessel continued under its own power and no environmental impact was reported. Reuters and other reproductions trace to the same UKMTO report. No incremental physical oil supply loss has been established.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Maritime warning",
+          "value": "UKMTO 275-26, December 28; time-late vessel-master report."
+        },
+        {
+          "label": "Energy equity snapshot",
+          "value": "XLE +0.32% at 1:37 PM ET; XOP -0.34% at 1:12 PM ET (non-synchronous)."
+        }
+      ],
+      "key_finding": "Monitor confirmed export flows, freight and insurance costs, and sustained crude and energy-equity confirmation; the reported incident does not establish an incremental supply loss.",
+      "sources": [
+        {
+          "title": "Reuters via Dawn, December 28",
+          "url": "https://www.dawn.com/news/2054377"
+        },
+        {
+          "title": "UKMTO warning 275-26 reproduced by Defcon Level",
+          "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-projectile-east-of-kumzar-oman"
+        },
+        {
+          "title": "Maritime Security Map, UKMTO 275-26",
+          "url": "https://security.myseatime.app/incidents/b2dbd3b3a3/"
+        },
+        {
+          "title": "XLE quote, Twelve Data",
+          "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
+        },
+        {
+          "title": "XOP quote, Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261228-1230-iran-talks-conditions"
+    },
+    {
+      "id": "scout-20261228-1430-treasury-auction-demand",
+      "observed_at": "2026-12-28T14:32:00-05:00",
+      "title": "Treasury auctions draw softer demand as yields remain elevated",
+      "summary": "December 28 auctions of $69 billion in two-year notes and $70 billion in five-year notes drew bid-to-cover ratios of 2.47 and 2.26, below November's 2.65 and 2.37. The five-year auction cleared at 4.888%, slightly above its prevailing market yield. Foreign-inclusive indirect bidder participation improved, tempering the weak-demand signal.",
+      "tickers": [
+        "IEF",
+        "SHY",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Fixed income"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Two-year auction",
+          "value": "11:30 AM ET: 4.864% high yield; 2.47 bid-to-cover."
+        },
+        {
+          "label": "Five-year auction",
+          "value": "1 PM ET: 4.888% high yield; 2.26 bid-to-cover; indirect bidders 61.4%."
+        }
+      ],
+      "key_finding": "Watch Tuesday's seven-year auction and Wednesday's Fed minutes; softer auction demand is a rate-risk signal, not proof of a sustained funding stress.",
+      "sources": [
+        {
+          "title": "RTTNews December 28, 1:09 PM ET",
+          "url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx"
+        },
+        {
+          "title": "Dow Jones December 28, 1:37 PM ET",
+          "url": "https://www.marketscreener.com/news/u-s-treasury-auction-of-5-year-note-shows-signs-of-slightly-weaker-demand-ce7959dbd08afe20"
+        },
+        {
+          "title": "Nasdaq syndication of RTTNews",
+          "url": "https://www.nasdaq.com/articles/two-five-five-year-note-auctions-attract-below-average-demand"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261228-1430-moderna-pullback",
+      "observed_at": "2026-12-28T14:32:00-05:00",
+      "title": "Moderna drops more than 8% despite recent clinical progress",
+      "summary": "Moderna's investor-relations quote showed shares at $228.94, down 8.74%, at 11:32 AM ET. Benzinga reported a sharp pullback after a large annual rally, while StreetInsider reported divergent analyst views following positive propionic acidemia trial results. No new adverse clinical outcome was verified; valuation and profit-taking are possible explanations, not established causes.",
+      "tickers": [
+        "MRNA",
+        "XBI"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Company quote",
+          "value": "11:32 AM ET: $228.94 (-8.74%), delayed quote."
+        },
+        {
+          "label": "Clinical context",
+          "value": "Recent positive pivotal mRNA-3927 data; analysts disagree on near-term commercial significance."
+        }
+      ],
+      "key_finding": "Monitor company disclosures, oncology regulatory milestones, revenue expectations and whether the decline persists; a large price drop does not establish undervaluation.",
+      "sources": [
+        {
+          "title": "Moderna investor relations stock quote",
+          "url": "https://investors.modernatx.com/stock-info"
+        },
+        {
+          "title": "Benzinga December 28, 12:24 PM ET",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64458366/moderna-stock-moves-lower-whats-happening"
+        },
+        {
+          "title": "StreetInsider December 28, 9:39 AM ET",
+          "url": "https://www.streetinsider.com/Investing/Moderna%2Bshares%2Bslip%2Bas%2Bvaluation%2Bconcerns%2Bweigh/27516296.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1330-coinbase-exploit",
       "observed_at": "2026-12-28T13:33:57-05:00",
@@ -102,136 +237,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261228-0930-hormuz-late-report"
-    },
-    {
-      "id": "scout-20261228-1230-manufacturing-mixed",
-      "observed_at": "2026-12-28T12:30:27-05:00",
-      "title": "Dallas Fed survey shows weaker sentiment but faster factory output",
-      "summary": "December Texas manufacturing general business activity dropped to -1.9 from +6.8 in November, while production accelerated to 20.2 from 4.4 and new orders improved to 5.1 from -1.0. The Dallas Fed reported stronger raw-material price pressure. This is a mixed regional signal, not evidence of a nationwide manufacturing contraction.",
-      "tickers": [
-        "XLI",
-        "IWM"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "10:30 AM ET release",
-          "value": "General business activity -1.9 vs +6.8; production 20.2 vs 4.4."
-        },
-        {
-          "label": "Input prices",
-          "value": "Raw-material prices index 45.8 vs 41.7; finished-goods prices index 25.7 vs 29.4."
-        }
-      ],
-      "key_finding": "Watch national manufacturing surveys, input costs, orders and Wednesday's Fed minutes; regional activity and sentiment can diverge.",
-      "sources": [
-        {
-          "title": "Federal Reserve Bank of Dallas December survey",
-          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
-        },
-        {
-          "title": "Dow Jones 11:01 AM ET via MarketScreener",
-          "url": "https://www.marketscreener.com/news/texas-factory-business-activity-fell-in-december-ce7959dbd180f524"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1030-hbm4e-dislocation",
-      "observed_at": "2026-12-28T10:30:17-05:00",
-      "title": "SK hynix starts HBM4E production early as chip shares weaken",
-      "summary": "SK hynix announced early production of its 32GB eight-layer HBM4E on December 27, citing more than 20% better power efficiency than HBM4. StockTitan reported its US listing down 4.66% premarket at 9:01 AM ET. Reuters reported an analyst cautioned that initial production may serve qualification rather than large-volume shipments. The operational advance contrasts with broader export-policy selling.",
-      "tickers": [
-        "SKHY",
-        "000660.KS",
-        "MU",
-        "NVDA",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Technology",
-          "value": "Company reports >16 Gbps per pin and >20% improved power efficiency; no firm large-volume shipment date."
-        },
-        {
-          "label": "Premarket",
-          "value": "StockTitan 9:01 AM ET: SKHY -4.66%."
-        }
-      ],
-      "key_finding": "Watch customer qualification, volume orders, competitive Samsung and Micron roadmaps, and policy exposure; early production is not a revenue guarantee.",
-      "sources": [
-        {
-          "title": "SK hynix newsroom December 27",
-          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
-        },
-        {
-          "title": "Reuters via GV Wire",
-          "url": "https://gvwire.com/2026/12/27/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/"
-        },
-        {
-          "title": "StockTitan December 28",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1030-travel-disruption",
-      "observed_at": "2026-12-28T10:30:17-05:00",
-      "title": "Caribbean travel shares extend declines after Cuba airspace restrictions",
-      "summary": "US cruise and airline shares fell in early cash trading following US military action against Cuba. AP reported Norwegian Cruise Line down 5.1%, Royal Caribbean 2.9% and Carnival 2.3% around 10 AM ET. Dow Jones reported a temporary FAA airspace restriction and 24 American Airlines flight cancellations. The direct disruption is observable, but sustained bookings or earnings damage has not been quantified.",
-      "tickers": [
-        "NCLH",
-        "RCL",
-        "CCL",
-        "AAL",
-        "DAL"
-      ],
-      "sectors": [
-        "Travel",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Cash market",
-          "value": "AP around 10 AM ET: NCLH -5.1%, RCL -2.9%, CCL -2.3%; AAL -2%, DAL -1%."
-        },
-        {
-          "label": "Operations",
-          "value": "Dow Jones 7:21 AM ET: temporary FAA restriction and 24 AAL cancellations."
-        }
-      ],
-      "key_finding": "Monitor airspace reopening, itinerary adjustments, booking trends and company guidance; broader risk-off trading complicates attribution.",
-      "sources": [
-        {
-          "title": "Associated Press December 28",
-          "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe"
-        },
-        {
-          "title": "Dow Jones via MarketScreener",
-          "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-update-ce7959dbde8ef021"
-        },
-        {
-          "title": "StockAnalysis at 9:44 AM ET",
-          "url": "https://stockanalysis.com/news/cruise-airline-stocks-fall-cuba-strike/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T13:33:57-05:00",
+  "last_checked_at": "2026-12-28T14:32:52-05:00",
   "last_check_status": "new_findings"
 }

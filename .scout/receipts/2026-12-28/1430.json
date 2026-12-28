@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "406aa49c6bbf468590e32c46e55f9b0c",
+  "started_at": "2026-12-28T14:31:14-05:00",
+  "completed_at": "2026-12-28T14:32:52-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "2f9201d2eed534199fd4d882048ac3083f1cb2a5",
+  "feed_blob_sha": "e5cbd767d72c4d3c7c3a5281e8d58403658ed342",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-1430-hormuz-warning-275",
+      "url": "https://www.dawn.com/news/2054377",
+      "final_url": "https://www.dawn.com/news/2054377",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261228-1430-treasury-auction-demand",
+      "url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx",
+      "final_url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261228-1430-moderna-pullback",
+      "url": "https://investors.modernatx.com/stock-info",
+      "final_url": "https://investors.modernatx.com/stock-info",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
