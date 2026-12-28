@@ -1,114 +1,101 @@
 {
-  "base": "7ce1b5d0b27418b55bb4664f9509e358f425d0df",
+  "base": "e90549ae8288d298e871770fd79250b3205c8a65",
   "sweep": {
-    "slot": "2026-12-28T16:30:00-05:00",
+    "slot": "2026-12-28T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T16:30:04-05:00",
-    "completed_at": "2026-12-28T16:30:22-05:00",
+    "started_at": "2026-12-28T17:30:03-05:00",
+    "completed_at": "2026-12-28T17:30:21-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters and MarketWatch closing coverage checked; conflicting individual closing moves, no new issuer-specific catalyst established beyond existing export-control story.",
-      "software_networking": "Arista IR 14:29 ET quote +0.20%; reviewed software/networking and cybersecurity news; no fresh material catalyst verified.",
-      "power_grid": "Eaton ChartExchange 14:36 ET +0.176%; Vistra StockAnalysis 09:48 ET -1.16%; reviewed power/grid news, no new material issuer announcement verified.",
-      "healthcare": "RTTNews biotech and SEC/company Rafael filing, Alpha Tau reports reviewed; no material change to already reported approvals or Moderna pullback.",
-      "international": "Business Standard and Moneycontrol India close, Yonhap Korea close and AP Asia coverage checked; India relative resilience and foreign flows noted.",
-      "oil_shipping": "Reviewed UKMTO 275-26 notice reference, Reuters Iran/Hormuz coverage, searched MARAD/Red Sea/OFAC/EIA updates without verified new change, WSJ and FinancialJuice settlement reports; XLE and XOP intraday snapshots. No additional physical-flow loss established.",
-      "macro_markets": "Reuters, AP and MarketWatch closing coverage checked; US markets weaker with conflicting individual stock close figures; existing Treasury auction finding unchanged."
+      "semiconductors_ai": "Reuters and WSJ December 28 chip-export selloff and Barchart 4:24 PM quotes checked; mixed late recovery and rare-earth divergence.",
+      "software_networking": "Arista investor quote 2:29 PM and Yahoo Finance, AI-cloud intraday coverage reviewed; no distinct new catalyst confirmed.",
+      "power_grid": "Vistra afternoon quotes and Cadeler SEC filing and independently reported share response checked.",
+      "healthcare": "Alpha Tau release, Rafael SEC exhibit, and today's biotech mover coverage reviewed; previously reported catalysts, no incremental material update located.",
+      "international": "AP Asian close and prior India/Korea closing finding checked against December 28 reports; no additional regional trigger identified.",
+      "oil_shipping": "UKMTO warning 275 reporting, JMIC advisory reporting and WSJ oil settlement checked; no additional supply loss confirmed.",
+      "macro_markets": "AP and WSJ closing indices, Reuters afternoon breadth and StocksXray 5:12 PM market close checked."
     },
     "items": [
       {
-        "id": "scout-20261228-1630-oil-settlement",
-        "observed_at": "2026-12-28T16:30:22-05:00",
-        "title": "Oil settles lower despite continuing maritime risk",
-        "summary": "December 28 futures settlement reports put Brent at $90.15, down 0.72%, and WTI at $79.89, down 1.29%. The initial geopolitical price reaction faded. Afternoon XLE and XOP snapshots were mixed, and no additional physical supply loss was verified. Thin holiday trading may amplify moves.",
+        "id": "scout-20261228-1730-rare-earth-follow-through",
+        "observed_at": "2026-12-28T17:30:21-05:00",
+        "title": "Rare-earth stocks extend outsized gains as chip-export tensions persist",
+        "summary": "Reuters reported Critical Metals up 23.6% and USA Rare Earth up 13.3% at 2:34 PM ET; Barchart's 4:24 PM ET snapshots showed gains of 19.39% and 13.13%, respectively. The moves followed renewed concerns about Chinese mineral-export countermeasures. No additional enacted Chinese restrictions or incremental customer orders were verified.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "CRML",
+          "USAR",
+          "MP",
+          "SMH"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Futures settlement",
-            "value": "December 28: Brent $90.15 (-0.72%); WTI $79.89 (-1.29%), per FinancialJuice 2:53 PM ET and WSJ."
-          },
-          {
-            "label": "Energy equities, intraday",
-            "value": "XLE $62.26 (+0.29%) at 2:23 PM ET; XOP $164.34 (-0.35%) at 3:20 PM ET; non-synchronous."
-          }
-        ],
-        "key_finding": "Crude prices did not confirm a new supply shock; monitor verified Hormuz export flows, freight, insurance and inventory data before interpreting maritime alerts as physical shortages.",
-        "sources": [
-          {
-            "title": "Wall Street Journal December 28 oil settlement",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff"
-          },
-          {
-            "title": "FinancialJuice December 28 futures settlements",
-            "url": "https://beta.financialjuice.com/news/0zqXNM/brent-crude-futures-settle-at-90-15-bbl-down-65-cents-0-72"
-          },
-          {
-            "title": "Yahoo Finance XLE intraday quote",
-            "url": "https://finance.yahoo.com/quote/XLE/history/?p=XLE"
-          },
-          {
-            "title": "FinancialContent XOP intraday quote",
-            "url": "https://www.financialcontent.com/quote/NY%3AXOP/historical"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261228-1430-hormuz-warning-275"
-      },
-      {
-        "id": "scout-20261228-1630-india-relative-resilience",
-        "observed_at": "2026-12-28T16:30:22-05:00",
-        "title": "India equities recover as South Korean market falls on chip concerns",
-        "summary": "India's Nifty 50 rose 0.44% and Sensex gained 0.41% at Monday's close, recovering from early weakness as bank and realty shares advanced. South Korea's KOSPI fell 2.05% amid chip-export concerns. Financial Express reported net foreign institutional purchases of approximately 1,298 crore rupees in India, but small-cap breadth remained weak.",
-        "tickers": [
-          "FLIN",
-          "INDA",
-          "EWY"
-        ],
-        "sectors": [
-          "International markets",
-          "India",
+          "Critical minerals",
           "Semiconductors"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "India December 28 close",
-            "value": "Nifty 50 25,390.65 (+0.44%); Sensex 82,519.08 (+0.41%)."
+            "label": "Afternoon snapshot",
+            "value": "Reuters 2:34 PM ET: CRML +23.6%; USAR +13.3%."
           },
           {
-            "label": "South Korea December 28 close",
-            "value": "KOSPI 5,139.09 (-2.05%)."
-          },
-          {
-            "label": "Foreign institutional flows",
-            "value": "Financial Express reported net purchases of INR 1,297.94 crore."
+            "label": "Late quote snapshot",
+            "value": "Barchart 4:24 PM ET: CRML $3.51 (+19.39%); USAR $6.89 (+13.13%); not certified closing prints."
           }
         ],
-        "key_finding": "Relative resilience warrants monitoring, not a conclusion of lasting rotation; watch foreign flows, currency, crude costs, earnings and breadth.",
+        "key_finding": "The rare-earth divergence persisted beyond premarket; watch actual Chinese export rules, supply agreements and financing. Speculative positioning can reverse rapidly.",
         "sources": [
           {
-            "title": "Business Standard India market close",
-            "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+            "title": "Reuters via Fidelity, December 28 afternoon",
+            "url": "https://www.fidelity.com/news/article/us-markets/202612281434RTRSNEWSCOMBINED_L6N4830OD_1"
           },
           {
-            "title": "Moneycontrol India close",
-            "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-28-12-2026-liveblog-alpha-liveblog-14112078.html"
+            "title": "Wall Street Journal December 28 closing coverage",
+            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a"
           },
           {
-            "title": "Yonhap Korea market close",
-            "url": "https://en.yna.co.kr/view/AEN20261228006152320"
+            "title": "Barchart via Raymond James most-active quotes",
+            "url": "https://raymondjames.websol.barchart.com/%3Fmodule%3DtopNews%26selected%3Dnews%26region%3D%26D%3D27558853?chk=1&module=screener&override=1&pagination=1&preset=volume&region=US&selected=news"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261228-1730-cadeler-contract",
+        "observed_at": "2026-12-28T17:30:21-05:00",
+        "title": "Cadeler gains on conditional European offshore wind installation contract",
+        "summary": "Cadeler disclosed an expected EUR 200–300 million contract for transport and installation of European offshore wind foundations. The company expects installation to begin in the first half of 2028, subject to final investment decision. StockTitan reported CDLR up 4.79% at 11:01 AM ET; RTTNews separately reported a similar gain.",
+        "tickers": [
+          "CDLR"
+        ],
+        "sectors": [
+          "Power infrastructure",
+          "Offshore wind"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Contract",
+            "value": "EUR 200–300 million expected value; installation planned H1 2028, subject to final investment decision."
           },
           {
-            "title": "Financial Express India flows",
-            "url": "https://www.financialexpress.com/market/fiis-net-buy-rs-1298-crore-diis-sell-rs-442-crore-amid-cautious-year-end-trade-4420880/"
+            "label": "Intraday quote",
+            "value": "StockTitan 11:01 AM ET: +4.79%; RTTNews $5.69 (+4.78%), separately reported."
+          }
+        ],
+        "key_finding": "Specialist installation demand is a tangible infrastructure signal, but the undisclosed customer, final investment decision, execution and vessel utilization remain key risks.",
+        "sources": [
+          {
+            "title": "Cadeler SEC-filed December 28 press release",
+            "url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000031/a6-kcadelerpressreleasexca.htm"
+          },
+          {
+            "title": "RTTNews Cadeler share reaction",
+            "url": "https://www.rttnews.com/3725709/cadeler-shares-rise-5-after-securing-200-300-mln-offshore-wind-contract.aspx"
+          },
+          {
+            "title": "StockTitan December 28 market coverage",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
           }
         ],
         "status": "new",
