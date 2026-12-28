@@ -1,8 +1,97 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T07:30:33-05:00",
-  "as_of_et": "December 28, 2026 at 07:30 AM UTC-05:00",
+  "generated_at": "2026-12-28T08:30:34-05:00",
+  "as_of_et": "December 28, 2026 at 08:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-0830-singapore-chip-enforcement",
+      "observed_at": "2026-12-28T08:30:34-05:00",
+      "title": "Singapore charges cloud company over alleged $162 million Nvidia-server transfers",
+      "summary": "Singapore police announced two charges against Megaspeed on December 28 over alleged unlawful transfers of 576 Nvidia-chip servers worth approximately $161.84 million. Reuters and AP corroborated the charges. The case adds concrete enforcement risk to the already pressured semiconductor distribution channel. Nvidia is not accused in the Singapore charges, which do not themselves concern US export-control violations.",
+      "tickers": [
+        "NVDA",
+        "DELL",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Official announcement",
+          "value": "Singapore Police Force, Dec 28, 10:20 AM local time: 576 servers valued at approximately US$161.84 million; allegations remain pending."
+        },
+        {
+          "label": "Premarket context",
+          "value": "Briefing.com at 6:30 AM ET: NVDA -2.6%; broader chip-policy and macro risks also present."
+        }
+      ],
+      "key_finding": "Watch distributor compliance, US licensing enforcement, customer disclosures and cash-market reaction. No isolated price impact or change to Nvidia revenue guidance established.",
+      "sources": [
+        {
+          "title": "Singapore Police Force Dec 28 statement",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+        },
+        {
+          "title": "Associated Press Dec 28",
+          "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2"
+        },
+        {
+          "title": "Reuters Dec 28 via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261228-0830-chip-mineral-divergence",
+      "observed_at": "2026-12-28T08:30:34-05:00",
+      "title": "Rare-earth miners buck premarket semiconductor weakness",
+      "summary": "US-listed critical-mineral shares gained before Monday's open while chipmakers fell amid impending US export restrictions and potential Chinese countermeasures. Crypto Briefing reported CRML up 10.9%, USAR 8.2%, UUUU 6.2% and MP 3.0%; Investing.com and Reuters also reported the divergence. The gains reflect expectations rather than verified new Chinese restrictions or new supplier revenue.",
+      "tickers": [
+        "CRML",
+        "USAR",
+        "UUUU",
+        "MP",
+        "NVDA",
+        "SMH"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "Semiconductors"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket report",
+          "value": "Crypto Briefing 6:41 AM ET: CRML +10.9%, USAR +8.2%, UUUU +6.2%, MP +3.0%."
+        },
+        {
+          "label": "Chip context",
+          "value": "Briefing.com 6:30 AM ET: NVDA -2.6%, AMD -2.5%."
+        }
+      ],
+      "key_finding": "Monitor actual Chinese policy, domestic production capacity, cash-market follow-through and company disclosures; holiday liquidity may exaggerate moves.",
+      "sources": [
+        {
+          "title": "Crypto Briefing Dec 28",
+          "url": "https://cryptobriefing.com/rare-earth-stocks-rise-trump-ai-chip-bill/"
+        },
+        {
+          "title": "Investing.com Dec 28 premarket movers",
+          "url": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+        },
+        {
+          "title": "Reuters Dec 28 via MarketScreener",
+          "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261227-2030-korea-chip-reopening"
+    },
     {
       "id": "scout-20261228-0730-cloud-counterparty",
       "observed_at": "2026-12-28T07:30:33-05:00",
@@ -151,112 +240,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261227-0730-ukmto-tanker-warnings"
-    },
-    {
-      "id": "scout-20261227-1730-chip-bill-no-signature",
-      "observed_at": "2026-12-27T17:30:23-05:00",
-      "title": "Trump reverses signing stance but says advanced-chip export bill can proceed",
-      "summary": "Reuters and AP reported December 27 that President Trump no longer intends to sign the Export Controls Modernization Act, reversing his Christmas Eve statement, but says he will let it become law. AP reports January 1 enactment if neither signed nor vetoed. The measure restricts advanced chip exports and strengthens licensing oversight. The change signals renewed trade-policy friction, not removal of the restrictions; no fresh US equity price reaction is available.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "SMH",
-        "ASML",
-        "FXI"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Policy status",
-          "value": "Dec 27 statement: no signature planned; intends to allow legislation to proceed. Not yet enacted."
-        },
-        {
-          "label": "Timing",
-          "value": "AP reports Jan 1 enactment if neither signed nor vetoed."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "Sunday US cash markets closed; no observed post-statement equity move."
-        }
-      ],
-      "key_finding": "Watch actual enactment, Commerce licensing and implementation, Beijing's response, and semiconductor/Asian market reopening. The change in presidential stance does not itself alter the bill; revenue effects depend on final restrictions, enforcement and company exposure.",
-      "sources": [
-        {
-          "title": "Reuters December 27 presidential statement via MarketScreener",
-          "url": "https://ca.marketscreener.com/news/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-ce7959dbdc8afe23"
-        },
-        {
-          "title": "Associated Press December 27 enactment and policy details",
-          "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
-        },
-        {
-          "title": "Axios December 27 reversal",
-          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
-        },
-        {
-          "title": "Reuters December 27 via Yahoo",
-          "url": "https://malaysia.news.yahoo.com/trump-says-let-export-control-213945775.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261227-0830-china-trade-probes",
-      "observed_at": "2026-12-27T08:30:17-05:00",
-      "title": "China completes two US trade-barrier probes but withholds conclusions",
-      "summary": "China's Commerce Ministry announced December 27 that it completed investigations into US practices affecting industrial supply chains and green-product trade, but will disclose conclusions later. Reuters reports the probes were reciprocal responses to US Section 301 investigations and come days after the bilateral trade truce was extended to July 10, 2027. No new tariff or retaliatory measure was announced; US equity markets are closed.",
-      "tickers": [
-        "FXI",
-        "KWEB",
-        "SMH",
-        "TAN"
-      ],
-      "sectors": [
-        "International markets",
-        "Semiconductors",
-        "Clean energy",
-        "Industrial supply chains"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Official status",
-          "value": "Both investigations completed on their extended deadline; final conclusions not yet released."
-        },
-        {
-          "label": "Trade policy",
-          "value": "Six-month truce extension to July 10, 2027 per Reuters; no new countermeasure disclosed."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "Sunday cash markets closed; no observed fresh equity price reaction."
-        }
-      ],
-      "key_finding": "Monitor publication of the conclusions, any specific countermeasures and US chip-bill enactment, then Asian and US market reactions. Completion is a policy-risk signal, not evidence of new tariffs or immediate supply-chain disruption.",
-      "sources": [
-        {
-          "title": "China Commerce Ministry December 27 statement",
-          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html"
-        },
-        {
-          "title": "Reuters December 27 trade investigation reporting",
-          "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187"
-        },
-        {
-          "title": "Reuters via Yahoo December 27",
-          "url": "https://malaysia.news.yahoo.com/china-completes-us-trade-barrier-101517582.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T07:30:33-05:00",
+  "last_checked_at": "2026-12-28T08:30:34-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "a910eb6db7d849069ab07d2a0129bfdf",
+  "started_at": "2026-12-28T08:30:08-05:00",
+  "completed_at": "2026-12-28T08:30:34-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "6dc21c0874d8b206da6640974bc9a5a327ceed6c",
+  "feed_blob_sha": "e27f84a0cdd0d20a33ed05fdac1905a8a85984ae",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-0830-singapore-chip-enforcement",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "final_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261228-0830-chip-mineral-divergence",
+      "url": "https://cryptobriefing.com/rare-earth-stocks-rise-trump-ai-chip-bill/",
+      "final_url": "https://cryptobriefing.com/rare-earth-stocks-rise-trump-ai-chip-bill/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
