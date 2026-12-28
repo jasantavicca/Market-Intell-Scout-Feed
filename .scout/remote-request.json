@@ -1,151 +1,58 @@
 {
-  "base": "2f9201d2eed534199fd4d882048ac3083f1cb2a5",
+  "base": "f7176f4a237ce3fd1d337fbdb64b88862ecf551b",
   "sweep": {
-    "slot": "2026-12-28T14:30:00-05:00",
+    "slot": "2026-12-28T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T14:31:14-05:00",
-    "completed_at": "2026-12-28T14:32:52-05:00",
+    "started_at": "2026-12-28T15:34:09-05:00",
+    "completed_at": "2026-12-28T15:34:39-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters 10:33 ET chip index -1.1%; WiseView 12:45 ET Dell -4.82%, Supermicro -4.14%; existing export-control theme, no verified fresh policy change.",
-      "software_networking": "Arista $234.16 (-0.16%) at 12:37 ET (StockAnalysis); no fresh material networking catalyst identified.",
-      "power_grid": "Eaton $335.49 (+0.063%) at 13:31 ET (ChartExchange); Vistra opening quote -0.63%, no fresh material power catalyst identified.",
-      "healthcare": "Moderna company stock quote and Benzinga midday commentary show outsized decline; clinical and valuation context reviewed.",
-      "international": "AP and Yonhap reported Asian declines amid existing chip-control theme; Shanghai closed -0.11%; Reuters reported early European tech weakness.",
-      "oil_shipping": "Reuters oil and diplomatic reports, WSJ later reversal, UKMTO alert page checked (dynamic incident list unavailable); XLE +0.32% 13:37 ET and XOP -0.34% 13:12 ET. No fresh verified physical flow loss; conflicting Brent contract levels not directly compared. No fresh inventory or sanctions change verified. Follow-up UKMTO warning 275-26 reproduced by Defcon Level and Reuters via Dawn: separate December 28 outbound tanker incident, one crew member injured, vessel continued; no new quantified supply loss.",
-      "macro_markets": "Barron's 1 PM volume below averages; Dow Jones and RTTNews report softer two- and five-year Treasury auction demand."
+      "semiconductors_ai": "Reuters and AP chip-export weakness checked; SEALSQ company release and StockTitan 11:01 ET regular-session quote reveal new capital allocation finding not in current feed.",
+      "software_networking": "Arista IR delayed quote $235.01 +0.20% at 14:29 ET; no new material networking catalyst established.",
+      "power_grid": "Eaton Trade Ideas $335.93 +0.19% at 14:46 ET delayed; Vistra ChartExchange $147.04 -1.143% 14:15 ET; no new material grid catalyst established.",
+      "healthcare": "Medicus FDA feedback announcement and Rafael priority review reviewed; Moderna decline already published; no new sufficiently material independently verified healthcare mover established.",
+      "international": "AP Asia Nikkei -0.5%, Kospi -2.1%, Hang Seng -1.3%; Reuters European early technology weakness; existing export-control theme.",
+      "oil_shipping": "AP/Reuters and Rio Times oil reports checked, existing Hormuz tanker incident and sanctions conditions already in feed; no fresh verified physical-flow loss or new Red Sea, MARAD, OFAC, DOE/EIA or inventory development surfaced in targeted search. AP Brent $87.88 -0.4% and IBD WTI about $79.95; differing contract snapshots not directly compared.",
+      "macro_markets": "AP intraday S&P -0.2%, Nasdaq -0.4%, Dow nearly flat; MarketWatch 10-year 5.025%; prior auction finding retained. No new verified macro catalyst."
     },
     "items": [
       {
-        "id": "scout-20261228-1430-hormuz-warning-275",
-        "observed_at": "2026-12-28T14:32:52-05:00",
-        "title": "New Hormuz tanker incident reported; vessel continues voyage",
-        "summary": "UKMTO warning 275-26 reported a separate December 28 incident involving an outbound tanker in the Strait of Hormuz. One crew member was reported injured; the vessel continued under its own power and no environmental impact was reported. Reuters and other reproductions trace to the same UKMTO report. No incremental physical oil supply loss has been established.",
+        "id": "scout-20261228-1530-sealsq-capital-plan",
+        "observed_at": "2026-12-28T15:34:39-05:00",
+        "title": "SEALSQ declines despite $150 million quantum and US expansion plan",
+        "summary": "SEALSQ announced a 2027 allocation of $100 million for US industrial expansion and $50 million for quantum investments and acquisitions. StockTitan reported LAES down 5.42% at 11:01 AM ET. The company expects approximately $430 million in liquidity after the planned allocation, but describes its growth strategy as predominantly equity-funded, leaving dilution and execution risks.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "LAES"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Maritime warning",
-            "value": "UKMTO 275-26, December 28; time-late vessel-master report."
-          },
-          {
-            "label": "Energy equity snapshot",
-            "value": "XLE +0.32% at 1:37 PM ET; XOP -0.34% at 1:12 PM ET (non-synchronous)."
-          }
-        ],
-        "key_finding": "Monitor confirmed export flows, freight and insurance costs, and sustained crude and energy-equity confirmation; the reported incident does not establish an incremental supply loss.",
-        "sources": [
-          {
-            "title": "Reuters via Dawn, December 28",
-            "url": "https://www.dawn.com/news/2054377"
-          },
-          {
-            "title": "UKMTO warning 275-26 reproduced by Defcon Level",
-            "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-projectile-east-of-kumzar-oman"
-          },
-          {
-            "title": "Maritime Security Map, UKMTO 275-26",
-            "url": "https://security.myseatime.app/incidents/b2dbd3b3a3/"
-          },
-          {
-            "title": "XLE quote, Twelve Data",
-            "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
-          },
-          {
-            "title": "XOP quote, Yahoo Finance",
-            "url": "https://finance.yahoo.com/quote/XOP/history/"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261228-1230-iran-talks-conditions"
-      },
-      {
-        "id": "scout-20261228-1430-treasury-auction-demand",
-        "observed_at": "2026-12-28T14:32:00-05:00",
-        "title": "Treasury auctions draw softer demand as yields remain elevated",
-        "summary": "December 28 auctions of $69 billion in two-year notes and $70 billion in five-year notes drew bid-to-cover ratios of 2.47 and 2.26, below November's 2.65 and 2.37. The five-year auction cleared at 4.888%, slightly above its prevailing market yield. Foreign-inclusive indirect bidder participation improved, tempering the weak-demand signal.",
-        "tickers": [
-          "IEF",
-          "SHY",
-          "TLT"
-        ],
-        "sectors": [
-          "Macro and markets",
-          "Fixed income"
+          "Semiconductors",
+          "Quantum technology",
+          "Cybersecurity"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Two-year auction",
-            "value": "11:30 AM ET: 4.864% high yield; 2.47 bid-to-cover."
+            "label": "Regular session",
+            "value": "StockTitan 11:01 AM ET, December 28: -5.42% versus December 24 close."
           },
           {
-            "label": "Five-year auction",
-            "value": "1 PM ET: 4.888% high yield; 2.26 bid-to-cover; indirect bidders 61.4%."
+            "label": "Capital plan",
+            "value": "$100 million US expansion; $50 million quantum investments; approximately $430 million remaining liquidity per company."
           }
         ],
-        "key_finding": "Watch Tuesday's seven-year auction and Wednesday's Fed minutes; softer auction demand is a rate-risk signal, not proof of a sustained funding stress.",
+        "key_finding": "Monitor acquisition terms, share count, cash consumption and commercial milestones; announced capital deployment is not proof of future returns or undervaluation.",
         "sources": [
           {
-            "title": "RTTNews December 28, 1:09 PM ET",
-            "url": "https://www.rttnews.com/3725718/two-five-five-year-note-auctions-attract-below-average-demand.aspx"
+            "title": "SEALSQ investor release, December 28",
+            "url": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy"
           },
           {
-            "title": "Dow Jones December 28, 1:37 PM ET",
-            "url": "https://www.marketscreener.com/news/u-s-treasury-auction-of-5-year-note-shows-signs-of-slightly-weaker-demand-ce7959dbd08afe20"
+            "title": "StockTitan December 28 market live coverage",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
           },
           {
-            "title": "Nasdaq syndication of RTTNews",
-            "url": "https://www.nasdaq.com/articles/two-five-five-year-note-auctions-attract-below-average-demand"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261228-1430-moderna-pullback",
-        "observed_at": "2026-12-28T14:32:00-05:00",
-        "title": "Moderna drops more than 8% despite recent clinical progress",
-        "summary": "Moderna's investor-relations quote showed shares at $228.94, down 8.74%, at 11:32 AM ET. Benzinga reported a sharp pullback after a large annual rally, while StreetInsider reported divergent analyst views following positive propionic acidemia trial results. No new adverse clinical outcome was verified; valuation and profit-taking are possible explanations, not established causes.",
-        "tickers": [
-          "MRNA",
-          "XBI"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Biotechnology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Company quote",
-            "value": "11:32 AM ET: $228.94 (-8.74%), delayed quote."
-          },
-          {
-            "label": "Clinical context",
-            "value": "Recent positive pivotal mRNA-3927 data; analysts disagree on near-term commercial significance."
-          }
-        ],
-        "key_finding": "Monitor company disclosures, oncology regulatory milestones, revenue expectations and whether the decline persists; a large price drop does not establish undervaluation.",
-        "sources": [
-          {
-            "title": "Moderna investor relations stock quote",
-            "url": "https://investors.modernatx.com/stock-info"
-          },
-          {
-            "title": "Benzinga December 28, 12:24 PM ET",
-            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64458366/moderna-stock-moves-lower-whats-happening"
-          },
-          {
-            "title": "StreetInsider December 28, 9:39 AM ET",
-            "url": "https://www.streetinsider.com/Investing/Moderna%2Bshares%2Bslip%2Bas%2Bvaluation%2Bconcerns%2Bweigh/27516296.html"
+            "title": "Investing.com via Yahoo Finance December 28 premarket coverage",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-stock-falls-150m-capital-140510920.html"
           }
         ],
         "status": "new",
