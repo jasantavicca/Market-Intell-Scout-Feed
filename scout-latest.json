@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T14:32:52-05:00",
-  "as_of_et": "December 28, 2026 at 02:32 PM UTC-05:00",
+  "generated_at": "2026-12-28T15:34:39-05:00",
+  "as_of_et": "December 28, 2026 at 03:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1530-sealsq-capital-plan",
+      "observed_at": "2026-12-28T15:34:39-05:00",
+      "title": "SEALSQ declines despite $150 million quantum and US expansion plan",
+      "summary": "SEALSQ announced a 2027 allocation of $100 million for US industrial expansion and $50 million for quantum investments and acquisitions. StockTitan reported LAES down 5.42% at 11:01 AM ET. The company expects approximately $430 million in liquidity after the planned allocation, but describes its growth strategy as predominantly equity-funded, leaving dilution and execution risks.",
+      "tickers": [
+        "LAES"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Quantum technology",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Regular session",
+          "value": "StockTitan 11:01 AM ET, December 28: -5.42% versus December 24 close."
+        },
+        {
+          "label": "Capital plan",
+          "value": "$100 million US expansion; $50 million quantum investments; approximately $430 million remaining liquidity per company."
+        }
+      ],
+      "key_finding": "Monitor acquisition terms, share count, cash consumption and commercial milestones; announced capital deployment is not proof of future returns or undervaluation.",
+      "sources": [
+        {
+          "title": "SEALSQ investor release, December 28",
+          "url": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy"
+        },
+        {
+          "title": "StockTitan December 28 market live coverage",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+        },
+        {
+          "title": "Investing.com via Yahoo Finance December 28 premarket coverage",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-stock-falls-150m-capital-140510920.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1430-hormuz-warning-275",
       "observed_at": "2026-12-28T14:32:52-05:00",
@@ -179,66 +221,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1230-iran-talks-conditions",
-      "observed_at": "2026-12-28T12:30:27-05:00",
-      "title": "Iran conditions direct talks on sanctions and blockade relief; oil little changed",
-      "summary": "Reuters reported Iran's foreign ministry said it would not enter direct US talks without sanctions relief and an end to the naval blockade. Gulf News reported JMIC's December 27 maritime threat assessment remains severe. Brent and WTI were near prior levels at 9:15 AM ET, according to MoneyTimes citing Reuters. No new physical supply loss is established.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Diplomacy",
-          "value": "Reuters 5:22 AM ET: Iran rejects talks absent sanctions relief and an end to the blockade."
-        },
-        {
-          "label": "Oil",
-          "value": "MoneyTimes citing Reuters, 9:15 AM ET: Brent $90.88, WTI $80.97."
-        },
-        {
-          "label": "Energy ETFs",
-          "value": "XLE +0.35% at 11:53 AM ET (Finabase); XOP -0.15% at 11:04 AM ET (Yahoo), non-synchronous."
-        }
-      ],
-      "key_finding": "Monitor confirmed transit and export volumes, changes in sanctions or blockade policy, and sustained futures and energy-equity confirmation; diplomatic conditions do not themselves establish incremental supply losses.",
-      "sources": [
-        {
-          "title": "Reuters December 28 via Investing.com",
-          "url": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322"
-        },
-        {
-          "title": "Reuters via gCaptain",
-          "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/"
-        },
-        {
-          "title": "Gulf News JMIC advisory",
-          "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
-        },
-        {
-          "title": "MoneyTimes December 28 oil",
-          "url": "https://www.moneytimes.com/articles/60849/20261228/oil-holds-near-91-iran-rejects-talks-us-terms-tanker-attacks-continue.htm"
-        },
-        {
-          "title": "Finabase XLE",
-          "url": "https://finabase.io/symbol/xle/history"
-        },
-        {
-          "title": "Yahoo Finance XOP",
-          "url": "https://finance.yahoo.com/quote/XOP/history/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261228-0930-hormuz-late-report"
     }
   ],
-  "last_checked_at": "2026-12-28T14:32:52-05:00",
+  "last_checked_at": "2026-12-28T15:34:39-05:00",
   "last_check_status": "new_findings"
 }
