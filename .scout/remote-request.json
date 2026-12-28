@@ -1,58 +1,114 @@
 {
-  "base": "f7176f4a237ce3fd1d337fbdb64b88862ecf551b",
+  "base": "7ce1b5d0b27418b55bb4664f9509e358f425d0df",
   "sweep": {
-    "slot": "2026-12-28T15:30:00-05:00",
+    "slot": "2026-12-28T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T15:34:09-05:00",
-    "completed_at": "2026-12-28T15:34:39-05:00",
+    "started_at": "2026-12-28T16:30:04-05:00",
+    "completed_at": "2026-12-28T16:30:22-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters and AP chip-export weakness checked; SEALSQ company release and StockTitan 11:01 ET regular-session quote reveal new capital allocation finding not in current feed.",
-      "software_networking": "Arista IR delayed quote $235.01 +0.20% at 14:29 ET; no new material networking catalyst established.",
-      "power_grid": "Eaton Trade Ideas $335.93 +0.19% at 14:46 ET delayed; Vistra ChartExchange $147.04 -1.143% 14:15 ET; no new material grid catalyst established.",
-      "healthcare": "Medicus FDA feedback announcement and Rafael priority review reviewed; Moderna decline already published; no new sufficiently material independently verified healthcare mover established.",
-      "international": "AP Asia Nikkei -0.5%, Kospi -2.1%, Hang Seng -1.3%; Reuters European early technology weakness; existing export-control theme.",
-      "oil_shipping": "AP/Reuters and Rio Times oil reports checked, existing Hormuz tanker incident and sanctions conditions already in feed; no fresh verified physical-flow loss or new Red Sea, MARAD, OFAC, DOE/EIA or inventory development surfaced in targeted search. AP Brent $87.88 -0.4% and IBD WTI about $79.95; differing contract snapshots not directly compared.",
-      "macro_markets": "AP intraday S&P -0.2%, Nasdaq -0.4%, Dow nearly flat; MarketWatch 10-year 5.025%; prior auction finding retained. No new verified macro catalyst."
+      "semiconductors_ai": "Reuters and MarketWatch closing coverage checked; conflicting individual closing moves, no new issuer-specific catalyst established beyond existing export-control story.",
+      "software_networking": "Arista IR 14:29 ET quote +0.20%; reviewed software/networking and cybersecurity news; no fresh material catalyst verified.",
+      "power_grid": "Eaton ChartExchange 14:36 ET +0.176%; Vistra StockAnalysis 09:48 ET -1.16%; reviewed power/grid news, no new material issuer announcement verified.",
+      "healthcare": "RTTNews biotech and SEC/company Rafael filing, Alpha Tau reports reviewed; no material change to already reported approvals or Moderna pullback.",
+      "international": "Business Standard and Moneycontrol India close, Yonhap Korea close and AP Asia coverage checked; India relative resilience and foreign flows noted.",
+      "oil_shipping": "Reviewed UKMTO 275-26 notice reference, Reuters Iran/Hormuz coverage, searched MARAD/Red Sea/OFAC/EIA updates without verified new change, WSJ and FinancialJuice settlement reports; XLE and XOP intraday snapshots. No additional physical-flow loss established.",
+      "macro_markets": "Reuters, AP and MarketWatch closing coverage checked; US markets weaker with conflicting individual stock close figures; existing Treasury auction finding unchanged."
     },
     "items": [
       {
-        "id": "scout-20261228-1530-sealsq-capital-plan",
-        "observed_at": "2026-12-28T15:34:39-05:00",
-        "title": "SEALSQ declines despite $150 million quantum and US expansion plan",
-        "summary": "SEALSQ announced a 2027 allocation of $100 million for US industrial expansion and $50 million for quantum investments and acquisitions. StockTitan reported LAES down 5.42% at 11:01 AM ET. The company expects approximately $430 million in liquidity after the planned allocation, but describes its growth strategy as predominantly equity-funded, leaving dilution and execution risks.",
+        "id": "scout-20261228-1630-oil-settlement",
+        "observed_at": "2026-12-28T16:30:22-05:00",
+        "title": "Oil settles lower despite continuing maritime risk",
+        "summary": "December 28 futures settlement reports put Brent at $90.15, down 0.72%, and WTI at $79.89, down 1.29%. The initial geopolitical price reaction faded. Afternoon XLE and XOP snapshots were mixed, and no additional physical supply loss was verified. Thin holiday trading may amplify moves.",
         "tickers": [
-          "LAES"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "Quantum technology",
-          "Cybersecurity"
+          "Oil and energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Regular session",
-            "value": "StockTitan 11:01 AM ET, December 28: -5.42% versus December 24 close."
+            "label": "Futures settlement",
+            "value": "December 28: Brent $90.15 (-0.72%); WTI $79.89 (-1.29%), per FinancialJuice 2:53 PM ET and WSJ."
           },
           {
-            "label": "Capital plan",
-            "value": "$100 million US expansion; $50 million quantum investments; approximately $430 million remaining liquidity per company."
+            "label": "Energy equities, intraday",
+            "value": "XLE $62.26 (+0.29%) at 2:23 PM ET; XOP $164.34 (-0.35%) at 3:20 PM ET; non-synchronous."
           }
         ],
-        "key_finding": "Monitor acquisition terms, share count, cash consumption and commercial milestones; announced capital deployment is not proof of future returns or undervaluation.",
+        "key_finding": "Crude prices did not confirm a new supply shock; monitor verified Hormuz export flows, freight, insurance and inventory data before interpreting maritime alerts as physical shortages.",
         "sources": [
           {
-            "title": "SEALSQ investor release, December 28",
-            "url": "https://www.sealsq.com/investors/news-releases/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy"
+            "title": "Wall Street Journal December 28 oil settlement",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff"
           },
           {
-            "title": "StockTitan December 28 market live coverage",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+            "title": "FinancialJuice December 28 futures settlements",
+            "url": "https://beta.financialjuice.com/news/0zqXNM/brent-crude-futures-settle-at-90-15-bbl-down-65-cents-0-72"
           },
           {
-            "title": "Investing.com via Yahoo Finance December 28 premarket coverage",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-stock-falls-150m-capital-140510920.html"
+            "title": "Yahoo Finance XLE intraday quote",
+            "url": "https://finance.yahoo.com/quote/XLE/history/?p=XLE"
+          },
+          {
+            "title": "FinancialContent XOP intraday quote",
+            "url": "https://www.financialcontent.com/quote/NY%3AXOP/historical"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261228-1430-hormuz-warning-275"
+      },
+      {
+        "id": "scout-20261228-1630-india-relative-resilience",
+        "observed_at": "2026-12-28T16:30:22-05:00",
+        "title": "India equities recover as South Korean market falls on chip concerns",
+        "summary": "India's Nifty 50 rose 0.44% and Sensex gained 0.41% at Monday's close, recovering from early weakness as bank and realty shares advanced. South Korea's KOSPI fell 2.05% amid chip-export concerns. Financial Express reported net foreign institutional purchases of approximately 1,298 crore rupees in India, but small-cap breadth remained weak.",
+        "tickers": [
+          "FLIN",
+          "INDA",
+          "EWY"
+        ],
+        "sectors": [
+          "International markets",
+          "India",
+          "Semiconductors"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "India December 28 close",
+            "value": "Nifty 50 25,390.65 (+0.44%); Sensex 82,519.08 (+0.41%)."
+          },
+          {
+            "label": "South Korea December 28 close",
+            "value": "KOSPI 5,139.09 (-2.05%)."
+          },
+          {
+            "label": "Foreign institutional flows",
+            "value": "Financial Express reported net purchases of INR 1,297.94 crore."
+          }
+        ],
+        "key_finding": "Relative resilience warrants monitoring, not a conclusion of lasting rotation; watch foreign flows, currency, crude costs, earnings and breadth.",
+        "sources": [
+          {
+            "title": "Business Standard India market close",
+            "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+          },
+          {
+            "title": "Moneycontrol India close",
+            "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-28-12-2026-liveblog-alpha-liveblog-14112078.html"
+          },
+          {
+            "title": "Yonhap Korea market close",
+            "url": "https://en.yna.co.kr/view/AEN20261228006152320"
+          },
+          {
+            "title": "Financial Express India flows",
+            "url": "https://www.financialexpress.com/market/fiis-net-buy-rs-1298-crore-diis-sell-rs-442-crore-amid-cautious-year-end-trade-4420880/"
           }
         ],
         "status": "new",
