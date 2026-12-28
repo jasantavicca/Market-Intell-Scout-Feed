@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "2e4acff109b24b679e54c434b35e1bff",
+  "started_at": "2026-12-28T10:30:00-05:00",
+  "completed_at": "2026-12-28T10:30:17-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "0eea7eec07b846bcc1cc0e060a09ebb69e477216",
+  "feed_blob_sha": "1c75117076686eb25337674d549352f376577564",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-1030-hbm4e-dislocation",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "final_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261228-1030-travel-disruption",
+      "url": "https://stockanalysis.com/news/cruise-airline-stocks-fall-cuba-strike/",
+      "final_url": "https://stockanalysis.com/news/cruise-airline-stocks-fall-cuba-strike/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261228-1030-alpha-tau-israel",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026",
+      "final_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
