@@ -1,8 +1,104 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T10:30:17-05:00",
-  "as_of_et": "December 28, 2026 at 10:30 AM UTC-05:00",
+  "generated_at": "2026-12-28T12:30:27-05:00",
+  "as_of_et": "December 28, 2026 at 12:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1230-iran-talks-conditions",
+      "observed_at": "2026-12-28T12:30:27-05:00",
+      "title": "Iran conditions direct talks on sanctions and blockade relief; oil little changed",
+      "summary": "Reuters reported Iran's foreign ministry said it would not enter direct US talks without sanctions relief and an end to the naval blockade. Gulf News reported JMIC's December 27 maritime threat assessment remains severe. Brent and WTI were near prior levels at 9:15 AM ET, according to MoneyTimes citing Reuters. No new physical supply loss is established.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Diplomacy",
+          "value": "Reuters 5:22 AM ET: Iran rejects talks absent sanctions relief and an end to the blockade."
+        },
+        {
+          "label": "Oil",
+          "value": "MoneyTimes citing Reuters, 9:15 AM ET: Brent $90.88, WTI $80.97."
+        },
+        {
+          "label": "Energy ETFs",
+          "value": "XLE +0.35% at 11:53 AM ET (Finabase); XOP -0.15% at 11:04 AM ET (Yahoo), non-synchronous."
+        }
+      ],
+      "key_finding": "Monitor confirmed transit and export volumes, changes in sanctions or blockade policy, and sustained futures and energy-equity confirmation; diplomatic conditions do not themselves establish incremental supply losses.",
+      "sources": [
+        {
+          "title": "Reuters December 28 via Investing.com",
+          "url": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322"
+        },
+        {
+          "title": "Reuters via gCaptain",
+          "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/"
+        },
+        {
+          "title": "Gulf News JMIC advisory",
+          "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+        },
+        {
+          "title": "MoneyTimes December 28 oil",
+          "url": "https://www.moneytimes.com/articles/60849/20261228/oil-holds-near-91-iran-rejects-talks-us-terms-tanker-attacks-continue.htm"
+        },
+        {
+          "title": "Finabase XLE",
+          "url": "https://finabase.io/symbol/xle/history"
+        },
+        {
+          "title": "Yahoo Finance XOP",
+          "url": "https://finance.yahoo.com/quote/XOP/history/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261228-0930-hormuz-late-report"
+    },
+    {
+      "id": "scout-20261228-1230-manufacturing-mixed",
+      "observed_at": "2026-12-28T12:30:27-05:00",
+      "title": "Dallas Fed survey shows weaker sentiment but faster factory output",
+      "summary": "December Texas manufacturing general business activity dropped to -1.9 from +6.8 in November, while production accelerated to 20.2 from 4.4 and new orders improved to 5.1 from -1.0. The Dallas Fed reported stronger raw-material price pressure. This is a mixed regional signal, not evidence of a nationwide manufacturing contraction.",
+      "tickers": [
+        "XLI",
+        "IWM"
+      ],
+      "sectors": [
+        "Macro and markets",
+        "Industrials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "10:30 AM ET release",
+          "value": "General business activity -1.9 vs +6.8; production 20.2 vs 4.4."
+        },
+        {
+          "label": "Input prices",
+          "value": "Raw-material prices index 45.8 vs 41.7; finished-goods prices index 25.7 vs 29.4."
+        }
+      ],
+      "key_finding": "Watch national manufacturing surveys, input costs, orders and Wednesday's Fed minutes; regional activity and sentiment can diverge.",
+      "sources": [
+        {
+          "title": "Federal Reserve Bank of Dallas December survey",
+          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
+        },
+        {
+          "title": "Dow Jones 11:01 AM ET via MarketScreener",
+          "url": "https://www.marketscreener.com/news/texas-factory-business-activity-fell-in-december-ce7959dbd180f524"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1030-hbm4e-dislocation",
       "observed_at": "2026-12-28T10:30:17-05:00",
@@ -133,98 +229,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-0930-hormuz-late-report",
-      "observed_at": "2026-12-28T09:30:26-05:00",
-      "title": "UKMTO issues additional late-reported Hormuz tanker warning",
-      "summary": "UKMTO warning 274-26, issued December 28, describes a separate December 26 outbound tanker incident. The crew was safe, the vessel continued its voyage and no environmental impact was reported. Reuters reported oil near prior settlement after a brief geopolitical spike. The new warning adds evidence of maritime risk, not verified incremental supply loss.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "New warning",
-          "value": "274-26 issued Dec 28; incident occurred Dec 26, not a fresh attack today."
-        },
-        {
-          "label": "Futures",
-          "value": "Reuters at 6:09 AM ET: Brent $90.63 (-0.19%); WTI $80.97 (+0.05%)."
-        }
-      ],
-      "key_finding": "Monitor actual transit and export loadings, insurance and freight costs, and the US-Iran diplomatic response. The new report does not establish an outage.",
-      "sources": [
-        {
-          "title": "UKMTO warning 274-26 reproduced by Defcon Level",
-          "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
-        },
-        {
-          "title": "UKMTO original warning 274-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_274-26.pdf?rev=e61f9cb7ae6741998ec5640bf7297080"
-        },
-        {
-          "title": "Reuters December 28 oil market report",
-          "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261227-1830-hormuz-273"
-    },
-    {
-      "id": "scout-20261228-0930-cuba-risk-off",
-      "observed_at": "2026-12-28T09:30:26-05:00",
-      "title": "US strikes Cuba; equity futures weaken while oil pares spike",
-      "summary": "The US announced military action against Cuba on December 28, adding geopolitical uncertainty to existing chip-policy concerns. Reuters and Business Insider reported weaker US futures; Reuters also reported that oil gave back most of its initial spike. The market reaction does not establish a persistent energy supply disruption or isolated causal impact from Cuba.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "XLE"
-      ],
-      "sectors": [
-        "Macro and markets",
-        "Oil and energy",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket",
-          "value": "Business Insider shortly after 5:30 AM ET: Nasdaq futures -0.93%, S&P 500 -0.5%, Dow -0.29%."
-        },
-        {
-          "label": "Oil",
-          "value": "Reuters at 6:09 AM ET: Brent $90.63, WTI $80.97; little changed from prior settlement."
-        }
-      ],
-      "key_finding": "Watch cash-market breadth, risk premiums, any further official developments and oil supply indicators. Existing AI concerns and thin year-end liquidity complicate attribution.",
-      "sources": [
-        {
-          "title": "Reuters December 28 futures report",
-          "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
-        },
-        {
-          "title": "Business Insider December 28 market report",
-          "url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12"
-        },
-        {
-          "title": "Associated Press December 28 live coverage",
-          "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
-        },
-        {
-          "title": "Reuters oil market update",
-          "url": "https://ca.marketscreener.com/news/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-ce7959dbdc80f626"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T10:30:17-05:00",
+  "last_checked_at": "2026-12-28T12:30:27-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "3b580889b9534b23a282e9a4c06d0fd8",
+  "started_at": "2026-12-28T12:30:04-05:00",
+  "completed_at": "2026-12-28T12:30:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "7a16e5e716048ce1b18ab4330e33be256dbc136a",
+  "feed_blob_sha": "5b1662031d5f2327278959749db6be0fc366e3dc",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-1230-iran-talks-conditions",
+      "url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+      "final_url": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261228-1230-manufacturing-mixed",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+      "final_url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
