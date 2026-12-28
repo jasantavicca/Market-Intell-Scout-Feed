@@ -1,122 +1,109 @@
 {
-  "base": "94621335f63ec76946aac321c2b39544d21a492a",
+  "base": "6dc21c0874d8b206da6640974bc9a5a327ceed6c",
   "sweep": {
-    "slot": "2026-12-28T07:30:00-05:00",
+    "slot": "2026-12-28T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T07:30:03-05:00",
-    "completed_at": "2026-12-28T07:30:33-05:00",
+    "started_at": "2026-12-28T08:30:08-05:00",
+    "completed_at": "2026-12-28T08:30:34-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters 06:41 ET futures and premarket chip moves; Investing.com 06:32 ET chip quotes; AP policy implications; FT OpenAI report and supplier exposure.",
-      "software_networking": "Reuters Mistral sandbox disclosure, premarket hyperscaler weakness, and FT/Stocktwits cloud supplier news; no separate verified listed-networking catalyst identified.",
-      "power_grid": "Checked PJM official capacity auction (Dec 22, not new), current utility/grid coverage and ERCOT Dec 22 curtailment coverage; no new dated material issuer catalyst verified.",
-      "healthcare": "Checked RTTNews biotech/FDA headlines and Santhera Dec 28 release on Japanese orphan designation dated Dec 24; no broad watch-list mover verified.",
-      "international": "Reuters Asia KOSPI/Nikkei weakness, yen five-month low, India market coverage, AP China export-policy risks, and Reuters rare-earth countermeasure reporting.",
-      "oil_shipping": "Checked MARAD active advisory, UKMTO/JMIC weekend warning reporting and Red Sea coverage, Reuters Brent/WTI and Iran diplomacy, EIA release schedule and prior inventory context; no new verified incremental physical-flow loss or outsized oil move. No fresh confirmed SPR, OFAC, rig-count, CFTC or OPEC catalyst found in search.",
-      "macro_markets": "Reuters 06:41 ET S&P/Nasdaq/Dow futures, rates and year-end liquidity, Cuba strikes and geopolitical risk; premarket rare-earth relative strength."
+      "semiconductors_ai": "Singapore police charges, Reuters/AP corroboration, US chip premarket and rare-earth divergence; reviewed existing cloud counterparty alert.",
+      "software_networking": "Reviewed Benzinga/Yahoo and Briefing.com premarket reports including SMCI dilution concern, NET -2.9%, ZS -2.0%; no independently verified separate networking catalyst.",
+      "power_grid": "PJM Dec 22 capacity deficit and ERCOT December notices remain relevant but not fresh; checked current grid coverage.",
+      "healthcare": "Rafael Holdings December 28 7 AM release and SEC 8-K: priority review, June 28 2027 goal date; primary endpoint missed; no reliable premarket quote found.",
+      "international": "Reuters India close +0.44% Nifty, +0.41% Sensex, Reuters/AP Asian chip weakness; Singapore enforcement.",
+      "oil_shipping": "Reviewed active MARAD Hormuz/Red Sea advisories, Dec 27 JMIC and UKMTO reporting, Reuters Brent/WTI and Iran talks, EIA release calendar and searched for new SPR/OFAC, refinery, pipeline, CFTC, rig count and OPEC developments; no new quantified physical flow loss verified.",
+      "macro_markets": "Reuters, AP and Investing.com premarket futures, dollar/yen, geopolitical developments and thin year-end liquidity; prior chip and Cuba risks remain."
     },
     "items": [
       {
-        "id": "scout-20261228-0730-us-chip-premarket",
-        "observed_at": "2026-12-28T07:30:33-05:00",
-        "title": "US chip shares slide while rare-earth miners rally before Monday open",
-        "summary": "US semiconductor weakness spread to premarket trading Monday as tighter China export controls loom. Reuters reported Nvidia and Intel down 2.7%, Micron down 3.3%, and rare-earth miners gaining on possible Chinese retaliation. Investing.com independently reported similar chip declines. Nasdaq-100 futures were down 1.01% at 6:41 AM ET. Proposed retaliation remains unconfirmed; geopolitical risk and thin holiday liquidity also complicate attribution.",
+        "id": "scout-20261228-0830-singapore-chip-enforcement",
+        "observed_at": "2026-12-28T08:30:34-05:00",
+        "title": "Singapore charges cloud company over alleged $162 million Nvidia-server transfers",
+        "summary": "Singapore police announced two charges against Megaspeed on December 28 over alleged unlawful transfers of 576 Nvidia-chip servers worth approximately $161.84 million. Reuters and AP corroborated the charges. The case adds concrete enforcement risk to the already pressured semiconductor distribution channel. Nvidia is not accused in the Singapore charges, which do not themselves concern US export-control violations.",
         "tickers": [
           "NVDA",
-          "AMD",
-          "MU",
-          "INTC",
-          "AVGO",
-          "SMH",
-          "MP",
-          "USAR",
-          "CRML"
+          "DELL",
+          "SMH"
         ],
         "sectors": [
           "Semiconductors",
-          "AI infrastructure",
-          "Critical minerals"
+          "AI infrastructure"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "US premarket",
-            "value": "Reuters Dec 28: NVDA and INTC -2.7%, MU -3.3%; Investing.com 06:32 ET: AMD -2.6%, AVGO -1%."
+            "label": "Official announcement",
+            "value": "Singapore Police Force, Dec 28, 10:20 AM local time: 576 servers valued at approximately US$161.84 million; allegations remain pending."
           },
           {
-            "label": "Relative strength",
-            "value": "Reuters: MP +3.1%, CRML +10.5%, USAR +9.1% premarket; single-origin quotes."
-          },
-          {
-            "label": "Futures",
-            "value": "06:41 AM ET: Nasdaq-100 -1.01%, S&P 500 -0.55%."
+            "label": "Premarket context",
+            "value": "Briefing.com at 6:30 AM ET: NVDA -2.6%; broader chip-policy and macro risks also present."
           }
         ],
-        "key_finding": "Watch cash-market breadth, enacted export rules, actual Chinese rare-earth measures and company guidance. Premarket pricing shows divergence but does not quantify lost sales or new mining revenue.",
+        "key_finding": "Watch distributor compliance, US licensing enforcement, customer disclosures and cash-market reaction. No isolated price impact or change to Nvidia revenue guidance established.",
         "sources": [
           {
-            "title": "Reuters via StreetInsider, Dec 28 premarket",
-            "url": "https://www.streetinsider.com/Reuters/US%2Bstock%2Bfutures%2Bdip%2Bas%2BChina%2Bchip%2Bcurbs%2C%2Bstrikes%2Bon%2BCuba%2Bweigh/27515129.html"
+            "title": "Singapore Police Force Dec 28 statement",
+            "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
           },
           {
-            "title": "Investing.com Dec 28 chip shares",
-            "url": "https://ca.investing.com/news/stock-market-news/chip-shares-fall-as-strict-new-us-chip-export-curbs-loom-5029337"
+            "title": "Associated Press Dec 28",
+            "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2"
           },
           {
-            "title": "Reuters via MarketScreener Dec 28",
-            "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
-          },
-          {
-            "title": "AP chip export policy implications",
-            "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261227-2030-korea-chip-reopening"
-      },
-      {
-        "id": "scout-20261228-0730-cloud-counterparty",
-        "observed_at": "2026-12-28T07:30:33-05:00",
-        "title": "AI cloud suppliers fall on report of OpenAI revenue target shortfall",
-        "summary": "The Financial Times reported that OpenAI missed internal fourth-quarter targets amid slowing revenue growth and substantial infrastructure commitments. Stocktwits and FinanceFeeds reported premarket declines in CoreWeave, Nebius and Oracle. These observations raise counterparty and capital-spending risks for AI infrastructure suppliers, but the reported private-company metrics are not independently confirmed and no contract cancellation has been announced in the reviewed sources.",
-        "tickers": [
-          "CRWV",
-          "NBIS",
-          "ORCL",
-          "MSFT"
-        ],
-        "sectors": [
-          "AI infrastructure",
-          "Cloud computing"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Catalyst",
-            "value": "Financial Times Dec 28 report, citing people familiar with private-company results; not independently verified."
-          },
-          {
-            "label": "Premarket",
-            "value": "Stocktwits report published 04:04 ET: CRWV -5.6%, NBIS -5.1%, ORCL -3.6%; FinanceFeeds reports comparable declines."
-          }
-        ],
-        "key_finding": "Monitor supplier disclosures, contract execution, financing costs, customer diversification and cash conversion. Premarket moves and reported internal targets do not establish a cancellation or revised supplier guidance.",
-        "sources": [
-          {
-            "title": "Financial Times Dec 28 OpenAI report",
-            "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
-          },
-          {
-            "title": "Stocktwits via Yahoo Finance Dec 28",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html"
-          },
-          {
-            "title": "FinanceFeeds Dec 28 cloud supplier premarket quotes",
-            "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
+            "title": "Reuters Dec 28 via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
           }
         ],
         "status": "new",
         "supersedes": null
+      },
+      {
+        "id": "scout-20261228-0830-chip-mineral-divergence",
+        "observed_at": "2026-12-28T08:30:34-05:00",
+        "title": "Rare-earth miners buck premarket semiconductor weakness",
+        "summary": "US-listed critical-mineral shares gained before Monday's open while chipmakers fell amid impending US export restrictions and potential Chinese countermeasures. Crypto Briefing reported CRML up 10.9%, USAR 8.2%, UUUU 6.2% and MP 3.0%; Investing.com and Reuters also reported the divergence. The gains reflect expectations rather than verified new Chinese restrictions or new supplier revenue.",
+        "tickers": [
+          "CRML",
+          "USAR",
+          "UUUU",
+          "MP",
+          "NVDA",
+          "SMH"
+        ],
+        "sectors": [
+          "Critical minerals",
+          "Semiconductors"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Premarket report",
+            "value": "Crypto Briefing 6:41 AM ET: CRML +10.9%, USAR +8.2%, UUUU +6.2%, MP +3.0%."
+          },
+          {
+            "label": "Chip context",
+            "value": "Briefing.com 6:30 AM ET: NVDA -2.6%, AMD -2.5%."
+          }
+        ],
+        "key_finding": "Monitor actual Chinese policy, domestic production capacity, cash-market follow-through and company disclosures; holiday liquidity may exaggerate moves.",
+        "sources": [
+          {
+            "title": "Crypto Briefing Dec 28",
+            "url": "https://cryptobriefing.com/rare-earth-stocks-rise-trump-ai-chip-bill/"
+          },
+          {
+            "title": "Investing.com Dec 28 premarket movers",
+            "url": "https://uk.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5052513"
+          },
+          {
+            "title": "Reuters Dec 28 via MarketScreener",
+            "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261227-2030-korea-chip-reopening"
       }
     ]
   }
