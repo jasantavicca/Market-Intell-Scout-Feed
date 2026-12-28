@@ -4,7 +4,7 @@
     "slot": "2026-12-28T14:30:00-05:00",
     "operator": "chatgpt",
     "started_at": "2026-12-28T14:31:14-05:00",
-    "completed_at": "2026-12-28T14:32:00-05:00",
+    "completed_at": "2026-12-28T14:32:52-05:00",
     "incident": null,
     "coverage": {
       "semiconductors_ai": "Reuters 10:33 ET chip index -1.1%; WiseView 12:45 ET Dell -4.82%, Supermicro -4.14%; existing export-control theme, no verified fresh policy change.",
@@ -12,10 +12,60 @@
       "power_grid": "Eaton $335.49 (+0.063%) at 13:31 ET (ChartExchange); Vistra opening quote -0.63%, no fresh material power catalyst identified.",
       "healthcare": "Moderna company stock quote and Benzinga midday commentary show outsized decline; clinical and valuation context reviewed.",
       "international": "AP and Yonhap reported Asian declines amid existing chip-control theme; Shanghai closed -0.11%; Reuters reported early European tech weakness.",
-      "oil_shipping": "Reuters oil and diplomatic reports, WSJ later reversal, UKMTO alert page checked (dynamic incident list unavailable); XLE +0.32% 13:37 ET and XOP -0.34% 13:12 ET. No fresh verified physical flow loss; conflicting Brent contract levels not directly compared. No fresh inventory or sanctions change verified.",
+      "oil_shipping": "Reuters oil and diplomatic reports, WSJ later reversal, UKMTO alert page checked (dynamic incident list unavailable); XLE +0.32% 13:37 ET and XOP -0.34% 13:12 ET. No fresh verified physical flow loss; conflicting Brent contract levels not directly compared. No fresh inventory or sanctions change verified. Follow-up UKMTO warning 275-26 reproduced by Defcon Level and Reuters via Dawn: separate December 28 outbound tanker incident, one crew member injured, vessel continued; no new quantified supply loss.",
       "macro_markets": "Barron's 1 PM volume below averages; Dow Jones and RTTNews report softer two- and five-year Treasury auction demand."
     },
     "items": [
+      {
+        "id": "scout-20261228-1430-hormuz-warning-275",
+        "observed_at": "2026-12-28T14:32:52-05:00",
+        "title": "New Hormuz tanker incident reported; vessel continues voyage",
+        "summary": "UKMTO warning 275-26 reported a separate December 28 incident involving an outbound tanker in the Strait of Hormuz. One crew member was reported injured; the vessel continued under its own power and no environmental impact was reported. Reuters and other reproductions trace to the same UKMTO report. No incremental physical oil supply loss has been established.",
+        "tickers": [
+          "XLE",
+          "XOP"
+        ],
+        "sectors": [
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Maritime warning",
+            "value": "UKMTO 275-26, December 28; time-late vessel-master report."
+          },
+          {
+            "label": "Energy equity snapshot",
+            "value": "XLE +0.32% at 1:37 PM ET; XOP -0.34% at 1:12 PM ET (non-synchronous)."
+          }
+        ],
+        "key_finding": "Monitor confirmed export flows, freight and insurance costs, and sustained crude and energy-equity confirmation; the reported incident does not establish an incremental supply loss.",
+        "sources": [
+          {
+            "title": "Reuters via Dawn, December 28",
+            "url": "https://www.dawn.com/news/2054377"
+          },
+          {
+            "title": "UKMTO warning 275-26 reproduced by Defcon Level",
+            "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-projectile-east-of-kumzar-oman"
+          },
+          {
+            "title": "Maritime Security Map, UKMTO 275-26",
+            "url": "https://security.myseatime.app/incidents/b2dbd3b3a3/"
+          },
+          {
+            "title": "XLE quote, Twelve Data",
+            "url": "https://twelvedata.com/markets/776406/etf/nyse/xle/historical-data"
+          },
+          {
+            "title": "XOP quote, Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/XOP/history/"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261228-1230-iran-talks-conditions"
+      },
       {
         "id": "scout-20261228-1430-treasury-auction-demand",
         "observed_at": "2026-12-28T14:32:00-05:00",
