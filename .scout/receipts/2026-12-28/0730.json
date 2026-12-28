@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "20d8a1e7f9c84f909b90fc01cd6f9ac1",
+  "started_at": "2026-12-28T07:30:03-05:00",
+  "completed_at": "2026-12-28T07:30:33-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "94621335f63ec76946aac321c2b39544d21a492a",
+  "feed_blob_sha": "ec28bb34cbd189353a3584adef1a2a7aa38353a6",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-0730-cloud-counterparty",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html",
+      "final_url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261228-0730-us-chip-premarket",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

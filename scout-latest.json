@@ -1,8 +1,52 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-27T20:34:56-05:00",
-  "as_of_et": "December 27, 2026 at 08:34 PM UTC-05:00",
+  "generated_at": "2026-12-28T07:30:33-05:00",
+  "as_of_et": "December 28, 2026 at 07:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-0730-cloud-counterparty",
+      "observed_at": "2026-12-28T07:30:33-05:00",
+      "title": "AI cloud suppliers fall on report of OpenAI revenue target shortfall",
+      "summary": "The Financial Times reported that OpenAI missed internal fourth-quarter targets amid slowing revenue growth and substantial infrastructure commitments. Stocktwits and FinanceFeeds reported premarket declines in CoreWeave, Nebius and Oracle. These observations raise counterparty and capital-spending risks for AI infrastructure suppliers, but the reported private-company metrics are not independently confirmed and no contract cancellation has been announced in the reviewed sources.",
+      "tickers": [
+        "CRWV",
+        "NBIS",
+        "ORCL",
+        "MSFT"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Cloud computing"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Catalyst",
+          "value": "Financial Times Dec 28 report, citing people familiar with private-company results; not independently verified."
+        },
+        {
+          "label": "Premarket",
+          "value": "Stocktwits report published 04:04 ET: CRWV -5.6%, NBIS -5.1%, ORCL -3.6%; FinanceFeeds reports comparable declines."
+        }
+      ],
+      "key_finding": "Monitor supplier disclosures, contract execution, financing costs, customer diversification and cash conversion. Premarket moves and reported internal targets do not establish a cancellation or revised supplier guidance.",
+      "sources": [
+        {
+          "title": "Financial Times Dec 28 OpenAI report",
+          "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
+        },
+        {
+          "title": "Stocktwits via Yahoo Finance Dec 28",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html"
+        },
+        {
+          "title": "FinanceFeeds Dec 28 cloud supplier premarket quotes",
+          "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261227-2030-korea-chip-reopening",
       "observed_at": "2026-12-27T20:34:56-05:00",
@@ -211,58 +255,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261227-0730-ukmto-tanker-warnings",
-      "observed_at": "2026-12-27T07:31:16-05:00",
-      "title": "Two new UKMTO tanker warnings raise oil shipping risk ahead of futures reopening",
-      "summary": "UKMTO warnings 271-26 and 272-26, released December 27, relay vessel-master reports of separate projectile strikes on December 25–26 in the Gulf and Strait of Hormuz. Both crews were safe; one tanker continued its voyage. Separately, Iranian forces claimed further mine strikes Sunday, without independent verification. No quantified incremental oil supply loss or fresh market price reaction is established.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "UKMTO warnings",
-          "value": "Two newly disclosed vessel-master reports; one is a late report of a December 25 incident."
-        },
-        {
-          "label": "Physical flows",
-          "value": "No environmental impact reported; one vessel continued its voyage. Cargo loss and export impact unverified."
-        },
-        {
-          "label": "Market confirmation",
-          "value": "US futures reopen Sunday evening; no fresh regular-session price reaction."
-        }
-      ],
-      "key_finding": "Monitor verified export loadings, vessel delays, freight and insurance costs, and Brent/WTI at reopening. UKMTO warnings reinforce transit risk but do not establish a new supply outage; Iranian mine claims remain unverified.",
-      "sources": [
-        {
-          "title": "Al Jazeera December 27 reporting on UKMTO warning and Iranian claims",
-          "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
-        },
-        {
-          "title": "UKMTO 271-26 warning reproduced December 27",
-          "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-struck-by-unknown-projectile-northeast-of-jubail-saudi-arabia"
-        },
-        {
-          "title": "UKMTO 272-26 warning reproduced December 27",
-          "url": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
-        },
-        {
-          "title": "Iran International December 27 Iranian navy claims",
-          "url": "https://www.iranintl.com/en/202612273644"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-27T20:34:56-05:00",
+  "last_checked_at": "2026-12-28T07:30:33-05:00",
   "last_check_status": "new_findings"
 }
