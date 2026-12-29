@@ -1,118 +1,70 @@
 {
-  "base": "8b28e26ecd31032a4caf6543ca071d84f68d4278",
+  "base": "a0014cee1a31aa82fb059c7ba92a153b8bec003b",
   "sweep": {
-    "slot": "2026-12-29T13:30:00-05:00",
+    "slot": "2026-12-29T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T13:30:03-05:00",
-    "completed_at": "2026-12-29T13:30:19-05:00",
+    "started_at": "2026-12-29T14:30:03-05:00",
+    "completed_at": "2026-12-29T14:30:15-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP, MarketWatch and Reuters on US chip export restrictions, semiconductor weakness and relative cybersecurity strength; no additional confirmed export order.",
-      "software_networking": "Reviewed February 9 AI testimony reporting from AP and Politico, MarketWatch sector response and Okta issuer earnings.",
-      "power_grid": "Reviewed PJM December 22 capacity release, Vistra filing and December 29 FERC review coverage; no fresh verified capacity award.",
-      "healthcare": "Reviewed midday Moderna rebound and December 24 issuer trial release; conflicting quote snapshots treated as indicative.",
-      "international": "Reviewed Reuters European market report and WSJ Asian chip-led gains; no new material ADR catalyst identified.",
-      "oil_shipping": "Reviewed Reuters, WSJ, MARAD alerts and Gulf tanker developments; earlier attacks already covered, no new verified physical loss. API inventories due later.",
-      "macro_markets": "Reviewed midday breadth, yields and Treasury Fiscal Data; seven-year auction results not yet available in checked sources."
+      "semiconductors_ai": "Reviewed AP, WSJ and 12:42 PM NQPulse semiconductor snapshot; continued chip weakness and existing export-control risk, no new confirmed order.",
+      "software_networking": "Reviewed midday NQPulse cybersecurity and networking moves, AP and prior published cybersecurity rotation; no distinct fresh catalyst.",
+      "power_grid": "Reviewed PJM December 29 year-end planning review projecting 85 GW of peak growth over 15 years; retrospective, no new capacity award identified.",
+      "healthcare": "Reviewed RTTNews 1:17 PM biotech movers and AP Moderna update; speculative low-float moves and existing Moderna item, no new sufficiently supported catalyst.",
+      "international": "Reviewed WSJ Asian chip-led gains, BNY Europe pre-open and European market wrap; no new material ADR catalyst.",
+      "oil_shipping": "Reviewed Reuters 12:22 PM Brent and WTI decline, UKMTO-related reporting and MARAD alerts; no fresh verified physical interruption; API/EIA inventory reports pending.",
+      "macro_markets": "Reviewed Dow Jones, RTTNews, MarketWatch and Treasury Fiscal Data auction information; new seven-year auction results and muted post-auction yield response."
     },
     "items": [
       {
-        "id": "scout-20261229-1330-cybersecurity-rotation",
-        "observed_at": "2026-12-29T13:30:19-05:00",
-        "title": "Cybersecurity shares outperform as AI oversight hearing announced",
-        "summary": "AP and Politico reported that five AI company leaders are expected to testify on February 9. MarketWatch reported the cybersecurity ETF gaining 2% while the PHLX Semiconductor Index fell 1.4%; InsiderFinance showed Okta up 3.98% at 12:19 PM ET. Okta's December 1 results showed 12% revenue growth and $225 million free cash flow. The hearing is not enacted regulation.",
+        "id": "scout-20261229-1430-seven-year-auction",
+        "observed_at": "2026-12-29T14:30:15-05:00",
+        "title": "Seven-year Treasury auction draws weak demand; yield reaction fades",
+        "summary": "The December 29 $44 billion seven-year Treasury offering cleared at 4.985%, versus 4.708% last month. Bid coverage fell to 2.30 from 2.43 and indirect bidders took 50.5% versus 58.2%. Dow Jones and RTTNews reported weak demand; MarketWatch reported the ten-year yield briefly rising after the auction before returning near 5.06%. Holiday liquidity may exaggerate auction weakness.",
         "tickers": [
-          "OKTA",
-          "HACK",
-          "SMH",
-          "CRWD"
+          "IEF",
+          "TLT",
+          "QQQ",
+          "XLU"
         ],
         "sectors": [
-          "Cybersecurity",
-          "Software",
-          "AI infrastructure"
+          "Macro",
+          "Rates",
+          "AI infrastructure",
+          "Utilities"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "12:19 PM ET market snapshot",
-            "value": "OKTA +3.98% to $240.17 (InsiderFinance)."
+            "label": "Seven-year auction",
+            "value": "4.985% high yield; 2.30 bid-to-cover versus 2.43 prior."
           },
           {
-            "label": "MarketWatch intraday",
-            "value": "Cybersecurity ETF +2%; PHLX Semiconductor Index -1.4%."
+            "label": "Auction demand",
+            "value": "Indirect bidders 50.5% versus 58.2% prior; approximately 1.4 basis-point tail."
           },
           {
-            "label": "Okta Q3 FY2027",
-            "value": "Revenue $834M (+12% YoY); RPO +17%; free cash flow $225M."
+            "label": "Post-auction market",
+            "value": "Ten-year yield briefly 5.0713%, then 5.062% (MarketWatch)."
           }
         ],
-        "key_finding": "Monitor hearing agenda, actual legislative language, identity-security bookings and cash conversion. Relative strength may reflect rotation in thin holiday trading rather than new contract demand.",
+        "key_finding": "Monitor December 30 Fed minutes and January auctions for evidence of persistent financing pressure; a weak year-end sale alone does not establish a lasting decline in foreign demand.",
         "sources": [
           {
-            "title": "AP December 29 AI testimony report",
-            "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0"
+            "title": "Dow Jones December 29 auction report",
+            "url": "https://www.marketscreener.com/news/u-s-7-year-treasury-auction-draws-weaker-than-expected-demand-ce7959d8dd8af422"
           },
           {
-            "title": "Politico December 29 hearing report",
-            "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229"
+            "title": "RTTNews December 29 auction results",
+            "url": "https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx?type=alleco"
           },
           {
-            "title": "MarketWatch sector reaction",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/tech-stocks-hit-lows-for-the-day-after-congress-summons-ai-leaders-4m6SwnMkwoV6IPJIWMvV"
+            "title": "MarketWatch post-auction yield response",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-rise-after-the-latest-auction-then-quickly-give-up-those-gains-Xk6GCb9ZfAZADFKeVaql"
           },
           {
-            "title": "InsiderFinance 12:19 PM snapshot",
-            "url": "https://www.insiderfinance.io/stock-market-today"
-          },
-          {
-            "title": "Okta December 1 earnings release",
-            "url": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-1330-moderna-rebound",
-        "observed_at": "2026-12-29T13:30:19-05:00",
-        "title": "Moderna rebound strengthens after rare-disease trial results",
-        "summary": "InsiderFinance reported Moderna up 7.05% at 12:19 PM ET; AP separately reported shares rising. Moderna and Recordati's December 24 release reported a 54% reduction in metabolic decompensation events and 52% reduction in related hospitalizations in a pivotal propionic acidemia study versus pretreatment. Intraday quotes differ across sources; the data do not establish regulatory approval.",
-        "tickers": [
-          "MRNA"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Biotechnology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "InsiderFinance 12:19 PM ET",
-            "value": "MRNA +7.05% to $251.38; issuer quote snapshot differs."
-          },
-          {
-            "label": "December 24 pivotal study",
-            "value": "54% fewer metabolic decompensation events; 52% fewer related hospitalizations versus pretreatment."
-          }
-        ],
-        "key_finding": "Monitor full clinical data, regulatory filing and review, commercialization terms and cash runway. Positive topline results do not guarantee approval or market uptake.",
-        "sources": [
-          {
-            "title": "Moderna and Recordati issuer release via IssuerDirect",
-            "url": "https://feeds.issuerdirect.com/news-release.html?newsid=4620782134316351&symbol=MRNA"
-          },
-          {
-            "title": "InsiderFinance midday movers",
-            "url": "https://www.insiderfinance.io/stock-market-today"
-          },
-          {
-            "title": "AP December 29 market report",
-            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
-          },
-          {
-            "title": "Moderna investor quote history",
-            "url": "https://investors.modernatx.com/stock-info"
+            "title": "500metrics Treasury auction data compilation",
+            "url": "https://500metrics.com/treasury/auctions/7-year-note/2026-12-29"
           }
         ],
         "status": "new",
