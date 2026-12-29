@@ -1,111 +1,129 @@
 {
-  "base": "aad6df4c917b3abcae03501208641c1d70ab9f33",
+  "base": "6d62b496cc52a797253141041599391fb382ee8f",
   "sweep": {
-    "slot": "2026-12-29T15:30:00-05:00",
+    "slot": "2026-12-29T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T15:30:06-05:00",
-    "completed_at": "2026-12-29T15:30:21-05:00",
+    "started_at": "2026-12-29T16:30:03-05:00",
+    "completed_at": "2026-12-29T16:30:25-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP, WSJ and NQPulse: chip export concerns and broad midday chip weakness; no distinct new issuer catalyst verified.",
-      "software_networking": "Arista 2:29 PM quote -0.68%, Fortinet 1:03 PM +3.01%; prior cyber rotation remains relevant.",
-      "power_grid": "PJM Dec 22 auction shortfall 16.3 GW; Dec 29 Ohio and Pennsylvania cost coverage; prior auction not a fresh auction result.",
-      "healthcare": "RTTNews 1:17 PM biotech mover survey, Calidi SEC financing filing and issuer release; speculative low-float moves separated.",
-      "international": "BNY ADR summary, WSJ Asian close and AP Europe; Taiwan and Korea gained near 2%; no fresh material ADR catalyst.",
-      "oil_shipping": "Reuters afternoon crude, UKMTO warnings via Reuters and Defcon Level, JMIC severe threat, SPR 255.7M barrels, upcoming API/EIA data; delayed report 278-26 distinct from 277-26; no verified incremental physical loss.",
-      "macro_markets": "AP afternoon S&P -0.5%, Nasdaq -0.7%, 10-year 5.06%; WSJ auction coverage and Fed minutes watch; auction already published."
+      "semiconductors_ai": "AP closing report and CSIS review: Nasdaq down 0.6%, chip export restrictions weigh on chipmakers; no new implemented Chinese retaliation identified.",
+      "software_networking": "Alphabet December 29 SEC disclosure and company blog, Benzinga, FT Rubrik quote and November 30 earnings; fresh security catalyst.",
+      "power_grid": "PJM December 22 capacity auction shortfall of 16,313 MW reported again today by Pittsburgh Business Times; no new auction; TheStreet midday utilities down 0.5%.",
+      "healthcare": "RTTNews biotech movers and AP closing report: Moderna +6.9%; Calidi already published; speculative low-float Senti lacked fresh catalyst.",
+      "international": "RTTNews European close DAX +0.15%, FTSE +0.07%, CAC -0.06%; BNY Asia and Edge Asia wrap Taiwan +2.39%, India Nifty -0.46%.",
+      "oil_shipping": "Reuters, UKMTO warning 278-26 repost, AP closing market report, EIA calendar and MarketWatch energy sector: no new physical flow interruption verified; energy shares outperform falling crude; EIA due December 30.",
+      "macro_markets": "AP and Barron's closing reports: S&P -0.3%, Nasdaq -0.6%, 10-year yield 5.06%; ninth rising session reported by Barron's; tomorrow Fed minutes."
     },
     "items": [
       {
-        "id": "scout-20261229-1530-hormuz-delayed-fire",
-        "observed_at": "2026-12-29T15:30:21-05:00",
-        "title": "Delayed Hormuz tanker fire report adds to maritime risk",
-        "summary": "UKMTO warning 278-26 describes a separately reported December 28 tanker strike and a fire that was extinguished. No casualties or environmental impact were reported. Reuters and Iran International cite the same maritime authority. Reuters reported Brent at $89.57 and WTI at $79.20 at 12:22 PM ET. No additional physical supply loss is verified.",
+        "id": "scout-20261229-1630-energy-divergence",
+        "observed_at": "2026-12-29T16:30:25-05:00",
+        "title": "Energy equities extend rally despite lower crude prices",
+        "summary": "MarketWatch reported energy gaining 0.6% late Tuesday, up 10.9% over nine sessions, while AP reported Brent down 0.9% to $89.37. Barron's closing report independently identified energy as the main area of strength. This divergence is notable but does not confirm additional physical supply loss; holiday trading and positioning may contribute.",
         "tickers": [
           "XLE",
-          "XOP"
+          "XOP",
+          "XOM",
+          "CVX"
         ],
         "sectors": [
           "Oil and energy",
-          "Shipping"
+          "Sector rotation"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "UKMTO warning",
-            "value": "278-26, delayed report of December 28 incident; fire extinguished."
+            "label": "MarketWatch late-session snapshot",
+            "value": "Energy +0.6%; nine-session advance 10.9%."
           },
           {
-            "label": "Reuters 12:22 PM ET",
-            "value": "Brent $89.57 (-0.64%); WTI $79.20 (-0.86%)."
+            "label": "AP closing market report",
+            "value": "Brent $89.37 (-0.9%); S&P 500 -0.3%."
+          },
+          {
+            "label": "EIA next scheduled release",
+            "value": "December 30, 10:30 AM ET."
           }
         ],
-        "key_finding": "Monitor actual cargo flows, freight, insurance and inventory data; multiple warnings increase risk but do not establish an incremental export interruption.",
+        "key_finding": "Watch whether inventory data, actual tanker flows, refining margins and producer cash flows validate equity strength; a reversal in oil or positioning could undermine the rally.",
         "sources": [
           {
-            "title": "Defcon Level reproduces UKMTO 278-26",
-            "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz"
+            "title": "MarketWatch energy sector late-session update",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/the-best-performers-keep-getting-better-as-the-energy-sector-and-moderna-s-stock-rally-4pkbfAMc6rWsdNU8RiJN"
           },
           {
-            "title": "Iran International delayed tanker report",
-            "url": "https://www.iranintl.com/en/202612297663"
+            "title": "Barron's closing market analysis",
+            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/stock-market-s-day-was-worse-than-it-looked-WKHpKliAVY9nzE721qQ2"
           },
           {
-            "title": "Reuters December 29 tanker reports",
-            "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
+            "title": "AP December 29 closing report",
+            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
           },
           {
-            "title": "Reuters afternoon oil update",
-            "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks"
+            "title": "EIA official weekly release schedule",
+            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+          },
+          {
+            "title": "TheStreet December 29 market coverage",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261229-1530-calidi-financing",
-        "observed_at": "2026-12-29T15:30:21-05:00",
-        "title": "Calidi rallies following financing and insider participation",
-        "summary": "RTTNews reported CLDI at $1.21, up 19.8%, at 1:17 PM ET. The December 23 financing raised about $20 million gross and activated the CLD-001 investigational cell therapy license. The SEC filing shows 8.50 million common shares and 12.55 million pre-funded warrants issued; directors and officers participated for $950,000. Clinical and listing compliance risks remain substantial.",
+        "id": "scout-20261229-1630-gemini-security",
+        "observed_at": "2026-12-29T16:30:25-05:00",
+        "title": "Alphabet confirms Gemini code theft; Rubrik reaches new high",
+        "summary": "Alphabet's December 29 SEC filing disclosed theft of code from two publicly available Gemini models on December 24–25; the company reports no indication of customer data access or model tampering. Rubrik reached $150.64 intraday, with FT quoting $147.85 (+2.87%) at 2:23 PM ET. Rubrik's November 30 results showed 32% revenue growth and a 21% free cash flow margin.",
         "tickers": [
-          "CLDI"
+          "GOOGL",
+          "RBRK",
+          "CSCO",
+          "OKTA"
         ],
         "sectors": [
-          "Healthcare",
-          "Biotechnology"
+          "Cybersecurity",
+          "AI infrastructure",
+          "Software"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "RTTNews 1:17 PM ET",
-            "value": "$1.21 (+19.8%), indicative intraday quote."
+            "label": "Alphabet December 29 filing",
+            "value": "Intrusion disclosed; access blocked; investigation ongoing."
           },
           {
-            "label": "December 23 financing",
-            "value": "$20M gross; 8.50M shares and 12.55M pre-funded warrants."
+            "label": "FT 2:23 PM ET snapshot",
+            "value": "RBRK $147.85 (+2.87%); session high $150.64."
           },
           {
-            "label": "Clinical plan",
-            "value": "Company targets pivotal Phase III initiation in first half of 2027."
+            "label": "Rubrik Q3 FY2027",
+            "value": "Revenue $461.5M (+32% YoY); subscription ARR $1.78B (+32%); FCF margin 21%."
           }
         ],
-        "key_finding": "Monitor trial initiation, resale registration, cash runway and dilution; financing is not evidence of clinical success or regulatory approval.",
+        "key_finding": "The disclosure adds a concrete security risk to the earlier AI oversight story. Monitor incident scope, enterprise security bookings and valuation; sector gains do not prove incremental contracts or that AI was used in the intrusion.",
         "sources": [
           {
-            "title": "SEC Calidi 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1855485/000119312526508758/cldi-20261219.htm"
+            "title": "Alphabet SEC 8-K December 29",
+            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
           },
           {
-            "title": "RTTNews December 29 biotech movers via Nasdaq",
-            "url": "https://www.nasdaq.com/articles/tuesdays-biotech-stock-movers-snti-47-cldi-20-juns-17-athe-17-enlv-14"
+            "title": "Google security disclosure",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
           },
           {
-            "title": "Calidi financing closing release",
-            "url": "https://www.globenewswire.com/news-release/2026/12/23/3427147/0/en/calidi-biotherapeutics-announces-closing-of-20-million-private-placement.html"
+            "title": "BleepingComputer independent reporting",
+            "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
           },
           {
-            "title": "SEC filing via StockTitan",
-            "url": "https://www.stocktitan.net/sec-filings/CLDI/8-k-calidi-biotherapeutics-inc-reports-material-event-bc5c2a9f6ac3.html"
+            "title": "FT Rubrik quote",
+            "url": "https://markets.ft.markitdigital.com/data/equities/tearsheet/summary?s=RBRK%3ANYQ"
+          },
+          {
+            "title": "Rubrik earnings release November 30",
+            "url": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-third-quarter-fiscal-year-2027-financial-results"
           }
         ],
         "status": "new",
