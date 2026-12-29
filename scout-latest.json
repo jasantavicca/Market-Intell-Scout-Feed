@@ -1,8 +1,56 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T10:30:28-05:00",
-  "as_of_et": "December 29, 2026 at 10:30 AM UTC-05:00",
+  "generated_at": "2026-12-29T11:30:56-05:00",
+  "as_of_et": "December 29, 2026 at 11:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-1130-rare-earth-rotation",
+      "observed_at": "2026-12-29T11:30:56-05:00",
+      "title": "Rare earth shares extend surge on potential China export retaliation",
+      "summary": "StockTitan reported Critical Metals up 26.77% and USA Rare Earth up 12.40% at 10:04 AM ET. Potential Chinese retaliation against US chip controls is driving the rotation, but no new restriction is confirmed. USA Rare Earth reported only $3 million in Q3 revenue and $125.6 million adjusted net loss, despite initial commercial magnet sales and an expanding supply chain.",
+      "tickers": [
+        "USAR",
+        "CRML",
+        "MP"
+      ],
+      "sectors": [
+        "Critical minerals",
+        "Semiconductors",
+        "Industrial supply chains"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "StockTitan 10:04 AM ET snapshot",
+          "value": "CRML +26.77%; USAR +12.40%; separate 9:51 AM report showed USAR +7%."
+        },
+        {
+          "label": "USAR Q3 issuer results",
+          "value": "Revenue $3.0M; adjusted net loss $125.6M; cash, equivalents and restricted cash $1.2B."
+        }
+      ],
+      "key_finding": "Monitor actual Chinese export orders, customer qualification, Serra Verde shipments and cash burn. A policy-driven rally may reverse if retaliation fails to materialize; development and dilution risks remain.",
+      "sources": [
+        {
+          "title": "Investing.com December 29 rare earth rally",
+          "url": "https://ca.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5030893"
+        },
+        {
+          "title": "StockTitan December 29 10:04 AM market snapshot",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "title": "USA Rare Earth Q3 issuer release",
+          "url": "https://www.globenewswire.com/news-release/2026/11/09/3398937/0/en/usa-rare-earth-reports-third-quarter-2026-financial-results.html"
+        },
+        {
+          "title": "24/7 Wall St December 29 morning report",
+          "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-1030-iraq-tanker-near-miss",
       "observed_at": "2026-12-29T10:30:28-05:00",
@@ -174,46 +222,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-0930-oil-rebound-fades",
-      "observed_at": "2026-12-29T09:32:49-05:00",
-      "title": "Early crude rebound fades despite Hormuz risk",
-      "summary": "Reuters reported at 11:38 GMT (6:38 AM ET) that Brent fell to $90.07 and WTI was nearly flat at $79.90 after both had gained over 1% earlier. The reversal weakens the overnight market confirmation of maritime risk; incremental physical supply loss remains unverified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Reuters 6:38 AM ET",
-          "value": "Brent $90.07 (-0.1%); WTI $79.90 (+0.01%)."
-        }
-      ],
-      "key_finding": "Monitor export flows, freight, insurance and inventories; thin holiday trading can amplify reversals.",
-      "sources": [
-        {
-          "title": "Reuters via Yahoo Singapore",
-          "url": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html"
-        },
-        {
-          "title": "Reuters via Business Recorder",
-          "url": "https://www.brecorder.com/news/40455264/christmas-quaid-e-azam-day-amp-new-year-punjab-home-dept-issues-comprehensive-security-directives"
-        },
-        {
-          "title": "Reuters via Yahoo Malaysia",
-          "url": "https://malaysia.news.yahoo.com/oil-prices-steady-traders-weigh-125158417.html"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261229-0730-hormuz-ocean-freedom"
     }
   ],
-  "last_checked_at": "2026-12-29T10:30:28-05:00",
+  "last_checked_at": "2026-12-29T11:30:56-05:00",
   "last_check_status": "new_findings"
 }
