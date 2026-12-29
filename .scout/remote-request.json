@@ -1,129 +1,124 @@
 {
-  "base": "6d62b496cc52a797253141041599391fb382ee8f",
+  "base": "378e2660400aea750fd865e46d885151c5e22166",
   "sweep": {
-    "slot": "2026-12-29T16:30:00-05:00",
+    "slot": "2026-12-29T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T16:30:03-05:00",
-    "completed_at": "2026-12-29T16:30:25-05:00",
+    "started_at": "2026-12-29T17:30:06-05:00",
+    "completed_at": "2026-12-29T17:30:16-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP closing report and CSIS review: Nasdaq down 0.6%, chip export restrictions weigh on chipmakers; no new implemented Chinese retaliation identified.",
-      "software_networking": "Alphabet December 29 SEC disclosure and company blog, Benzinga, FT Rubrik quote and November 30 earnings; fresh security catalyst.",
-      "power_grid": "PJM December 22 capacity auction shortfall of 16,313 MW reported again today by Pittsburgh Business Times; no new auction; TheStreet midday utilities down 0.5%.",
-      "healthcare": "RTTNews biotech movers and AP closing report: Moderna +6.9%; Calidi already published; speculative low-float Senti lacked fresh catalyst.",
-      "international": "RTTNews European close DAX +0.15%, FTSE +0.07%, CAC -0.06%; BNY Asia and Edge Asia wrap Taiwan +2.39%, India Nifty -0.46%.",
-      "oil_shipping": "Reuters, UKMTO warning 278-26 repost, AP closing market report, EIA calendar and MarketWatch energy sector: no new physical flow interruption verified; energy shares outperform falling crude; EIA due December 30.",
-      "macro_markets": "AP and Barron's closing reports: S&P -0.3%, Nasdaq -0.6%, 10-year yield 5.06%; ninth rising session reported by Barron's; tomorrow Fed minutes."
+      "semiconductors_ai": "MarketWatch late session chip index down over 2%; AP and WSJ close show export-control concerns remain; AP Asia report SK Hynix HBM4E early production, no newly verified retaliatory restriction.",
+      "software_networking": "AP closing Okta +5%; cybersecurity relative strength already covered; IonQ index inclusion and Q3 financials checked against S&P and company.",
+      "power_grid": "Ohio Capital Journal and Pittsburgh Business Times reporting on previously published PJM capacity auction shortfall; no fresh auction outcome.",
+      "healthcare": "Federal Circuit opinion announcement, Arbutus SEC exhibit, Reuters, WSJ and AP: material Moderna patent appeal catalyst distinct from clinical results.",
+      "international": "BNY Asia recap and AP: Taiwan and Korea led, India lagged, Japan Nikkei +1.35%; divergence from US chip weakness.",
+      "oil_shipping": "Reuters, WSJ settlement, MARAD active alerts and advisory lists, delayed UKMTO 278-26 reports, EIA inventory preview; WTI $78.93 and Brent $89.37 settlement per WSJ; no additional verified physical disruption or fresh API result identified.",
+      "macro_markets": "AP/WSJ closing reports S&P -0.34%, Nasdaq -0.61%, 10-year near 5.06%; weak auction already covered; Fed minutes December 30."
     },
     "items": [
       {
-        "id": "scout-20261229-1630-energy-divergence",
-        "observed_at": "2026-12-29T16:30:25-05:00",
-        "title": "Energy equities extend rally despite lower crude prices",
-        "summary": "MarketWatch reported energy gaining 0.6% late Tuesday, up 10.9% over nine sessions, while AP reported Brent down 0.9% to $89.37. Barron's closing report independently identified energy as the main area of strength. This divergence is notable but does not confirm additional physical supply loss; holiday trading and positioning may contribute.",
+        "id": "scout-20261229-1730-moderna-patent-appeal",
+        "observed_at": "2026-12-29T17:30:16-05:00",
+        "title": "Moderna patent appeal avoids potential $1.3 billion payment",
+        "summary": "The Federal Circuit reversed the lower court on Moderna's government-contractor defense on December 29. Reuters and the Wall Street Journal report the ruling avoids a potential additional $1.3 billion settlement payment. This is a distinct, more immediate catalyst for today's rally than the December 24 clinical results. Arbutus and Genevant say they may seek further review.",
         "tickers": [
-          "XLE",
-          "XOP",
-          "XOM",
-          "CVX"
+          "MRNA",
+          "ABUS",
+          "ROIV"
         ],
         "sectors": [
-          "Oil and energy",
-          "Sector rotation"
+          "Healthcare",
+          "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "MarketWatch late-session snapshot",
-            "value": "Energy +0.6%; nine-session advance 10.9%."
+            "label": "Federal Circuit case 26-1581",
+            "value": "December 29 reversal under Section 1498 for specified government contract."
           },
           {
-            "label": "AP closing market report",
-            "value": "Brent $89.37 (-0.9%); S&P 500 -0.3%."
+            "label": "Potential contingent payment",
+            "value": "Up to $1.3 billion avoided under current ruling."
           },
           {
-            "label": "EIA next scheduled release",
-            "value": "December 30, 10:30 AM ET."
+            "label": "AP and WSJ closing reports",
+            "value": "MRNA approximately +7%; exact price snapshots differ."
           }
         ],
-        "key_finding": "Watch whether inventory data, actual tanker flows, refining margins and producer cash flows validate equity strength; a reversal in oil or positioning could undermine the rally.",
+        "key_finding": "A potentially material reduction in legal cash exposure, not recurring operating income. Monitor further appeals, other patent cases, cash runway and product sales.",
         "sources": [
           {
-            "title": "MarketWatch energy sector late-session update",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/the-best-performers-keep-getting-better-as-the-energy-sector-and-moderna-s-stock-rally-4pkbfAMc6rWsdNU8RiJN"
+            "title": "Federal Circuit official opinion announcement",
+            "url": "https://www.cafc.uscourts.gov/12-29-2026-26-1581-arbutus-biopharma-corporation-v-moderna-inc-opinion-26-1581-opinion-12-29-2026_2807241/"
           },
           {
-            "title": "Barron's closing market analysis",
-            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/stock-market-s-day-was-worse-than-it-looked-WKHpKliAVY9nzE721qQ2"
+            "title": "Arbutus and Genevant SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/exh_991.htm"
           },
           {
-            "title": "AP December 29 closing report",
-            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+            "title": "Reuters appeal report",
+            "url": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243"
           },
           {
-            "title": "EIA official weekly release schedule",
-            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            "title": "Independent WSJ reporting",
+            "url": "https://www.wsj.com/business/moderna-wins-appeal-in-arbutus-genevant-patent-case-19b25f0f"
           },
           {
-            "title": "TheStreet December 29 market coverage",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+            "title": "Fierce Pharma independent reporting",
+            "url": "https://www.fiercepharma.com/pharma/moderna-dodges-13b-arbutus-payment-us-appeal-win"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261229-1630-gemini-security",
-        "observed_at": "2026-12-29T16:30:25-05:00",
-        "title": "Alphabet confirms Gemini code theft; Rubrik reaches new high",
-        "summary": "Alphabet's December 29 SEC filing disclosed theft of code from two publicly available Gemini models on December 24–25; the company reports no indication of customer data access or model tampering. Rubrik reached $150.64 intraday, with FT quoting $147.85 (+2.87%) at 2:23 PM ET. Rubrik's November 30 results showed 32% revenue growth and a 21% free cash flow margin.",
+        "id": "scout-20261229-1730-ionq-index-addition",
+        "observed_at": "2026-12-29T17:30:16-05:00",
+        "title": "IonQ rallies on S&P MidCap 400 inclusion",
+        "summary": "S&P Dow Jones Indices announced IonQ will enter the MidCap 400 before trading January 4. WSJ reported a roughly 8.4% gain; Yahoo Finance showed $32.09 (+8.52%) at the close. IonQ reported $173.8 million third-quarter revenue, up 336%, but adjusted EBITDA loss of $133.6 million. Index-linked demand is temporary and does not establish profitability.",
         "tickers": [
-          "GOOGL",
-          "RBRK",
-          "CSCO",
-          "OKTA"
+          "IONQ"
         ],
         "sectors": [
-          "Cybersecurity",
-          "AI infrastructure",
-          "Software"
+          "Quantum computing",
+          "Software and computing infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Alphabet December 29 filing",
-            "value": "Intrusion disclosed; access blocked; investigation ongoing."
+            "label": "Index change",
+            "value": "Effective before open January 4, 2027."
           },
           {
-            "label": "FT 2:23 PM ET snapshot",
-            "value": "RBRK $147.85 (+2.87%); session high $150.64."
+            "label": "Reported closing movement",
+            "value": "Approximately +8.4% to +8.5%; Yahoo Finance $32.09."
           },
           {
-            "label": "Rubrik Q3 FY2027",
-            "value": "Revenue $461.5M (+32% YoY); subscription ARR $1.78B (+32%); FCF margin 21%."
+            "label": "Q3 financials",
+            "value": "Revenue $173.8M; adjusted EBITDA loss $133.6M; $3.7B pro forma cash and investments after October equity offering."
           }
         ],
-        "key_finding": "The disclosure adds a concrete security risk to the earlier AI oversight story. Monitor incident scope, enterprise security bookings and valuation; sector gains do not prove incremental contracts or that AI was used in the intrusion.",
+        "key_finding": "Monitor index rebalancing flows, contract conversion, operating losses, acquisition integration and dilution after the inclusion; one-time passive buying does not validate the long-term valuation.",
         "sources": [
           {
-            "title": "Alphabet SEC 8-K December 29",
-            "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+            "title": "S&P Dow Jones Indices corrected index announcement",
+            "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
           },
           {
-            "title": "Google security disclosure",
-            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            "title": "IonQ quarterly results",
+            "url": "https://investors.ionq.com/financials/quarterly-results/"
           },
           {
-            "title": "BleepingComputer independent reporting",
-            "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+            "title": "WSJ market closing report",
+            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b"
           },
           {
-            "title": "FT Rubrik quote",
-            "url": "https://markets.ft.markitdigital.com/data/equities/tearsheet/summary?s=RBRK%3ANYQ"
+            "title": "Yahoo Finance historical quote",
+            "url": "https://finance.yahoo.com/quote/IONQ/history/"
           },
           {
-            "title": "Rubrik earnings release November 30",
-            "url": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-third-quarter-fiscal-year-2027-financial-results"
+            "title": "Schaeffers independent intraday report",
+            "url": "https://www.schaeffersresearch.com/content/news/2026/12/29/ionq-stock-surges-on-s-p-midcap-400-inclusion"
           }
         ],
         "status": "new",
