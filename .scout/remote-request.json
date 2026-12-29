@@ -1,57 +1,118 @@
 {
-  "base": "4f392ef79fc1e2dba4b972f5c58b96349a7c1a22",
+  "base": "8b28e26ecd31032a4caf6543ca071d84f68d4278",
   "sweep": {
-    "slot": "2026-12-29T12:30:00-05:00",
+    "slot": "2026-12-29T13:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T12:31:17-05:00",
-    "completed_at": "2026-12-29T12:31:41-05:00",
+    "started_at": "2026-12-29T13:30:03-05:00",
+    "completed_at": "2026-12-29T13:30:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP and MarketWatch export-control impact and WSJ Samsung analyst memory forecast; forecast not company guidance and export retaliation already covered.",
-      "software_networking": "Reviewed Okta issuer 9:58 quote +1.88%, AP late morning software and MarketWatch optical networking exposure to China controls; no discrete new company catalyst verified.",
-      "power_grid": "Reviewed Baird commentary on bring-your-own-power and Bloom Energy, no new binding contract established.",
-      "healthcare": "Reviewed Moderna rebound at 10:02 ET and December 24 PARAMOUNT study data; AP independently reports shares higher.",
-      "international": "Reviewed BNY ADR Asia rebound and European midday index readings; mixed Europe, no new material ADR catalyst.",
-      "oil_shipping": "Reviewed Reuters and DTN on Gulf tanker incidents, freight, export workarounds, SPR and Brent/WTI, AP late morning crude; no incremental verified physical interruption; quotes vary by snapshot.",
-      "macro_markets": "Reviewed AP and Yahoo late morning indexes, breadth, 10-year yield and pending Treasury auction/Fed minutes; no new auction result."
+      "semiconductors_ai": "Reviewed AP, MarketWatch and Reuters on US chip export restrictions, semiconductor weakness and relative cybersecurity strength; no additional confirmed export order.",
+      "software_networking": "Reviewed February 9 AI testimony reporting from AP and Politico, MarketWatch sector response and Okta issuer earnings.",
+      "power_grid": "Reviewed PJM December 22 capacity release, Vistra filing and December 29 FERC review coverage; no fresh verified capacity award.",
+      "healthcare": "Reviewed midday Moderna rebound and December 24 issuer trial release; conflicting quote snapshots treated as indicative.",
+      "international": "Reviewed Reuters European market report and WSJ Asian chip-led gains; no new material ADR catalyst identified.",
+      "oil_shipping": "Reviewed Reuters, WSJ, MARAD alerts and Gulf tanker developments; earlier attacks already covered, no new verified physical loss. API inventories due later.",
+      "macro_markets": "Reviewed midday breadth, yields and Treasury Fiscal Data; seven-year auction results not yet available in checked sources."
     },
     "items": [
       {
-        "id": "scout-20261229-1230-moderna-rebound",
-        "observed_at": "2026-12-29T12:31:41-05:00",
-        "title": "Moderna rebounds as rare-disease trial data remain in focus",
-        "summary": "Investing.com reported Moderna up 3.3% to $242.69 at 10:02 AM ET after Monday's selloff. Piper Sandler reiterated its rating Monday, citing December 24 PARAMOUNT pivotal results showing 54% fewer metabolic decompensation events and 52% fewer related hospitalizations versus participants' pretreatment periods. AP independently reported shares higher. The trial result is not an approval or a new Tuesday clinical release.",
+        "id": "scout-20261229-1330-cybersecurity-rotation",
+        "observed_at": "2026-12-29T13:30:19-05:00",
+        "title": "Cybersecurity shares outperform as AI oversight hearing announced",
+        "summary": "AP and Politico reported that five AI company leaders are expected to testify on February 9. MarketWatch reported the cybersecurity ETF gaining 2% while the PHLX Semiconductor Index fell 1.4%; InsiderFinance showed Okta up 3.98% at 12:19 PM ET. Okta's December 1 results showed 12% revenue growth and $225 million free cash flow. The hearing is not enacted regulation.",
         "tickers": [
-          "MRNA"
+          "OKTA",
+          "HACK",
+          "SMH",
+          "CRWD"
         ],
         "sectors": [
-          "Biotechnology",
-          "Healthcare"
+          "Cybersecurity",
+          "Software",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "10:02 AM ET report",
-            "value": "$242.69 (+3.3%)"
+            "label": "12:19 PM ET market snapshot",
+            "value": "OKTA +3.98% to $240.17 (InsiderFinance)."
           },
           {
-            "label": "December 24 PARAMOUNT results",
-            "value": "54% reduction in annualized metabolic decompensation events; 52% reduction in PA-related hospitalizations."
+            "label": "MarketWatch intraday",
+            "value": "Cybersecurity ETF +2%; PHLX Semiconductor Index -1.4%."
+          },
+          {
+            "label": "Okta Q3 FY2027",
+            "value": "Revenue $834M (+12% YoY); RPO +17%; free cash flow $225M."
           }
         ],
-        "key_finding": "Monitor full trial data, safety, regulatory filing and commercial economics; analyst enthusiasm and a rebound do not establish approval or future cash flows.",
+        "key_finding": "Monitor hearing agenda, actual legislative language, identity-security bookings and cash conversion. Relative strength may reflect rotation in thin holiday trading rather than new contract demand.",
         "sources": [
           {
-            "title": "Investing.com December 29 morning report",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-moderna-stock-rallying-today-93CH-5106174"
+            "title": "AP December 29 AI testimony report",
+            "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0"
           },
           {
-            "title": "S&P Capital IQ December 24 trial report",
-            "url": "https://www.marketscreener.com/news/moderna-inc-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-ac-ce7959dbdf8df124"
+            "title": "Politico December 29 hearing report",
+            "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229"
           },
           {
-            "title": "AP December 29 late morning market report",
+            "title": "MarketWatch sector reaction",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/tech-stocks-hit-lows-for-the-day-after-congress-summons-ai-leaders-4m6SwnMkwoV6IPJIWMvV"
+          },
+          {
+            "title": "InsiderFinance 12:19 PM snapshot",
+            "url": "https://www.insiderfinance.io/stock-market-today"
+          },
+          {
+            "title": "Okta December 1 earnings release",
+            "url": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-1330-moderna-rebound",
+        "observed_at": "2026-12-29T13:30:19-05:00",
+        "title": "Moderna rebound strengthens after rare-disease trial results",
+        "summary": "InsiderFinance reported Moderna up 7.05% at 12:19 PM ET; AP separately reported shares rising. Moderna and Recordati's December 24 release reported a 54% reduction in metabolic decompensation events and 52% reduction in related hospitalizations in a pivotal propionic acidemia study versus pretreatment. Intraday quotes differ across sources; the data do not establish regulatory approval.",
+        "tickers": [
+          "MRNA"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biotechnology"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "InsiderFinance 12:19 PM ET",
+            "value": "MRNA +7.05% to $251.38; issuer quote snapshot differs."
+          },
+          {
+            "label": "December 24 pivotal study",
+            "value": "54% fewer metabolic decompensation events; 52% fewer related hospitalizations versus pretreatment."
+          }
+        ],
+        "key_finding": "Monitor full clinical data, regulatory filing and review, commercialization terms and cash runway. Positive topline results do not guarantee approval or market uptake.",
+        "sources": [
+          {
+            "title": "Moderna and Recordati issuer release via IssuerDirect",
+            "url": "https://feeds.issuerdirect.com/news-release.html?newsid=4620782134316351&symbol=MRNA"
+          },
+          {
+            "title": "InsiderFinance midday movers",
+            "url": "https://www.insiderfinance.io/stock-market-today"
+          },
+          {
+            "title": "AP December 29 market report",
             "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+          },
+          {
+            "title": "Moderna investor quote history",
+            "url": "https://investors.modernatx.com/stock-info"
           }
         ],
         "status": "new",
