@@ -1,8 +1,93 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T19:30:47-05:00",
-  "as_of_et": "December 28, 2026 at 07:30 PM UTC-05:00",
+  "generated_at": "2026-12-28T20:30:32-05:00",
+  "as_of_et": "December 28, 2026 at 08:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-2030-hormuz-warning-276",
+      "observed_at": "2026-12-28T20:30:32-05:00",
+      "title": "Second Hormuz tanker incident adds maritime risk",
+      "summary": "UKMTO warning 276-26 reports a second outbound tanker struck by an unknown projectile on December 28. Crew were reported safe, with no environmental impact reported. The warning follows 275-26 earlier the same day. Additional physical oil supply loss remains unverified; earlier crude settlements were lower.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Maritime warning",
+          "value": "UKMTO 276-26, December 28; crew safe, no environmental impact reported."
+        },
+        {
+          "label": "Market context",
+          "value": "Earlier December 28 Brent settlement $90.15 (-0.7%); WTI $79.89 (-1.3%), per WSJ."
+        }
+      ],
+      "key_finding": "Repeated incidents increase the risk of shipping interruptions; no independently verified new physical supply loss. Watch actual export flows, freight, insurance and subsequent crude pricing; do not infer attribution.",
+      "sources": [
+        {
+          "title": "UKMTO official warning 276-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_276_26.pdf?rev=b8fc4ce13bcc44bebef4dbe0724d0a00"
+        },
+        {
+          "title": "Gulf News report citing UKMTO",
+          "url": "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892"
+        },
+        {
+          "title": "Defcon Level report citing UKMTO",
+          "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261228-2030-natural-gas-settlement",
+      "observed_at": "2026-12-28T20:30:32-05:00",
+      "title": "US natural gas futures plunge 13.3% on warmer forecast and strong supply",
+      "summary": "January NYMEX natural gas settled at $2.987/MMBtu, down 13.3%, according to Energy Intelligence and Barchart. CME reported the more actively traded February contract also fell more than 10%. Warmer forecasts, strong production and comfortable inventories drove the repricing; approaching January expiry may amplify volatility.",
+      "tickers": [
+        "UNG",
+        "EQT",
+        "XOP"
+      ],
+      "sectors": [
+        "Natural gas",
+        "Power infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 28 January settlement",
+          "value": "$2.987/MMBtu, down $0.457 or 13.27%."
+        },
+        {
+          "label": "February contract",
+          "value": "CME reported trading near $2.75, down more than 10%."
+        }
+      ],
+      "key_finding": "Lower gas prices can reduce fuel costs for gas-fired generation while pressuring unhedged producers. Watch revised weather forecasts, EIA storage, LNG exports, basis differentials and contract rollover; a cold snap could reverse the move.",
+      "sources": [
+        {
+          "title": "Energy Intelligence December 28 gas settlement",
+          "url": "https://www.energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000"
+        },
+        {
+          "title": "Barchart via Nasdaq December 28 settlement",
+          "url": "https://www.nasdaq.com/articles/nat-gas-prices-plunge-above-normal-us-winter-temperatures"
+        },
+        {
+          "title": "CME Group December 28 gas futures commentary",
+          "url": "https://www.cmegroup.com/videos/2026/12/28/natural-gas-futures-drop-over-10-to-lowest-since-october-12-28.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1930-ai-import-trade-gap",
       "observed_at": "2026-12-28T19:30:47-05:00",
@@ -138,95 +223,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1730-cadeler-contract",
-      "observed_at": "2026-12-28T17:30:21-05:00",
-      "title": "Cadeler gains on conditional European offshore wind installation contract",
-      "summary": "Cadeler disclosed an expected EUR 200–300 million contract for transport and installation of European offshore wind foundations. The company expects installation to begin in the first half of 2028, subject to final investment decision. StockTitan reported CDLR up 4.79% at 11:01 AM ET; RTTNews separately reported a similar gain.",
-      "tickers": [
-        "CDLR"
-      ],
-      "sectors": [
-        "Power infrastructure",
-        "Offshore wind"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Contract",
-          "value": "EUR 200–300 million expected value; installation planned H1 2028, subject to final investment decision."
-        },
-        {
-          "label": "Intraday quote",
-          "value": "StockTitan 11:01 AM ET: +4.79%; RTTNews $5.69 (+4.78%), separately reported."
-        }
-      ],
-      "key_finding": "Specialist installation demand is a tangible infrastructure signal, but the undisclosed customer, final investment decision, execution and vessel utilization remain key risks.",
-      "sources": [
-        {
-          "title": "Cadeler SEC-filed December 28 press release",
-          "url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000031/a6-kcadelerpressreleasexca.htm"
-        },
-        {
-          "title": "RTTNews Cadeler share reaction",
-          "url": "https://www.rttnews.com/3725709/cadeler-shares-rise-5-after-securing-200-300-mln-offshore-wind-contract.aspx"
-        },
-        {
-          "title": "StockTitan December 28 market coverage",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1630-oil-settlement",
-      "observed_at": "2026-12-28T16:30:22-05:00",
-      "title": "Oil settles lower despite continuing maritime risk",
-      "summary": "December 28 futures settlement reports put Brent at $90.15, down 0.72%, and WTI at $79.89, down 1.29%. The initial geopolitical price reaction faded. Afternoon XLE and XOP snapshots were mixed, and no additional physical supply loss was verified. Thin holiday trading may amplify moves.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Futures settlement",
-          "value": "December 28: Brent $90.15 (-0.72%); WTI $79.89 (-1.29%), per FinancialJuice 2:53 PM ET and WSJ."
-        },
-        {
-          "label": "Energy equities, intraday",
-          "value": "XLE $62.26 (+0.29%) at 2:23 PM ET; XOP $164.34 (-0.35%) at 3:20 PM ET; non-synchronous."
-        }
-      ],
-      "key_finding": "Crude prices did not confirm a new supply shock; monitor verified Hormuz export flows, freight, insurance and inventory data before interpreting maritime alerts as physical shortages.",
-      "sources": [
-        {
-          "title": "Wall Street Journal December 28 oil settlement",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff"
-        },
-        {
-          "title": "FinancialJuice December 28 futures settlements",
-          "url": "https://beta.financialjuice.com/news/0zqXNM/brent-crude-futures-settle-at-90-15-bbl-down-65-cents-0-72"
-        },
-        {
-          "title": "Yahoo Finance XLE intraday quote",
-          "url": "https://finance.yahoo.com/quote/XLE/history/?p=XLE"
-        },
-        {
-          "title": "FinancialContent XOP intraday quote",
-          "url": "https://www.financialcontent.com/quote/NY%3AXOP/historical"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261228-1430-hormuz-warning-275"
     }
   ],
-  "last_checked_at": "2026-12-28T19:30:47-05:00",
+  "last_checked_at": "2026-12-28T20:30:32-05:00",
   "last_check_status": "new_findings"
 }

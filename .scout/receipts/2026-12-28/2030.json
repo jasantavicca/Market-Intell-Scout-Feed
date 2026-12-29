@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "1f0a3677d9094113856a03b69b7cf890",
+  "started_at": "2026-12-28T20:30:02-05:00",
+  "completed_at": "2026-12-28T20:30:32-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "8410298ac862df35fade24cf9faf225c65c8a93d",
+  "feed_blob_sha": "2291f809f8f36286b5a6419aa5084c168da61ce6",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-2030-hormuz-warning-276",
+      "url": "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892",
+      "final_url": "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261228-2030-natural-gas-settlement",
+      "url": "https://www.energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000",
+      "final_url": "https://www.energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
