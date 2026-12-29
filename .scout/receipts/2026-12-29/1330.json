@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T13:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "f0206fc30ed94b2d92aca34055bd93a0",
+  "started_at": "2026-12-29T13:30:03-05:00",
+  "completed_at": "2026-12-29T13:30:19-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "8b28e26ecd31032a4caf6543ca071d84f68d4278",
+  "feed_blob_sha": "327c79e1363d7cbf157a22435edc39c1d551988b",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1330-cybersecurity-rotation",
+      "url": "https://www.insiderfinance.io/stock-market-today",
+      "final_url": "https://www.insiderfinance.io/stock-market-today",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261229-1330-moderna-rebound",
+      "url": "https://feeds.issuerdirect.com/news-release.html?newsid=4620782134316351&symbol=MRNA",
+      "final_url": "https://feeds.issuerdirect.com/news-release.html?newsid=4620782134316351&symbol=MRNA",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

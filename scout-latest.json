@@ -1,8 +1,110 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T12:31:41-05:00",
-  "as_of_et": "December 29, 2026 at 12:31 PM UTC-05:00",
+  "generated_at": "2026-12-29T13:30:19-05:00",
+  "as_of_et": "December 29, 2026 at 01:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-1330-cybersecurity-rotation",
+      "observed_at": "2026-12-29T13:30:19-05:00",
+      "title": "Cybersecurity shares outperform as AI oversight hearing announced",
+      "summary": "AP and Politico reported that five AI company leaders are expected to testify on February 9. MarketWatch reported the cybersecurity ETF gaining 2% while the PHLX Semiconductor Index fell 1.4%; InsiderFinance showed Okta up 3.98% at 12:19 PM ET. Okta's December 1 results showed 12% revenue growth and $225 million free cash flow. The hearing is not enacted regulation.",
+      "tickers": [
+        "OKTA",
+        "HACK",
+        "SMH",
+        "CRWD"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Software",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "12:19 PM ET market snapshot",
+          "value": "OKTA +3.98% to $240.17 (InsiderFinance)."
+        },
+        {
+          "label": "MarketWatch intraday",
+          "value": "Cybersecurity ETF +2%; PHLX Semiconductor Index -1.4%."
+        },
+        {
+          "label": "Okta Q3 FY2027",
+          "value": "Revenue $834M (+12% YoY); RPO +17%; free cash flow $225M."
+        }
+      ],
+      "key_finding": "Monitor hearing agenda, actual legislative language, identity-security bookings and cash conversion. Relative strength may reflect rotation in thin holiday trading rather than new contract demand.",
+      "sources": [
+        {
+          "title": "AP December 29 AI testimony report",
+          "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0"
+        },
+        {
+          "title": "Politico December 29 hearing report",
+          "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229"
+        },
+        {
+          "title": "MarketWatch sector reaction",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/tech-stocks-hit-lows-for-the-day-after-congress-summons-ai-leaders-4m6SwnMkwoV6IPJIWMvV"
+        },
+        {
+          "title": "InsiderFinance 12:19 PM snapshot",
+          "url": "https://www.insiderfinance.io/stock-market-today"
+        },
+        {
+          "title": "Okta December 1 earnings release",
+          "url": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-1330-moderna-rebound",
+      "observed_at": "2026-12-29T13:30:19-05:00",
+      "title": "Moderna rebound strengthens after rare-disease trial results",
+      "summary": "InsiderFinance reported Moderna up 7.05% at 12:19 PM ET; AP separately reported shares rising. Moderna and Recordati's December 24 release reported a 54% reduction in metabolic decompensation events and 52% reduction in related hospitalizations in a pivotal propionic acidemia study versus pretreatment. Intraday quotes differ across sources; the data do not establish regulatory approval.",
+      "tickers": [
+        "MRNA"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "InsiderFinance 12:19 PM ET",
+          "value": "MRNA +7.05% to $251.38; issuer quote snapshot differs."
+        },
+        {
+          "label": "December 24 pivotal study",
+          "value": "54% fewer metabolic decompensation events; 52% fewer related hospitalizations versus pretreatment."
+        }
+      ],
+      "key_finding": "Monitor full clinical data, regulatory filing and review, commercialization terms and cash runway. Positive topline results do not guarantee approval or market uptake.",
+      "sources": [
+        {
+          "title": "Moderna and Recordati issuer release via IssuerDirect",
+          "url": "https://feeds.issuerdirect.com/news-release.html?newsid=4620782134316351&symbol=MRNA"
+        },
+        {
+          "title": "InsiderFinance midday movers",
+          "url": "https://www.insiderfinance.io/stock-market-today"
+        },
+        {
+          "title": "AP December 29 market report",
+          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+        },
+        {
+          "title": "Moderna investor quote history",
+          "url": "https://investors.modernatx.com/stock-info"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-1130-rare-earth-rotation",
       "observed_at": "2026-12-29T11:30:56-05:00",
@@ -139,91 +241,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1030-veraxa-debt-warrants",
-      "observed_at": "2026-12-29T10:30:28-05:00",
-      "title": "VERAXA debt repayment reduces liens but warrants remain",
-      "summary": "VERAXA announced December 28 that it repaid $9.25 million in remaining secured debt in cash. RTTNews reported shares up 13.22% overnight to $1.99 after Monday's 10.2% decline. The SEC filing also discloses replacement warrants for up to 4.78 million shares, making dilution and remaining cash runway important risks.",
-      "tickers": [
-        "VRXA"
-      ],
-      "sectors": [
-        "Biotechnology",
-        "Healthcare"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "RTTNews 1:51 AM ET report",
-          "value": "Overnight $1.99 (+13.22%); Monday close $1.76 (-10.20%)."
-        },
-        {
-          "label": "SEC 6-K",
-          "value": "$9.25M final cash repayment; two replacement warrants of 2,391,305 shares each."
-        }
-      ],
-      "key_finding": "Debt release improves flexibility but consumes cash; monitor funding runway, warrant exercise and clinical milestones rather than extrapolating the overnight bounce.",
-      "sources": [
-        {
-          "title": "SEC December 28 VERAXA 6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013806/veraxabiotechag_6k.htm"
-        },
-        {
-          "title": "RTTNews December 29 via Nasdaq",
-          "url": "https://www.nasdaq.com/articles/veraxa-biotech-vrxa-repays-remaining-925-mln-debt-stock"
-        },
-        {
-          "title": "VERAXA issuer release",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427666/0/en/veraxa-biotech-completes-full-repayment-of-high-trail-senior-secured-note.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-0930-xpeng-edge-ai",
-      "observed_at": "2026-12-29T09:32:49-05:00",
-      "title": "XPENG expands Turing chip commercialization into heavy transport",
-      "summary": "XPENG announced a framework agreement with SENIOR AUTO and JOYNEXT to develop domain controllers and Level 4 automation for heavy transport and industrial operations. StockTitan reported XPEV up 1.54% premarket at 7:04 AM ET following Monday's 5.82% decline. The framework does not disclose binding order volumes or revenue.",
-      "tickers": [
-        "XPEV"
-      ],
-      "sectors": [
-        "Edge AI",
-        "Automotive",
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket snapshot",
-          "value": "StockTitan 7:04 AM ET: $9.21 (+1.54%); December 28 close $9.07 (-5.82%)."
-        },
-        {
-          "label": "Q3 issuer results",
-          "value": "Revenue $3.62B; net loss $130M; cash position $6.77B."
-        }
-      ],
-      "key_finding": "Watch production design wins, binding orders, chip revenue and gross margins; partnerships are not proof of monetization, and EV competition and geopolitical risks persist.",
-      "sources": [
-        {
-          "title": "XPENG partnership announcement",
-          "url": "https://www.xpeng.com/news/xenith-senior-auto-joynext-partnership"
-        },
-        {
-          "title": "StockTitan premarket quote",
-          "url": "https://www.stocktitan.net/overview/XPEV/"
-        },
-        {
-          "title": "XPENG Q3 issuer results",
-          "url": "https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T12:31:41-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-29T13:30:19-05:00",
+  "last_check_status": "new_findings"
 }
