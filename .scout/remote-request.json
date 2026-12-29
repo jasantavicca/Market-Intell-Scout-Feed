@@ -1,59 +1,101 @@
 {
-  "base": "d425c0c1ac5b57d105731491d6bfb7912b525cba",
+  "base": "8410298ac862df35fade24cf9faf225c65c8a93d",
   "sweep": {
-    "slot": "2026-12-28T19:30:00-05:00",
+    "slot": "2026-12-28T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T19:30:00-05:00",
-    "completed_at": "2026-12-28T19:30:47-05:00",
+    "started_at": "2026-12-28T20:30:02-05:00",
+    "completed_at": "2026-12-28T20:30:32-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP and IBD export controls and closing semiconductor coverage; no additional enacted Chinese countermeasure located. Reuters trade data indicates capital equipment import strength.",
-      "software_networking": "Checked Arista issuer closing quote $234.69 (+0.06%) and MarketScreener 6:02 PM extended quote $234.62; no material new networking or software catalyst found.",
-      "power_grid": "Reviewed PJM 6:30 PM pricing ($33.28 RTO) and Dec 22 capacity auction shortfall; no incremental grid announcement located.",
-      "healthcare": "Reviewed RTTNews biotech releases including Rafael priority review, already covered; no material incremental after-hours clinical catalyst located.",
-      "international": "Reviewed Yonhap Asia closing report and AP; Korea weakness and India relative strength already covered.",
-      "oil_shipping": "Reviewed UKMTO warning 275 and JMIC Dec 27 advisory, EIA release schedule, Dec 23 rig count and XLE/XOP late quotes; no additional physical supply loss or fresh API/EIA, pipeline, refinery, SPR or OFAC catalyst identified in searches.",
-      "macro_markets": "Reviewed AP closing indices, Census November advance goods report, Reuters and Haver analysis, CME gold commentary and WSJ settlements. Selected record goods trade deficit and capital goods import surge, released this morning, as previously unreported in current feed."
+      "semiconductors_ai": "Reviewed IBD, Yahoo Finance and WSJ December 28 closing chip/export-control coverage; no newly enacted Chinese countermeasure identified.",
+      "software_networking": "Checked Arista issuer closing quote $234.69 and Public 4:30 PM quote, plus StockTitan/ChartExchange news and broader technology coverage; no incremental material networking catalyst found.",
+      "power_grid": "Reviewed PJM capacity shortage reporting and CME natural gas commentary; selected material gas-price dislocation, with potential generation fuel-cost implications.",
+      "healthcare": "Checked SEC Rafael filing and Benzinga FDA calendar including MIRA and Medicus updates; no incremental clinical outcome beyond prior RFL finding identified.",
+      "international": "Reviewed Yonhap Asia close and Business Standard/Financial Express India closing results; mixed Asia and India relative strength previously reported.",
+      "oil_shipping": "Reviewed UKMTO 276-26 official notice and reporting, MARAD alerts, Red Sea freight brief, WSJ crude settlements, IEA/OPEC December reports, EIA release schedule and recent inventory/SPR/refinery/rig data; no new API/EIA, CFTC, OFAC, pipeline or verified incremental physical-flow loss identified in searches. Selected new tanker warning and US gas settlement.",
+      "macro_markets": "Reviewed AP closing benchmarks, WSJ Treasury closing yields and Schwab market summary; no new material broad-market catalyst beyond previously reported goods trade and geopolitical events."
     },
     "items": [
       {
-        "id": "scout-20261228-1930-ai-import-trade-gap",
-        "observed_at": "2026-12-28T19:30:47-05:00",
-        "title": "Record US goods trade gap highlights AI infrastructure import demand",
-        "summary": "The Census Bureau's 8:30 AM December 28 advance report showed November goods deficit widening 8.7% to $162.7 billion from $149.7 billion. Reuters reported capital goods imports rose 5.2%, linked to AI infrastructure investment. Overall imports rose 1.8% while exports fell 3%. The data signal strong equipment demand alongside a potential net-export drag on GDP.",
+        "id": "scout-20261228-2030-hormuz-warning-276",
+        "observed_at": "2026-12-28T20:30:32-05:00",
+        "title": "Second Hormuz tanker incident adds maritime risk",
+        "summary": "UKMTO warning 276-26 reports a second outbound tanker struck by an unknown projectile on December 28. Crew were reported safe, with no environmental impact reported. The warning follows 275-26 earlier the same day. Additional physical oil supply loss remains unverified; earlier crude settlements were lower.",
         "tickers": [
-          "SMH",
-          "QQQ"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "Macro"
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Maritime warning",
+            "value": "UKMTO 276-26, December 28; crew safe, no environmental impact reported."
+          },
+          {
+            "label": "Market context",
+            "value": "Earlier December 28 Brent settlement $90.15 (-0.7%); WTI $79.89 (-1.3%), per WSJ."
+          }
+        ],
+        "key_finding": "Repeated incidents increase the risk of shipping interruptions; no independently verified new physical supply loss. Watch actual export flows, freight, insurance and subsequent crude pricing; do not infer attribution.",
+        "sources": [
+          {
+            "title": "UKMTO official warning 276-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_276_26.pdf?rev=b8fc4ce13bcc44bebef4dbe0724d0a00"
+          },
+          {
+            "title": "Gulf News report citing UKMTO",
+            "url": "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892"
+          },
+          {
+            "title": "Defcon Level report citing UKMTO",
+            "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261228-2030-natural-gas-settlement",
+        "observed_at": "2026-12-28T20:30:32-05:00",
+        "title": "US natural gas futures plunge 13.3% on warmer forecast and strong supply",
+        "summary": "January NYMEX natural gas settled at $2.987/MMBtu, down 13.3%, according to Energy Intelligence and Barchart. CME reported the more actively traded February contract also fell more than 10%. Warmer forecasts, strong production and comfortable inventories drove the repricing; approaching January expiry may amplify volatility.",
+        "tickers": [
+          "UNG",
+          "EQT",
+          "XOP"
+        ],
+        "sectors": [
+          "Natural gas",
+          "Power infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "November advance goods deficit",
-            "value": "$162.7B versus $149.7B October; December 28 8:30 AM ET release."
+            "label": "December 28 January settlement",
+            "value": "$2.987/MMBtu, down $0.457 or 13.27%."
           },
           {
-            "label": "Goods trade",
-            "value": "Imports $373.6B (+1.8%); exports $210.9B (-3.0%); capital goods imports +5.2%."
+            "label": "February contract",
+            "value": "CME reported trading near $2.75, down more than 10%."
           }
         ],
-        "key_finding": "Strong capital equipment imports support evidence of ongoing infrastructure investment but do not establish issuer profitability. Net exports may weigh on Q4 GDP; watch revised trade data, domestic capital spending and export-control implementation.",
+        "key_finding": "Lower gas prices can reduce fuel costs for gas-fired generation while pressuring unhedged producers. Watch revised weather forecasts, EIA storage, LNG exports, basis differentials and contract rollover; a cold snap could reverse the move.",
         "sources": [
           {
-            "title": "Census Bureau advance economic indicators, December 28",
-            "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
+            "title": "Energy Intelligence December 28 gas settlement",
+            "url": "https://www.energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000"
           },
           {
-            "title": "Reuters on AI-led imports and record goods deficit",
-            "url": "https://www.investing.com/news/economic-indicators/us-goods-trade-deficit-hits-a-record-on-ailed-imports-surge-5104794"
+            "title": "Barchart via Nasdaq December 28 settlement",
+            "url": "https://www.nasdaq.com/articles/nat-gas-prices-plunge-above-normal-us-winter-temperatures"
           },
           {
-            "title": "Haver Analytics December 28 trade analysis",
-            "url": "https://www.haver.com/articles/u-s-goods-trade-deficit-balloons-to-record-high-in-november"
+            "title": "CME Group December 28 gas futures commentary",
+            "url": "https://www.cmegroup.com/videos/2026/12/28/natural-gas-futures-drop-over-10-to-lowest-since-october-12-28.html"
           }
         ],
         "status": "new",
