@@ -1,8 +1,121 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T15:30:21-05:00",
-  "as_of_et": "December 29, 2026 at 03:30 PM UTC-05:00",
+  "generated_at": "2026-12-29T16:30:25-05:00",
+  "as_of_et": "December 29, 2026 at 04:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-1630-energy-divergence",
+      "observed_at": "2026-12-29T16:30:25-05:00",
+      "title": "Energy equities extend rally despite lower crude prices",
+      "summary": "MarketWatch reported energy gaining 0.6% late Tuesday, up 10.9% over nine sessions, while AP reported Brent down 0.9% to $89.37. Barron's closing report independently identified energy as the main area of strength. This divergence is notable but does not confirm additional physical supply loss; holiday trading and positioning may contribute.",
+      "tickers": [
+        "XLE",
+        "XOP",
+        "XOM",
+        "CVX"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Sector rotation"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "MarketWatch late-session snapshot",
+          "value": "Energy +0.6%; nine-session advance 10.9%."
+        },
+        {
+          "label": "AP closing market report",
+          "value": "Brent $89.37 (-0.9%); S&P 500 -0.3%."
+        },
+        {
+          "label": "EIA next scheduled release",
+          "value": "December 30, 10:30 AM ET."
+        }
+      ],
+      "key_finding": "Watch whether inventory data, actual tanker flows, refining margins and producer cash flows validate equity strength; a reversal in oil or positioning could undermine the rally.",
+      "sources": [
+        {
+          "title": "MarketWatch energy sector late-session update",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/the-best-performers-keep-getting-better-as-the-energy-sector-and-moderna-s-stock-rally-4pkbfAMc6rWsdNU8RiJN"
+        },
+        {
+          "title": "Barron's closing market analysis",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/stock-market-s-day-was-worse-than-it-looked-WKHpKliAVY9nzE721qQ2"
+        },
+        {
+          "title": "AP December 29 closing report",
+          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+        },
+        {
+          "title": "EIA official weekly release schedule",
+          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+        },
+        {
+          "title": "TheStreet December 29 market coverage",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-1630-gemini-security",
+      "observed_at": "2026-12-29T16:30:25-05:00",
+      "title": "Alphabet confirms Gemini code theft; Rubrik reaches new high",
+      "summary": "Alphabet's December 29 SEC filing disclosed theft of code from two publicly available Gemini models on December 24–25; the company reports no indication of customer data access or model tampering. Rubrik reached $150.64 intraday, with FT quoting $147.85 (+2.87%) at 2:23 PM ET. Rubrik's November 30 results showed 32% revenue growth and a 21% free cash flow margin.",
+      "tickers": [
+        "GOOGL",
+        "RBRK",
+        "CSCO",
+        "OKTA"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "AI infrastructure",
+        "Software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Alphabet December 29 filing",
+          "value": "Intrusion disclosed; access blocked; investigation ongoing."
+        },
+        {
+          "label": "FT 2:23 PM ET snapshot",
+          "value": "RBRK $147.85 (+2.87%); session high $150.64."
+        },
+        {
+          "label": "Rubrik Q3 FY2027",
+          "value": "Revenue $461.5M (+32% YoY); subscription ARR $1.78B (+32%); FCF margin 21%."
+        }
+      ],
+      "key_finding": "The disclosure adds a concrete security risk to the earlier AI oversight story. Monitor incident scope, enterprise security bookings and valuation; sector gains do not prove incremental contracts or that AI was used in the intrusion.",
+      "sources": [
+        {
+          "title": "Alphabet SEC 8-K December 29",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+        },
+        {
+          "title": "Google security disclosure",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "title": "BleepingComputer independent reporting",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        },
+        {
+          "title": "FT Rubrik quote",
+          "url": "https://markets.ft.markitdigital.com/data/equities/tearsheet/summary?s=RBRK%3ANYQ"
+        },
+        {
+          "title": "Rubrik earnings release November 30",
+          "url": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-third-quarter-fiscal-year-2027-financial-results"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-1530-hormuz-delayed-fire",
       "observed_at": "2026-12-29T15:30:21-05:00",
@@ -151,110 +264,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1330-cybersecurity-rotation",
-      "observed_at": "2026-12-29T13:30:19-05:00",
-      "title": "Cybersecurity shares outperform as AI oversight hearing announced",
-      "summary": "AP and Politico reported that five AI company leaders are expected to testify on February 9. MarketWatch reported the cybersecurity ETF gaining 2% while the PHLX Semiconductor Index fell 1.4%; InsiderFinance showed Okta up 3.98% at 12:19 PM ET. Okta's December 1 results showed 12% revenue growth and $225 million free cash flow. The hearing is not enacted regulation.",
-      "tickers": [
-        "OKTA",
-        "HACK",
-        "SMH",
-        "CRWD"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "12:19 PM ET market snapshot",
-          "value": "OKTA +3.98% to $240.17 (InsiderFinance)."
-        },
-        {
-          "label": "MarketWatch intraday",
-          "value": "Cybersecurity ETF +2%; PHLX Semiconductor Index -1.4%."
-        },
-        {
-          "label": "Okta Q3 FY2027",
-          "value": "Revenue $834M (+12% YoY); RPO +17%; free cash flow $225M."
-        }
-      ],
-      "key_finding": "Monitor hearing agenda, actual legislative language, identity-security bookings and cash conversion. Relative strength may reflect rotation in thin holiday trading rather than new contract demand.",
-      "sources": [
-        {
-          "title": "AP December 29 AI testimony report",
-          "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0"
-        },
-        {
-          "title": "Politico December 29 hearing report",
-          "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229"
-        },
-        {
-          "title": "MarketWatch sector reaction",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/tech-stocks-hit-lows-for-the-day-after-congress-summons-ai-leaders-4m6SwnMkwoV6IPJIWMvV"
-        },
-        {
-          "title": "InsiderFinance 12:19 PM snapshot",
-          "url": "https://www.insiderfinance.io/stock-market-today"
-        },
-        {
-          "title": "Okta December 1 earnings release",
-          "url": "https://ir.okta.com/news-and-events/news-releases/news-details/2026/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1330-moderna-rebound",
-      "observed_at": "2026-12-29T13:30:19-05:00",
-      "title": "Moderna rebound strengthens after rare-disease trial results",
-      "summary": "InsiderFinance reported Moderna up 7.05% at 12:19 PM ET; AP separately reported shares rising. Moderna and Recordati's December 24 release reported a 54% reduction in metabolic decompensation events and 52% reduction in related hospitalizations in a pivotal propionic acidemia study versus pretreatment. Intraday quotes differ across sources; the data do not establish regulatory approval.",
-      "tickers": [
-        "MRNA"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "InsiderFinance 12:19 PM ET",
-          "value": "MRNA +7.05% to $251.38; issuer quote snapshot differs."
-        },
-        {
-          "label": "December 24 pivotal study",
-          "value": "54% fewer metabolic decompensation events; 52% fewer related hospitalizations versus pretreatment."
-        }
-      ],
-      "key_finding": "Monitor full clinical data, regulatory filing and review, commercialization terms and cash runway. Positive topline results do not guarantee approval or market uptake.",
-      "sources": [
-        {
-          "title": "Moderna and Recordati issuer release via IssuerDirect",
-          "url": "https://feeds.issuerdirect.com/news-release.html?newsid=4620782134316351&symbol=MRNA"
-        },
-        {
-          "title": "InsiderFinance midday movers",
-          "url": "https://www.insiderfinance.io/stock-market-today"
-        },
-        {
-          "title": "AP December 29 market report",
-          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
-        },
-        {
-          "title": "Moderna investor quote history",
-          "url": "https://investors.modernatx.com/stock-info"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T15:30:21-05:00",
+  "last_checked_at": "2026-12-29T16:30:25-05:00",
   "last_check_status": "new_findings"
 }

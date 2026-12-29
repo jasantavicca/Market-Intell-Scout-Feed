@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T16:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "0e2dc0893db24c578805e8fe084e3f87",
+  "started_at": "2026-12-29T16:30:03-05:00",
+  "completed_at": "2026-12-29T16:30:25-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "6d62b496cc52a797253141041599391fb382ee8f",
+  "feed_blob_sha": "b7a6d693dd273e21c691a7f5d3a2fa211a83a908",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1630-energy-divergence",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+      "final_url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261229-1630-gemini-security",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
