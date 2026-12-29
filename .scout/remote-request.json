@@ -1,64 +1,57 @@
 {
-  "base": "889247464cab881fc392759e7bccd97034a55b45",
+  "base": "4f392ef79fc1e2dba4b972f5c58b96349a7c1a22",
   "sweep": {
-    "slot": "2026-12-29T11:30:00-05:00",
+    "slot": "2026-12-29T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T11:30:10-05:00",
-    "completed_at": "2026-12-29T11:30:56-05:00",
+    "started_at": "2026-12-29T12:31:17-05:00",
+    "completed_at": "2026-12-29T12:31:41-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters and AP opening reports on looming China chip curbs, mixed chip shares; checked critical-miner rotation and issuer results.",
-      "software_networking": "Reuters intraday report: IBM +0.6%, CrowdStrike +1.1%, Microsoft -0.5%; no independently established fresh company-specific catalyst.",
-      "power_grid": "Checked PPL PJM December 29 day-ahead generation pricing, 3.39 cents/kWh for 11 AM-noon, not real-time; no new independently sourced grid shock.",
-      "healthcare": "Checked SEC December 28 Surgery Partners special committee disclosure and Reuters; competing offer remains nonbinding, existing agreement intact; older announcement.",
-      "international": "Checked Korea chip rebound, European preopen BNY ADR summary and India closing reports; India Nifty -0.46% and Sensex -0.41% per Business Standard and NDTV.",
-      "oil_shipping": "Checked Reuters 8:20 AM ET Brent $89.92 and WTI $79.81, later WSJ price context, MARAD active Red Sea advisory, recent UKMTO Iraq and Hormuz reports and Reuters SPR data; no independently verified incremental physical flow loss; EIA report pending.",
-      "macro_markets": "Checked Reuters opening indexes, Treasury yields, afternoon auction and Dallas Fed service release calendar; December service value not independently available in retrieved results."
+      "semiconductors_ai": "Reviewed AP and MarketWatch export-control impact and WSJ Samsung analyst memory forecast; forecast not company guidance and export retaliation already covered.",
+      "software_networking": "Reviewed Okta issuer 9:58 quote +1.88%, AP late morning software and MarketWatch optical networking exposure to China controls; no discrete new company catalyst verified.",
+      "power_grid": "Reviewed Baird commentary on bring-your-own-power and Bloom Energy, no new binding contract established.",
+      "healthcare": "Reviewed Moderna rebound at 10:02 ET and December 24 PARAMOUNT study data; AP independently reports shares higher.",
+      "international": "Reviewed BNY ADR Asia rebound and European midday index readings; mixed Europe, no new material ADR catalyst.",
+      "oil_shipping": "Reviewed Reuters and DTN on Gulf tanker incidents, freight, export workarounds, SPR and Brent/WTI, AP late morning crude; no incremental verified physical interruption; quotes vary by snapshot.",
+      "macro_markets": "Reviewed AP and Yahoo late morning indexes, breadth, 10-year yield and pending Treasury auction/Fed minutes; no new auction result."
     },
     "items": [
       {
-        "id": "scout-20261229-1130-rare-earth-rotation",
-        "observed_at": "2026-12-29T11:30:56-05:00",
-        "title": "Rare earth shares extend surge on potential China export retaliation",
-        "summary": "StockTitan reported Critical Metals up 26.77% and USA Rare Earth up 12.40% at 10:04 AM ET. Potential Chinese retaliation against US chip controls is driving the rotation, but no new restriction is confirmed. USA Rare Earth reported only $3 million in Q3 revenue and $125.6 million adjusted net loss, despite initial commercial magnet sales and an expanding supply chain.",
+        "id": "scout-20261229-1230-moderna-rebound",
+        "observed_at": "2026-12-29T12:31:41-05:00",
+        "title": "Moderna rebounds as rare-disease trial data remain in focus",
+        "summary": "Investing.com reported Moderna up 3.3% to $242.69 at 10:02 AM ET after Monday's selloff. Piper Sandler reiterated its rating Monday, citing December 24 PARAMOUNT pivotal results showing 54% fewer metabolic decompensation events and 52% fewer related hospitalizations versus participants' pretreatment periods. AP independently reported shares higher. The trial result is not an approval or a new Tuesday clinical release.",
         "tickers": [
-          "USAR",
-          "CRML",
-          "MP"
+          "MRNA"
         ],
         "sectors": [
-          "Critical minerals",
-          "Semiconductors",
-          "Industrial supply chains"
+          "Biotechnology",
+          "Healthcare"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "StockTitan 10:04 AM ET snapshot",
-            "value": "CRML +26.77%; USAR +12.40%; separate 9:51 AM report showed USAR +7%."
+            "label": "10:02 AM ET report",
+            "value": "$242.69 (+3.3%)"
           },
           {
-            "label": "USAR Q3 issuer results",
-            "value": "Revenue $3.0M; adjusted net loss $125.6M; cash, equivalents and restricted cash $1.2B."
+            "label": "December 24 PARAMOUNT results",
+            "value": "54% reduction in annualized metabolic decompensation events; 52% reduction in PA-related hospitalizations."
           }
         ],
-        "key_finding": "Monitor actual Chinese export orders, customer qualification, Serra Verde shipments and cash burn. A policy-driven rally may reverse if retaliation fails to materialize; development and dilution risks remain.",
+        "key_finding": "Monitor full trial data, safety, regulatory filing and commercial economics; analyst enthusiasm and a rebound do not establish approval or future cash flows.",
         "sources": [
           {
-            "title": "Investing.com December 29 rare earth rally",
-            "url": "https://ca.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5030893"
+            "title": "Investing.com December 29 morning report",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-moderna-stock-rallying-today-93CH-5106174"
           },
           {
-            "title": "StockTitan December 29 10:04 AM market snapshot",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+            "title": "S&P Capital IQ December 24 trial report",
+            "url": "https://www.marketscreener.com/news/moderna-inc-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-ac-ce7959dbdf8df124"
           },
           {
-            "title": "USA Rare Earth Q3 issuer release",
-            "url": "https://www.globenewswire.com/news-release/2026/11/09/3398937/0/en/usa-rare-earth-reports-third-quarter-2026-financial-results.html"
-          },
-          {
-            "title": "24/7 Wall St December 29 morning report",
-            "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/"
+            "title": "AP December 29 late morning market report",
+            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
           }
         ],
         "status": "new",
