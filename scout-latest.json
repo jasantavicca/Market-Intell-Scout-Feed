@@ -1,8 +1,93 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T07:35:10-05:00",
-  "as_of_et": "December 29, 2026 at 07:35 AM UTC-05:00",
+  "generated_at": "2026-12-29T08:32:23-05:00",
+  "as_of_et": "December 29, 2026 at 08:32 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-0830-treasury-yield-rise",
+      "observed_at": "2026-12-29T08:32:23-05:00",
+      "title": "Treasury yields near 5.10% ahead of seven-year auction",
+      "summary": "CNBC reported the ten-year Treasury yield near 5.096%, up six basis points, ahead of today's $44 billion seven-year note auction. MarketWatch reported a similar increase after weak Monday auctions. Higher financing costs can pressure long-duration equities and capital-intensive utilities; thin holiday liquidity may magnify moves.",
+      "tickers": [
+        "TLT",
+        "QQQ",
+        "XLU"
+      ],
+      "sectors": [
+        "Macro",
+        "Rates",
+        "Utilities"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Early December 29 yield",
+          "value": "CNBC 4:23 AM ET report: 10-year 5.096%, 30-year 5.5%; intraday."
+        },
+        {
+          "label": "Upcoming",
+          "value": "Seven-year auction December 29; Fed minutes December 30."
+        }
+      ],
+      "key_finding": "Watch auction tail, bid-to-cover and yields after the auction; a strong result could ease rate pressure.",
+      "sources": [
+        {
+          "title": "CNBC syndicated report",
+          "url": "https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMjkvdHJlYXN1cnkteWllbGRzLWhvbGlkYXktd2Vlay5odG1sIg%3A1xiUte%3AuNVzvkoJ1JInFWcCZtqPlEyOWD-vWhE5Qa-mQq1vRD0/"
+        },
+        {
+          "title": "AP futures and rates report",
+          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+        },
+        {
+          "title": "Barron's Treasury report",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/treasury-yields-rise-as-traders-hunt-for-clues-on-interest-rates-wqOsuWGFCJstAIvknlEf"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-0830-aveanna-index",
+      "observed_at": "2026-12-29T08:32:23-05:00",
+      "title": "Aveanna Healthcare rises premarket on index inclusion",
+      "summary": "StockTitan reported AVAH up 7.23% at 6:42 AM ET after the December 28 S&P index announcement that Aveanna will replace Centerspace in the SmallCap 600 effective January 5. November issuer results showed Q3 revenue up 11.8% and adjusted EBITDA up 25%. Passive demand may be temporary.",
+      "tickers": [
+        "AVAH"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Home care"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket snapshot",
+          "value": "StockTitan 6:42 AM ET: +7.23%."
+        },
+        {
+          "label": "Q3 issuer results",
+          "value": "Revenue $695.5M; net income $45.5M; adjusted EBITDA $100.1M."
+        }
+      ],
+      "key_finding": "Watch rebalancing volume, reimbursement, labor costs, debt and cash conversion; index inclusion alone does not establish value.",
+      "sources": [
+        {
+          "title": "S&P corrected index announcement syndicated",
+          "url": "https://www.trivano.com/persbericht/-c-o-r-r-e-c-t-i-o-n-s-p-dow-jones-indices--784838.html"
+        },
+        {
+          "title": "StockTitan premarket report",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "title": "Aveanna Q3 issuer release",
+          "url": "https://ir.aveanna.com/news-releases/news-release-details/aveanna-healthcare-holdings-announces-third-quarter-financial-0"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-0730-hormuz-ocean-freedom",
       "observed_at": "2026-12-29T07:35:10-05:00",
@@ -129,94 +214,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261228-2030-natural-gas-settlement",
-      "observed_at": "2026-12-28T20:30:32-05:00",
-      "title": "US natural gas futures plunge 13.3% on warmer forecast and strong supply",
-      "summary": "January NYMEX natural gas settled at $2.987/MMBtu, down 13.3%, according to Energy Intelligence and Barchart. CME reported the more actively traded February contract also fell more than 10%. Warmer forecasts, strong production and comfortable inventories drove the repricing; approaching January expiry may amplify volatility.",
-      "tickers": [
-        "UNG",
-        "EQT",
-        "XOP"
-      ],
-      "sectors": [
-        "Natural gas",
-        "Power infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December 28 January settlement",
-          "value": "$2.987/MMBtu, down $0.457 or 13.27%."
-        },
-        {
-          "label": "February contract",
-          "value": "CME reported trading near $2.75, down more than 10%."
-        }
-      ],
-      "key_finding": "Lower gas prices can reduce fuel costs for gas-fired generation while pressuring unhedged producers. Watch revised weather forecasts, EIA storage, LNG exports, basis differentials and contract rollover; a cold snap could reverse the move.",
-      "sources": [
-        {
-          "title": "Energy Intelligence December 28 gas settlement",
-          "url": "https://www.energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000"
-        },
-        {
-          "title": "Barchart via Nasdaq December 28 settlement",
-          "url": "https://www.nasdaq.com/articles/nat-gas-prices-plunge-above-normal-us-winter-temperatures"
-        },
-        {
-          "title": "CME Group December 28 gas futures commentary",
-          "url": "https://www.cmegroup.com/videos/2026/12/28/natural-gas-futures-drop-over-10-to-lowest-since-october-12-28.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261228-1930-ai-import-trade-gap",
-      "observed_at": "2026-12-28T19:30:47-05:00",
-      "title": "Record US goods trade gap highlights AI infrastructure import demand",
-      "summary": "The Census Bureau's 8:30 AM December 28 advance report showed November goods deficit widening 8.7% to $162.7 billion from $149.7 billion. Reuters reported capital goods imports rose 5.2%, linked to AI infrastructure investment. Overall imports rose 1.8% while exports fell 3%. The data signal strong equipment demand alongside a potential net-export drag on GDP.",
-      "tickers": [
-        "SMH",
-        "QQQ"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "November advance goods deficit",
-          "value": "$162.7B versus $149.7B October; December 28 8:30 AM ET release."
-        },
-        {
-          "label": "Goods trade",
-          "value": "Imports $373.6B (+1.8%); exports $210.9B (-3.0%); capital goods imports +5.2%."
-        }
-      ],
-      "key_finding": "Strong capital equipment imports support evidence of ongoing infrastructure investment but do not establish issuer profitability. Net exports may weigh on Q4 GDP; watch revised trade data, domestic capital spending and export-control implementation.",
-      "sources": [
-        {
-          "title": "Census Bureau advance economic indicators, December 28",
-          "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
-        },
-        {
-          "title": "Reuters on AI-led imports and record goods deficit",
-          "url": "https://www.investing.com/news/economic-indicators/us-goods-trade-deficit-hits-a-record-on-ailed-imports-surge-5104794"
-        },
-        {
-          "title": "Haver Analytics December 28 trade analysis",
-          "url": "https://www.haver.com/articles/u-s-goods-trade-deficit-balloons-to-record-high-in-november"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T07:35:10-05:00",
+  "last_checked_at": "2026-12-29T08:32:23-05:00",
   "last_check_status": "new_findings"
 }
