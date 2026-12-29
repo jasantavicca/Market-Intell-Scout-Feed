@@ -1,26 +1,68 @@
 {
-  "base": "4eea6e29509b4699cd0ccdfb1894f15f52a77d0d",
+  "base": "4079bab09ebb51d12ca1d8d3c2495649f81bf7be",
   "sweep": {
-    "slot": "2026-12-29T08:30:00-05:00",
+    "slot": "2026-12-29T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T08:31:49-05:00",
-    "completed_at": "2026-12-29T08:32:23-05:00",
+    "started_at": "2026-12-29T09:31:35-05:00",
+    "completed_at": "2026-12-29T09:32:49-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP and Yahoo export-control reporting and dated AMD and NVDA premarket quotes; conflicting AMD snapshots, no new verified policy change.",
-      "software_networking": "Checked Arista issuer close and MarketChameleon 4:51 AM quote, Barron's Dropbox premarket decline; no verified new catalyst.",
-      "power_grid": "Reviewed PJM December 22 capacity results and DCD follow-up, rate pressures; no new auction result.",
-      "healthcare": "Reviewed S&P corrected index announcement, StockTitan premarket snapshot, Aveanna Q3 issuer results and BioPharmCatalyst holiday update; selected AVAH.",
-      "international": "Reviewed WSJ Asian closes and mixed Europe, Reuters India oil exposure; no material fresh international catalyst.",
-      "oil_shipping": "Reviewed Reuters updated crude quotes, MARAD active Hormuz and Red Sea advisories, UKMTO discovery, EIA release calendar and searches for freight, sanctions, pipeline, refinery, rig and OPEC updates. No verified incremental supply loss; earlier oil gains faded.",
-      "macro_markets": "Reviewed CNBC syndicated report, MarketWatch, AP and Barron's yields and futures; reconsidered previously skipped Treasury finding with alternative sources."
+      "semiconductors_ai": "Reviewed Reuters and Benzinga export bill reporting, XPENG Turing chip partnership and premarket data; selected XPEV.",
+      "software_networking": "Reviewed Arista overnight quote and prior Jabil outlook, Barron's Dropbox premarket snapshot; no new verified company catalyst.",
+      "power_grid": "Reviewed PJM December 22 results, December 24 DCD coverage and consumer advocate concerns; no fresh auction result.",
+      "healthcare": "Reviewed FDA decision calendar updated December 28 and Barron's premarket movers; no fresh material clinical catalyst verified.",
+      "international": "Reviewed Reuters India close and Barron's Asia/Europe snapshots; selected XPEV ADR partnership.",
+      "oil_shipping": "Rechecked Reuters crude reversal, MARAD alerts and Hormuz advisory, ENGINE shipping report and overnight crude/SPR data; no additional verified physical loss. Reconsidered previously skipped oil update with alternate URLs.",
+      "macro_markets": "Reviewed Reuters futures and MarketWatch yield updates, FHFA release calendar and auction timing; no materially new rate development versus 0830."
     },
     "items": [
       {
-        "id": "scout-20261229-0830-oil-rebound-fades",
-        "observed_at": "2026-12-29T08:32:23-05:00",
+        "id": "scout-20261229-0930-xpeng-edge-ai",
+        "observed_at": "2026-12-29T09:32:49-05:00",
+        "title": "XPENG expands Turing chip commercialization into heavy transport",
+        "summary": "XPENG announced a framework agreement with SENIOR AUTO and JOYNEXT to develop domain controllers and Level 4 automation for heavy transport and industrial operations. StockTitan reported XPEV up 1.54% premarket at 7:04 AM ET following Monday's 5.82% decline. The framework does not disclose binding order volumes or revenue.",
+        "tickers": [
+          "XPEV"
+        ],
+        "sectors": [
+          "Edge AI",
+          "Automotive",
+          "International"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Premarket snapshot",
+            "value": "StockTitan 7:04 AM ET: $9.21 (+1.54%); December 28 close $9.07 (-5.82%)."
+          },
+          {
+            "label": "Q3 issuer results",
+            "value": "Revenue $3.62B; net loss $130M; cash position $6.77B."
+          }
+        ],
+        "key_finding": "Watch production design wins, binding orders, chip revenue and gross margins; partnerships are not proof of monetization, and EV competition and geopolitical risks persist.",
+        "sources": [
+          {
+            "title": "XPENG partnership announcement",
+            "url": "https://www.xpeng.com/news/xenith-senior-auto-joynext-partnership"
+          },
+          {
+            "title": "StockTitan premarket quote",
+            "url": "https://www.stocktitan.net/overview/XPEV/"
+          },
+          {
+            "title": "XPENG Q3 issuer results",
+            "url": "https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-0930-oil-rebound-fades",
+        "observed_at": "2026-12-29T09:32:49-05:00",
         "title": "Early crude rebound fades despite Hormuz risk",
-        "summary": "Reuters reported at 11:38 GMT (6:38 AM ET) that Brent fell to $90.07 and WTI was nearly flat at $79.90 after both had gained more than 1% earlier. The price reversal weakens the overnight market confirmation of maritime risk. No incremental physical supply loss was verified.",
+        "summary": "Reuters reported at 11:38 GMT (6:38 AM ET) that Brent fell to $90.07 and WTI was nearly flat at $79.90 after both had gained over 1% earlier. The reversal weakens the overnight market confirmation of maritime risk; incremental physical supply loss remains unverified.",
         "tickers": [
           "XLE",
           "XOP"
@@ -36,108 +78,23 @@
             "value": "Brent $90.07 (-0.1%); WTI $79.90 (+0.01%)."
           }
         ],
-        "key_finding": "Monitor actual export volumes, freight and insurance costs and Wednesday EIA inventories; holiday liquidity can amplify reversals.",
+        "key_finding": "Monitor export flows, freight, insurance and inventories; thin holiday trading can amplify reversals.",
         "sources": [
           {
-            "title": "Reuters updated crude report",
-            "url": "https://uk.marketscreener.com/news/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-ce7959d8d980f320"
+            "title": "Reuters via Yahoo Singapore",
+            "url": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html"
           },
           {
-            "title": "MARAD active maritime advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
+            "title": "Reuters via Business Recorder",
+            "url": "https://www.brecorder.com/news/40455264/christmas-quaid-e-azam-day-amp-new-year-punjab-home-dept-issues-comprehensive-security-directives"
           },
           {
-            "title": "EIA release calendar",
-            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            "title": "Reuters via Yahoo Malaysia",
+            "url": "https://malaysia.news.yahoo.com/oil-prices-steady-traders-weigh-125158417.html"
           }
         ],
         "status": "updated",
         "supersedes": "scout-20261229-0730-hormuz-ocean-freedom"
-      },
-      {
-        "id": "scout-20261229-0830-treasury-yield-rise",
-        "observed_at": "2026-12-29T08:32:23-05:00",
-        "title": "Treasury yields near 5.10% ahead of seven-year auction",
-        "summary": "CNBC reported the ten-year Treasury yield near 5.096%, up six basis points, ahead of today's $44 billion seven-year note auction. MarketWatch reported a similar increase after weak Monday auctions. Higher financing costs can pressure long-duration equities and capital-intensive utilities; thin holiday liquidity may magnify moves.",
-        "tickers": [
-          "TLT",
-          "QQQ",
-          "XLU"
-        ],
-        "sectors": [
-          "Macro",
-          "Rates",
-          "Utilities"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Early December 29 yield",
-            "value": "CNBC 4:23 AM ET report: 10-year 5.096%, 30-year 5.5%; intraday."
-          },
-          {
-            "label": "Upcoming",
-            "value": "Seven-year auction December 29; Fed minutes December 30."
-          }
-        ],
-        "key_finding": "Watch auction tail, bid-to-cover and yields after the auction; a strong result could ease rate pressure.",
-        "sources": [
-          {
-            "title": "CNBC syndicated report",
-            "url": "https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMjkvdHJlYXN1cnkteWllbGRzLWhvbGlkYXktd2Vlay5odG1sIg%3A1xiUte%3AuNVzvkoJ1JInFWcCZtqPlEyOWD-vWhE5Qa-mQq1vRD0/"
-          },
-          {
-            "title": "AP futures and rates report",
-            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
-          },
-          {
-            "title": "Barron's Treasury report",
-            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/treasury-yields-rise-as-traders-hunt-for-clues-on-interest-rates-wqOsuWGFCJstAIvknlEf"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-0830-aveanna-index",
-        "observed_at": "2026-12-29T08:32:23-05:00",
-        "title": "Aveanna Healthcare rises premarket on index inclusion",
-        "summary": "StockTitan reported AVAH up 7.23% at 6:42 AM ET after the December 28 S&P index announcement that Aveanna will replace Centerspace in the SmallCap 600 effective January 5. November issuer results showed Q3 revenue up 11.8% and adjusted EBITDA up 25%. Passive demand may be temporary.",
-        "tickers": [
-          "AVAH"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Home care"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Premarket snapshot",
-            "value": "StockTitan 6:42 AM ET: +7.23%."
-          },
-          {
-            "label": "Q3 issuer results",
-            "value": "Revenue $695.5M; net income $45.5M; adjusted EBITDA $100.1M."
-          }
-        ],
-        "key_finding": "Watch rebalancing volume, reimbursement, labor costs, debt and cash conversion; index inclusion alone does not establish value.",
-        "sources": [
-          {
-            "title": "S&P corrected index announcement syndicated",
-            "url": "https://www.trivano.com/persbericht/-c-o-r-r-e-c-t-i-o-n-s-p-dow-jones-indices--784838.html"
-          },
-          {
-            "title": "StockTitan premarket report",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-          },
-          {
-            "title": "Aveanna Q3 issuer release",
-            "url": "https://ir.aveanna.com/news-releases/news-release-details/aveanna-healthcare-holdings-announces-third-quarter-financial-0"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
       }
     ]
   }
