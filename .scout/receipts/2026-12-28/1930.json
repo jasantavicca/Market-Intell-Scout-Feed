@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-28T19:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "dff65802538f47b9be015f437902a49f",
+  "started_at": "2026-12-28T19:30:00-05:00",
+  "completed_at": "2026-12-28T19:30:47-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "d425c0c1ac5b57d105731491d6bfb7912b525cba",
+  "feed_blob_sha": "2b46785074908fd86346a6a9fc3ac744a48236b3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261228-1930-ai-import-trade-gap",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+      "final_url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

@@ -1,8 +1,51 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-28T18:34:37-05:00",
-  "as_of_et": "December 28, 2026 at 06:34 PM UTC-05:00",
+  "generated_at": "2026-12-28T19:30:47-05:00",
+  "as_of_et": "December 28, 2026 at 07:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261228-1930-ai-import-trade-gap",
+      "observed_at": "2026-12-28T19:30:47-05:00",
+      "title": "Record US goods trade gap highlights AI infrastructure import demand",
+      "summary": "The Census Bureau's 8:30 AM December 28 advance report showed November goods deficit widening 8.7% to $162.7 billion from $149.7 billion. Reuters reported capital goods imports rose 5.2%, linked to AI infrastructure investment. Overall imports rose 1.8% while exports fell 3%. The data signal strong equipment demand alongside a potential net-export drag on GDP.",
+      "tickers": [
+        "SMH",
+        "QQQ"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "November advance goods deficit",
+          "value": "$162.7B versus $149.7B October; December 28 8:30 AM ET release."
+        },
+        {
+          "label": "Goods trade",
+          "value": "Imports $373.6B (+1.8%); exports $210.9B (-3.0%); capital goods imports +5.2%."
+        }
+      ],
+      "key_finding": "Strong capital equipment imports support evidence of ongoing infrastructure investment but do not establish issuer profitability. Net exports may weigh on Q4 GDP; watch revised trade data, domestic capital spending and export-control implementation.",
+      "sources": [
+        {
+          "title": "Census Bureau advance economic indicators, December 28",
+          "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
+        },
+        {
+          "title": "Reuters on AI-led imports and record goods deficit",
+          "url": "https://www.investing.com/news/economic-indicators/us-goods-trade-deficit-hits-a-record-on-ailed-imports-surge-5104794"
+        },
+        {
+          "title": "Haver Analytics December 28 trade analysis",
+          "url": "https://www.haver.com/articles/u-s-goods-trade-deficit-balloons-to-record-high-in-november"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261228-1830-rafael-volume-followthrough",
       "observed_at": "2026-12-28T18:34:37-05:00",
@@ -182,60 +225,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261228-1430-hormuz-warning-275"
-    },
-    {
-      "id": "scout-20261228-1630-india-relative-resilience",
-      "observed_at": "2026-12-28T16:30:22-05:00",
-      "title": "India equities recover as South Korean market falls on chip concerns",
-      "summary": "India's Nifty 50 rose 0.44% and Sensex gained 0.41% at Monday's close, recovering from early weakness as bank and realty shares advanced. South Korea's KOSPI fell 2.05% amid chip-export concerns. Financial Express reported net foreign institutional purchases of approximately 1,298 crore rupees in India, but small-cap breadth remained weak.",
-      "tickers": [
-        "FLIN",
-        "INDA",
-        "EWY"
-      ],
-      "sectors": [
-        "International markets",
-        "India",
-        "Semiconductors"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "India December 28 close",
-          "value": "Nifty 50 25,390.65 (+0.44%); Sensex 82,519.08 (+0.41%)."
-        },
-        {
-          "label": "South Korea December 28 close",
-          "value": "KOSPI 5,139.09 (-2.05%)."
-        },
-        {
-          "label": "Foreign institutional flows",
-          "value": "Financial Express reported net purchases of INR 1,297.94 crore."
-        }
-      ],
-      "key_finding": "Relative resilience warrants monitoring, not a conclusion of lasting rotation; watch foreign flows, currency, crude costs, earnings and breadth.",
-      "sources": [
-        {
-          "title": "Business Standard India market close",
-          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
-        },
-        {
-          "title": "Moneycontrol India close",
-          "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-28-12-2026-liveblog-alpha-liveblog-14112078.html"
-        },
-        {
-          "title": "Yonhap Korea market close",
-          "url": "https://en.yna.co.kr/view/AEN20261228006152320"
-        },
-        {
-          "title": "Financial Express India flows",
-          "url": "https://www.financialexpress.com/market/fiis-net-buy-rs-1298-crore-diis-sell-rs-442-crore-amid-cautious-year-end-trade-4420880/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-28T18:34:37-05:00",
+  "last_checked_at": "2026-12-28T19:30:47-05:00",
   "last_check_status": "new_findings"
 }
