@@ -1,68 +1,26 @@
 {
-  "base": "4079bab09ebb51d12ca1d8d3c2495649f81bf7be",
+  "base": "cbac5f8c17ee9d5b30db7ed74558a028fe5c8c09",
   "sweep": {
-    "slot": "2026-12-29T09:30:00-05:00",
+    "slot": "2026-12-29T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T09:31:35-05:00",
-    "completed_at": "2026-12-29T09:32:49-05:00",
+    "started_at": "2026-12-29T10:30:05-05:00",
+    "completed_at": "2026-12-29T10:30:28-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters and Benzinga export bill reporting, XPENG Turing chip partnership and premarket data; selected XPEV.",
-      "software_networking": "Reviewed Arista overnight quote and prior Jabil outlook, Barron's Dropbox premarket snapshot; no new verified company catalyst.",
-      "power_grid": "Reviewed PJM December 22 results, December 24 DCD coverage and consumer advocate concerns; no fresh auction result.",
-      "healthcare": "Reviewed FDA decision calendar updated December 28 and Barron's premarket movers; no fresh material clinical catalyst verified.",
-      "international": "Reviewed Reuters India close and Barron's Asia/Europe snapshots; selected XPEV ADR partnership.",
-      "oil_shipping": "Rechecked Reuters crude reversal, MARAD alerts and Hormuz advisory, ENGINE shipping report and overnight crude/SPR data; no additional verified physical loss. Reconsidered previously skipped oil update with alternate URLs.",
-      "macro_markets": "Reviewed Reuters futures and MarketWatch yield updates, FHFA release calendar and auction timing; no materially new rate development versus 0830."
+      "semiconductors_ai": "Checked AP opening chip moves, Korea memory recovery and Singapore police Megaspeed charges from December 28; ongoing export-control risk.",
+      "software_networking": "Checked optical network and cybersecurity premarket snapshots and Arista issuer quote; no independently established new catalyst.",
+      "power_grid": "Checked PJM load and wholesale price observations and Vistra project news; no material new grid catalyst identified.",
+      "healthcare": "Reviewed RTTNews biotech announcements and SEC VERAXA debt repayment and replacement warrants.",
+      "international": "Checked BNY European opening and India closing reports; Nifty and Sensex lower, Asia recovery already noted.",
+      "oil_shipping": "Checked UKMTO 277-26 via Reuters and Dawn, delayed 278-26 report, crude observations and sought MARAD, Red Sea, inventories and policy updates; no incremental confirmed physical outage.",
+      "macro_markets": "Checked AP opening stocks and yields, S&P and FHFA October housing releases, and seven-year auction calendar."
     },
     "items": [
       {
-        "id": "scout-20261229-0930-xpeng-edge-ai",
-        "observed_at": "2026-12-29T09:32:49-05:00",
-        "title": "XPENG expands Turing chip commercialization into heavy transport",
-        "summary": "XPENG announced a framework agreement with SENIOR AUTO and JOYNEXT to develop domain controllers and Level 4 automation for heavy transport and industrial operations. StockTitan reported XPEV up 1.54% premarket at 7:04 AM ET following Monday's 5.82% decline. The framework does not disclose binding order volumes or revenue.",
-        "tickers": [
-          "XPEV"
-        ],
-        "sectors": [
-          "Edge AI",
-          "Automotive",
-          "International"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Premarket snapshot",
-            "value": "StockTitan 7:04 AM ET: $9.21 (+1.54%); December 28 close $9.07 (-5.82%)."
-          },
-          {
-            "label": "Q3 issuer results",
-            "value": "Revenue $3.62B; net loss $130M; cash position $6.77B."
-          }
-        ],
-        "key_finding": "Watch production design wins, binding orders, chip revenue and gross margins; partnerships are not proof of monetization, and EV competition and geopolitical risks persist.",
-        "sources": [
-          {
-            "title": "XPENG partnership announcement",
-            "url": "https://www.xpeng.com/news/xenith-senior-auto-joynext-partnership"
-          },
-          {
-            "title": "StockTitan premarket quote",
-            "url": "https://www.stocktitan.net/overview/XPEV/"
-          },
-          {
-            "title": "XPENG Q3 issuer results",
-            "url": "https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-0930-oil-rebound-fades",
-        "observed_at": "2026-12-29T09:32:49-05:00",
-        "title": "Early crude rebound fades despite Hormuz risk",
-        "summary": "Reuters reported at 11:38 GMT (6:38 AM ET) that Brent fell to $90.07 and WTI was nearly flat at $79.90 after both had gained over 1% earlier. The reversal weakens the overnight market confirmation of maritime risk; incremental physical supply loss remains unverified.",
+        "id": "scout-20261229-1030-iraq-tanker-near-miss",
+        "observed_at": "2026-12-29T10:30:28-05:00",
+        "title": "New tanker near miss off Iraq extends Gulf shipping risk",
+        "summary": "UKMTO warning 277-26 reports a projectile exploding near a tanker off Iraq on December 29. No damage, injuries or environmental impact were reported. AP reported Brent near $88.34 in early US trading, a separate intraday snapshot that differs from earlier Reuters quotes. No additional physical supply loss has been verified.",
         "tickers": [
           "XLE",
           "XOP"
@@ -74,27 +32,119 @@
         "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Reuters 6:38 AM ET",
-            "value": "Brent $90.07 (-0.1%); WTI $79.90 (+0.01%)."
+            "label": "Maritime update",
+            "value": "UKMTO 277-26, December 29: tanker near miss, no reported damage."
+          },
+          {
+            "label": "Market context",
+            "value": "AP early US session: Brent about $88.34 (+0.4%); quote differs from earlier reports."
           }
         ],
-        "key_finding": "Monitor export flows, freight, insurance and inventories; thin holiday trading can amplify reversals.",
+        "key_finding": "Monitor physical export volumes, freight, insurance and EIA inventories; a near miss is a risk signal, not a confirmed supply interruption.",
         "sources": [
           {
-            "title": "Reuters via Yahoo Singapore",
-            "url": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html"
+            "title": "Reuters report via MWC",
+            "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
           },
           {
-            "title": "Reuters via Business Recorder",
-            "url": "https://www.brecorder.com/news/40455264/christmas-quaid-e-azam-day-amp-new-year-punjab-home-dept-issues-comprehensive-security-directives"
+            "title": "Dawn citing UKMTO warning 277-26",
+            "url": "https://www.dawn.com/news/2054564/unknown-projectile-explodes-near-tanker-off-iraqs-al-faw-ukmto"
           },
           {
-            "title": "Reuters via Yahoo Malaysia",
-            "url": "https://malaysia.news.yahoo.com/oil-prices-steady-traders-weigh-125158417.html"
+            "title": "AP opening market report",
+            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261229-0730-hormuz-ocean-freedom"
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-1030-housing-price-slowdown",
+        "observed_at": "2026-12-29T10:30:28-05:00",
+        "title": "US home price growth slows as financing costs weigh",
+        "summary": "S&P's 9 AM release showed October national home prices rising 1.9% year over year, down from 2.1% in September; inflation-adjusted prices declined for a seventeenth consecutive month. FHFA separately reported October prices fell 0.6% month over month and rose 1.5% annually. MarketWatch reported early weakness in homebuilding shares.",
+        "tickers": [
+          "ITB",
+          "XHB"
+        ],
+        "sectors": [
+          "Housing",
+          "Macro",
+          "Rates"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Case-Shiller October",
+            "value": "National +1.9% year over year; mortgage rates 7.2% at month-end."
+          },
+          {
+            "label": "FHFA October",
+            "value": "-0.6% month over month, +1.5% year over year."
+          },
+          {
+            "label": "Early market reaction",
+            "value": "MarketWatch reported ITB down 0.7% following release."
+          }
+        ],
+        "key_finding": "Watch mortgage rates, affordability, incentives and builder orders; slower appreciation alone does not imply a broad housing collapse.",
+        "sources": [
+          {
+            "title": "S&P DJI December 29 Case-Shiller release",
+            "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
+          },
+          {
+            "title": "FHFA December 29 house price index",
+            "url": "https://www.fhfa.gov/reports/house-price-index/2026/12"
+          },
+          {
+            "title": "MarketWatch early homebuilder reaction",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/homebuilder-stocks-take-a-hit-after-data-showing-home-prices-are-losing-momentum-GAwLo7Ip22DtZuaHPees"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-1030-veraxa-debt-warrants",
+        "observed_at": "2026-12-29T10:30:28-05:00",
+        "title": "VERAXA debt repayment reduces liens but warrants remain",
+        "summary": "VERAXA announced December 28 that it repaid $9.25 million in remaining secured debt in cash. RTTNews reported shares up 13.22% overnight to $1.99 after Monday's 10.2% decline. The SEC filing also discloses replacement warrants for up to 4.78 million shares, making dilution and remaining cash runway important risks.",
+        "tickers": [
+          "VRXA"
+        ],
+        "sectors": [
+          "Biotechnology",
+          "Healthcare"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "RTTNews 1:51 AM ET report",
+            "value": "Overnight $1.99 (+13.22%); Monday close $1.76 (-10.20%)."
+          },
+          {
+            "label": "SEC 6-K",
+            "value": "$9.25M final cash repayment; two replacement warrants of 2,391,305 shares each."
+          }
+        ],
+        "key_finding": "Debt release improves flexibility but consumes cash; monitor funding runway, warrant exercise and clinical milestones rather than extrapolating the overnight bounce.",
+        "sources": [
+          {
+            "title": "SEC December 28 VERAXA 6-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013806/veraxabiotechag_6k.htm"
+          },
+          {
+            "title": "RTTNews December 29 via Nasdaq",
+            "url": "https://www.nasdaq.com/articles/veraxa-biotech-vrxa-repays-remaining-925-mln-debt-stock"
+          },
+          {
+            "title": "VERAXA issuer release",
+            "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427666/0/en/veraxa-biotech-completes-full-repayment-of-high-trail-senior-secured-note.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
