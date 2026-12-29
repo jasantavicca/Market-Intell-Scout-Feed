@@ -1,8 +1,138 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T09:32:49-05:00",
-  "as_of_et": "December 29, 2026 at 09:32 AM UTC-05:00",
+  "generated_at": "2026-12-29T10:30:28-05:00",
+  "as_of_et": "December 29, 2026 at 10:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-1030-iraq-tanker-near-miss",
+      "observed_at": "2026-12-29T10:30:28-05:00",
+      "title": "New tanker near miss off Iraq extends Gulf shipping risk",
+      "summary": "UKMTO warning 277-26 reports a projectile exploding near a tanker off Iraq on December 29. No damage, injuries or environmental impact were reported. AP reported Brent near $88.34 in early US trading, a separate intraday snapshot that differs from earlier Reuters quotes. No additional physical supply loss has been verified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Maritime update",
+          "value": "UKMTO 277-26, December 29: tanker near miss, no reported damage."
+        },
+        {
+          "label": "Market context",
+          "value": "AP early US session: Brent about $88.34 (+0.4%); quote differs from earlier reports."
+        }
+      ],
+      "key_finding": "Monitor physical export volumes, freight, insurance and EIA inventories; a near miss is a risk signal, not a confirmed supply interruption.",
+      "sources": [
+        {
+          "title": "Reuters report via MWC",
+          "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
+        },
+        {
+          "title": "Dawn citing UKMTO warning 277-26",
+          "url": "https://www.dawn.com/news/2054564/unknown-projectile-explodes-near-tanker-off-iraqs-al-faw-ukmto"
+        },
+        {
+          "title": "AP opening market report",
+          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-1030-housing-price-slowdown",
+      "observed_at": "2026-12-29T10:30:28-05:00",
+      "title": "US home price growth slows as financing costs weigh",
+      "summary": "S&P's 9 AM release showed October national home prices rising 1.9% year over year, down from 2.1% in September; inflation-adjusted prices declined for a seventeenth consecutive month. FHFA separately reported October prices fell 0.6% month over month and rose 1.5% annually. MarketWatch reported early weakness in homebuilding shares.",
+      "tickers": [
+        "ITB",
+        "XHB"
+      ],
+      "sectors": [
+        "Housing",
+        "Macro",
+        "Rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Case-Shiller October",
+          "value": "National +1.9% year over year; mortgage rates 7.2% at month-end."
+        },
+        {
+          "label": "FHFA October",
+          "value": "-0.6% month over month, +1.5% year over year."
+        },
+        {
+          "label": "Early market reaction",
+          "value": "MarketWatch reported ITB down 0.7% following release."
+        }
+      ],
+      "key_finding": "Watch mortgage rates, affordability, incentives and builder orders; slower appreciation alone does not imply a broad housing collapse.",
+      "sources": [
+        {
+          "title": "S&P DJI December 29 Case-Shiller release",
+          "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
+        },
+        {
+          "title": "FHFA December 29 house price index",
+          "url": "https://www.fhfa.gov/reports/house-price-index/2026/12"
+        },
+        {
+          "title": "MarketWatch early homebuilder reaction",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/homebuilder-stocks-take-a-hit-after-data-showing-home-prices-are-losing-momentum-GAwLo7Ip22DtZuaHPees"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-1030-veraxa-debt-warrants",
+      "observed_at": "2026-12-29T10:30:28-05:00",
+      "title": "VERAXA debt repayment reduces liens but warrants remain",
+      "summary": "VERAXA announced December 28 that it repaid $9.25 million in remaining secured debt in cash. RTTNews reported shares up 13.22% overnight to $1.99 after Monday's 10.2% decline. The SEC filing also discloses replacement warrants for up to 4.78 million shares, making dilution and remaining cash runway important risks.",
+      "tickers": [
+        "VRXA"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "RTTNews 1:51 AM ET report",
+          "value": "Overnight $1.99 (+13.22%); Monday close $1.76 (-10.20%)."
+        },
+        {
+          "label": "SEC 6-K",
+          "value": "$9.25M final cash repayment; two replacement warrants of 2,391,305 shares each."
+        }
+      ],
+      "key_finding": "Debt release improves flexibility but consumes cash; monitor funding runway, warrant exercise and clinical milestones rather than extrapolating the overnight bounce.",
+      "sources": [
+        {
+          "title": "SEC December 28 VERAXA 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013806/veraxabiotechag_6k.htm"
+        },
+        {
+          "title": "RTTNews December 29 via Nasdaq",
+          "url": "https://www.nasdaq.com/articles/veraxa-biotech-vrxa-repays-remaining-925-mln-debt-stock"
+        },
+        {
+          "title": "VERAXA issuer release",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427666/0/en/veraxa-biotech-completes-full-repayment-of-high-trail-senior-secured-note.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-0930-xpeng-edge-ai",
       "observed_at": "2026-12-29T09:32:49-05:00",
@@ -82,137 +212,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261229-0730-hormuz-ocean-freedom"
-    },
-    {
-      "id": "scout-20261229-0830-treasury-yield-rise",
-      "observed_at": "2026-12-29T08:32:23-05:00",
-      "title": "Treasury yields near 5.10% ahead of seven-year auction",
-      "summary": "CNBC reported the ten-year Treasury yield near 5.096%, up six basis points, ahead of today's $44 billion seven-year note auction. MarketWatch reported a similar increase after weak Monday auctions. Higher financing costs can pressure long-duration equities and capital-intensive utilities; thin holiday liquidity may magnify moves.",
-      "tickers": [
-        "TLT",
-        "QQQ",
-        "XLU"
-      ],
-      "sectors": [
-        "Macro",
-        "Rates",
-        "Utilities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Early December 29 yield",
-          "value": "CNBC 4:23 AM ET report: 10-year 5.096%, 30-year 5.5%; intraday."
-        },
-        {
-          "label": "Upcoming",
-          "value": "Seven-year auction December 29; Fed minutes December 30."
-        }
-      ],
-      "key_finding": "Watch auction tail, bid-to-cover and yields after the auction; a strong result could ease rate pressure.",
-      "sources": [
-        {
-          "title": "CNBC syndicated report",
-          "url": "https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMjkvdHJlYXN1cnkteWllbGRzLWhvbGlkYXktd2Vlay5odG1sIg%3A1xiUte%3AuNVzvkoJ1JInFWcCZtqPlEyOWD-vWhE5Qa-mQq1vRD0/"
-        },
-        {
-          "title": "AP futures and rates report",
-          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
-        },
-        {
-          "title": "Barron's Treasury report",
-          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/treasury-yields-rise-as-traders-hunt-for-clues-on-interest-rates-wqOsuWGFCJstAIvknlEf"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-0830-aveanna-index",
-      "observed_at": "2026-12-29T08:32:23-05:00",
-      "title": "Aveanna Healthcare rises premarket on index inclusion",
-      "summary": "StockTitan reported AVAH up 7.23% at 6:42 AM ET after the December 28 S&P index announcement that Aveanna will replace Centerspace in the SmallCap 600 effective January 5. November issuer results showed Q3 revenue up 11.8% and adjusted EBITDA up 25%. Passive demand may be temporary.",
-      "tickers": [
-        "AVAH"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Home care"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket snapshot",
-          "value": "StockTitan 6:42 AM ET: +7.23%."
-        },
-        {
-          "label": "Q3 issuer results",
-          "value": "Revenue $695.5M; net income $45.5M; adjusted EBITDA $100.1M."
-        }
-      ],
-      "key_finding": "Watch rebalancing volume, reimbursement, labor costs, debt and cash conversion; index inclusion alone does not establish value.",
-      "sources": [
-        {
-          "title": "S&P corrected index announcement syndicated",
-          "url": "https://www.trivano.com/persbericht/-c-o-r-r-e-c-t-i-o-n-s-p-dow-jones-indices--784838.html"
-        },
-        {
-          "title": "StockTitan premarket report",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-        },
-        {
-          "title": "Aveanna Q3 issuer release",
-          "url": "https://ir.aveanna.com/news-releases/news-release-details/aveanna-healthcare-holdings-announces-third-quarter-financial-0"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-0730-hormuz-ocean-freedom",
-      "observed_at": "2026-12-29T07:35:10-05:00",
-      "title": "Hormuz shipping risk intensifies as oil rebounds",
-      "summary": "India reported on December 29 that a seafarer died following the December 28 attack on MV Ocean Freedom; the vessel was diverted to the UAE. Reuters reported Brent and WTI futures rising about 1% overnight. The incident's relationship to previously reported maritime warnings is not established, and incremental physical oil supply losses remain unverified.",
-      "tickers": [
-        "XLE",
-        "XOP",
-        "FLIN"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping",
-        "International"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Overnight price snapshot",
-          "value": "Reuters 07:24 GMT (2:24 AM ET): Brent $90.89 (+0.8%), WTI $80.81 (+1.16%)."
-        },
-        {
-          "label": "Maritime update",
-          "value": "India reported a fatality and vessel diversion on December 29; attack occurred December 28."
-        }
-      ],
-      "key_finding": "Higher maritime risk is receiving modest price confirmation, not proof of an incremental supply outage. Watch export flows, insurance, freight and December 30 EIA inventories.",
-      "sources": [
-        {
-          "title": "Reuters shipping report",
-          "url": "https://uk.marketscreener.com/news/drone-attack-kills-indian-seafarer-in-strait-of-hormuz-ce7959d8d88ef721"
-        },
-        {
-          "title": "Indian Express citing Indian officials",
-          "url": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/lite/"
-        },
-        {
-          "title": "Reuters crude snapshot",
-          "url": "https://www.brecorder.com/news/40455701"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T09:32:49-05:00",
+  "last_checked_at": "2026-12-29T10:30:28-05:00",
   "last_check_status": "new_findings"
 }

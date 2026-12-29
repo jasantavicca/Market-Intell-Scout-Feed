@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "e77761826e7b4ba190ec83ee01570228",
+  "started_at": "2026-12-29T10:30:05-05:00",
+  "completed_at": "2026-12-29T10:30:28-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "cbac5f8c17ee9d5b30db7ed74558a028fe5c8c09",
+  "feed_blob_sha": "37b98a228c17c43039f66ee19eff7b49d072d35c",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1030-iraq-tanker-near-miss",
+      "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/",
+      "final_url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261229-1030-housing-price-slowdown",
+      "url": "https://www.fhfa.gov/reports/house-price-index/2026/12",
+      "final_url": "https://www.fhfa.gov/reports/house-price-index/2026/12",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261229-1030-veraxa-debt-warrants",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427666/0/en/veraxa-biotech-completes-full-repayment-of-high-trail-senior-secured-note.html",
+      "final_url": "https://rss.globenewswire.com/news-release/2026/12/28/3427666/0/en/veraxa-biotech-completes-full-repayment-of-high-trail-senior-secured-note.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: HTTPS transport failed (curl exit 92)"
+      ]
+    }
+  ]
+}
