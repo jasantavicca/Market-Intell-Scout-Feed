@@ -1,8 +1,103 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T14:30:15-05:00",
-  "as_of_et": "December 29, 2026 at 02:30 PM UTC-05:00",
+  "generated_at": "2026-12-29T15:30:21-05:00",
+  "as_of_et": "December 29, 2026 at 03:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-1530-hormuz-delayed-fire",
+      "observed_at": "2026-12-29T15:30:21-05:00",
+      "title": "Delayed Hormuz tanker fire report adds to maritime risk",
+      "summary": "UKMTO warning 278-26 describes a separately reported December 28 tanker strike and a fire that was extinguished. No casualties or environmental impact were reported. Reuters and Iran International cite the same maritime authority. Reuters reported Brent at $89.57 and WTI at $79.20 at 12:22 PM ET. No additional physical supply loss is verified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "UKMTO warning",
+          "value": "278-26, delayed report of December 28 incident; fire extinguished."
+        },
+        {
+          "label": "Reuters 12:22 PM ET",
+          "value": "Brent $89.57 (-0.64%); WTI $79.20 (-0.86%)."
+        }
+      ],
+      "key_finding": "Monitor actual cargo flows, freight, insurance and inventory data; multiple warnings increase risk but do not establish an incremental export interruption.",
+      "sources": [
+        {
+          "title": "Defcon Level reproduces UKMTO 278-26",
+          "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz"
+        },
+        {
+          "title": "Iran International delayed tanker report",
+          "url": "https://www.iranintl.com/en/202612297663"
+        },
+        {
+          "title": "Reuters December 29 tanker reports",
+          "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
+        },
+        {
+          "title": "Reuters afternoon oil update",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-1530-calidi-financing",
+      "observed_at": "2026-12-29T15:30:21-05:00",
+      "title": "Calidi rallies following financing and insider participation",
+      "summary": "RTTNews reported CLDI at $1.21, up 19.8%, at 1:17 PM ET. The December 23 financing raised about $20 million gross and activated the CLD-001 investigational cell therapy license. The SEC filing shows 8.50 million common shares and 12.55 million pre-funded warrants issued; directors and officers participated for $950,000. Clinical and listing compliance risks remain substantial.",
+      "tickers": [
+        "CLDI"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "RTTNews 1:17 PM ET",
+          "value": "$1.21 (+19.8%), indicative intraday quote."
+        },
+        {
+          "label": "December 23 financing",
+          "value": "$20M gross; 8.50M shares and 12.55M pre-funded warrants."
+        },
+        {
+          "label": "Clinical plan",
+          "value": "Company targets pivotal Phase III initiation in first half of 2027."
+        }
+      ],
+      "key_finding": "Monitor trial initiation, resale registration, cash runway and dilution; financing is not evidence of clinical success or regulatory approval.",
+      "sources": [
+        {
+          "title": "SEC Calidi 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1855485/000119312526508758/cldi-20261219.htm"
+        },
+        {
+          "title": "RTTNews December 29 biotech movers via Nasdaq",
+          "url": "https://www.nasdaq.com/articles/tuesdays-biotech-stock-movers-snti-47-cldi-20-juns-17-athe-17-enlv-14"
+        },
+        {
+          "title": "Calidi financing closing release",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3427147/0/en/calidi-biotherapeutics-announces-closing-of-20-million-private-placement.html"
+        },
+        {
+          "title": "SEC filing via StockTitan",
+          "url": "https://www.stocktitan.net/sec-filings/CLDI/8-k-calidi-biotherapeutics-inc-reports-material-event-bc5c2a9f6ac3.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-1430-seven-year-auction",
       "observed_at": "2026-12-29T14:30:15-05:00",
@@ -158,98 +253,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1130-rare-earth-rotation",
-      "observed_at": "2026-12-29T11:30:56-05:00",
-      "title": "Rare earth shares extend surge on potential China export retaliation",
-      "summary": "StockTitan reported Critical Metals up 26.77% and USA Rare Earth up 12.40% at 10:04 AM ET. Potential Chinese retaliation against US chip controls is driving the rotation, but no new restriction is confirmed. USA Rare Earth reported only $3 million in Q3 revenue and $125.6 million adjusted net loss, despite initial commercial magnet sales and an expanding supply chain.",
-      "tickers": [
-        "USAR",
-        "CRML",
-        "MP"
-      ],
-      "sectors": [
-        "Critical minerals",
-        "Semiconductors",
-        "Industrial supply chains"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "StockTitan 10:04 AM ET snapshot",
-          "value": "CRML +26.77%; USAR +12.40%; separate 9:51 AM report showed USAR +7%."
-        },
-        {
-          "label": "USAR Q3 issuer results",
-          "value": "Revenue $3.0M; adjusted net loss $125.6M; cash, equivalents and restricted cash $1.2B."
-        }
-      ],
-      "key_finding": "Monitor actual Chinese export orders, customer qualification, Serra Verde shipments and cash burn. A policy-driven rally may reverse if retaliation fails to materialize; development and dilution risks remain.",
-      "sources": [
-        {
-          "title": "Investing.com December 29 rare earth rally",
-          "url": "https://ca.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5030893"
-        },
-        {
-          "title": "StockTitan December 29 10:04 AM market snapshot",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-        },
-        {
-          "title": "USA Rare Earth Q3 issuer release",
-          "url": "https://www.globenewswire.com/news-release/2026/11/09/3398937/0/en/usa-rare-earth-reports-third-quarter-2026-financial-results.html"
-        },
-        {
-          "title": "24/7 Wall St December 29 morning report",
-          "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1030-iraq-tanker-near-miss",
-      "observed_at": "2026-12-29T10:30:28-05:00",
-      "title": "New tanker near miss off Iraq extends Gulf shipping risk",
-      "summary": "UKMTO warning 277-26 reports a projectile exploding near a tanker off Iraq on December 29. No damage, injuries or environmental impact were reported. AP reported Brent near $88.34 in early US trading, a separate intraday snapshot that differs from earlier Reuters quotes. No additional physical supply loss has been verified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Maritime update",
-          "value": "UKMTO 277-26, December 29: tanker near miss, no reported damage."
-        },
-        {
-          "label": "Market context",
-          "value": "AP early US session: Brent about $88.34 (+0.4%); quote differs from earlier reports."
-        }
-      ],
-      "key_finding": "Monitor physical export volumes, freight, insurance and EIA inventories; a near miss is a risk signal, not a confirmed supply interruption.",
-      "sources": [
-        {
-          "title": "Reuters report via MWC",
-          "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
-        },
-        {
-          "title": "Dawn citing UKMTO warning 277-26",
-          "url": "https://www.dawn.com/news/2054564/unknown-projectile-explodes-near-tanker-off-iraqs-al-faw-ukmto"
-        },
-        {
-          "title": "AP opening market report",
-          "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T14:30:15-05:00",
+  "last_checked_at": "2026-12-29T15:30:21-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "f0330d0cce714dfdbb5e66ae126c60ed",
+  "started_at": "2026-12-29T15:30:06-05:00",
+  "completed_at": "2026-12-29T15:30:21-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "aad6df4c917b3abcae03501208641c1d70ab9f33",
+  "feed_blob_sha": "28229180af168e55f1a81a094fd2c4e153812de0",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1530-hormuz-delayed-fire",
+      "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz",
+      "final_url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261229-1530-calidi-financing",
+      "url": "https://www.stocktitan.net/sec-filings/CLDI/8-k-calidi-biotherapeutics-inc-reports-material-event-bc5c2a9f6ac3.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/CLDI/8-k-calidi-biotherapeutics-inc-reports-material-event-bc5c2a9f6ac3.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: HTTPS transport failed (curl exit 92)",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
