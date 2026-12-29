@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "a35595481b0a4067ade2eec57ab893db",
+  "started_at": "2026-12-29T18:33:26-05:00",
+  "completed_at": "2026-12-29T18:33:55-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "adbcd9c92cbef14b810dc61883168dffe2d4fd5c",
+  "feed_blob_sha": "598d4b69f80b813ef938e090a63c669f840cd012",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1830-api-crude-build",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "final_url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261229-1830-memory-pricing",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "final_url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261229-1830-veraxa-resale",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

@@ -1,8 +1,106 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T17:30:16-05:00",
-  "as_of_et": "December 29, 2026 at 05:30 PM UTC-05:00",
+  "generated_at": "2026-12-29T18:33:55-05:00",
+  "as_of_et": "December 29, 2026 at 06:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-1830-api-crude-build",
+      "observed_at": "2026-12-29T18:33:55-05:00",
+      "title": "API estimates unusually large US crude inventory build",
+      "summary": "OilPrice reported at 5:19 PM ET that API estimated an 8.5 million barrel commercial crude inventory build for the week ending December 25, after a 2.484 million barrel build the previous week. This is an industry estimate, not official EIA data. Reuters had reported fresh Hormuz tanker attacks earlier, but no additional physical export loss was verified.",
+      "tickers": [
+        "XLE",
+        "XOP",
+        "USO"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "API estimate via OilPrice",
+          "value": "US crude +8.5M barrels; previous week +2.484M."
+        },
+        {
+          "label": "Next confirmation",
+          "value": "EIA weekly petroleum report December 30."
+        }
+      ],
+      "key_finding": "A large domestic inventory build may challenge energy equity momentum if confirmed; monitor imports, refinery utilization, product stocks and actual tanker flows.",
+      "sources": [
+        {
+          "title": "OilPrice API report",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html"
+        },
+        {
+          "title": "API bulletin methodology",
+          "url": "https://www.api.org/energy-insights/statistics/wsb"
+        },
+        {
+          "title": "Reuters oil update",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-1830-memory-pricing",
+      "observed_at": "2026-12-29T18:33:55-05:00",
+      "title": "Micron falls 4.5% as memory price outlook softens",
+      "summary": "Reuters reported Micron fell 4.5% at the close. TrendForce now forecasts first-quarter 2027 conventional DRAM contract prices up 3–8% sequentially and NAND down 3–8%, with enterprise SSD pricing flat. Separately, the Pentagon's procedural removal of CXMT from its military-company list does not eliminate other procurement restrictions. Micron's management still expects tight DRAM supply.",
+      "tickers": [
+        "MU",
+        "SKHY",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "Memory"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 29 close",
+          "value": "MU approximately -4.5%."
+        },
+        {
+          "label": "TrendForce Q1 2027 forecast",
+          "value": "Conventional DRAM +3–8%; NAND -3–8%; enterprise SSD flat."
+        },
+        {
+          "label": "Micron fiscal Q1",
+          "value": "Adjusted gross margin 87%, per Motley Fool analysis of results."
+        }
+      ],
+      "key_finding": "Distinguish conventional memory from HBM and enterprise SSDs. Monitor contract pricing, CXMT capacity, Micron's margins and customer volume commitments; forecasts are not realized prices.",
+      "sources": [
+        {
+          "title": "TrendForce December 29 forecast",
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+        },
+        {
+          "title": "Reuters closing report",
+          "url": "https://www.lse.co.uk/news/MU.US/us-stocks-equities-end-lower-as-ai-worries-rising-yields-stir-caution-9udqw02d1frqtuj.html"
+        },
+        {
+          "title": "WSJ CXMT delisting report",
+          "url": "https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc"
+        },
+        {
+          "title": "Micron earnings call",
+          "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+        },
+        {
+          "title": "Motley Fool fundamental analysis",
+          "url": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-microns-biggest-chinese-rival-off-its-military-list-heres-what-worries-me-more-about-micron-stock/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-1730-moderna-patent-appeal",
       "observed_at": "2026-12-29T17:30:16-05:00",
@@ -166,111 +264,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1630-gemini-security",
-      "observed_at": "2026-12-29T16:30:25-05:00",
-      "title": "Alphabet confirms Gemini code theft; Rubrik reaches new high",
-      "summary": "Alphabet's December 29 SEC filing disclosed theft of code from two publicly available Gemini models on December 24–25; the company reports no indication of customer data access or model tampering. Rubrik reached $150.64 intraday, with FT quoting $147.85 (+2.87%) at 2:23 PM ET. Rubrik's November 30 results showed 32% revenue growth and a 21% free cash flow margin.",
-      "tickers": [
-        "GOOGL",
-        "RBRK",
-        "CSCO",
-        "OKTA"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "AI infrastructure",
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Alphabet December 29 filing",
-          "value": "Intrusion disclosed; access blocked; investigation ongoing."
-        },
-        {
-          "label": "FT 2:23 PM ET snapshot",
-          "value": "RBRK $147.85 (+2.87%); session high $150.64."
-        },
-        {
-          "label": "Rubrik Q3 FY2027",
-          "value": "Revenue $461.5M (+32% YoY); subscription ARR $1.78B (+32%); FCF margin 21%."
-        }
-      ],
-      "key_finding": "The disclosure adds a concrete security risk to the earlier AI oversight story. Monitor incident scope, enterprise security bookings and valuation; sector gains do not prove incremental contracts or that AI was used in the intrusion.",
-      "sources": [
-        {
-          "title": "Alphabet SEC 8-K December 29",
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
-        },
-        {
-          "title": "Google security disclosure",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        },
-        {
-          "title": "BleepingComputer independent reporting",
-          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-        },
-        {
-          "title": "FT Rubrik quote",
-          "url": "https://markets.ft.markitdigital.com/data/equities/tearsheet/summary?s=RBRK%3ANYQ"
-        },
-        {
-          "title": "Rubrik earnings release November 30",
-          "url": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-third-quarter-fiscal-year-2027-financial-results"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1530-hormuz-delayed-fire",
-      "observed_at": "2026-12-29T15:30:21-05:00",
-      "title": "Delayed Hormuz tanker fire report adds to maritime risk",
-      "summary": "UKMTO warning 278-26 describes a separately reported December 28 tanker strike and a fire that was extinguished. No casualties or environmental impact were reported. Reuters and Iran International cite the same maritime authority. Reuters reported Brent at $89.57 and WTI at $79.20 at 12:22 PM ET. No additional physical supply loss is verified.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "UKMTO warning",
-          "value": "278-26, delayed report of December 28 incident; fire extinguished."
-        },
-        {
-          "label": "Reuters 12:22 PM ET",
-          "value": "Brent $89.57 (-0.64%); WTI $79.20 (-0.86%)."
-        }
-      ],
-      "key_finding": "Monitor actual cargo flows, freight, insurance and inventory data; multiple warnings increase risk but do not establish an incremental export interruption.",
-      "sources": [
-        {
-          "title": "Defcon Level reproduces UKMTO 278-26",
-          "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz"
-        },
-        {
-          "title": "Iran International delayed tanker report",
-          "url": "https://www.iranintl.com/en/202612297663"
-        },
-        {
-          "title": "Reuters December 29 tanker reports",
-          "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
-        },
-        {
-          "title": "Reuters afternoon oil update",
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T17:30:16-05:00",
+  "last_checked_at": "2026-12-29T18:33:55-05:00",
   "last_check_status": "new_findings"
 }
