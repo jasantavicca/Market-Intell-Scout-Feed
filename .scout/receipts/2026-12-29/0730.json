@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "862ef8a855044cc2b81dc30b964ac88d",
+  "started_at": "2026-12-29T07:33:40-05:00",
+  "completed_at": "2026-12-29T07:35:10-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "d517adcbd5ab4163db1f71812207bc3df0b1d08b",
+  "feed_blob_sha": "ddd278ecebb08e0a5cf494dc75ddbebfdd4e6f57",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-0730-hormuz-ocean-freedom",
+      "url": "https://www.brecorder.com/news/40455701",
+      "final_url": "https://www.brecorder.com/news/40455701",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261229-0730-ionq-index-addition",
+      "url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion",
+      "final_url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261229-0730-treasury-yield-rise",
+      "prior_failures": [
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
