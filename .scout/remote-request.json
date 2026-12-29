@@ -1,111 +1,64 @@
 {
-  "base": "d517adcbd5ab4163db1f71812207bc3df0b1d08b",
+  "base": "4eea6e29509b4699cd0ccdfb1894f15f52a77d0d",
   "sweep": {
-    "slot": "2026-12-29T07:30:00-05:00",
+    "slot": "2026-12-29T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T07:33:40-05:00",
-    "completed_at": "2026-12-29T07:35:10-05:00",
+    "started_at": "2026-12-29T08:31:49-05:00",
+    "completed_at": "2026-12-29T08:32:23-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP Asian chipmaker rebound, Yonhap and index provider announcement; selected IonQ inclusion and premarket move.",
-      "software_networking": "Reviewed Arista issuer quotes and releases, Dropbox filings and Barron's premarket movers; no verified new networking catalyst; Dropbox decline lacks established catalyst.",
-      "power_grid": "Checked PJM capacity auction and generation context, overnight oil and prior gas repricing; selected renewed yield pressure on capital-intensive utilities, no new grid catalyst verified.",
-      "healthcare": "Checked StockTitan clinical trial feed, RTTNews and BioPharmCatalyst, including upcoming December 30 FDA decisions; no additional verified material clinical outcome this morning.",
-      "international": "Checked Reuters and Business Standard India close (Nifty -0.46%, Sensex -0.41%), AP Asia rebound (Taiwan +2.4%, Korea +1.9%); India oil sensitivity noted.",
-      "oil_shipping": "Checked Reuters and Indian officials via independent reporting, MARAD active Hormuz and Red Sea advisories, UKMTO recent JMIC advisory discovery, EIA release schedule and searches for freight, sanctions, pipeline, refinery, rig and CFTC/IEA/OPEC updates. No additional verified physical flow loss or fresh inventory release found; selected Ocean Freedom update and crude rebound.",
-      "macro_markets": "Checked early futures, WSJ, MarketWatch, Investing.com Treasury quotes and Fed H.15; selected yield increase ahead of seven-year auction and Fed minutes."
+      "semiconductors_ai": "Reviewed AP and Yahoo export-control reporting and dated AMD and NVDA premarket quotes; conflicting AMD snapshots, no new verified policy change.",
+      "software_networking": "Checked Arista issuer close and MarketChameleon 4:51 AM quote, Barron's Dropbox premarket decline; no verified new catalyst.",
+      "power_grid": "Reviewed PJM December 22 capacity results and DCD follow-up, rate pressures; no new auction result.",
+      "healthcare": "Reviewed S&P corrected index announcement, StockTitan premarket snapshot, Aveanna Q3 issuer results and BioPharmCatalyst holiday update; selected AVAH.",
+      "international": "Reviewed WSJ Asian closes and mixed Europe, Reuters India oil exposure; no material fresh international catalyst.",
+      "oil_shipping": "Reviewed Reuters updated crude quotes, MARAD active Hormuz and Red Sea advisories, UKMTO discovery, EIA release calendar and searches for freight, sanctions, pipeline, refinery, rig and OPEC updates. No verified incremental supply loss; earlier oil gains faded.",
+      "macro_markets": "Reviewed CNBC syndicated report, MarketWatch, AP and Barron's yields and futures; reconsidered previously skipped Treasury finding with alternative sources."
     },
     "items": [
       {
-        "id": "scout-20261229-0730-hormuz-ocean-freedom",
-        "observed_at": "2026-12-29T07:35:10-05:00",
-        "title": "Hormuz shipping risk intensifies as oil rebounds",
-        "summary": "India reported on December 29 that a seafarer died following the December 28 attack on MV Ocean Freedom; the vessel was diverted to the UAE. Reuters reported Brent and WTI futures rising about 1% overnight. The incident's relationship to previously reported maritime warnings is not established, and incremental physical oil supply losses remain unverified.",
+        "id": "scout-20261229-0830-oil-rebound-fades",
+        "observed_at": "2026-12-29T08:32:23-05:00",
+        "title": "Early crude rebound fades despite Hormuz risk",
+        "summary": "Reuters reported at 11:38 GMT (6:38 AM ET) that Brent fell to $90.07 and WTI was nearly flat at $79.90 after both had gained more than 1% earlier. The price reversal weakens the overnight market confirmation of maritime risk. No incremental physical supply loss was verified.",
         "tickers": [
           "XLE",
-          "XOP",
-          "FLIN"
+          "XOP"
         ],
         "sectors": [
           "Oil and energy",
-          "Shipping",
-          "International"
+          "Shipping"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Overnight price snapshot",
-            "value": "Reuters 07:24 GMT (2:24 AM ET): Brent $90.89 (+0.8%), WTI $80.81 (+1.16%)."
-          },
-          {
-            "label": "Maritime update",
-            "value": "India reported a fatality and vessel diversion on December 29; attack occurred December 28."
+            "label": "Reuters 6:38 AM ET",
+            "value": "Brent $90.07 (-0.1%); WTI $79.90 (+0.01%)."
           }
         ],
-        "key_finding": "Higher maritime risk is receiving modest price confirmation, not proof of an incremental supply outage. Watch export flows, insurance, freight and December 30 EIA inventories.",
+        "key_finding": "Monitor actual export volumes, freight and insurance costs and Wednesday EIA inventories; holiday liquidity can amplify reversals.",
         "sources": [
           {
-            "title": "Reuters shipping report",
-            "url": "https://uk.marketscreener.com/news/drone-attack-kills-indian-seafarer-in-strait-of-hormuz-ce7959d8d88ef721"
+            "title": "Reuters updated crude report",
+            "url": "https://uk.marketscreener.com/news/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-ce7959d8d980f320"
           },
           {
-            "title": "Indian Express citing Indian officials",
-            "url": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/lite/"
+            "title": "MARAD active maritime advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
           },
           {
-            "title": "Reuters crude snapshot",
-            "url": "https://www.brecorder.com/news/40455701"
+            "title": "EIA release calendar",
+            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261229-0730-hormuz-ocean-freedom"
       },
       {
-        "id": "scout-20261229-0730-ionq-index-addition",
-        "observed_at": "2026-12-29T07:35:10-05:00",
-        "title": "IonQ rises premarket on S&P MidCap 400 inclusion",
-        "summary": "S&P Dow Jones Indices announced December 28 that IonQ will replace Equitable Holdings in the S&P MidCap 400 before the January 4, 2027 open. Barron's reported shares up 5.9% premarket December 29. Index rebalancing may increase passive demand, but does not change the company's underlying profitability.",
-        "tickers": [
-          "IONQ"
-        ],
-        "sectors": [
-          "Quantum computing",
-          "Technology"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Premarket move",
-            "value": "Barron's December 29 premarket report: +5.9%; exact quote timestamp not supplied."
-          },
-          {
-            "label": "Financial context",
-            "value": "November 5 issuer report: Q3 revenue $173.8M; adjusted EBITDA loss $133.6M; $3.7B pro forma liquidity after October equity offering."
-          }
-        ],
-        "key_finding": "Monitor index effective date, volume and execution against revenue guidance; index demand may be temporary and operating losses and dilution remain risks.",
-        "sources": [
-          {
-            "title": "Corrected S&P index announcement",
-            "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
-          },
-          {
-            "title": "Barron's premarket report",
-            "url": "https://www.barrons.com/articles/s-p-500-futures-fall-in-premarket-trading-lincoln-national-ionq-lead-4a54ddff"
-          },
-          {
-            "title": "IonQ Q3 results",
-            "url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-0730-treasury-yield-rise",
-        "observed_at": "2026-12-29T07:35:10-05:00",
-        "title": "Ten-year Treasury yield approaches 5.10% before seven-year auction",
-        "summary": "Early Tuesday US Treasury yields rose roughly six to seven basis points after weak Monday note auctions. MarketWatch and WSJ reported yields near 5.10%, while Investing.com displayed 5.093 at 06:30:50. Higher long-term borrowing costs pressure rate-sensitive valuations; the $44 billion seven-year auction and Wednesday Fed minutes are next tests.",
+        "id": "scout-20261229-0830-treasury-yield-rise",
+        "observed_at": "2026-12-29T08:32:23-05:00",
+        "title": "Treasury yields near 5.10% ahead of seven-year auction",
+        "summary": "CNBC reported the ten-year Treasury yield near 5.096%, up six basis points, ahead of today's $44 billion seven-year note auction. MarketWatch reported a similar increase after weak Monday auctions. Higher financing costs can pressure long-duration equities and capital-intensive utilities; thin holiday liquidity may magnify moves.",
         "tickers": [
           "TLT",
           "QQQ",
@@ -119,27 +72,68 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "December 29 early trading",
-            "value": "10-year Treasury yield approximately 5.09-5.10%; intraday, not closing."
+            "label": "Early December 29 yield",
+            "value": "CNBC 4:23 AM ET report: 10-year 5.096%, 30-year 5.5%; intraday."
           },
           {
-            "label": "Next catalysts",
-            "value": "December 29 seven-year auction; December 30 FOMC minutes."
+            "label": "Upcoming",
+            "value": "Seven-year auction December 29; Fed minutes December 30."
           }
         ],
-        "key_finding": "Watch auction tail, demand and subsequent yields; thin holiday liquidity can amplify moves. Higher discount rates may pressure long-duration equities and capital-intensive utilities.",
+        "key_finding": "Watch auction tail, bid-to-cover and yields after the auction; a strong result could ease rate pressure.",
         "sources": [
           {
-            "title": "MarketWatch Treasury yields",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-jump-as-investors-eye-more-fed-hikes-XnyF9cIv4orbyM9umPE8"
+            "title": "CNBC syndicated report",
+            "url": "https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMjkvdHJlYXN1cnkteWllbGRzLWhvbGlkYXktd2Vlay5odG1sIg%3A1xiUte%3AuNVzvkoJ1JInFWcCZtqPlEyOWD-vWhE5Qa-mQq1vRD0/"
           },
           {
-            "title": "WSJ Treasury yields",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/treasury-yields-jump-rocking-the-holiday-quiet-VnlbVCTfaN9sc1ggUxCt"
+            "title": "AP futures and rates report",
+            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
           },
           {
-            "title": "Investing.com Treasury yield data",
-            "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+            "title": "Barron's Treasury report",
+            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/treasury-yields-rise-as-traders-hunt-for-clues-on-interest-rates-wqOsuWGFCJstAIvknlEf"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-0830-aveanna-index",
+        "observed_at": "2026-12-29T08:32:23-05:00",
+        "title": "Aveanna Healthcare rises premarket on index inclusion",
+        "summary": "StockTitan reported AVAH up 7.23% at 6:42 AM ET after the December 28 S&P index announcement that Aveanna will replace Centerspace in the SmallCap 600 effective January 5. November issuer results showed Q3 revenue up 11.8% and adjusted EBITDA up 25%. Passive demand may be temporary.",
+        "tickers": [
+          "AVAH"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Home care"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Premarket snapshot",
+            "value": "StockTitan 6:42 AM ET: +7.23%."
+          },
+          {
+            "label": "Q3 issuer results",
+            "value": "Revenue $695.5M; net income $45.5M; adjusted EBITDA $100.1M."
+          }
+        ],
+        "key_finding": "Watch rebalancing volume, reimbursement, labor costs, debt and cash conversion; index inclusion alone does not establish value.",
+        "sources": [
+          {
+            "title": "S&P corrected index announcement syndicated",
+            "url": "https://www.trivano.com/persbericht/-c-o-r-r-e-c-t-i-o-n-s-p-dow-jones-indices--784838.html"
+          },
+          {
+            "title": "StockTitan premarket report",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+          },
+          {
+            "title": "Aveanna Q3 issuer release",
+            "url": "https://ir.aveanna.com/news-releases/news-release-details/aveanna-healthcare-holdings-announces-third-quarter-financial-0"
           }
         ],
         "status": "new",
