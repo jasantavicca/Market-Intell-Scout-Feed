@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "14daf2de18b546b3b4663c3fceb66971",
+  "started_at": "2026-12-29T09:31:35-05:00",
+  "completed_at": "2026-12-29T09:32:49-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "4079bab09ebb51d12ca1d8d3c2495649f81bf7be",
+  "feed_blob_sha": "81d00d8f9eaef69a6871713ccd98fd4f9935d83d",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-0930-xpeng-edge-ai",
+      "url": "https://www.xpeng.com/news/xenith-senior-auto-joynext-partnership",
+      "final_url": "https://www.xpeng.com/news/xenith-senior-auto-joynext-partnership",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261229-0930-oil-rebound-fades",
+      "url": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html",
+      "final_url": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

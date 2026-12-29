@@ -1,8 +1,88 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T08:32:23-05:00",
-  "as_of_et": "December 29, 2026 at 08:32 AM UTC-05:00",
+  "generated_at": "2026-12-29T09:32:49-05:00",
+  "as_of_et": "December 29, 2026 at 09:32 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-0930-xpeng-edge-ai",
+      "observed_at": "2026-12-29T09:32:49-05:00",
+      "title": "XPENG expands Turing chip commercialization into heavy transport",
+      "summary": "XPENG announced a framework agreement with SENIOR AUTO and JOYNEXT to develop domain controllers and Level 4 automation for heavy transport and industrial operations. StockTitan reported XPEV up 1.54% premarket at 7:04 AM ET following Monday's 5.82% decline. The framework does not disclose binding order volumes or revenue.",
+      "tickers": [
+        "XPEV"
+      ],
+      "sectors": [
+        "Edge AI",
+        "Automotive",
+        "International"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Premarket snapshot",
+          "value": "StockTitan 7:04 AM ET: $9.21 (+1.54%); December 28 close $9.07 (-5.82%)."
+        },
+        {
+          "label": "Q3 issuer results",
+          "value": "Revenue $3.62B; net loss $130M; cash position $6.77B."
+        }
+      ],
+      "key_finding": "Watch production design wins, binding orders, chip revenue and gross margins; partnerships are not proof of monetization, and EV competition and geopolitical risks persist.",
+      "sources": [
+        {
+          "title": "XPENG partnership announcement",
+          "url": "https://www.xpeng.com/news/xenith-senior-auto-joynext-partnership"
+        },
+        {
+          "title": "StockTitan premarket quote",
+          "url": "https://www.stocktitan.net/overview/XPEV/"
+        },
+        {
+          "title": "XPENG Q3 issuer results",
+          "url": "https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-0930-oil-rebound-fades",
+      "observed_at": "2026-12-29T09:32:49-05:00",
+      "title": "Early crude rebound fades despite Hormuz risk",
+      "summary": "Reuters reported at 11:38 GMT (6:38 AM ET) that Brent fell to $90.07 and WTI was nearly flat at $79.90 after both had gained over 1% earlier. The reversal weakens the overnight market confirmation of maritime risk; incremental physical supply loss remains unverified.",
+      "tickers": [
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Reuters 6:38 AM ET",
+          "value": "Brent $90.07 (-0.1%); WTI $79.90 (+0.01%)."
+        }
+      ],
+      "key_finding": "Monitor export flows, freight, insurance and inventories; thin holiday trading can amplify reversals.",
+      "sources": [
+        {
+          "title": "Reuters via Yahoo Singapore",
+          "url": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html"
+        },
+        {
+          "title": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40455264/christmas-quaid-e-azam-day-amp-new-year-punjab-home-dept-issues-comprehensive-security-directives"
+        },
+        {
+          "title": "Reuters via Yahoo Malaysia",
+          "url": "https://malaysia.news.yahoo.com/oil-prices-steady-traders-weigh-125158417.html"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261229-0730-hormuz-ocean-freedom"
+    },
     {
       "id": "scout-20261229-0830-treasury-yield-rise",
       "observed_at": "2026-12-29T08:32:23-05:00",
@@ -131,91 +211,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-0730-ionq-index-addition",
-      "observed_at": "2026-12-29T07:35:10-05:00",
-      "title": "IonQ rises premarket on S&P MidCap 400 inclusion",
-      "summary": "S&P Dow Jones Indices announced December 28 that IonQ will replace Equitable Holdings in the S&P MidCap 400 before the January 4, 2027 open. Barron's reported shares up 5.9% premarket December 29. Index rebalancing may increase passive demand, but does not change the company's underlying profitability.",
-      "tickers": [
-        "IONQ"
-      ],
-      "sectors": [
-        "Quantum computing",
-        "Technology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket move",
-          "value": "Barron's December 29 premarket report: +5.9%; exact quote timestamp not supplied."
-        },
-        {
-          "label": "Financial context",
-          "value": "November 5 issuer report: Q3 revenue $173.8M; adjusted EBITDA loss $133.6M; $3.7B pro forma liquidity after October equity offering."
-        }
-      ],
-      "key_finding": "Monitor index effective date, volume and execution against revenue guidance; index demand may be temporary and operating losses and dilution remain risks.",
-      "sources": [
-        {
-          "title": "Corrected S&P index announcement",
-          "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
-        },
-        {
-          "title": "Barron's premarket report",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-fall-in-premarket-trading-lincoln-national-ionq-lead-4a54ddff"
-        },
-        {
-          "title": "IonQ Q3 results",
-          "url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261228-2030-hormuz-warning-276",
-      "observed_at": "2026-12-28T20:30:32-05:00",
-      "title": "Second Hormuz tanker incident adds maritime risk",
-      "summary": "UKMTO warning 276-26 reports a second outbound tanker struck by an unknown projectile on December 28. Crew were reported safe, with no environmental impact reported. The warning follows 275-26 earlier the same day. Additional physical oil supply loss remains unverified; earlier crude settlements were lower.",
-      "tickers": [
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Maritime warning",
-          "value": "UKMTO 276-26, December 28; crew safe, no environmental impact reported."
-        },
-        {
-          "label": "Market context",
-          "value": "Earlier December 28 Brent settlement $90.15 (-0.7%); WTI $79.89 (-1.3%), per WSJ."
-        }
-      ],
-      "key_finding": "Repeated incidents increase the risk of shipping interruptions; no independently verified new physical supply loss. Watch actual export flows, freight, insurance and subsequent crude pricing; do not infer attribution.",
-      "sources": [
-        {
-          "title": "UKMTO official warning 276-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_276_26.pdf?rev=b8fc4ce13bcc44bebef4dbe0724d0a00"
-        },
-        {
-          "title": "Gulf News report citing UKMTO",
-          "url": "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892"
-        },
-        {
-          "title": "Defcon Level report citing UKMTO",
-          "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T08:32:23-05:00",
+  "last_checked_at": "2026-12-29T09:32:49-05:00",
   "last_check_status": "new_findings"
 }
