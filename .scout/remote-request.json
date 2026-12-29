@@ -1,30 +1,126 @@
 {
-  "base": "378e2660400aea750fd865e46d885151c5e22166",
+  "base": "adbcd9c92cbef14b810dc61883168dffe2d4fd5c",
   "sweep": {
-    "slot": "2026-12-29T17:30:00-05:00",
+    "slot": "2026-12-29T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T17:30:06-05:00",
-    "completed_at": "2026-12-29T17:30:16-05:00",
+    "started_at": "2026-12-29T18:33:26-05:00",
+    "completed_at": "2026-12-29T18:33:55-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "MarketWatch late session chip index down over 2%; AP and WSJ close show export-control concerns remain; AP Asia report SK Hynix HBM4E early production, no newly verified retaliatory restriction.",
-      "software_networking": "AP closing Okta +5%; cybersecurity relative strength already covered; IonQ index inclusion and Q3 financials checked against S&P and company.",
-      "power_grid": "Ohio Capital Journal and Pittsburgh Business Times reporting on previously published PJM capacity auction shortfall; no fresh auction outcome.",
-      "healthcare": "Federal Circuit opinion announcement, Arbutus SEC exhibit, Reuters, WSJ and AP: material Moderna patent appeal catalyst distinct from clinical results.",
-      "international": "BNY Asia recap and AP: Taiwan and Korea led, India lagged, Japan Nikkei +1.35%; divergence from US chip weakness.",
-      "oil_shipping": "Reuters, WSJ settlement, MARAD active alerts and advisory lists, delayed UKMTO 278-26 reports, EIA inventory preview; WTI $78.93 and Brent $89.37 settlement per WSJ; no additional verified physical disruption or fresh API result identified.",
-      "macro_markets": "AP/WSJ closing reports S&P -0.34%, Nasdaq -0.61%, 10-year near 5.06%; weak auction already covered; Fed minutes December 30."
+      "semiconductors_ai": "Reuters closing chip losses; TrendForce Q1 pricing forecast, WSJ CXMT delisting and Micron investor call; material memory catalyst.",
+      "software_networking": "Reuters and AP closing Alphabet decline, Okta gain, previously covered security disclosure; MarketChameleon 5:26 PM after-hours scan, no fresh verified software catalyst.",
+      "power_grid": "PJM December 29 planning review and Columbus Business First on previously reported 16.3 GW capacity shortfall; no new auction result.",
+      "healthcare": "Dow Jones 5:34 PM roundup, SEC VERAXA resale prospectus, RTT FDA and biotech scan; Moderna appeal already covered.",
+      "international": "InvestingLive Asia recap, Taiwan market report, WSJ rare-earth report and CXMT Shanghai rise; no new verified retaliatory export restrictions.",
+      "oil_shipping": "Reuters crude updates, UKMTO 278-26 and API OilPrice 5:19 PM report; no additional verified physical flow disruption; EIA confirmation pending.",
+      "macro_markets": "AP and Reuters closing breadth and rates, MarketWatch moving-average cross, December 30 Fed minutes; thin holiday conditions."
     },
     "items": [
       {
-        "id": "scout-20261229-1730-moderna-patent-appeal",
-        "observed_at": "2026-12-29T17:30:16-05:00",
-        "title": "Moderna patent appeal avoids potential $1.3 billion payment",
-        "summary": "The Federal Circuit reversed the lower court on Moderna's government-contractor defense on December 29. Reuters and the Wall Street Journal report the ruling avoids a potential additional $1.3 billion settlement payment. This is a distinct, more immediate catalyst for today's rally than the December 24 clinical results. Arbutus and Genevant say they may seek further review.",
+        "id": "scout-20261229-1830-api-crude-build",
+        "observed_at": "2026-12-29T18:33:55-05:00",
+        "title": "API estimates unusually large US crude inventory build",
+        "summary": "OilPrice reported at 5:19 PM ET that API estimated an 8.5 million barrel commercial crude inventory build for the week ending December 25, after a 2.484 million barrel build the previous week. This is an industry estimate, not official EIA data. Reuters had reported fresh Hormuz tanker attacks earlier, but no additional physical export loss was verified.",
         "tickers": [
-          "MRNA",
-          "ABUS",
-          "ROIV"
+          "XLE",
+          "XOP",
+          "USO"
+        ],
+        "sectors": [
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "API estimate via OilPrice",
+            "value": "US crude +8.5M barrels; previous week +2.484M."
+          },
+          {
+            "label": "Next confirmation",
+            "value": "EIA weekly petroleum report December 30."
+          }
+        ],
+        "key_finding": "A large domestic inventory build may challenge energy equity momentum if confirmed; monitor imports, refinery utilization, product stocks and actual tanker flows.",
+        "sources": [
+          {
+            "title": "OilPrice API report",
+            "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html"
+          },
+          {
+            "title": "API bulletin methodology",
+            "url": "https://www.api.org/energy-insights/statistics/wsb"
+          },
+          {
+            "title": "Reuters oil update",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-1830-memory-pricing",
+        "observed_at": "2026-12-29T18:33:55-05:00",
+        "title": "Micron falls 4.5% as memory price outlook softens",
+        "summary": "Reuters reported Micron fell 4.5% at the close. TrendForce now forecasts first-quarter 2027 conventional DRAM contract prices up 3–8% sequentially and NAND down 3–8%, with enterprise SSD pricing flat. Separately, the Pentagon's procedural removal of CXMT from its military-company list does not eliminate other procurement restrictions. Micron's management still expects tight DRAM supply.",
+        "tickers": [
+          "MU",
+          "SKHY",
+          "SMH"
+        ],
+        "sectors": [
+          "Semiconductors",
+          "Memory"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "December 29 close",
+            "value": "MU approximately -4.5%."
+          },
+          {
+            "label": "TrendForce Q1 2027 forecast",
+            "value": "Conventional DRAM +3–8%; NAND -3–8%; enterprise SSD flat."
+          },
+          {
+            "label": "Micron fiscal Q1",
+            "value": "Adjusted gross margin 87%, per Motley Fool analysis of results."
+          }
+        ],
+        "key_finding": "Distinguish conventional memory from HBM and enterprise SSDs. Monitor contract pricing, CXMT capacity, Micron's margins and customer volume commitments; forecasts are not realized prices.",
+        "sources": [
+          {
+            "title": "TrendForce December 29 forecast",
+            "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+          },
+          {
+            "title": "Reuters closing report",
+            "url": "https://www.lse.co.uk/news/MU.US/us-stocks-equities-end-lower-as-ai-worries-rising-yields-stir-caution-9udqw02d1frqtuj.html"
+          },
+          {
+            "title": "WSJ CXMT delisting report",
+            "url": "https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc"
+          },
+          {
+            "title": "Micron earnings call",
+            "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+          },
+          {
+            "title": "Motley Fool fundamental analysis",
+            "url": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-microns-biggest-chinese-rival-off-its-military-list-heres-what-worries-me-more-about-micron-stock/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-1830-veraxa-resale",
+        "observed_at": "2026-12-29T18:33:55-05:00",
+        "title": "VERAXA resale registration adds context to debt repayment",
+        "summary": "VERAXA filed a preliminary prospectus December 29 covering potential resale of up to 15,827,560 ordinary shares by existing holders, including warrant and convertible loan shares. Dow Jones reported shares declined following the filing. The registration does not mean all shares have been issued or sold; it adds context to the earlier secured debt repayment.",
+        "tickers": [
+          "VRXA"
         ],
         "sectors": [
           "Healthcare",
@@ -33,92 +129,27 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Federal Circuit case 26-1581",
-            "value": "December 29 reversal under Section 1498 for specified government contract."
+            "label": "SEC F-1",
+            "value": "15,827,560 potential resale shares."
           },
           {
-            "label": "Potential contingent payment",
-            "value": "Up to $1.3 billion avoided under current ruling."
+            "label": "Warrant component",
+            "value": "Up to 4,782,610 shares."
           },
           {
-            "label": "AP and WSJ closing reports",
-            "value": "MRNA approximately +7%; exact price snapshots differ."
+            "label": "Convertible loan component",
+            "value": "4,219,950 shares issued or issuable."
           }
         ],
-        "key_finding": "A potentially material reduction in legal cash exposure, not recurring operating income. Monitor further appeals, other patent cases, cash runway and product sales.",
+        "key_finding": "Monitor registration effectiveness, actual sales and issuance, cash runway and clinical milestones; debt repayment does not remove financing or dilution risk.",
         "sources": [
           {
-            "title": "Federal Circuit official opinion announcement",
-            "url": "https://www.cafc.uscourts.gov/12-29-2026-26-1581-arbutus-biopharma-corporation-v-moderna-inc-opinion-26-1581-opinion-12-29-2026_2807241/"
+            "title": "SEC preliminary F-1",
+            "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013890/veraxabiotech_f1.htm"
           },
           {
-            "title": "Arbutus and Genevant SEC exhibit",
-            "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/exh_991.htm"
-          },
-          {
-            "title": "Reuters appeal report",
-            "url": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243"
-          },
-          {
-            "title": "Independent WSJ reporting",
-            "url": "https://www.wsj.com/business/moderna-wins-appeal-in-arbutus-genevant-patent-case-19b25f0f"
-          },
-          {
-            "title": "Fierce Pharma independent reporting",
-            "url": "https://www.fiercepharma.com/pharma/moderna-dodges-13b-arbutus-payment-us-appeal-win"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-1730-ionq-index-addition",
-        "observed_at": "2026-12-29T17:30:16-05:00",
-        "title": "IonQ rallies on S&P MidCap 400 inclusion",
-        "summary": "S&P Dow Jones Indices announced IonQ will enter the MidCap 400 before trading January 4. WSJ reported a roughly 8.4% gain; Yahoo Finance showed $32.09 (+8.52%) at the close. IonQ reported $173.8 million third-quarter revenue, up 336%, but adjusted EBITDA loss of $133.6 million. Index-linked demand is temporary and does not establish profitability.",
-        "tickers": [
-          "IONQ"
-        ],
-        "sectors": [
-          "Quantum computing",
-          "Software and computing infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Index change",
-            "value": "Effective before open January 4, 2027."
-          },
-          {
-            "label": "Reported closing movement",
-            "value": "Approximately +8.4% to +8.5%; Yahoo Finance $32.09."
-          },
-          {
-            "label": "Q3 financials",
-            "value": "Revenue $173.8M; adjusted EBITDA loss $133.6M; $3.7B pro forma cash and investments after October equity offering."
-          }
-        ],
-        "key_finding": "Monitor index rebalancing flows, contract conversion, operating losses, acquisition integration and dilution after the inclusion; one-time passive buying does not validate the long-term valuation.",
-        "sources": [
-          {
-            "title": "S&P Dow Jones Indices corrected index announcement",
-            "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
-          },
-          {
-            "title": "IonQ quarterly results",
-            "url": "https://investors.ionq.com/financials/quarterly-results/"
-          },
-          {
-            "title": "WSJ market closing report",
-            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b"
-          },
-          {
-            "title": "Yahoo Finance historical quote",
-            "url": "https://finance.yahoo.com/quote/IONQ/history/"
-          },
-          {
-            "title": "Schaeffers independent intraday report",
-            "url": "https://www.schaeffersresearch.com/content/news/2026/12/29/ionq-stock-surges-on-s-p-midcap-400-inclusion"
+            "title": "Dow Jones healthcare roundup",
+            "url": "https://www.marketscreener.com/news/healthcare-stocks-edge-higher-healthcare-roundup-ce7959d8dd81fe22"
           }
         ],
         "status": "new",
