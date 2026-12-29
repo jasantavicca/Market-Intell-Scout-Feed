@@ -1,146 +1,64 @@
 {
-  "base": "cbac5f8c17ee9d5b30db7ed74558a028fe5c8c09",
+  "base": "889247464cab881fc392759e7bccd97034a55b45",
   "sweep": {
-    "slot": "2026-12-29T10:30:00-05:00",
+    "slot": "2026-12-29T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T10:30:05-05:00",
-    "completed_at": "2026-12-29T10:30:28-05:00",
+    "started_at": "2026-12-29T11:30:10-05:00",
+    "completed_at": "2026-12-29T11:30:56-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP opening chip moves, Korea memory recovery and Singapore police Megaspeed charges from December 28; ongoing export-control risk.",
-      "software_networking": "Checked optical network and cybersecurity premarket snapshots and Arista issuer quote; no independently established new catalyst.",
-      "power_grid": "Checked PJM load and wholesale price observations and Vistra project news; no material new grid catalyst identified.",
-      "healthcare": "Reviewed RTTNews biotech announcements and SEC VERAXA debt repayment and replacement warrants.",
-      "international": "Checked BNY European opening and India closing reports; Nifty and Sensex lower, Asia recovery already noted.",
-      "oil_shipping": "Checked UKMTO 277-26 via Reuters and Dawn, delayed 278-26 report, crude observations and sought MARAD, Red Sea, inventories and policy updates; no incremental confirmed physical outage.",
-      "macro_markets": "Checked AP opening stocks and yields, S&P and FHFA October housing releases, and seven-year auction calendar."
+      "semiconductors_ai": "Reuters and AP opening reports on looming China chip curbs, mixed chip shares; checked critical-miner rotation and issuer results.",
+      "software_networking": "Reuters intraday report: IBM +0.6%, CrowdStrike +1.1%, Microsoft -0.5%; no independently established fresh company-specific catalyst.",
+      "power_grid": "Checked PPL PJM December 29 day-ahead generation pricing, 3.39 cents/kWh for 11 AM-noon, not real-time; no new independently sourced grid shock.",
+      "healthcare": "Checked SEC December 28 Surgery Partners special committee disclosure and Reuters; competing offer remains nonbinding, existing agreement intact; older announcement.",
+      "international": "Checked Korea chip rebound, European preopen BNY ADR summary and India closing reports; India Nifty -0.46% and Sensex -0.41% per Business Standard and NDTV.",
+      "oil_shipping": "Checked Reuters 8:20 AM ET Brent $89.92 and WTI $79.81, later WSJ price context, MARAD active Red Sea advisory, recent UKMTO Iraq and Hormuz reports and Reuters SPR data; no independently verified incremental physical flow loss; EIA report pending.",
+      "macro_markets": "Checked Reuters opening indexes, Treasury yields, afternoon auction and Dallas Fed service release calendar; December service value not independently available in retrieved results."
     },
     "items": [
       {
-        "id": "scout-20261229-1030-iraq-tanker-near-miss",
-        "observed_at": "2026-12-29T10:30:28-05:00",
-        "title": "New tanker near miss off Iraq extends Gulf shipping risk",
-        "summary": "UKMTO warning 277-26 reports a projectile exploding near a tanker off Iraq on December 29. No damage, injuries or environmental impact were reported. AP reported Brent near $88.34 in early US trading, a separate intraday snapshot that differs from earlier Reuters quotes. No additional physical supply loss has been verified.",
+        "id": "scout-20261229-1130-rare-earth-rotation",
+        "observed_at": "2026-12-29T11:30:56-05:00",
+        "title": "Rare earth shares extend surge on potential China export retaliation",
+        "summary": "StockTitan reported Critical Metals up 26.77% and USA Rare Earth up 12.40% at 10:04 AM ET. Potential Chinese retaliation against US chip controls is driving the rotation, but no new restriction is confirmed. USA Rare Earth reported only $3 million in Q3 revenue and $125.6 million adjusted net loss, despite initial commercial magnet sales and an expanding supply chain.",
         "tickers": [
-          "XLE",
-          "XOP"
+          "USAR",
+          "CRML",
+          "MP"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Maritime update",
-            "value": "UKMTO 277-26, December 29: tanker near miss, no reported damage."
-          },
-          {
-            "label": "Market context",
-            "value": "AP early US session: Brent about $88.34 (+0.4%); quote differs from earlier reports."
-          }
-        ],
-        "key_finding": "Monitor physical export volumes, freight, insurance and EIA inventories; a near miss is a risk signal, not a confirmed supply interruption.",
-        "sources": [
-          {
-            "title": "Reuters report via MWC",
-            "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
-          },
-          {
-            "title": "Dawn citing UKMTO warning 277-26",
-            "url": "https://www.dawn.com/news/2054564/unknown-projectile-explodes-near-tanker-off-iraqs-al-faw-ukmto"
-          },
-          {
-            "title": "AP opening market report",
-            "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-1030-housing-price-slowdown",
-        "observed_at": "2026-12-29T10:30:28-05:00",
-        "title": "US home price growth slows as financing costs weigh",
-        "summary": "S&P's 9 AM release showed October national home prices rising 1.9% year over year, down from 2.1% in September; inflation-adjusted prices declined for a seventeenth consecutive month. FHFA separately reported October prices fell 0.6% month over month and rose 1.5% annually. MarketWatch reported early weakness in homebuilding shares.",
-        "tickers": [
-          "ITB",
-          "XHB"
-        ],
-        "sectors": [
-          "Housing",
-          "Macro",
-          "Rates"
+          "Critical minerals",
+          "Semiconductors",
+          "Industrial supply chains"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Case-Shiller October",
-            "value": "National +1.9% year over year; mortgage rates 7.2% at month-end."
+            "label": "StockTitan 10:04 AM ET snapshot",
+            "value": "CRML +26.77%; USAR +12.40%; separate 9:51 AM report showed USAR +7%."
           },
           {
-            "label": "FHFA October",
-            "value": "-0.6% month over month, +1.5% year over year."
-          },
-          {
-            "label": "Early market reaction",
-            "value": "MarketWatch reported ITB down 0.7% following release."
+            "label": "USAR Q3 issuer results",
+            "value": "Revenue $3.0M; adjusted net loss $125.6M; cash, equivalents and restricted cash $1.2B."
           }
         ],
-        "key_finding": "Watch mortgage rates, affordability, incentives and builder orders; slower appreciation alone does not imply a broad housing collapse.",
+        "key_finding": "Monitor actual Chinese export orders, customer qualification, Serra Verde shipments and cash burn. A policy-driven rally may reverse if retaliation fails to materialize; development and dilution risks remain.",
         "sources": [
           {
-            "title": "S&P DJI December 29 Case-Shiller release",
-            "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
+            "title": "Investing.com December 29 rare earth rally",
+            "url": "https://ca.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5030893"
           },
           {
-            "title": "FHFA December 29 house price index",
-            "url": "https://www.fhfa.gov/reports/house-price-index/2026/12"
+            "title": "StockTitan December 29 10:04 AM market snapshot",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
           },
           {
-            "title": "MarketWatch early homebuilder reaction",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/homebuilder-stocks-take-a-hit-after-data-showing-home-prices-are-losing-momentum-GAwLo7Ip22DtZuaHPees"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-1030-veraxa-debt-warrants",
-        "observed_at": "2026-12-29T10:30:28-05:00",
-        "title": "VERAXA debt repayment reduces liens but warrants remain",
-        "summary": "VERAXA announced December 28 that it repaid $9.25 million in remaining secured debt in cash. RTTNews reported shares up 13.22% overnight to $1.99 after Monday's 10.2% decline. The SEC filing also discloses replacement warrants for up to 4.78 million shares, making dilution and remaining cash runway important risks.",
-        "tickers": [
-          "VRXA"
-        ],
-        "sectors": [
-          "Biotechnology",
-          "Healthcare"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "RTTNews 1:51 AM ET report",
-            "value": "Overnight $1.99 (+13.22%); Monday close $1.76 (-10.20%)."
+            "title": "USA Rare Earth Q3 issuer release",
+            "url": "https://www.globenewswire.com/news-release/2026/11/09/3398937/0/en/usa-rare-earth-reports-third-quarter-2026-financial-results.html"
           },
           {
-            "label": "SEC 6-K",
-            "value": "$9.25M final cash repayment; two replacement warrants of 2,391,305 shares each."
-          }
-        ],
-        "key_finding": "Debt release improves flexibility but consumes cash; monitor funding runway, warrant exercise and clinical milestones rather than extrapolating the overnight bounce.",
-        "sources": [
-          {
-            "title": "SEC December 28 VERAXA 6-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013806/veraxabiotechag_6k.htm"
-          },
-          {
-            "title": "RTTNews December 29 via Nasdaq",
-            "url": "https://www.nasdaq.com/articles/veraxa-biotech-vrxa-repays-remaining-925-mln-debt-stock"
-          },
-          {
-            "title": "VERAXA issuer release",
-            "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427666/0/en/veraxa-biotech-completes-full-repayment-of-high-trail-senior-secured-note.html"
+            "title": "24/7 Wall St December 29 morning report",
+            "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/"
           }
         ],
         "status": "new",
