@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "0c576ca1151249bf829cc1b9a09bf107",
+  "started_at": "2026-12-29T14:30:03-05:00",
+  "completed_at": "2026-12-29T14:30:15-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "a0014cee1a31aa82fb059c7ba92a153b8bec003b",
+  "feed_blob_sha": "3001ed6006d2f8232f53ed3867f1fe7c6611535c",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1430-seven-year-auction",
+      "url": "https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx?type=alleco",
+      "final_url": "https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx?type=alleco",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

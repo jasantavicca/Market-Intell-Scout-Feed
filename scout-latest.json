@@ -1,8 +1,62 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T13:30:19-05:00",
-  "as_of_et": "December 29, 2026 at 01:30 PM UTC-05:00",
+  "generated_at": "2026-12-29T14:30:15-05:00",
+  "as_of_et": "December 29, 2026 at 02:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-1430-seven-year-auction",
+      "observed_at": "2026-12-29T14:30:15-05:00",
+      "title": "Seven-year Treasury auction draws weak demand; yield reaction fades",
+      "summary": "The December 29 $44 billion seven-year Treasury offering cleared at 4.985%, versus 4.708% last month. Bid coverage fell to 2.30 from 2.43 and indirect bidders took 50.5% versus 58.2%. Dow Jones and RTTNews reported weak demand; MarketWatch reported the ten-year yield briefly rising after the auction before returning near 5.06%. Holiday liquidity may exaggerate auction weakness.",
+      "tickers": [
+        "IEF",
+        "TLT",
+        "QQQ",
+        "XLU"
+      ],
+      "sectors": [
+        "Macro",
+        "Rates",
+        "AI infrastructure",
+        "Utilities"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Seven-year auction",
+          "value": "4.985% high yield; 2.30 bid-to-cover versus 2.43 prior."
+        },
+        {
+          "label": "Auction demand",
+          "value": "Indirect bidders 50.5% versus 58.2% prior; approximately 1.4 basis-point tail."
+        },
+        {
+          "label": "Post-auction market",
+          "value": "Ten-year yield briefly 5.0713%, then 5.062% (MarketWatch)."
+        }
+      ],
+      "key_finding": "Monitor December 30 Fed minutes and January auctions for evidence of persistent financing pressure; a weak year-end sale alone does not establish a lasting decline in foreign demand.",
+      "sources": [
+        {
+          "title": "Dow Jones December 29 auction report",
+          "url": "https://www.marketscreener.com/news/u-s-7-year-treasury-auction-draws-weaker-than-expected-demand-ce7959d8dd8af422"
+        },
+        {
+          "title": "RTTNews December 29 auction results",
+          "url": "https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx?type=alleco"
+        },
+        {
+          "title": "MarketWatch post-auction yield response",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-rise-after-the-latest-auction-then-quickly-give-up-those-gains-Xk6GCb9ZfAZADFKeVaql"
+        },
+        {
+          "title": "500metrics Treasury auction data compilation",
+          "url": "https://500metrics.com/treasury/auctions/7-year-note/2026-12-29"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-1330-cybersecurity-rotation",
       "observed_at": "2026-12-29T13:30:19-05:00",
@@ -194,55 +248,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1030-housing-price-slowdown",
-      "observed_at": "2026-12-29T10:30:28-05:00",
-      "title": "US home price growth slows as financing costs weigh",
-      "summary": "S&P's 9 AM release showed October national home prices rising 1.9% year over year, down from 2.1% in September; inflation-adjusted prices declined for a seventeenth consecutive month. FHFA separately reported October prices fell 0.6% month over month and rose 1.5% annually. MarketWatch reported early weakness in homebuilding shares.",
-      "tickers": [
-        "ITB",
-        "XHB"
-      ],
-      "sectors": [
-        "Housing",
-        "Macro",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Case-Shiller October",
-          "value": "National +1.9% year over year; mortgage rates 7.2% at month-end."
-        },
-        {
-          "label": "FHFA October",
-          "value": "-0.6% month over month, +1.5% year over year."
-        },
-        {
-          "label": "Early market reaction",
-          "value": "MarketWatch reported ITB down 0.7% following release."
-        }
-      ],
-      "key_finding": "Watch mortgage rates, affordability, incentives and builder orders; slower appreciation alone does not imply a broad housing collapse.",
-      "sources": [
-        {
-          "title": "S&P DJI December 29 Case-Shiller release",
-          "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
-        },
-        {
-          "title": "FHFA December 29 house price index",
-          "url": "https://www.fhfa.gov/reports/house-price-index/2026/12"
-        },
-        {
-          "title": "MarketWatch early homebuilder reaction",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/homebuilder-stocks-take-a-hit-after-data-showing-home-prices-are-losing-momentum-GAwLo7Ip22DtZuaHPees"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T13:30:19-05:00",
+  "last_checked_at": "2026-12-29T14:30:15-05:00",
   "last_check_status": "new_findings"
 }
