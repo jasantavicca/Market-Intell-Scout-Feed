@@ -1,70 +1,111 @@
 {
-  "base": "a0014cee1a31aa82fb059c7ba92a153b8bec003b",
+  "base": "aad6df4c917b3abcae03501208641c1d70ab9f33",
   "sweep": {
-    "slot": "2026-12-29T14:30:00-05:00",
+    "slot": "2026-12-29T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T14:30:03-05:00",
-    "completed_at": "2026-12-29T14:30:15-05:00",
+    "started_at": "2026-12-29T15:30:06-05:00",
+    "completed_at": "2026-12-29T15:30:21-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP, WSJ and 12:42 PM NQPulse semiconductor snapshot; continued chip weakness and existing export-control risk, no new confirmed order.",
-      "software_networking": "Reviewed midday NQPulse cybersecurity and networking moves, AP and prior published cybersecurity rotation; no distinct fresh catalyst.",
-      "power_grid": "Reviewed PJM December 29 year-end planning review projecting 85 GW of peak growth over 15 years; retrospective, no new capacity award identified.",
-      "healthcare": "Reviewed RTTNews 1:17 PM biotech movers and AP Moderna update; speculative low-float moves and existing Moderna item, no new sufficiently supported catalyst.",
-      "international": "Reviewed WSJ Asian chip-led gains, BNY Europe pre-open and European market wrap; no new material ADR catalyst.",
-      "oil_shipping": "Reviewed Reuters 12:22 PM Brent and WTI decline, UKMTO-related reporting and MARAD alerts; no fresh verified physical interruption; API/EIA inventory reports pending.",
-      "macro_markets": "Reviewed Dow Jones, RTTNews, MarketWatch and Treasury Fiscal Data auction information; new seven-year auction results and muted post-auction yield response."
+      "semiconductors_ai": "AP, WSJ and NQPulse: chip export concerns and broad midday chip weakness; no distinct new issuer catalyst verified.",
+      "software_networking": "Arista 2:29 PM quote -0.68%, Fortinet 1:03 PM +3.01%; prior cyber rotation remains relevant.",
+      "power_grid": "PJM Dec 22 auction shortfall 16.3 GW; Dec 29 Ohio and Pennsylvania cost coverage; prior auction not a fresh auction result.",
+      "healthcare": "RTTNews 1:17 PM biotech mover survey, Calidi SEC financing filing and issuer release; speculative low-float moves separated.",
+      "international": "BNY ADR summary, WSJ Asian close and AP Europe; Taiwan and Korea gained near 2%; no fresh material ADR catalyst.",
+      "oil_shipping": "Reuters afternoon crude, UKMTO warnings via Reuters and Defcon Level, JMIC severe threat, SPR 255.7M barrels, upcoming API/EIA data; delayed report 278-26 distinct from 277-26; no verified incremental physical loss.",
+      "macro_markets": "AP afternoon S&P -0.5%, Nasdaq -0.7%, 10-year 5.06%; WSJ auction coverage and Fed minutes watch; auction already published."
     },
     "items": [
       {
-        "id": "scout-20261229-1430-seven-year-auction",
-        "observed_at": "2026-12-29T14:30:15-05:00",
-        "title": "Seven-year Treasury auction draws weak demand; yield reaction fades",
-        "summary": "The December 29 $44 billion seven-year Treasury offering cleared at 4.985%, versus 4.708% last month. Bid coverage fell to 2.30 from 2.43 and indirect bidders took 50.5% versus 58.2%. Dow Jones and RTTNews reported weak demand; MarketWatch reported the ten-year yield briefly rising after the auction before returning near 5.06%. Holiday liquidity may exaggerate auction weakness.",
+        "id": "scout-20261229-1530-hormuz-delayed-fire",
+        "observed_at": "2026-12-29T15:30:21-05:00",
+        "title": "Delayed Hormuz tanker fire report adds to maritime risk",
+        "summary": "UKMTO warning 278-26 describes a separately reported December 28 tanker strike and a fire that was extinguished. No casualties or environmental impact were reported. Reuters and Iran International cite the same maritime authority. Reuters reported Brent at $89.57 and WTI at $79.20 at 12:22 PM ET. No additional physical supply loss is verified.",
         "tickers": [
-          "IEF",
-          "TLT",
-          "QQQ",
-          "XLU"
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Macro",
-          "Rates",
-          "AI infrastructure",
-          "Utilities"
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "UKMTO warning",
+            "value": "278-26, delayed report of December 28 incident; fire extinguished."
+          },
+          {
+            "label": "Reuters 12:22 PM ET",
+            "value": "Brent $89.57 (-0.64%); WTI $79.20 (-0.86%)."
+          }
+        ],
+        "key_finding": "Monitor actual cargo flows, freight, insurance and inventory data; multiple warnings increase risk but do not establish an incremental export interruption.",
+        "sources": [
+          {
+            "title": "Defcon Level reproduces UKMTO 278-26",
+            "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz"
+          },
+          {
+            "title": "Iran International delayed tanker report",
+            "url": "https://www.iranintl.com/en/202612297663"
+          },
+          {
+            "title": "Reuters December 29 tanker reports",
+            "url": "https://d2233.cms.socastsrm.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
+          },
+          {
+            "title": "Reuters afternoon oil update",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-1530-calidi-financing",
+        "observed_at": "2026-12-29T15:30:21-05:00",
+        "title": "Calidi rallies following financing and insider participation",
+        "summary": "RTTNews reported CLDI at $1.21, up 19.8%, at 1:17 PM ET. The December 23 financing raised about $20 million gross and activated the CLD-001 investigational cell therapy license. The SEC filing shows 8.50 million common shares and 12.55 million pre-funded warrants issued; directors and officers participated for $950,000. Clinical and listing compliance risks remain substantial.",
+        "tickers": [
+          "CLDI"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biotechnology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Seven-year auction",
-            "value": "4.985% high yield; 2.30 bid-to-cover versus 2.43 prior."
+            "label": "RTTNews 1:17 PM ET",
+            "value": "$1.21 (+19.8%), indicative intraday quote."
           },
           {
-            "label": "Auction demand",
-            "value": "Indirect bidders 50.5% versus 58.2% prior; approximately 1.4 basis-point tail."
+            "label": "December 23 financing",
+            "value": "$20M gross; 8.50M shares and 12.55M pre-funded warrants."
           },
           {
-            "label": "Post-auction market",
-            "value": "Ten-year yield briefly 5.0713%, then 5.062% (MarketWatch)."
+            "label": "Clinical plan",
+            "value": "Company targets pivotal Phase III initiation in first half of 2027."
           }
         ],
-        "key_finding": "Monitor December 30 Fed minutes and January auctions for evidence of persistent financing pressure; a weak year-end sale alone does not establish a lasting decline in foreign demand.",
+        "key_finding": "Monitor trial initiation, resale registration, cash runway and dilution; financing is not evidence of clinical success or regulatory approval.",
         "sources": [
           {
-            "title": "Dow Jones December 29 auction report",
-            "url": "https://www.marketscreener.com/news/u-s-7-year-treasury-auction-draws-weaker-than-expected-demand-ce7959d8dd8af422"
+            "title": "SEC Calidi 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1855485/000119312526508758/cldi-20261219.htm"
           },
           {
-            "title": "RTTNews December 29 auction results",
-            "url": "https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx?type=alleco"
+            "title": "RTTNews December 29 biotech movers via Nasdaq",
+            "url": "https://www.nasdaq.com/articles/tuesdays-biotech-stock-movers-snti-47-cldi-20-juns-17-athe-17-enlv-14"
           },
           {
-            "title": "MarketWatch post-auction yield response",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-rise-after-the-latest-auction-then-quickly-give-up-those-gains-Xk6GCb9ZfAZADFKeVaql"
+            "title": "Calidi financing closing release",
+            "url": "https://www.globenewswire.com/news-release/2026/12/23/3427147/0/en/calidi-biotherapeutics-announces-closing-of-20-million-private-placement.html"
           },
           {
-            "title": "500metrics Treasury auction data compilation",
-            "url": "https://500metrics.com/treasury/auctions/7-year-note/2026-12-29"
+            "title": "SEC filing via StockTitan",
+            "url": "https://www.stocktitan.net/sec-filings/CLDI/8-k-calidi-biotherapeutics-inc-reports-material-event-bc5c2a9f6ac3.html"
           }
         ],
         "status": "new",
