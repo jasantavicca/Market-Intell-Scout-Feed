@@ -1,101 +1,145 @@
 {
-  "base": "8410298ac862df35fade24cf9faf225c65c8a93d",
+  "base": "d517adcbd5ab4163db1f71812207bc3df0b1d08b",
   "sweep": {
-    "slot": "2026-12-28T20:30:00-05:00",
+    "slot": "2026-12-29T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-28T20:30:02-05:00",
-    "completed_at": "2026-12-28T20:30:32-05:00",
+    "started_at": "2026-12-29T07:33:40-05:00",
+    "completed_at": "2026-12-29T07:35:10-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed IBD, Yahoo Finance and WSJ December 28 closing chip/export-control coverage; no newly enacted Chinese countermeasure identified.",
-      "software_networking": "Checked Arista issuer closing quote $234.69 and Public 4:30 PM quote, plus StockTitan/ChartExchange news and broader technology coverage; no incremental material networking catalyst found.",
-      "power_grid": "Reviewed PJM capacity shortage reporting and CME natural gas commentary; selected material gas-price dislocation, with potential generation fuel-cost implications.",
-      "healthcare": "Checked SEC Rafael filing and Benzinga FDA calendar including MIRA and Medicus updates; no incremental clinical outcome beyond prior RFL finding identified.",
-      "international": "Reviewed Yonhap Asia close and Business Standard/Financial Express India closing results; mixed Asia and India relative strength previously reported.",
-      "oil_shipping": "Reviewed UKMTO 276-26 official notice and reporting, MARAD alerts, Red Sea freight brief, WSJ crude settlements, IEA/OPEC December reports, EIA release schedule and recent inventory/SPR/refinery/rig data; no new API/EIA, CFTC, OFAC, pipeline or verified incremental physical-flow loss identified in searches. Selected new tanker warning and US gas settlement.",
-      "macro_markets": "Reviewed AP closing benchmarks, WSJ Treasury closing yields and Schwab market summary; no new material broad-market catalyst beyond previously reported goods trade and geopolitical events."
+      "semiconductors_ai": "Reviewed AP Asian chipmaker rebound, Yonhap and index provider announcement; selected IonQ inclusion and premarket move.",
+      "software_networking": "Reviewed Arista issuer quotes and releases, Dropbox filings and Barron's premarket movers; no verified new networking catalyst; Dropbox decline lacks established catalyst.",
+      "power_grid": "Checked PJM capacity auction and generation context, overnight oil and prior gas repricing; selected renewed yield pressure on capital-intensive utilities, no new grid catalyst verified.",
+      "healthcare": "Checked StockTitan clinical trial feed, RTTNews and BioPharmCatalyst, including upcoming December 30 FDA decisions; no additional verified material clinical outcome this morning.",
+      "international": "Checked Reuters and Business Standard India close (Nifty -0.46%, Sensex -0.41%), AP Asia rebound (Taiwan +2.4%, Korea +1.9%); India oil sensitivity noted.",
+      "oil_shipping": "Checked Reuters and Indian officials via independent reporting, MARAD active Hormuz and Red Sea advisories, UKMTO recent JMIC advisory discovery, EIA release schedule and searches for freight, sanctions, pipeline, refinery, rig and CFTC/IEA/OPEC updates. No additional verified physical flow loss or fresh inventory release found; selected Ocean Freedom update and crude rebound.",
+      "macro_markets": "Checked early futures, WSJ, MarketWatch, Investing.com Treasury quotes and Fed H.15; selected yield increase ahead of seven-year auction and Fed minutes."
     },
     "items": [
       {
-        "id": "scout-20261228-2030-hormuz-warning-276",
-        "observed_at": "2026-12-28T20:30:32-05:00",
-        "title": "Second Hormuz tanker incident adds maritime risk",
-        "summary": "UKMTO warning 276-26 reports a second outbound tanker struck by an unknown projectile on December 28. Crew were reported safe, with no environmental impact reported. The warning follows 275-26 earlier the same day. Additional physical oil supply loss remains unverified; earlier crude settlements were lower.",
+        "id": "scout-20261229-0730-hormuz-ocean-freedom",
+        "observed_at": "2026-12-29T07:35:10-05:00",
+        "title": "Hormuz shipping risk intensifies as oil rebounds",
+        "summary": "India reported on December 29 that a seafarer died following the December 28 attack on MV Ocean Freedom; the vessel was diverted to the UAE. Reuters reported Brent and WTI futures rising about 1% overnight. The incident's relationship to previously reported maritime warnings is not established, and incremental physical oil supply losses remain unverified.",
         "tickers": [
           "XLE",
-          "XOP"
+          "XOP",
+          "FLIN"
         ],
         "sectors": [
           "Oil and energy",
-          "Shipping"
+          "Shipping",
+          "International"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Maritime warning",
-            "value": "UKMTO 276-26, December 28; crew safe, no environmental impact reported."
+            "label": "Overnight price snapshot",
+            "value": "Reuters 07:24 GMT (2:24 AM ET): Brent $90.89 (+0.8%), WTI $80.81 (+1.16%)."
           },
           {
-            "label": "Market context",
-            "value": "Earlier December 28 Brent settlement $90.15 (-0.7%); WTI $79.89 (-1.3%), per WSJ."
+            "label": "Maritime update",
+            "value": "India reported a fatality and vessel diversion on December 29; attack occurred December 28."
           }
         ],
-        "key_finding": "Repeated incidents increase the risk of shipping interruptions; no independently verified new physical supply loss. Watch actual export flows, freight, insurance and subsequent crude pricing; do not infer attribution.",
+        "key_finding": "Higher maritime risk is receiving modest price confirmation, not proof of an incremental supply outage. Watch export flows, insurance, freight and December 30 EIA inventories.",
         "sources": [
           {
-            "title": "UKMTO official warning 276-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_276_26.pdf?rev=b8fc4ce13bcc44bebef4dbe0724d0a00"
+            "title": "Reuters shipping report",
+            "url": "https://uk.marketscreener.com/news/drone-attack-kills-indian-seafarer-in-strait-of-hormuz-ce7959d8d88ef721"
           },
           {
-            "title": "Gulf News report citing UKMTO",
-            "url": "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892"
+            "title": "Indian Express citing Indian officials",
+            "url": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/lite/"
           },
           {
-            "title": "Defcon Level report citing UKMTO",
-            "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz"
+            "title": "Reuters crude snapshot",
+            "url": "https://www.brecorder.com/news/40455701"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261228-2030-natural-gas-settlement",
-        "observed_at": "2026-12-28T20:30:32-05:00",
-        "title": "US natural gas futures plunge 13.3% on warmer forecast and strong supply",
-        "summary": "January NYMEX natural gas settled at $2.987/MMBtu, down 13.3%, according to Energy Intelligence and Barchart. CME reported the more actively traded February contract also fell more than 10%. Warmer forecasts, strong production and comfortable inventories drove the repricing; approaching January expiry may amplify volatility.",
+        "id": "scout-20261229-0730-ionq-index-addition",
+        "observed_at": "2026-12-29T07:35:10-05:00",
+        "title": "IonQ rises premarket on S&P MidCap 400 inclusion",
+        "summary": "S&P Dow Jones Indices announced December 28 that IonQ will replace Equitable Holdings in the S&P MidCap 400 before the January 4, 2027 open. Barron's reported shares up 5.9% premarket December 29. Index rebalancing may increase passive demand, but does not change the company's underlying profitability.",
         "tickers": [
-          "UNG",
-          "EQT",
-          "XOP"
+          "IONQ"
         ],
         "sectors": [
-          "Natural gas",
-          "Power infrastructure"
+          "Quantum computing",
+          "Technology"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "December 28 January settlement",
-            "value": "$2.987/MMBtu, down $0.457 or 13.27%."
+            "label": "Premarket move",
+            "value": "Barron's December 29 premarket report: +5.9%; exact quote timestamp not supplied."
           },
           {
-            "label": "February contract",
-            "value": "CME reported trading near $2.75, down more than 10%."
+            "label": "Financial context",
+            "value": "November 5 issuer report: Q3 revenue $173.8M; adjusted EBITDA loss $133.6M; $3.7B pro forma liquidity after October equity offering."
           }
         ],
-        "key_finding": "Lower gas prices can reduce fuel costs for gas-fired generation while pressuring unhedged producers. Watch revised weather forecasts, EIA storage, LNG exports, basis differentials and contract rollover; a cold snap could reverse the move.",
+        "key_finding": "Monitor index effective date, volume and execution against revenue guidance; index demand may be temporary and operating losses and dilution remain risks.",
         "sources": [
           {
-            "title": "Energy Intelligence December 28 gas settlement",
-            "url": "https://www.energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000"
+            "title": "Corrected S&P index announcement",
+            "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
           },
           {
-            "title": "Barchart via Nasdaq December 28 settlement",
-            "url": "https://www.nasdaq.com/articles/nat-gas-prices-plunge-above-normal-us-winter-temperatures"
+            "title": "Barron's premarket report",
+            "url": "https://www.barrons.com/articles/s-p-500-futures-fall-in-premarket-trading-lincoln-national-ionq-lead-4a54ddff"
           },
           {
-            "title": "CME Group December 28 gas futures commentary",
-            "url": "https://www.cmegroup.com/videos/2026/12/28/natural-gas-futures-drop-over-10-to-lowest-since-october-12-28.html"
+            "title": "IonQ Q3 results",
+            "url": "https://www.ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-0730-treasury-yield-rise",
+        "observed_at": "2026-12-29T07:35:10-05:00",
+        "title": "Ten-year Treasury yield approaches 5.10% before seven-year auction",
+        "summary": "Early Tuesday US Treasury yields rose roughly six to seven basis points after weak Monday note auctions. MarketWatch and WSJ reported yields near 5.10%, while Investing.com displayed 5.093 at 06:30:50. Higher long-term borrowing costs pressure rate-sensitive valuations; the $44 billion seven-year auction and Wednesday Fed minutes are next tests.",
+        "tickers": [
+          "TLT",
+          "QQQ",
+          "XLU"
+        ],
+        "sectors": [
+          "Macro",
+          "Rates",
+          "Utilities"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "December 29 early trading",
+            "value": "10-year Treasury yield approximately 5.09-5.10%; intraday, not closing."
+          },
+          {
+            "label": "Next catalysts",
+            "value": "December 29 seven-year auction; December 30 FOMC minutes."
+          }
+        ],
+        "key_finding": "Watch auction tail, demand and subsequent yields; thin holiday liquidity can amplify moves. Higher discount rates may pressure long-duration equities and capital-intensive utilities.",
+        "sources": [
+          {
+            "title": "MarketWatch Treasury yields",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/treasury-yields-jump-as-investors-eye-more-fed-hikes-XnyF9cIv4orbyM9umPE8"
+          },
+          {
+            "title": "WSJ Treasury yields",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/treasury-yields-jump-rocking-the-holiday-quiet-VnlbVCTfaN9sc1ggUxCt"
+          },
+          {
+            "title": "Investing.com Treasury yield data",
+            "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
           }
         ],
         "status": "new",
