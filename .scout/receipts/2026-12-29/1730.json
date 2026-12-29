@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "b5410528c92d42a9b286630ee843b11e",
+  "started_at": "2026-12-29T17:30:06-05:00",
+  "completed_at": "2026-12-29T17:30:16-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "378e2660400aea750fd865e46d885151c5e22166",
+  "feed_blob_sha": "cbefef729aff5c866bc8191dbba62c289ad7165c",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1730-moderna-patent-appeal",
+      "url": "https://www.cafc.uscourts.gov/12-29-2026-26-1581-arbutus-biopharma-corporation-v-moderna-inc-opinion-26-1581-opinion-12-29-2026_2807241/",
+      "final_url": "https://www.cafc.uscourts.gov/12-29-2026-26-1581-arbutus-biopharma-corporation-v-moderna-inc-opinion-26-1581-opinion-12-29-2026_2807241/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261229-1730-ionq-index-addition",
+      "url": "https://investors.ionq.com/financials/quarterly-results/",
+      "final_url": "https://investors.ionq.com/financials/quarterly-results/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
