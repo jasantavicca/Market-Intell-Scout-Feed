@@ -1,110 +1,153 @@
 {
-  "base": "d69e463770f8c0db6d689b1cafcd1c3c61f78938",
+  "base": "5176637f2bd92ea9b58606ad8c903da14503d4e0",
   "sweep": {
-    "slot": "2026-12-30T14:30:00-05:00",
+    "slot": "2026-12-30T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T14:31:52-05:00",
-    "completed_at": "2026-12-30T14:32:29-05:00",
+    "started_at": "2026-12-30T15:33:43-05:00",
+    "completed_at": "2026-12-30T15:34:29-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "TheStreet noon SOX -1.1%, NVDA -2.2%; Fed minutes note AI investment demand and risk of repricing.",
-      "software_networking": "TheStreet noon OKTA +7.6%, CRWD +5.3%, PANW +4.7%; relative strength previously published.",
-      "power_grid": "TheStreet noon CEG -3.2%, VST -2.6%; Fed minutes distinguish permitted/under-construction projects from marginal projects.",
-      "healthcare": "Abbott gains on rival NEC settlement; primary Reckitt announcement checked.",
-      "international": "BNY and AP Asia close mixed; Reuters Europe +0.4% earlier; no new incremental ADR catalyst identified.",
-      "oil_shipping": "Checked UKMTO, MARAD/OFAC search, EIA build already reported, midday crude down 2.7%; no new verified physical supply loss or fresh XLE/XOP quotes; rig-count result not located, CFTC due 15:30.",
-      "macro_markets": "Official December FOMC minutes and independent coverage reviewed; further tightening likely, stocks down about 1% in post-release Barron's report."
+      "semiconductors_ai": "Reuters and AP: chip reversal, Jan 1 export restrictions; no newly verified law change.",
+      "software_networking": "Reuters 2:47 PM Musk response to NYT Claude access report; cybersecurity relative strength already covered.",
+      "power_grid": "NRG 8-K and independent coverage confirm previously reported PPA, no new guidance; utilities weak at midday.",
+      "healthcare": "Checked FDA/biotech news and Reckitt/Abbott follow-up; no distinct new catalyst verified.",
+      "international": "Reuters and Irish Times report STOXX 600 ninth consecutive gain, close 663.04.",
+      "oil_shipping": "Checked UKMTO, MSCIO, MARAD/OFAC/SPR and oil reports; Fujairah incident third-party, no verified new physical oil loss; Baker Hughes 614 rigs, XLE/XOP negative, prior EIA build; no new OPEC/IEA or CFTC figure verified.",
+      "macro_markets": "AP and Yahoo afternoon market selloff after Fed minutes; 2:22 PM Nasdaq -1.2%; no new policy decision."
     },
     "items": [
       {
-        "id": "scout-20261230-1430-fed-minutes",
-        "observed_at": "2026-12-30T14:32:29-05:00",
-        "title": "Fed minutes signal further tightening; larger moves remain possible",
-        "summary": "Minutes released at 2 PM ET show almost all December meeting participants expected further rate increases under their baseline outlooks. Two participants saw merit in a 50-basis-point move in December, and two considered larger future increases possible if inflation progress disappoints. The policy rate remains 4.00–4.25%; this is not a new rate decision.",
+        "id": "scout-20261230-1530-ai-model-access",
+        "observed_at": "2026-12-30T15:34:29-05:00",
+        "title": "Musk says Claude access restored after dispute; SpaceX shares fell earlier",
+        "summary": "At 2:47 PM ET Reuters reported Elon Musk said he restored Anthropic access at SpaceX and Tesla within days after a November dispute. Earlier New York Times reporting alleged SpaceX engineers used Claude to train Grok against Anthropic's terms. Dow Jones reported SpaceX down 3.1% at $149.66 in morning trading; this is not a current quote.",
         "tickers": [
-          "SPY",
-          "QQQ",
-          "TLT"
+          "SPCX",
+          "ANT",
+          "TSLA"
         ],
         "sectors": [
-          "Monetary policy",
-          "Macro",
+          "AI software",
           "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Policy range",
-            "value": "4.00–4.25%; unchanged by minutes release."
+            "label": "New statement",
+            "value": "Musk says access restored within days; underlying allegations remain disputed."
           },
           {
-            "label": "AI investment",
-            "value": "Officials noted data-center investment supports demand and can add price pressure; marginal projects face financing scrutiny."
-          },
-          {
-            "label": "Market reaction",
-            "value": "Barron's post-release report: Dow -0.9%, S&P 500 and Nasdaq about -1%; intraday, not closing figures."
+            "label": "Morning quote",
+            "value": "$149.66 (-3.1%) per Dow Jones 11:47 AM ET report."
           }
         ],
-        "key_finding": "Persistent inflation and higher financing costs could pressure long-duration valuations and speculative infrastructure projects. Monitor January 26–27 meeting, incoming inflation and employment data, and Treasury yields; the minutes predate newer data.",
+        "key_finding": "Model access and intellectual-property disputes are potential competitive and operating risks, not proof of lost revenue. Monitor independent confirmation, contractual disclosures and evidence of training disruption.",
         "sources": [
           {
-            "title": "Federal Reserve official minutes",
-            "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+            "title": "Reuters afternoon response",
+            "url": "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324"
           },
           {
-            "title": "Independent policy coverage",
-            "url": "https://www.securities.io/fed-minutes-show-more-hikes-likely-and-debate-over-larger-moves/"
+            "title": "Original NYT reporting syndicated by GV Wire",
+            "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/"
           },
           {
-            "title": "Barron's post-release market coverage",
-            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-123026/card/dow-falls-500-points-fed-minutes-didn-t-stop-the-bleeding--DdxAp3MrN4Kb6eZwGN2F"
+            "title": "Dow Jones morning quote",
+            "url": "https://www.marketscreener.com/news/spacex-shares-down-following-report-of-engineers-losing-claude-access-ce7959d8d088f726"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261230-1430-abbott-nec",
-        "observed_at": "2026-12-30T14:32:29-05:00",
-        "title": "Abbott rises as Reckitt announces major infant-formula litigation settlement",
-        "summary": "Reckitt announced on December 30 that Mead Johnson will pay up to $425 million to resolve over 15,000 US NEC claims, including more than 80% of filed claims against the unit. Abbott rose 4.4% in a 10:14 AM ET report and was up 3.7% at noon. Abbott faces separate litigation; the agreement does not resolve its claims.",
+        "id": "scout-20261230-1530-europe-rotation",
+        "observed_at": "2026-12-30T15:34:29-05:00",
+        "title": "European stocks extend winning streak as US technology weakens",
+        "summary": "Reuters reported the STOXX 600 closed at 663.04, up 0.2%, on December 30, extending its winning streak to nine sessions. The Irish Times also reported the ninth advance. Meanwhile Yahoo Finance reported the Nasdaq down 1.2% at 2:22 PM ET. The observations are not synchronized.",
         "tickers": [
-          "ABT",
-          "RKT.L"
+          "VGK",
+          "FEZ",
+          "QQQ"
         ],
         "sectors": [
-          "Healthcare",
-          "Consumer staples"
+          "International",
+          "Market rotation"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Settlement",
-            "value": "Up to $425M; subject to claimant participation."
+            "label": "European close",
+            "value": "STOXX 600 663.04, +0.2% per Reuters."
           },
           {
-            "label": "Abbott move",
-            "value": "+3.7% at noon ET per TheStreet; earlier +4.4% report."
-          },
-          {
-            "label": "Reckitt capital allocation",
-            "value": "Suspending remaining share buyback."
+            "label": "US intraday",
+            "value": "Nasdaq -1.2% per Yahoo 2:22 PM ET update."
           }
         ],
-        "key_finding": "The rival settlement may reduce perceived industry legal tail risk, but Abbott's own liabilities, litigation outcomes and operating performance remain separate. Monitor legal disclosures and January earnings.",
+        "key_finding": "Relative resilience in Europe warrants research into sector mix, valuation and currency exposure. Holiday liquidity and nonsynchronous closes limit inference; monitor January breadth, earnings revisions and FX.",
         "sources": [
           {
-            "title": "Reckitt announcement",
-            "url": "https://www.reckitt.com/news/reckitt-resolves-more-than-80-percent-of-filed-claims-against-mead-mohnson-in-us-nec-litigation/"
+            "title": "Reuters European closing report",
+            "url": "https://www.marketscreener.com/news/european-shares-poised-for-strongest-monthly-gain-since-april-fed-minutes-in-focus-ce7959d8d08af62d"
           },
           {
-            "title": "Independent Abbott report",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-abbott-laboratories-stock-rallying-today-93CH-5107522"
+            "title": "Irish Times European markets",
+            "url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
           },
           {
-            "title": "TheStreet noon market coverage",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+            "title": "Yahoo Finance US market update",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261230-1530-oil-rigs",
+        "observed_at": "2026-12-30T15:34:29-05:00",
+        "title": "US rig count unchanged as oil and energy equities remain under pressure",
+        "summary": "Baker Hughes reported 614 active US oil and gas rigs December 30, unchanged week over week and up 68 year over year. The holiday-adjusted release follows today's EIA inventory build. XOP was down 1.33% at 2:09 PM ET and XLE down 0.82% at 2:13 PM ET in reported intraday snapshots.",
+        "tickers": [
+          "XLE",
+          "XOP",
+          "USO"
+        ],
+        "sectors": [
+          "Oil",
+          "Energy"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "US rig count",
+            "value": "614; flat weekly, +68 annually."
+          },
+          {
+            "label": "XOP",
+            "value": "$164.78 (-1.33%) at 2:09 PM ET."
+          },
+          {
+            "label": "XLE",
+            "value": "$62.59 (-0.82%) at 2:13 PM ET."
+          }
+        ],
+        "key_finding": "Rig count is a slow supply indicator, not immediate production. Falling energy shares reinforce the inventory-driven weakness; additional physical oil losses remain unverified. Monitor actual exports, inventory trends and next rig report.",
+        "sources": [
+          {
+            "title": "Baker Hughes official rig count",
+            "url": "https://bakerhughesrigcount.gcs-web.com/rig-count-overview?source=news_body_link"
+          },
+          {
+            "title": "World Energy News rig report",
+            "url": "https://www.worldenergynews.com/news/oil-and-gas-rig-count-holds-614-780876"
+          },
+          {
+            "title": "Stock Analysis XOP quote",
+            "url": "https://stockanalysis.com/etf/xop/history/"
+          },
+          {
+            "title": "Raymond James XLE quote",
+            "url": "https://raymondjames.websol.barchart.com/?0=news&1_selected=stockQuote&module=stockDetail&region=US&symbol=XLE"
           }
         ],
         "status": "new",
