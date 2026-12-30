@@ -1,8 +1,65 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T16:30:32-05:00",
-  "as_of_et": "December 30, 2026 at 04:30 PM UTC-05:00",
+  "generated_at": "2026-12-30T17:30:13-05:00",
+  "as_of_et": "December 30, 2026 at 05:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261230-1730-market-close",
+      "observed_at": "2026-12-30T17:30:13-05:00",
+      "title": "Broad US market losses persist at the close; small caps lag",
+      "summary": "December 30 closing reports show the S&P 500 down 0.84% to 7,331.44, Dow down 0.98% to 49,962.51 and Nasdaq down 0.83% to 24,729.82. Russell 2000 fell 1.53% to 2,645.17. AP reports broad selling led by technology and Nvidia down about 2.5%; cybersecurity remained a relative exception. This rechecks the earlier withheld closing finding with alternative sources.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "NVDA"
+      ],
+      "sectors": [
+        "Macro",
+        "Market breadth",
+        "Semiconductors"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "S&P 500",
+          "value": "7,331.44 (-0.84%)"
+        },
+        {
+          "label": "Dow",
+          "value": "49,962.51 (-0.98%)"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,729.82 (-0.83%)"
+        },
+        {
+          "label": "Russell 2000",
+          "value": "2,645.17 (-1.53%)"
+        }
+      ],
+      "key_finding": "Small-cap underperformance and broad losses reinforce risk-off conditions following the Fed minutes. Holiday liquidity limits inference; monitor breadth, yields, and the next regular session. Cybersecurity relative strength does not establish durable rotation.",
+      "sources": [
+        {
+          "title": "Portfolio Terminal closing data",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026"
+        },
+        {
+          "title": "AP closing index recap via KIRO",
+          "url": "https://www.kiro7.com/news/business/how-major-us-stock/O2VNLJHOVIZD7FGOTOTP44DBFU/"
+        },
+        {
+          "title": "Associated Press closing index recap",
+          "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+        },
+        {
+          "title": "Motley Fool closing report",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-1630-oil-settlement",
       "observed_at": "2026-12-30T16:30:32-05:00",
@@ -192,56 +249,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1430-fed-minutes",
-      "observed_at": "2026-12-30T14:32:29-05:00",
-      "title": "Fed minutes signal further tightening; larger moves remain possible",
-      "summary": "Minutes released at 2 PM ET show almost all December meeting participants expected further rate increases under their baseline outlooks. Two participants saw merit in a 50-basis-point move in December, and two considered larger future increases possible if inflation progress disappoints. The policy rate remains 4.00–4.25%; this is not a new rate decision.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "TLT"
-      ],
-      "sectors": [
-        "Monetary policy",
-        "Macro",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Policy range",
-          "value": "4.00–4.25%; unchanged by minutes release."
-        },
-        {
-          "label": "AI investment",
-          "value": "Officials noted data-center investment supports demand and can add price pressure; marginal projects face financing scrutiny."
-        },
-        {
-          "label": "Market reaction",
-          "value": "Barron's post-release report: Dow -0.9%, S&P 500 and Nasdaq about -1%; intraday, not closing figures."
-        }
-      ],
-      "key_finding": "Persistent inflation and higher financing costs could pressure long-duration valuations and speculative infrastructure projects. Monitor January 26–27 meeting, incoming inflation and employment data, and Treasury yields; the minutes predate newer data.",
-      "sources": [
-        {
-          "title": "Federal Reserve official minutes",
-          "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
-        },
-        {
-          "title": "Independent policy coverage",
-          "url": "https://www.securities.io/fed-minutes-show-more-hikes-likely-and-debate-over-larger-moves/"
-        },
-        {
-          "title": "Barron's post-release market coverage",
-          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-123026/card/dow-falls-500-points-fed-minutes-didn-t-stop-the-bleeding--DdxAp3MrN4Kb6eZwGN2F"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T16:30:32-05:00",
+  "last_checked_at": "2026-12-30T17:30:13-05:00",
   "last_check_status": "new_findings"
 }
