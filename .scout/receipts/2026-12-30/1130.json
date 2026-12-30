@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-30T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "a3fe81456d744ec5a6b939774e8d215f",
+  "started_at": "2026-12-30T11:32:29-05:00",
+  "completed_at": "2026-12-30T11:33:44-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "65b65e21278fbd6151d457b933dc8ef569bbfed2",
+  "feed_blob_sha": "7399d2a53bfdf71169121c4d22aa742a3b169949",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261230-1130-eia-crude-build",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+      "final_url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261230-1130-onmd-data-acceptance",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/29/3428030/0/en/onemednet-receives-customer-acceptance-on-full-11-5-million-foundational-ai-model-data-delivery-demonstrating-ability-to-deliver-at-scale-1r729p",
+      "final_url": "https://markets.businessinsider.com/news-release/2026/12/29/3428030/0/en/onemednet-receives-customer-acceptance-on-full-11-5-million-foundational-ai-model-data-delivery-demonstrating-ability-to-deliver-at-scale-1r729p",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

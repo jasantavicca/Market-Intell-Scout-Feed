@@ -1,8 +1,104 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T10:30:35-05:00",
-  "as_of_et": "December 30, 2026 at 10:30 AM UTC-05:00",
+  "generated_at": "2026-12-30T11:33:44-05:00",
+  "as_of_et": "December 30, 2026 at 11:33 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261230-1130-eia-crude-build",
+      "observed_at": "2026-12-30T11:33:44-05:00",
+      "title": "EIA confirms substantial crude build; smaller than API estimate",
+      "summary": "The December 30 EIA report for the week ended December 25 showed commercial crude inventories rose about 5 million barrels to 428.3 million, roughly 1% above the five-year average. This was below the preliminary API estimate of 8.5 million but above expectations for a draw. Distillates rose 4.4 million barrels while gasoline fell about 0.5 million.",
+      "tickers": [
+        "XLE",
+        "XOP",
+        "USO"
+      ],
+      "sectors": [
+        "Energy",
+        "Oil"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Commercial crude",
+          "value": "+5.0M barrels; 428.3M total."
+        },
+        {
+          "label": "Products",
+          "value": "Distillates +4.4M; gasoline -0.5M barrels."
+        },
+        {
+          "label": "Earlier price snapshot",
+          "value": "OilPrice reported 10:17 AM ET WTI $76.89 (-2.58%); pre-release, not a post-release quote."
+        }
+      ],
+      "key_finding": "The official build supports the supply-pressure thesis despite shipping risk; it does not establish a global surplus or predict prices. Monitor actual cargo flows, refinery utilization, inventory persistence and energy equity relative strength.",
+      "sources": [
+        {
+          "title": "OilPrice EIA release coverage",
+          "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html"
+        },
+        {
+          "title": "WSJ EIA inventory report",
+          "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78"
+        },
+        {
+          "title": "RTTNews 10:35 ET release coverage",
+          "url": "https://forex.tradingcharts.com/international_financial_news/us_crude_oil_inventories_unexpectedly_12302026_0297.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261230-1130-onmd-data-acceptance",
+      "observed_at": "2026-12-30T11:33:44-05:00",
+      "title": "OneMedNet data delivery accepted; revenue recognition expected",
+      "summary": "OneMedNet announced December 29 that its customer accepted all delivered healthcare datasets under an AI training agreement worth over $11.5 million, with fourth-quarter revenue recognition expected. December 30 reporting highlighted the development. Webull showed a thin 6:26 AM ET premarket quote of $6.28, down 6.96% from the prior $6.75 close; current regular-session price was not verified.",
+      "tickers": [
+        "ONMD"
+      ],
+      "sectors": [
+        "Healthcare data",
+        "AI software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Contract",
+          "value": ">$11.5M; customer acceptance obtained; company expects Q4 recognition."
+        },
+        {
+          "label": "Historical scale",
+          "value": "Stock Analysis reports $2.30M trailing revenue and $10.39M trailing net loss."
+        },
+        {
+          "label": "Premarket",
+          "value": "6:26 AM ET $6.28 (-6.96%), very low volume per Webull."
+        }
+      ],
+      "key_finding": "The contract is large relative to historical sales, but recognition is not cash collection or recurring revenue. Monitor audited results, margin, receivables, repeat orders, customer concentration and financing needs; thin trading amplifies volatility.",
+      "sources": [
+        {
+          "title": "Company press release via Business Insider",
+          "url": "https://markets.businessinsider.com/news-release/2026/12/29/3428030/0/en/onemednet-receives-customer-acceptance-on-full-11-5-million-foundational-ai-model-data-delivery-demonstrating-ability-to-deliver-at-scale-1r729p"
+        },
+        {
+          "title": "RTTNews December 30 coverage",
+          "url": "https://www.nasdaq.com/articles/onemednet-onmd-secures-customer-acceptance-115-mln-plus-ai-data-deal"
+        },
+        {
+          "title": "Historical financial metrics",
+          "url": "https://stockanalysis.com/stocks/onmd/"
+        },
+        {
+          "title": "Webull premarket snapshot",
+          "url": "https://www.webull.com/quote/nasdaq-onmd"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-1030-chicago-pmi-slowdown",
       "observed_at": "2026-12-30T10:30:35-05:00",
@@ -142,104 +238,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-0930-cogent-fda-extension",
-      "observed_at": "2026-12-30T09:31:07-05:00",
-      "title": "Cogent FDA action date formally extended to March 30",
-      "summary": "Cogent's 8:30 AM ET filing states FDA extended bezuclastinib's nonadvanced systemic mastocytosis review by three months to establish a risk-management program. The company anticipated an extension December 7 after FDA identified potential severe liver injury concerns. StreetInsider's 8:32 AM report displayed $25.82 unchanged; a material regular-session reaction is not yet established.",
-      "tickers": [
-        "COGT"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Revised target",
-          "value": "March 30, 2027 versus December 30, 2026."
-        },
-        {
-          "label": "Risk",
-          "value": "REMS program required; liver safety and monitoring concerns."
-        },
-        {
-          "label": "Indicative quote",
-          "value": "8:32 AM ET StreetInsider page $25.82 unchanged; quote timing not independently verified."
-        }
-      ],
-      "key_finding": "The anticipated delay is now formal, not a rejection or an approval. Monitor REMS agreement, regulatory decision, commercial readiness and cash runway.",
-      "sources": [
-        {
-          "title": "Cogent 8-K filing mirror",
-          "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html"
-        },
-        {
-          "title": "Cogent December 7 update",
-          "url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-update-ongoing-review"
-        },
-        {
-          "title": "StreetInsider filing report",
-          "url": "https://www.streetinsider.com/Corporate%2BNews/FDA%2Bextends%2BCogent%2BBiosciences%2Bdrug%2Breview%2Bdeadline%2Bby%2Bthree%2Bmonths/27525390.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261230-0830-nrg-hyperscaler-ppa",
-      "observed_at": "2026-12-30T08:30:29-05:00",
-      "title": "NRG signs 15-year hyperscaler power agreement for Texas project",
-      "summary": "NRG disclosed a signed long-term power purchase agreement supporting about 1 GW of data-center demand and a planned 1.2 GW gas plant. The previously announced $3.2 billion project targets first operation in late 2029 and full capacity in early 2030; financial expectations are unchanged. Intraday Markets showed NRG up 2.69% at $110.50 in its 7:57 AM ET delayed premarket snapshot.",
-      "tickers": [
-        "NRG",
-        "GEV"
-      ],
-      "sectors": [
-        "Power infrastructure",
-        "Utilities",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Project",
-          "value": "1.2 GW generation; about 1 GW contracted load; 15-year earnings support."
-        },
-        {
-          "label": "Company projections",
-          "value": "$500M annual adjusted EBITDA and $375M annual free cash flow before growth investments at full operation; $3.2B investment."
-        },
-        {
-          "label": "Premarket",
-          "value": "7:57 AM ET report: $110.50, +2.69%; delayed."
-        }
-      ],
-      "key_finding": "A signed contract reduces commercial uncertainty for a previously announced project; it is not immediate earnings or a raised forecast. Monitor permits, tax agreements, financing, equipment delivery and 2029–30 execution.",
-      "sources": [
-        {
-          "title": "NRG SEC exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm"
-        },
-        {
-          "title": "NRG 8-K mirror",
-          "url": "https://www.stocktitan.net/sec-filings/NRG/8-k-nrg-energy-inc-reports-material-event-f6f43eb5f247.html"
-        },
-        {
-          "title": "Delayed premarket quotes",
-          "url": "https://intradaymarkets.com/premarket"
-        },
-        {
-          "title": "NRG September ERCOT project context",
-          "url": "https://www.nrg.com/en/about/newsroom/2026/nrgs-12gw-texas-generation-project-advances-through-ercots-batch"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T10:30:35-05:00",
+  "last_checked_at": "2026-12-30T11:33:44-05:00",
   "last_check_status": "new_findings"
 }
