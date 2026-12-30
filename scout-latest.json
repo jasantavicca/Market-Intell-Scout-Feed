@@ -1,8 +1,99 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-29T19:35:28-05:00",
-  "as_of_et": "December 29, 2026 at 07:35 PM UTC-05:00",
+  "generated_at": "2026-12-29T20:30:21-05:00",
+  "as_of_et": "December 29, 2026 at 08:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261229-2030-hormuz-inbound-tanker",
+      "observed_at": "2026-12-29T20:30:21-05:00",
+      "title": "Fresh Hormuz tanker strike adds to maritime risk",
+      "summary": "UKMTO warning 279-26 reports another tanker struck during an inbound Strait of Hormuz transit on December 29. Crew are reported safe and no environmental impact has been reported. The incident adds to previously reported strikes, but no additional physical oil export loss has been verified. Earlier December 29 settlements were lower; the preliminary API inventory build is a separate bearish indicator.",
+      "tickers": [
+        "XLE",
+        "XOP",
+        "USO"
+      ],
+      "sectors": [
+        "Oil and energy",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Maritime warning",
+          "value": "UKMTO 279-26; December 29; crew reported safe, no reported environmental impact."
+        },
+        {
+          "label": "Physical supply",
+          "value": "Additional export loss not verified; monitor actual flows and insurance."
+        },
+        {
+          "label": "Next data",
+          "value": "December 30 EIA weekly petroleum inventory report."
+        }
+      ],
+      "key_finding": "Rising maritime risk is a leading indicator, not evidence of actual additional supply loss. Monitor physical cargo flows, freight and insurance, and confirmed inventory changes.",
+      "sources": [
+        {
+          "title": "Gulf News report citing UKMTO",
+          "url": "https://gulfnews.com/amp/story/business%2Fenergy%2Fanother-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+        },
+        {
+          "title": "Defcon Level report quoting UKMTO warning",
+          "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+        },
+        {
+          "title": "Middle East Eye report citing UKMTO",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261229-2030-compower-listing",
+      "observed_at": "2026-12-29T20:30:21-05:00",
+      "title": "Compower jumps after Nasdaq listing compliance restored",
+      "summary": "Compower (formerly Singularity Future Technology) filed an 8-K December 29 confirming that Nasdaq had closed its minimum bid-price delisting matter after restoring compliance December 28. After-hours snapshots ranged from +18.4% at 6:57 PM ET to +22.86% at 7:11 PM ET. The company previously executed a reverse split; continued listing does not establish operating strength.",
+      "tickers": [
+        "SGLY"
+      ],
+      "sectors": [
+        "Emerging companies"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Listing catalyst",
+          "value": "Nasdaq minimum-bid compliance restored; January 5 hearing canceled."
+        },
+        {
+          "label": "After-hours price snapshots",
+          "value": "MarketChameleon +18.4% at 6:57 PM ET; InsiderFinance +22.86% at 7:11 PM ET ($7.63). Indicative, not synchronized."
+        }
+      ],
+      "key_finding": "Listing relief can drive a speculative repricing in a small float. Monitor liquidity, audited financials, capital structure and operating cash flow; no fundamental recovery established.",
+      "sources": [
+        {
+          "title": "SEC December 29 Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026133577/ea0316903-8k_compower.htm"
+        },
+        {
+          "title": "Stock Titan filing mirror",
+          "url": "https://www.stocktitan.net/sec-filings/SGLY/8-k-singularity-future-technology-ltd-reports-material-event-02f4b50b72a1.html"
+        },
+        {
+          "title": "MarketChameleon after-hours snapshot",
+          "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
+        },
+        {
+          "title": "InsiderFinance after-hours snapshot",
+          "url": "https://www.insiderfinance.io/after-hours-movers"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261229-1930-anavex-trial-pauses",
       "observed_at": "2026-12-29T19:35:28-05:00",
@@ -149,116 +240,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1730-moderna-patent-appeal",
-      "observed_at": "2026-12-29T17:30:16-05:00",
-      "title": "Moderna patent appeal avoids potential $1.3 billion payment",
-      "summary": "The Federal Circuit reversed the lower court on Moderna's government-contractor defense on December 29. Reuters and the Wall Street Journal report the ruling avoids a potential additional $1.3 billion settlement payment. This is a distinct, more immediate catalyst for today's rally than the December 24 clinical results. Arbutus and Genevant say they may seek further review.",
-      "tickers": [
-        "MRNA",
-        "ABUS",
-        "ROIV"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Federal Circuit case 26-1581",
-          "value": "December 29 reversal under Section 1498 for specified government contract."
-        },
-        {
-          "label": "Potential contingent payment",
-          "value": "Up to $1.3 billion avoided under current ruling."
-        },
-        {
-          "label": "AP and WSJ closing reports",
-          "value": "MRNA approximately +7%; exact price snapshots differ."
-        }
-      ],
-      "key_finding": "A potentially material reduction in legal cash exposure, not recurring operating income. Monitor further appeals, other patent cases, cash runway and product sales.",
-      "sources": [
-        {
-          "title": "Federal Circuit official opinion announcement",
-          "url": "https://www.cafc.uscourts.gov/12-29-2026-26-1581-arbutus-biopharma-corporation-v-moderna-inc-opinion-26-1581-opinion-12-29-2026_2807241/"
-        },
-        {
-          "title": "Arbutus and Genevant SEC exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/exh_991.htm"
-        },
-        {
-          "title": "Reuters appeal report",
-          "url": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243"
-        },
-        {
-          "title": "Independent WSJ reporting",
-          "url": "https://www.wsj.com/business/moderna-wins-appeal-in-arbutus-genevant-patent-case-19b25f0f"
-        },
-        {
-          "title": "Fierce Pharma independent reporting",
-          "url": "https://www.fiercepharma.com/pharma/moderna-dodges-13b-arbutus-payment-us-appeal-win"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-1730-ionq-index-addition",
-      "observed_at": "2026-12-29T17:30:16-05:00",
-      "title": "IonQ rallies on S&P MidCap 400 inclusion",
-      "summary": "S&P Dow Jones Indices announced IonQ will enter the MidCap 400 before trading January 4. WSJ reported a roughly 8.4% gain; Yahoo Finance showed $32.09 (+8.52%) at the close. IonQ reported $173.8 million third-quarter revenue, up 336%, but adjusted EBITDA loss of $133.6 million. Index-linked demand is temporary and does not establish profitability.",
-      "tickers": [
-        "IONQ"
-      ],
-      "sectors": [
-        "Quantum computing",
-        "Software and computing infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Index change",
-          "value": "Effective before open January 4, 2027."
-        },
-        {
-          "label": "Reported closing movement",
-          "value": "Approximately +8.4% to +8.5%; Yahoo Finance $32.09."
-        },
-        {
-          "label": "Q3 financials",
-          "value": "Revenue $173.8M; adjusted EBITDA loss $133.6M; $3.7B pro forma cash and investments after October equity offering."
-        }
-      ],
-      "key_finding": "Monitor index rebalancing flows, contract conversion, operating losses, acquisition integration and dilution after the inclusion; one-time passive buying does not validate the long-term valuation.",
-      "sources": [
-        {
-          "title": "S&P Dow Jones Indices corrected index announcement",
-          "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
-        },
-        {
-          "title": "IonQ quarterly results",
-          "url": "https://investors.ionq.com/financials/quarterly-results/"
-        },
-        {
-          "title": "WSJ market closing report",
-          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b"
-        },
-        {
-          "title": "Yahoo Finance historical quote",
-          "url": "https://finance.yahoo.com/quote/IONQ/history/"
-        },
-        {
-          "title": "Schaeffers independent intraday report",
-          "url": "https://www.schaeffersresearch.com/content/news/2026/12/29/ionq-stock-surges-on-s-p-midcap-400-inclusion"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-29T19:35:28-05:00",
+  "last_checked_at": "2026-12-29T20:30:21-05:00",
   "last_check_status": "new_findings"
 }

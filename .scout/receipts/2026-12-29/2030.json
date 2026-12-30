@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "038affb54beb4f57b706a6eaa7f41588",
+  "started_at": "2026-12-29T20:30:03-05:00",
+  "completed_at": "2026-12-29T20:30:21-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "4b13ad6cdca616bb46614a0ec4f507fa1c9cd9e6",
+  "feed_blob_sha": "bd739266848d9b09086264798d88f6d4cc2faafc",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-2030-hormuz-inbound-tanker",
+      "url": "https://gulfnews.com/amp/story/business%2Fenergy%2Fanother-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+      "final_url": "https://gulfnews.com/amp/story/business%2Fenergy%2Fanother-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261229-2030-compower-listing",
+      "url": "https://www.stocktitan.net/sec-filings/SGLY/8-k-singularity-future-technology-ltd-reports-material-event-02f4b50b72a1.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/SGLY/8-k-singularity-future-technology-ltd-reports-material-event-02f4b50b72a1.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
