@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slot": "2026-12-30T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "9c835d45308a4c439d4bb3b793b7a0c3",
+  "started_at": "2026-12-30T12:30:02-05:00",
+  "completed_at": "2026-12-30T12:30:21-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "96bc726a435dec08237a32435c9568aad5a33739",
+  "feed_blob_sha": "238a46466b409fc989b78d52def642591465b9d2",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261230-1230-seatrium-lng",
+      "url": "https://links.sgx.com/1.0.0/corporate-announcements/0LVI6Z7WRGWJ2KW0/587f715aa45676810bb70ee0a9c7f00ae5b2dfa99870658bde86a1c8b7f7b888",
+      "final_url": "https://links.sgx.com/1.0.0/corporate-announcements/0LVI6Z7WRGWJ2KW0/587f715aa45676810bb70ee0a9c7f00ae5b2dfa99870658bde86a1c8b7f7b888",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261230-1230-moderna-patent",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-rises-2-bofa-calls-161347900.html",
+      "final_url": "https://finance.yahoo.com/markets/stocks/articles/moderna-rises-2-bofa-calls-161347900.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261230-1230-market-breadth",
+      "url": "https://stocksetups.com/today",
+      "final_url": "https://stocksetups.com/today",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

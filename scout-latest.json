@@ -1,8 +1,159 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T11:33:44-05:00",
-  "as_of_et": "December 30, 2026 at 11:33 AM UTC-05:00",
+  "generated_at": "2026-12-30T12:30:21-05:00",
+  "as_of_et": "December 30, 2026 at 12:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261230-1230-seatrium-lng",
+      "observed_at": "2026-12-30T12:30:21-05:00",
+      "title": "Seatrium wins S$3B-plus floating LNG contract; shares close 9.8% higher",
+      "summary": "Singapore-listed Seatrium announced a contract exceeding S$3 billion on December 29 for Mexico's Amigo LNG project, its first large-capacity floating LNG newbuild. Shares closed December 30 at S$1.57, up 9.8%, with about 35.5 million shares traded. Work is targeted to begin in early 2027, with delivery in late 2029.",
+      "tickers": [
+        "SGX:5E2"
+      ],
+      "sectors": [
+        "LNG infrastructure",
+        "Industrials",
+        "International"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Contract",
+          "value": ">S$3 billion; first large-capacity LNG newbuild."
+        },
+        {
+          "label": "Singapore close",
+          "value": "S$1.57 (+9.8%), company IR and independent market data agree."
+        },
+        {
+          "label": "Valuation context",
+          "value": "Company IR reports 0.72x NAV and 16.36x trailing earnings."
+        }
+      ],
+      "key_finding": "The award expands the company's LNG engineering backlog and supports diversified gas export infrastructure, not immediate earnings. Monitor project milestones, financing, execution margins and cash conversion; the company recently announced workforce reductions.",
+      "sources": [
+        {
+          "title": "SGX announcement",
+          "url": "https://links.sgx.com/1.0.0/corporate-announcements/0LVI6Z7WRGWJ2KW0/587f715aa45676810bb70ee0a9c7f00ae5b2dfa99870658bde86a1c8b7f7b888"
+        },
+        {
+          "title": "Company investor relations",
+          "url": "https://seatrium.listedcompany.com/stock_fundamentals.html"
+        },
+        {
+          "title": "Independent closing quote",
+          "url": "https://sginvestors.io/sgx/stock/5e2-seatrium-ltd/stock-info"
+        },
+        {
+          "title": "Straits Times coverage",
+          "url": "https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win"
+        },
+        {
+          "title": "Oil & Gas Journal project coverage",
+          "url": "https://www.ogj.com/pipelines-transportation/lng/news/55427624/amigo-lng-awards-epcic-contract-for-6-million-tpy-flng"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261230-1230-moderna-patent",
+      "observed_at": "2026-12-30T12:30:21-05:00",
+      "title": "Moderna extends gains after federal appeals court patent ruling",
+      "summary": "Moderna was reported up 2% in an 11:13 AM ET article, following a 7% gain Tuesday. The Federal Circuit reversed a lower-court ruling involving COVID vaccine doses under a specific government contract, potentially redirecting claims worth up to $1.3 billion away from Moderna. Arbutus and Genevant said they are considering further review.",
+      "tickers": [
+        "MRNA",
+        "ABUS",
+        "ROIV"
+      ],
+      "sectors": [
+        "Biotechnology",
+        "Healthcare"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Legal scope",
+          "value": "Government C-100 contract; not a blanket patent invalidation."
+        },
+        {
+          "label": "Reported move",
+          "value": "MRNA +2% in 11:13 AM ET coverage; +7% Tuesday."
+        },
+        {
+          "label": "Potential exposure",
+          "value": "Up to $1.3B, subject to further legal proceedings."
+        }
+      ],
+      "key_finding": "Reduced contingent liability could preserve resources for clinical programs, but does not improve underlying product demand or prove profitability. Watch further appeals, cash runway and oncology pipeline milestones; today's move is not a live quote.",
+      "sources": [
+        {
+          "title": "Arbutus and Genevant SEC exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/exh_991.htm"
+        },
+        {
+          "title": "Independent ruling coverage",
+          "url": "https://www.investing.com/news/company-news/federal-circuit-reverses-ruling-in-arbutusmoderna-patent-case-93CH-5106554"
+        },
+        {
+          "title": "December 30 11:13 ET market report",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-rises-2-bofa-calls-161347900.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261230-1230-market-breadth",
+      "observed_at": "2026-12-30T12:30:21-05:00",
+      "title": "Broad market selling deepens; cybersecurity remains an exception",
+      "summary": "A delayed 11:39 AM ET snapshot showed 64 of 502 mapped S&P 500 constituents rising and 438 falling; the index was down 0.61%. Nvidia was down 2.18% while CrowdStrike was up 5.69% and Palo Alto Networks up 4.79%. Barron's independently reported weak breadth earlier. The Fed minutes are due at 2 PM ET.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "CRWD",
+        "PANW"
+      ],
+      "sectors": [
+        "Macro",
+        "Semiconductors",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Breadth",
+          "value": "64 rising / 438 falling in delayed 11:39 ET map."
+        },
+        {
+          "label": "S&P 500",
+          "value": "-0.61% at the same observation."
+        },
+        {
+          "label": "Relative strength",
+          "value": "CRWD +5.69%; PANW +4.79%; NVDA -2.18%."
+        }
+      ],
+      "key_finding": "The rotation is narrower than the initial technology rebound suggested. Thin holiday liquidity and pending Fed minutes limit confidence; monitor breadth, rates and whether cybersecurity strength persists beyond the immediate news catalyst.",
+      "sources": [
+        {
+          "title": "11:39 ET delayed market map",
+          "url": "https://stocksetups.com/today"
+        },
+        {
+          "title": "Barron's breadth report",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-123026/card/bad-breadth-puts-santa-claus-rally-in-peril-2Rzhrm9EatjlvgNc5dcQ"
+        },
+        {
+          "title": "Yahoo 11:32 ET market update",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-1130-eia-crude-build",
       "observed_at": "2026-12-30T11:33:44-05:00",
@@ -98,148 +249,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1030-chicago-pmi-slowdown",
-      "observed_at": "2026-12-30T10:30:35-05:00",
-      "title": "Chicago business activity slows sharply, production contracts",
-      "summary": "The December Chicago Business Barometer fell to 53.9 from November's 57.4, below surveyed expectations of approximately 56. The 9:45 AM ET release still indicates expansion, but production fell into contraction. New orders remained above neutral and the prices-paid measure eased 11 points. The 10-year Treasury yield was reported near 5.08% at the stock market open.",
-      "tickers": [
-        "XLI",
-        "SPY"
-      ],
-      "sectors": [
-        "Industrials",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Headline",
-          "value": "53.9 vs 57.4 prior; above 50."
-        },
-        {
-          "label": "Production",
-          "value": "Down 13.1 points, back in contraction (RTTNews)."
-        },
-        {
-          "label": "Prices paid",
-          "value": "Down 11 points, lowest since March (WSJ)."
-        }
-      ],
-      "key_finding": "Regional activity remains expansionary but production weakness is a caution for industrial demand. Lower price pressure may temper rate concerns; watch national ISM data, new orders and today's Fed minutes. A regional survey alone is not a national recession signal.",
-      "sources": [
-        {
-          "title": "Wall Street Journal release coverage",
-          "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92"
-        },
-        {
-          "title": "Investing.com 9:46 ET release",
-          "url": "https://www.investing.com/news/economic-indicators/chicago-pmi-falls-short-of-expectations-indicating-slower-growth-93CH-5107483"
-        },
-        {
-          "title": "RTTNews production detail",
-          "url": "https://www.rttnews.com/3726132/chicago-business-barometer-drops-much-more-than-expected-in-december.aspx"
-        },
-        {
-          "title": "Yahoo market opening report",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1030-california-grid-forecast",
-      "observed_at": "2026-12-30T10:30:35-05:00",
-      "title": "NextEra challenges lower California power demand forecast",
-      "summary": "December 29 American Buildout reporting, followed by December 30 coverage, describes NextEra subsidiaries' December 28 filing warning California's reduced demand assumptions could delay needed power and transmission projects. The revised 2032 maximum-demand estimate is reportedly 7.6% below the 2024 forecast, while data-center applications have grown. The forecast is not a final procurement decision.",
-      "tickers": [
-        "NEE"
-      ],
-      "sectors": [
-        "Utilities",
-        "Power infrastructure",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Forecast",
-          "value": "2032 maximum demand estimated 7.6% below 2024 forecast, per reporting."
-        },
-        {
-          "label": "Next dates",
-          "value": "Final forecast January 8; vote January 20, 2027."
-        }
-      ],
-      "key_finding": "Data-center inquiries are not firm load. Distinguish signed contracts from speculative requests when assessing grid capital spending; monitor final California forecasts, committed demand and procurement decisions. NextEra has a commercial interest in the forecast.",
-      "sources": [
-        {
-          "title": "American Buildout original reporting",
-          "url": "https://americanbuildout.com/with-data-center-growth-looming-nextera-warns-californias-lower-power-forecast-could-delay-needed-projects/"
-        },
-        {
-          "title": "December 30 follow-up (same originating reporting)",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/nextera-energy-stock-flags-california-power-forecast-risk/70711665"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261230-0930-oracle-broadcom-vendor-credit",
-      "observed_at": "2026-12-30T09:31:07-05:00",
-      "title": "Oracle-Broadcom $15.7B supplier financing link reported; filings match",
-      "summary": "The Information identified Broadcom as Oracle's reported lender for OpenAI custom inference chips. Separate filings disclose matching $15.7 billion secured facilities with draw availability through March 2029, but neither names the counterparty. Oracle reported no outstanding draws as of November 30. Broadcom was $403.40 (+1.36%) in a delayed 8:48 AM ET report.",
-      "tickers": [
-        "AVGO",
-        "ORCL",
-        "NVDA"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Semiconductors",
-        "Credit"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Facility",
-          "value": "Up to $15.7B; Oracle disclosed 5.5% fixed rate, five-year tranche maturity."
-        },
-        {
-          "label": "Premarket",
-          "value": "AVGO $403.40 (+1.36%) in delayed 8:48 AM ET report."
-        },
-        {
-          "label": "Evidence boundary",
-          "value": "Matching filings corroborate terms, not named counterparty or chip allocation. Reuters could not independently verify the report."
-        }
-      ],
-      "key_finding": "Vendor financing can support custom silicon adoption but transfers credit and utilization risk to suppliers. Monitor actual draws, equipment delivery, customer concentration and cash conversion; the commitment is not booked revenue.",
-      "sources": [
-        {
-          "title": "Oracle 10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
-        },
-        {
-          "title": "The Information original report",
-          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
-        },
-        {
-          "title": "Reuters report",
-          "url": "https://uk.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
-        },
-        {
-          "title": "Trade Ideas snapshot",
-          "url": "https://www.trade-ideas.com/stock-info/AVGO/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T11:33:44-05:00",
+  "last_checked_at": "2026-12-30T12:30:21-05:00",
   "last_check_status": "new_findings"
 }
