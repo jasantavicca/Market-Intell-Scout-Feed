@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-30T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "3dc257696dc34bcb8b991c2596c9f85f",
+  "started_at": "2026-12-30T14:31:52-05:00",
+  "completed_at": "2026-12-30T14:32:29-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "d69e463770f8c0db6d689b1cafcd1c3c61f78938",
+  "feed_blob_sha": "44eec985e4a1a8d46efb4b6b2157a6635ac6eec7",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261230-1430-fed-minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+      "final_url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261230-1430-abbott-nec",
+      "url": "https://www.reckitt.com/news/reckitt-resolves-more-than-80-percent-of-filed-claims-against-mead-mohnson-in-us-nec-litigation/",
+      "final_url": "https://www.reckitt.com/news/reckitt-resolves-more-than-80-percent-of-filed-claims-against-mead-mohnson-in-us-nec-litigation/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
