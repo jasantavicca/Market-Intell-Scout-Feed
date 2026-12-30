@@ -1,153 +1,159 @@
 {
-  "base": "5176637f2bd92ea9b58606ad8c903da14503d4e0",
+  "base": "14f0ad0fd347c9fb9de0bcae8355079108d1e72d",
   "sweep": {
-    "slot": "2026-12-30T15:30:00-05:00",
+    "slot": "2026-12-30T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T15:33:43-05:00",
-    "completed_at": "2026-12-30T15:34:29-05:00",
+    "started_at": "2026-12-30T16:30:04-05:00",
+    "completed_at": "2026-12-30T16:30:32-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters and AP: chip reversal, Jan 1 export restrictions; no newly verified law change.",
-      "software_networking": "Reuters 2:47 PM Musk response to NYT Claude access report; cybersecurity relative strength already covered.",
-      "power_grid": "NRG 8-K and independent coverage confirm previously reported PPA, no new guidance; utilities weak at midday.",
-      "healthcare": "Checked FDA/biotech news and Reckitt/Abbott follow-up; no distinct new catalyst verified.",
-      "international": "Reuters and Irish Times report STOXX 600 ninth consecutive gain, close 663.04.",
-      "oil_shipping": "Checked UKMTO, MSCIO, MARAD/OFAC/SPR and oil reports; Fujairah incident third-party, no verified new physical oil loss; Baker Hughes 614 rigs, XLE/XOP negative, prior EIA build; no new OPEC/IEA or CFTC figure verified.",
-      "macro_markets": "AP and Yahoo afternoon market selloff after Fed minutes; 2:22 PM Nasdaq -1.2%; no new policy decision."
+      "semiconductors_ai": "Reviewed December 30 AP and sector coverage of chip weakness, upcoming export restrictions and NVDA channel-demand reports; no independently verified fresh company disclosure beyond earlier findings.",
+      "software_networking": "Checked Yahoo intraday cybersecurity leadership, AP market report, Snap 8-K, company and state AG announcements; settlement is new to feed.",
+      "power_grid": "Reviewed NRG 8-K, WSJ and Yahoo reporting on signed Texas hyperscaler PPA, already covered; no additional material independently verified project announcement.",
+      "healthcare": "Checked December 30 FDA catalyst calendar and biotech news; Cogent previously covered, no further verified new public issuer decision.",
+      "international": "Reviewed BNY StreetAccount Asia close and Reuters global markets post-Fed; European rotation already published.",
+      "oil_shipping": "Checked Reuters and WSJ oil settlement, EIA inventory context, UKMTO warning 281-26 and reporting, queried MARAD/OFAC/DOE without finding new material corroborated action; rig count already covered; no additional physical crude loss verified.",
+      "macro_markets": "Reviewed AP and WSJ closing reports, breadth, rates, Fed minutes reaction and December 31 claims catalyst; updated closing data."
     },
     "items": [
       {
-        "id": "scout-20261230-1530-ai-model-access",
-        "observed_at": "2026-12-30T15:34:29-05:00",
-        "title": "Musk says Claude access restored after dispute; SpaceX shares fell earlier",
-        "summary": "At 2:47 PM ET Reuters reported Elon Musk said he restored Anthropic access at SpaceX and Tesla within days after a November dispute. Earlier New York Times reporting alleged SpaceX engineers used Claude to train Grok against Anthropic's terms. Dow Jones reported SpaceX down 3.1% at $149.66 in morning trading; this is not a current quote.",
+        "id": "scout-20261230-1630-oil-settlement",
+        "observed_at": "2026-12-30T16:30:32-05:00",
+        "title": "Crude settles sharply lower despite maritime risks",
+        "summary": "Reuters and WSJ reported December 30 settlements of $76.36 for WTI (-3.26%) and $87.03 for Brent (-2.62%). EIA's 5 million barrel inventory build outweighed shipping concerns. UKMTO reported a vehicle carrier incident near Fujairah; additional physical crude supply loss remains unverified.",
         "tickers": [
-          "SPCX",
-          "ANT",
-          "TSLA"
-        ],
-        "sectors": [
-          "AI software",
-          "AI infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "New statement",
-            "value": "Musk says access restored within days; underlying allegations remain disputed."
-          },
-          {
-            "label": "Morning quote",
-            "value": "$149.66 (-3.1%) per Dow Jones 11:47 AM ET report."
-          }
-        ],
-        "key_finding": "Model access and intellectual-property disputes are potential competitive and operating risks, not proof of lost revenue. Monitor independent confirmation, contractual disclosures and evidence of training disruption.",
-        "sources": [
-          {
-            "title": "Reuters afternoon response",
-            "url": "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324"
-          },
-          {
-            "title": "Original NYT reporting syndicated by GV Wire",
-            "url": "https://gvwire.com/2026/12/30/how-elon-musk-copied-anthropics-ai-and-got-caught/"
-          },
-          {
-            "title": "Dow Jones morning quote",
-            "url": "https://www.marketscreener.com/news/spacex-shares-down-following-report-of-engineers-losing-claude-access-ce7959d8d088f726"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261230-1530-europe-rotation",
-        "observed_at": "2026-12-30T15:34:29-05:00",
-        "title": "European stocks extend winning streak as US technology weakens",
-        "summary": "Reuters reported the STOXX 600 closed at 663.04, up 0.2%, on December 30, extending its winning streak to nine sessions. The Irish Times also reported the ninth advance. Meanwhile Yahoo Finance reported the Nasdaq down 1.2% at 2:22 PM ET. The observations are not synchronized.",
-        "tickers": [
-          "VGK",
-          "FEZ",
-          "QQQ"
-        ],
-        "sectors": [
-          "International",
-          "Market rotation"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "European close",
-            "value": "STOXX 600 663.04, +0.2% per Reuters."
-          },
-          {
-            "label": "US intraday",
-            "value": "Nasdaq -1.2% per Yahoo 2:22 PM ET update."
-          }
-        ],
-        "key_finding": "Relative resilience in Europe warrants research into sector mix, valuation and currency exposure. Holiday liquidity and nonsynchronous closes limit inference; monitor January breadth, earnings revisions and FX.",
-        "sources": [
-          {
-            "title": "Reuters European closing report",
-            "url": "https://www.marketscreener.com/news/european-shares-poised-for-strongest-monthly-gain-since-april-fed-minutes-in-focus-ce7959d8d08af62d"
-          },
-          {
-            "title": "Irish Times European markets",
-            "url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
-          },
-          {
-            "title": "Yahoo Finance US market update",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261230-1530-oil-rigs",
-        "observed_at": "2026-12-30T15:34:29-05:00",
-        "title": "US rig count unchanged as oil and energy equities remain under pressure",
-        "summary": "Baker Hughes reported 614 active US oil and gas rigs December 30, unchanged week over week and up 68 year over year. The holiday-adjusted release follows today's EIA inventory build. XOP was down 1.33% at 2:09 PM ET and XLE down 0.82% at 2:13 PM ET in reported intraday snapshots.",
-        "tickers": [
+          "USO",
           "XLE",
-          "XOP",
-          "USO"
+          "XOP"
         ],
         "sectors": [
           "Oil",
           "Energy"
         ],
+        "evidence_grade": "confirmed",
+        "observations": [
+          {
+            "label": "WTI settlement",
+            "value": "$76.36, -3.26%"
+          },
+          {
+            "label": "Brent settlement",
+            "value": "$87.03, -2.62%"
+          },
+          {
+            "label": "Inventory",
+            "value": "428.3M barrels, +5M weekly"
+          }
+        ],
+        "key_finding": "Closing prices reinforce the supply and inventory pressure identified earlier. Watch actual export flows, tanker freight and insurance, and subsequent inventories; holiday liquidity can magnify moves.",
+        "sources": [
+          {
+            "title": "Reuters settlement report",
+            "url": "https://live.euronext.com/en/financial-news/oil-down-3-us-inventories-rise-prices-still-sharply-year"
+          },
+          {
+            "title": "WSJ independent settlement report",
+            "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e"
+          },
+          {
+            "title": "Reuters syndicated settlement report",
+            "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261230-1630-market-close",
+        "observed_at": "2026-12-30T16:30:32-05:00",
+        "title": "US stocks close lower for third straight session; broad weakness persists",
+        "summary": "The December 30 session ended with the S&P 500 down 0.84%, Nasdaq down 0.83%, and Dow down 0.98% according to WSJ. AP independently reported rounded declines and approximately 86% of S&P 500 stocks lower. Cybersecurity remained a relative bright spot as technology weakened.",
+        "tickers": [
+          "SPY",
+          "QQQ",
+          "DIA"
+        ],
+        "sectors": [
+          "Macro",
+          "Market breadth"
+        ],
+        "evidence_grade": "confirmed",
+        "observations": [
+          {
+            "label": "S&P 500 close",
+            "value": "7,331.44 (-0.84%) per WSJ"
+          },
+          {
+            "label": "Nasdaq close",
+            "value": "24,729.82 (-0.83%) per WSJ"
+          },
+          {
+            "label": "Dow close",
+            "value": "49,962.51 (-0.98%) per WSJ"
+          },
+          {
+            "label": "Breadth",
+            "value": "About 86% of S&P 500 constituents lower per AP"
+          }
+        ],
+        "key_finding": "Broad selling despite some easing in shorter Treasury yields suggests more than a single-name AI correction. Thin holiday trading limits inference; monitor December 31 jobless claims, January breadth and rate expectations.",
+        "sources": [
+          {
+            "title": "AP closing coverage",
+            "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad"
+          },
+          {
+            "title": "WSJ closing report",
+            "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261230-1630-snap-settlement",
+        "observed_at": "2026-12-30T16:30:32-05:00",
+        "title": "Snap discloses $350M expected teen-safety settlement",
+        "summary": "Snap's December 30 8-K and state attorney general announcements confirm a settlement framework with up to $500 million in payments. Snap expects approximately $350 million for current participants over eight years and a Q4 legal charge excluded from adjusted EBITDA; November guidance remains unchanged. Shares were up 1.79% at 2:29 PM ET.",
+        "tickers": [
+          "SNAP"
+        ],
+        "sectors": [
+          "Software",
+          "Social media"
+        ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "US rig count",
-            "value": "614; flat weekly, +68 annually."
+            "label": "Expected payments",
+            "value": "Approximately $350M over eight years; up to $500M"
           },
           {
-            "label": "XOP",
-            "value": "$164.78 (-1.33%) at 2:09 PM ET."
+            "label": "Intraday quote",
+            "value": "$5.68 (+1.79%) at 2:29 PM ET per Stock Analysis"
           },
           {
-            "label": "XLE",
-            "value": "$62.59 (-0.82%) at 2:13 PM ET."
+            "label": "Guidance",
+            "value": "Unchanged per company; court approval required"
           }
         ],
-        "key_finding": "Rig count is a slow supply indicator, not immediate production. Falling energy shares reinforce the inventory-driven weakness; additional physical oil losses remain unverified. Monitor actual exports, inventory trends and next rig report.",
+        "key_finding": "The defined legal payment schedule reduces some uncertainty but new teen-use restrictions may affect engagement and advertising. Monitor court approvals, accrual, actual cash payments and revenue trends.",
         "sources": [
           {
-            "title": "Baker Hughes official rig count",
-            "url": "https://bakerhughesrigcount.gcs-web.com/rig-count-overview?source=news_body_link"
+            "title": "SEC 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
           },
           {
-            "title": "World Energy News rig report",
-            "url": "https://www.worldenergynews.com/news/oil-and-gas-rig-count-holds-614-780876"
+            "title": "Snap newsroom",
+            "url": "https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat?lang=en-US"
           },
           {
-            "title": "Stock Analysis XOP quote",
-            "url": "https://stockanalysis.com/etf/xop/history/"
+            "title": "Connecticut attorney general",
+            "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-national-settlement-with-snapchat"
           },
           {
-            "title": "Raymond James XLE quote",
-            "url": "https://raymondjames.websol.barchart.com/?0=news&1_selected=stockQuote&module=stockDetail&region=US&symbol=XLE"
+            "title": "Stock Analysis intraday quote",
+            "url": "https://stockanalysis.com/stocks/snap/history/"
           }
         ],
         "status": "new",
