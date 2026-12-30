@@ -1,104 +1,112 @@
 {
-  "base": "59771b0d75c5a4e2e4c0df536063927dec5fea41",
+  "base": "65b65e21278fbd6151d457b933dc8ef569bbfed2",
   "sweep": {
-    "slot": "2026-12-30T10:30:00-05:00",
+    "slot": "2026-12-30T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T10:30:02-05:00",
-    "completed_at": "2026-12-30T10:30:35-05:00",
+    "started_at": "2026-12-30T11:32:29-05:00",
+    "completed_at": "2026-12-30T11:33:44-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters chip rebound; TSM ADR +1.12% at 9:35 ET, ASML/SK hynix and vendor financing already covered.",
-      "software_networking": "Yahoo opening report CRWD +4%, PANW over +3%, continuing earlier cyber rotation; no fresh catalyst.",
-      "power_grid": "Reviewed Dec 29 American Buildout and Dec 30 coverage of NextEra California demand forecast concerns; contrasted with NRG contract already covered.",
-      "healthcare": "Reviewed RTT biotech updates, Cogent delay already covered, Newron financing and OneMedNet contract acceptance dated Dec 29.",
-      "international": "Focus Taiwan Taiex +0.78% with thin turnover; TSM ADR rebound; European and Asian market reports reviewed.",
-      "oil_shipping": "DTN 8:55 ET Brent $87.27, WTI $77.04; API +8.5M preliminary. Checked EIA release page and calendar, new actual not retrievable at sweep completion. UKMTO 281-26 third-party vehicle-carrier incident report, not verified physical crude loss; reviewed Jazan and Hormuz updates.",
-      "macro_markets": "Chicago PMI 53.9 vs 57.4; Yahoo opening indexes and 10-year 5.08%, Fed minutes due 2 PM."
+      "semiconductors_ai": "Reuters premarket recovery; MarketWatch SOXX reversed from +0.9% to -0.4%, 17 of 30 holdings lower; earlier vendor financing unchanged.",
+      "software_networking": "Yahoo 10:27 ET report and IBD opening coverage: cyber relative strength persists, Cisco +2% at open; no new verified catalyst.",
+      "power_grid": "Morfit 9:40 ET NRG +3.69%, peers flat or lower; previously published PPA and California demand concerns remain relevant.",
+      "healthcare": "Reviewed RTTNews FDA and biotech updates, Cogent SEC filing already covered; ONMD data acceptance announced Dec 29 and covered Dec 30, premarket decline and historical revenue scale warrant research.",
+      "international": "BNY Asian recap Nikkei +0.50%, Hang Seng +1.01%, Shanghai +0.59%; Korea and India lower; European markets mildly higher at open.",
+      "oil_shipping": "EIA release corroborated by WSJ, RTTNews and OilPrice: 5M commercial crude build; checked maritime reporting, no new verified physical flow loss, oil lower despite shipping risk.",
+      "macro_markets": "Yahoo 10:27 ET Dow -0.2%, S&P flat, Nasdaq near flat; MarketWatch benchmark yield 5.082%; Fed minutes pending at 2 PM."
     },
     "items": [
       {
-        "id": "scout-20261230-1030-chicago-pmi-slowdown",
-        "observed_at": "2026-12-30T10:30:35-05:00",
-        "title": "Chicago business activity slows sharply, production contracts",
-        "summary": "The December Chicago Business Barometer fell to 53.9 from November's 57.4, below surveyed expectations of approximately 56. The 9:45 AM ET release still indicates expansion, but production fell into contraction. New orders remained above neutral and the prices-paid measure eased 11 points. The 10-year Treasury yield was reported near 5.08% at the stock market open.",
+        "id": "scout-20261230-1130-eia-crude-build",
+        "observed_at": "2026-12-30T11:33:44-05:00",
+        "title": "EIA confirms substantial crude build; smaller than API estimate",
+        "summary": "The December 30 EIA report for the week ended December 25 showed commercial crude inventories rose about 5 million barrels to 428.3 million, roughly 1% above the five-year average. This was below the preliminary API estimate of 8.5 million but above expectations for a draw. Distillates rose 4.4 million barrels while gasoline fell about 0.5 million.",
         "tickers": [
-          "XLI",
-          "SPY"
+          "XLE",
+          "XOP",
+          "USO"
         ],
         "sectors": [
-          "Industrials",
-          "Macro"
+          "Energy",
+          "Oil"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Headline",
-            "value": "53.9 vs 57.4 prior; above 50."
+            "label": "Commercial crude",
+            "value": "+5.0M barrels; 428.3M total."
           },
           {
-            "label": "Production",
-            "value": "Down 13.1 points, back in contraction (RTTNews)."
+            "label": "Products",
+            "value": "Distillates +4.4M; gasoline -0.5M barrels."
           },
           {
-            "label": "Prices paid",
-            "value": "Down 11 points, lowest since March (WSJ)."
+            "label": "Earlier price snapshot",
+            "value": "OilPrice reported 10:17 AM ET WTI $76.89 (-2.58%); pre-release, not a post-release quote."
           }
         ],
-        "key_finding": "Regional activity remains expansionary but production weakness is a caution for industrial demand. Lower price pressure may temper rate concerns; watch national ISM data, new orders and today's Fed minutes. A regional survey alone is not a national recession signal.",
+        "key_finding": "The official build supports the supply-pressure thesis despite shipping risk; it does not establish a global surplus or predict prices. Monitor actual cargo flows, refinery utilization, inventory persistence and energy equity relative strength.",
         "sources": [
           {
-            "title": "Wall Street Journal release coverage",
-            "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92"
+            "title": "OilPrice EIA release coverage",
+            "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html"
           },
           {
-            "title": "Investing.com 9:46 ET release",
-            "url": "https://www.investing.com/news/economic-indicators/chicago-pmi-falls-short-of-expectations-indicating-slower-growth-93CH-5107483"
+            "title": "WSJ EIA inventory report",
+            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78"
           },
           {
-            "title": "RTTNews production detail",
-            "url": "https://www.rttnews.com/3726132/chicago-business-barometer-drops-much-more-than-expected-in-december.aspx"
-          },
-          {
-            "title": "Yahoo market opening report",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+            "title": "RTTNews 10:35 ET release coverage",
+            "url": "https://forex.tradingcharts.com/international_financial_news/us_crude_oil_inventories_unexpectedly_12302026_0297.html"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261230-1030-california-grid-forecast",
-        "observed_at": "2026-12-30T10:30:35-05:00",
-        "title": "NextEra challenges lower California power demand forecast",
-        "summary": "December 29 American Buildout reporting, followed by December 30 coverage, describes NextEra subsidiaries' December 28 filing warning California's reduced demand assumptions could delay needed power and transmission projects. The revised 2032 maximum-demand estimate is reportedly 7.6% below the 2024 forecast, while data-center applications have grown. The forecast is not a final procurement decision.",
+        "id": "scout-20261230-1130-onmd-data-acceptance",
+        "observed_at": "2026-12-30T11:33:44-05:00",
+        "title": "OneMedNet data delivery accepted; revenue recognition expected",
+        "summary": "OneMedNet announced December 29 that its customer accepted all delivered healthcare datasets under an AI training agreement worth over $11.5 million, with fourth-quarter revenue recognition expected. December 30 reporting highlighted the development. Webull showed a thin 6:26 AM ET premarket quote of $6.28, down 6.96% from the prior $6.75 close; current regular-session price was not verified.",
         "tickers": [
-          "NEE"
+          "ONMD"
         ],
         "sectors": [
-          "Utilities",
-          "Power infrastructure",
-          "AI infrastructure"
+          "Healthcare data",
+          "AI software"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Forecast",
-            "value": "2032 maximum demand estimated 7.6% below 2024 forecast, per reporting."
+            "label": "Contract",
+            "value": ">$11.5M; customer acceptance obtained; company expects Q4 recognition."
           },
           {
-            "label": "Next dates",
-            "value": "Final forecast January 8; vote January 20, 2027."
+            "label": "Historical scale",
+            "value": "Stock Analysis reports $2.30M trailing revenue and $10.39M trailing net loss."
+          },
+          {
+            "label": "Premarket",
+            "value": "6:26 AM ET $6.28 (-6.96%), very low volume per Webull."
           }
         ],
-        "key_finding": "Data-center inquiries are not firm load. Distinguish signed contracts from speculative requests when assessing grid capital spending; monitor final California forecasts, committed demand and procurement decisions. NextEra has a commercial interest in the forecast.",
+        "key_finding": "The contract is large relative to historical sales, but recognition is not cash collection or recurring revenue. Monitor audited results, margin, receivables, repeat orders, customer concentration and financing needs; thin trading amplifies volatility.",
         "sources": [
           {
-            "title": "American Buildout original reporting",
-            "url": "https://americanbuildout.com/with-data-center-growth-looming-nextera-warns-californias-lower-power-forecast-could-delay-needed-projects/"
+            "title": "Company press release via Business Insider",
+            "url": "https://markets.businessinsider.com/news-release/2026/12/29/3428030/0/en/onemednet-receives-customer-acceptance-on-full-11-5-million-foundational-ai-model-data-delivery-demonstrating-ability-to-deliver-at-scale-1r729p"
           },
           {
-            "title": "December 30 follow-up (same originating reporting)",
-            "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/nextera-energy-stock-flags-california-power-forecast-risk/70711665"
+            "title": "RTTNews December 30 coverage",
+            "url": "https://www.nasdaq.com/articles/onemednet-onmd-secures-customer-acceptance-115-mln-plus-ai-data-deal"
+          },
+          {
+            "title": "Historical financial metrics",
+            "url": "https://stockanalysis.com/stocks/onmd/"
+          },
+          {
+            "title": "Webull premarket snapshot",
+            "url": "https://www.webull.com/quote/nasdaq-onmd"
           }
         ],
         "status": "new",
