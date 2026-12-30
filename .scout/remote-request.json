@@ -1,26 +1,26 @@
 {
-  "base": "4b13ad6cdca616bb46614a0ec4f507fa1c9cd9e6",
+  "base": "312b61ee988d592dbcd418fa277970056cb1684d",
   "sweep": {
-    "slot": "2026-12-29T20:30:00-05:00",
+    "slot": "2026-12-30T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T20:30:03-05:00",
-    "completed_at": "2026-12-29T20:30:21-05:00",
+    "started_at": "2026-12-30T07:34:09-05:00",
+    "completed_at": "2026-12-30T07:35:04-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked after-hours NVDA and INTC and closing semiconductor weakness; memory pricing already published at 18:30.",
-      "software_networking": "Checked closing Fortinet, Rubrik, cybersecurity ETFs and Arista; relative strength and Alphabet disclosure previously covered.",
-      "power_grid": "Checked December 29 PJM regional reports reiterating 16.3 GW shortfall and after-hours Solaris weakness; no new verified catalyst.",
-      "healthcare": "Checked Anavex, Beam, Immix and GRAIL after-hours movements; no material new corroborated catalyst beyond prior Anavex finding.",
-      "international": "Checked BNY Asian recap and Dow Jones: Nikkei +1.35%, Kospi +1.9%, Hang Seng +0.5%, India weaker; no distinct new catalyst.",
-      "oil_shipping": "Checked UKMTO and Gulf shipping updates, Brent/WTI reports, API inventory, upcoming EIA; new warning 279-26, no additional verified physical export loss.",
-      "macro_markets": "Checked AP/WSJ closing indexes and breadth, Treasury auction and yields, after-hours movers and upcoming Fed minutes; Compower filing identified."
+      "semiconductors_ai": "Checked Reuters/AP on China export restrictions and Seoul Economic Daily on Samsung and SK hynix premarket weakness; yesterday's memory pricing finding remains relevant.",
+      "software_networking": "Checked Reuters 6:15 AM premarket report and independent quote snapshots; cybersecurity strength broadens.",
+      "power_grid": "Checked December 30 PJM coverage of capacity shortfall and new generation; no distinct material catalyst beyond earlier auction finding.",
+      "healthcare": "Checked 6:30 AM biotech movers and FDA calendar including Cogent possible extension; no new verified catalyst for the movers.",
+      "international": "Checked AP and Reuters Asian markets, Korea chip weakness, China EV subsidies and India session reversal.",
+      "oil_shipping": "Checked Reuters Jazan tanker report, MARAD active advisories, API build, EIA release schedule, Brent/WTI and WSJ physical-flow/IEA outlook; no verified incremental refinery output loss.",
+      "macro_markets": "Checked Reuters premarket futures, Treasury yields, breadth and Fed minutes timing; year-end thin liquidity."
     },
     "items": [
       {
-        "id": "scout-20261229-2030-hormuz-inbound-tanker",
-        "observed_at": "2026-12-29T20:30:21-05:00",
-        "title": "Fresh Hormuz tanker strike adds to maritime risk",
-        "summary": "UKMTO warning 279-26 reports another tanker struck during an inbound Strait of Hormuz transit on December 29. Crew are reported safe and no environmental impact has been reported. The incident adds to previously reported strikes, but no additional physical oil export loss has been verified. Earlier December 29 settlements were lower; the preliminary API inventory build is a separate bearish indicator.",
+        "id": "scout-20261230-0730-red-sea-refinery-risk",
+        "observed_at": "2026-12-30T07:35:04-05:00",
+        "title": "Red Sea refinery tanker incident extends shipping risk as crude falls",
+        "summary": "UKMTO warning 280-26 reports a tanker incident at Saudi Arabia’s Jazan refinery; crew are reported safe and no environmental impact identified. Reuters reports the refinery has 400,000 barrels per day of processing capacity, but no incremental output loss is verified. Invezz reported Brent at $88.12 and WTI at $77.92 at 4:25 AM ET, down 1.40% and 1.28%, respectively, ahead of the EIA inventory report.",
         "tickers": [
           "XLE",
           "XOP",
@@ -34,74 +34,81 @@
         "observations": [
           {
             "label": "Maritime warning",
-            "value": "UKMTO 279-26; December 29; crew reported safe, no reported environmental impact."
+            "value": "UKMTO 280-26, December 30; no verified incremental refinery output loss."
           },
           {
-            "label": "Physical supply",
-            "value": "Additional export loss not verified; monitor actual flows and insurance."
+            "label": "Crude snapshot",
+            "value": "4:25 AM ET: Brent $88.12 (-1.40%); WTI $77.92 (-1.28%)."
           },
           {
-            "label": "Next data",
-            "value": "December 30 EIA weekly petroleum inventory report."
+            "label": "Next catalyst",
+            "value": "EIA weekly petroleum report, 10:30 AM ET."
           }
         ],
-        "key_finding": "Rising maritime risk is a leading indicator, not evidence of actual additional supply loss. Monitor physical cargo flows, freight and insurance, and confirmed inventory changes.",
+        "key_finding": "Risk is extending beyond Hormuz, but inventory pressure and continuing physical flows may outweigh headlines. Monitor refinery operating status, actual exports, freight and official stock data.",
         "sources": [
           {
-            "title": "Gulf News report citing UKMTO",
-            "url": "https://gulfnews.com/amp/story/business%2Fenergy%2Fanother-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+            "title": "Reuters Jazan refinery report",
+            "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
           },
           {
-            "title": "Defcon Level report quoting UKMTO warning",
-            "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+            "title": "Invezz crude market snapshot",
+            "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
           },
           {
-            "title": "Middle East Eye report citing UKMTO",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
+            "title": "EIA release schedule",
+            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+          },
+          {
+            "title": "Reuters refinery capacity context",
+            "url": "https://theedgemalaysia.com/node/831382"
+          },
+          {
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261229-2030-compower-listing",
-        "observed_at": "2026-12-29T20:30:21-05:00",
-        "title": "Compower jumps after Nasdaq listing compliance restored",
-        "summary": "Compower (formerly Singularity Future Technology) filed an 8-K December 29 confirming that Nasdaq had closed its minimum bid-price delisting matter after restoring compliance December 28. After-hours snapshots ranged from +18.4% at 6:57 PM ET to +22.86% at 7:11 PM ET. The company previously executed a reverse split; continued listing does not establish operating strength.",
+        "id": "scout-20261230-0730-cybersecurity-follow-through",
+        "observed_at": "2026-12-30T07:35:04-05:00",
+        "title": "Cybersecurity extends relative strength into Wednesday premarket",
+        "summary": "Reuters reported CrowdStrike and Palo Alto Networks each up 3.7% and Fortinet up 3.8% in its 6:15 AM ET market report following Tuesday’s Gemini code-theft disclosure. Independent early quote reports show similar gains. CrowdStrike reported fiscal Q3 revenue of $1.58 billion, up 28%, and ARR of $6.26 billion, up 27%, in November; the sector’s rally does not establish incremental orders.",
         "tickers": [
-          "SGLY"
+          "CRWD",
+          "PANW",
+          "FTNT"
         ],
         "sectors": [
-          "Emerging companies"
+          "Cybersecurity",
+          "Software"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Listing catalyst",
-            "value": "Nasdaq minimum-bid compliance restored; January 5 hearing canceled."
+            "label": "Premarket snapshots",
+            "value": "Reuters 6:15 AM ET: CRWD +3.7%, PANW +3.7%, FTNT +3.8%."
           },
           {
-            "label": "After-hours price snapshots",
-            "value": "MarketChameleon +18.4% at 6:57 PM ET; InsiderFinance +22.86% at 7:11 PM ET ($7.63). Indicative, not synchronized."
+            "label": "CrowdStrike fiscal Q3",
+            "value": "Revenue $1.58B (+28% YoY); ARR $6.26B (+27%); free cash flow $474M."
           }
         ],
-        "key_finding": "Listing relief can drive a speculative repricing in a small float. Monitor liquidity, audited financials, capital structure and operating cash flow; no fundamental recovery established.",
+        "key_finding": "Broad premarket gains extend Tuesday's rotation. Watch regular-session volume, security spending and order conversion, valuation and CrowdStrike's proposed Zscaler acquisition risk.",
         "sources": [
           {
-            "title": "SEC December 29 Form 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026133577/ea0316903-8k_compower.htm"
+            "title": "Reuters premarket report",
+            "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219"
           },
           {
-            "title": "Stock Titan filing mirror",
-            "url": "https://www.stocktitan.net/sec-filings/SGLY/8-k-singularity-future-technology-ltd-reports-material-event-02f4b50b72a1.html"
+            "title": "Independent premarket snapshots",
+            "url": "https://stockinvest.us/digest/digest-us-premarket-2026-12-30"
           },
           {
-            "title": "MarketChameleon after-hours snapshot",
-            "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
-          },
-          {
-            "title": "InsiderFinance after-hours snapshot",
-            "url": "https://www.insiderfinance.io/after-hours-movers"
+            "title": "CrowdStrike fiscal Q3 results",
+            "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
           }
         ],
         "status": "new",
