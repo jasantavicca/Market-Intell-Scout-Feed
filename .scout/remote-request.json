@@ -1,112 +1,167 @@
 {
-  "base": "65b65e21278fbd6151d457b933dc8ef569bbfed2",
+  "base": "96bc726a435dec08237a32435c9568aad5a33739",
   "sweep": {
-    "slot": "2026-12-30T11:30:00-05:00",
+    "slot": "2026-12-30T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T11:32:29-05:00",
-    "completed_at": "2026-12-30T11:33:44-05:00",
+    "started_at": "2026-12-30T12:30:02-05:00",
+    "completed_at": "2026-12-30T12:30:21-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters premarket recovery; MarketWatch SOXX reversed from +0.9% to -0.4%, 17 of 30 holdings lower; earlier vendor financing unchanged.",
-      "software_networking": "Yahoo 10:27 ET report and IBD opening coverage: cyber relative strength persists, Cisco +2% at open; no new verified catalyst.",
-      "power_grid": "Morfit 9:40 ET NRG +3.69%, peers flat or lower; previously published PPA and California demand concerns remain relevant.",
-      "healthcare": "Reviewed RTTNews FDA and biotech updates, Cogent SEC filing already covered; ONMD data acceptance announced Dec 29 and covered Dec 30, premarket decline and historical revenue scale warrant research.",
-      "international": "BNY Asian recap Nikkei +0.50%, Hang Seng +1.01%, Shanghai +0.59%; Korea and India lower; European markets mildly higher at open.",
-      "oil_shipping": "EIA release corroborated by WSJ, RTTNews and OilPrice: 5M commercial crude build; checked maritime reporting, no new verified physical flow loss, oil lower despite shipping risk.",
-      "macro_markets": "Yahoo 10:27 ET Dow -0.2%, S&P flat, Nasdaq near flat; MarketWatch benchmark yield 5.082%; Fed minutes pending at 2 PM."
+      "semiconductors_ai": "Delayed 11:39 ET map NVDA -2.18%, MU -1.42%; Reuters/AP export-control reporting reviewed, January 1 curbs and possible rare-earth retaliation remain risks, ASML order previously reported.",
+      "software_networking": "11:39 ET map CRWD +5.69%, PANW +4.79%, CSCO +3.02%; Yahoo/Barron's confirm cyber relative strength amid broad declines.",
+      "power_grid": "NRG SEC PPA and morning Investing.com coverage checked; no new material contract beyond earlier published NRG deal.",
+      "healthcare": "RTTNews industry releases, Moderna appeal SEC exhibit and 11:13 ET market report checked; Moderna legal development warrants research.",
+      "international": "BNY Asian close, Reuters Europe midday, India Nifty -0.78% per Edge; Singapore Seatrium 9.8% close verified via company IR and independent quotes.",
+      "oil_shipping": "Reuters post-EIA report crude +5M, WTI $76.88 and Brent $87.12 after release, little changed on data; refinery runs down 225k bpd, exports eased. Checked UKMTO/Fujairah and Red Sea reporting, tanker risk persists without new verified physical-flow loss; no fresh reliable XLE/XOP quote found. LNG newbuild contract identified; IEA surplus forecast remains background.",
+      "macro_markets": "11:39 ET delayed market map shows broad deterioration; Barron's and Yahoo corroborate; thin volume and 2 PM Fed minutes remain key."
     },
     "items": [
       {
-        "id": "scout-20261230-1130-eia-crude-build",
-        "observed_at": "2026-12-30T11:33:44-05:00",
-        "title": "EIA confirms substantial crude build; smaller than API estimate",
-        "summary": "The December 30 EIA report for the week ended December 25 showed commercial crude inventories rose about 5 million barrels to 428.3 million, roughly 1% above the five-year average. This was below the preliminary API estimate of 8.5 million but above expectations for a draw. Distillates rose 4.4 million barrels while gasoline fell about 0.5 million.",
+        "id": "scout-20261230-1230-seatrium-lng",
+        "observed_at": "2026-12-30T12:30:21-05:00",
+        "title": "Seatrium wins S$3B-plus floating LNG contract; shares close 9.8% higher",
+        "summary": "Singapore-listed Seatrium announced a contract exceeding S$3 billion on December 29 for Mexico's Amigo LNG project, its first large-capacity floating LNG newbuild. Shares closed December 30 at S$1.57, up 9.8%, with about 35.5 million shares traded. Work is targeted to begin in early 2027, with delivery in late 2029.",
         "tickers": [
-          "XLE",
-          "XOP",
-          "USO"
+          "SGX:5E2"
         ],
         "sectors": [
-          "Energy",
-          "Oil"
+          "LNG infrastructure",
+          "Industrials",
+          "International"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "Commercial crude",
-            "value": "+5.0M barrels; 428.3M total."
+            "label": "Contract",
+            "value": ">S$3 billion; first large-capacity LNG newbuild."
           },
           {
-            "label": "Products",
-            "value": "Distillates +4.4M; gasoline -0.5M barrels."
+            "label": "Singapore close",
+            "value": "S$1.57 (+9.8%), company IR and independent market data agree."
           },
           {
-            "label": "Earlier price snapshot",
-            "value": "OilPrice reported 10:17 AM ET WTI $76.89 (-2.58%); pre-release, not a post-release quote."
+            "label": "Valuation context",
+            "value": "Company IR reports 0.72x NAV and 16.36x trailing earnings."
           }
         ],
-        "key_finding": "The official build supports the supply-pressure thesis despite shipping risk; it does not establish a global surplus or predict prices. Monitor actual cargo flows, refinery utilization, inventory persistence and energy equity relative strength.",
+        "key_finding": "The award expands the company's LNG engineering backlog and supports diversified gas export infrastructure, not immediate earnings. Monitor project milestones, financing, execution margins and cash conversion; the company recently announced workforce reductions.",
         "sources": [
           {
-            "title": "OilPrice EIA release coverage",
-            "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html"
+            "title": "SGX announcement",
+            "url": "https://links.sgx.com/1.0.0/corporate-announcements/0LVI6Z7WRGWJ2KW0/587f715aa45676810bb70ee0a9c7f00ae5b2dfa99870658bde86a1c8b7f7b888"
           },
           {
-            "title": "WSJ EIA inventory report",
-            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78"
+            "title": "Company investor relations",
+            "url": "https://seatrium.listedcompany.com/stock_fundamentals.html"
           },
           {
-            "title": "RTTNews 10:35 ET release coverage",
-            "url": "https://forex.tradingcharts.com/international_financial_news/us_crude_oil_inventories_unexpectedly_12302026_0297.html"
+            "title": "Independent closing quote",
+            "url": "https://sginvestors.io/sgx/stock/5e2-seatrium-ltd/stock-info"
+          },
+          {
+            "title": "Straits Times coverage",
+            "url": "https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win"
+          },
+          {
+            "title": "Oil & Gas Journal project coverage",
+            "url": "https://www.ogj.com/pipelines-transportation/lng/news/55427624/amigo-lng-awards-epcic-contract-for-6-million-tpy-flng"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261230-1130-onmd-data-acceptance",
-        "observed_at": "2026-12-30T11:33:44-05:00",
-        "title": "OneMedNet data delivery accepted; revenue recognition expected",
-        "summary": "OneMedNet announced December 29 that its customer accepted all delivered healthcare datasets under an AI training agreement worth over $11.5 million, with fourth-quarter revenue recognition expected. December 30 reporting highlighted the development. Webull showed a thin 6:26 AM ET premarket quote of $6.28, down 6.96% from the prior $6.75 close; current regular-session price was not verified.",
+        "id": "scout-20261230-1230-moderna-patent",
+        "observed_at": "2026-12-30T12:30:21-05:00",
+        "title": "Moderna extends gains after federal appeals court patent ruling",
+        "summary": "Moderna was reported up 2% in an 11:13 AM ET article, following a 7% gain Tuesday. The Federal Circuit reversed a lower-court ruling involving COVID vaccine doses under a specific government contract, potentially redirecting claims worth up to $1.3 billion away from Moderna. Arbutus and Genevant said they are considering further review.",
         "tickers": [
-          "ONMD"
+          "MRNA",
+          "ABUS",
+          "ROIV"
         ],
         "sectors": [
-          "Healthcare data",
-          "AI software"
+          "Biotechnology",
+          "Healthcare"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Contract",
-            "value": ">$11.5M; customer acceptance obtained; company expects Q4 recognition."
+            "label": "Legal scope",
+            "value": "Government C-100 contract; not a blanket patent invalidation."
           },
           {
-            "label": "Historical scale",
-            "value": "Stock Analysis reports $2.30M trailing revenue and $10.39M trailing net loss."
+            "label": "Reported move",
+            "value": "MRNA +2% in 11:13 AM ET coverage; +7% Tuesday."
           },
           {
-            "label": "Premarket",
-            "value": "6:26 AM ET $6.28 (-6.96%), very low volume per Webull."
+            "label": "Potential exposure",
+            "value": "Up to $1.3B, subject to further legal proceedings."
           }
         ],
-        "key_finding": "The contract is large relative to historical sales, but recognition is not cash collection or recurring revenue. Monitor audited results, margin, receivables, repeat orders, customer concentration and financing needs; thin trading amplifies volatility.",
+        "key_finding": "Reduced contingent liability could preserve resources for clinical programs, but does not improve underlying product demand or prove profitability. Watch further appeals, cash runway and oncology pipeline milestones; today's move is not a live quote.",
         "sources": [
           {
-            "title": "Company press release via Business Insider",
-            "url": "https://markets.businessinsider.com/news-release/2026/12/29/3428030/0/en/onemednet-receives-customer-acceptance-on-full-11-5-million-foundational-ai-model-data-delivery-demonstrating-ability-to-deliver-at-scale-1r729p"
+            "title": "Arbutus and Genevant SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/exh_991.htm"
           },
           {
-            "title": "RTTNews December 30 coverage",
-            "url": "https://www.nasdaq.com/articles/onemednet-onmd-secures-customer-acceptance-115-mln-plus-ai-data-deal"
+            "title": "Independent ruling coverage",
+            "url": "https://www.investing.com/news/company-news/federal-circuit-reverses-ruling-in-arbutusmoderna-patent-case-93CH-5106554"
           },
           {
-            "title": "Historical financial metrics",
-            "url": "https://stockanalysis.com/stocks/onmd/"
+            "title": "December 30 11:13 ET market report",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-rises-2-bofa-calls-161347900.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261230-1230-market-breadth",
+        "observed_at": "2026-12-30T12:30:21-05:00",
+        "title": "Broad market selling deepens; cybersecurity remains an exception",
+        "summary": "A delayed 11:39 AM ET snapshot showed 64 of 502 mapped S&P 500 constituents rising and 438 falling; the index was down 0.61%. Nvidia was down 2.18% while CrowdStrike was up 5.69% and Palo Alto Networks up 4.79%. Barron's independently reported weak breadth earlier. The Fed minutes are due at 2 PM ET.",
+        "tickers": [
+          "SPY",
+          "QQQ",
+          "NVDA",
+          "CRWD",
+          "PANW"
+        ],
+        "sectors": [
+          "Macro",
+          "Semiconductors",
+          "Cybersecurity"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Breadth",
+            "value": "64 rising / 438 falling in delayed 11:39 ET map."
           },
           {
-            "title": "Webull premarket snapshot",
-            "url": "https://www.webull.com/quote/nasdaq-onmd"
+            "label": "S&P 500",
+            "value": "-0.61% at the same observation."
+          },
+          {
+            "label": "Relative strength",
+            "value": "CRWD +5.69%; PANW +4.79%; NVDA -2.18%."
+          }
+        ],
+        "key_finding": "The rotation is narrower than the initial technology rebound suggested. Thin holiday liquidity and pending Fed minutes limit confidence; monitor breadth, rates and whether cybersecurity strength persists beyond the immediate news catalyst.",
+        "sources": [
+          {
+            "title": "11:39 ET delayed market map",
+            "url": "https://stocksetups.com/today"
+          },
+          {
+            "title": "Barron's breadth report",
+            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-123026/card/bad-breadth-puts-santa-claus-rally-in-peril-2Rzhrm9EatjlvgNc5dcQ"
+          },
+          {
+            "title": "Yahoo 11:32 ET market update",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
           }
         ],
         "status": "new",
