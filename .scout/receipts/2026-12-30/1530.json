@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "slot": "2026-12-30T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "3a5638118a9e455d8af9256f512e577f",
+  "started_at": "2026-12-30T15:33:43-05:00",
+  "completed_at": "2026-12-30T15:34:29-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "5176637f2bd92ea9b58606ad8c903da14503d4e0",
+  "feed_blob_sha": "2b26a36fcf4e28a62ecb44f90a9eed3e7062225a",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261230-1530-europe-rotation",
+      "url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/",
+      "final_url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261230-1530-oil-rigs",
+      "url": "https://www.worldenergynews.com/news/oil-and-gas-rig-count-holds-614-780876",
+      "final_url": "https://www.worldenergynews.com/news/oil-and-gas-rig-count-holds-614-780876",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261230-1530-ai-model-access",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
