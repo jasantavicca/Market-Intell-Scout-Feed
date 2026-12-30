@@ -1,126 +1,28 @@
 {
-  "base": "adbcd9c92cbef14b810dc61883168dffe2d4fd5c",
+  "base": "02b899707f1ab04a66ed5ac5c46cdc18cc198f0b",
   "sweep": {
-    "slot": "2026-12-29T18:30:00-05:00",
+    "slot": "2026-12-29T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T18:33:26-05:00",
-    "completed_at": "2026-12-29T18:33:55-05:00",
+    "started_at": "2026-12-29T19:34:57-05:00",
+    "completed_at": "2026-12-29T19:35:28-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters closing chip losses; TrendForce Q1 pricing forecast, WSJ CXMT delisting and Micron investor call; material memory catalyst.",
-      "software_networking": "Reuters and AP closing Alphabet decline, Okta gain, previously covered security disclosure; MarketChameleon 5:26 PM after-hours scan, no fresh verified software catalyst.",
-      "power_grid": "PJM December 29 planning review and Columbus Business First on previously reported 16.3 GW capacity shortfall; no new auction result.",
-      "healthcare": "Dow Jones 5:34 PM roundup, SEC VERAXA resale prospectus, RTT FDA and biotech scan; Moderna appeal already covered.",
-      "international": "InvestingLive Asia recap, Taiwan market report, WSJ rare-earth report and CXMT Shanghai rise; no new verified retaliatory export restrictions.",
-      "oil_shipping": "Reuters crude updates, UKMTO 278-26 and API OilPrice 5:19 PM report; no additional verified physical flow disruption; EIA confirmation pending.",
-      "macro_markets": "AP and Reuters closing breadth and rates, MarketWatch moving-average cross, December 30 Fed minutes; thin holiday conditions."
+      "semiconductors_ai": "Reuters/AP closing tech weakness and 6:20 PM Motley Fool recap; Market Chameleon 6:35 PM NVDA/SNDK after-hours losses; memory pricing already covered.",
+      "software_networking": "IBD closing cybersecurity relative strength and after-hours Market Chameleon scan; no independently verified new software catalyst.",
+      "power_grid": "PJM December 29 planning review; regional capacity shortfall reporting and SEI after-hours decline without verified fresh catalyst.",
+      "healthcare": "Anavex after-close issuer release, SEC 10-K and call reporting; VERAXA F-1 revisited without new reachable alternative established; Moderna already covered.",
+      "international": "BNY StreetAccount December 29 Asia recap and WSJ closing rare-earth moves; no confirmed new export restrictions.",
+      "oil_shipping": "Reuters oil updates, DTN physical flow and freight commentary, UKMTO 278-26, API estimate and EIA pending confirmation; no additional verified supply loss or new sanctions/SPR action located.",
+      "macro_markets": "AP and RTT closing levels, WSJ Treasury auction and rates, Fed minutes pending December 30; no new material macro catalyst."
     },
     "items": [
       {
-        "id": "scout-20261229-1830-api-crude-build",
-        "observed_at": "2026-12-29T18:33:55-05:00",
-        "title": "API estimates unusually large US crude inventory build",
-        "summary": "OilPrice reported at 5:19 PM ET that API estimated an 8.5 million barrel commercial crude inventory build for the week ending December 25, after a 2.484 million barrel build the previous week. This is an industry estimate, not official EIA data. Reuters had reported fresh Hormuz tanker attacks earlier, but no additional physical export loss was verified.",
+        "id": "scout-20261229-1930-anavex-trial-pauses",
+        "observed_at": "2026-12-29T19:35:28-05:00",
+        "title": "Anavex pauses two clinical trial startups pending FDA dosing alignment",
+        "summary": "Anavex's December 29 annual results disclosed paused Rett syndrome Phase 3 and Fragile X Phase 2a study startups pending FDA pediatric dosing alignment. Investing.com reported shares at $0.673 after hours, down 5.64% from its reported close; MarketBeat reported a larger decline at 5:50 PM ET. Management estimates $108.6 million cash can support planned operations through fiscal 2028.",
         "tickers": [
-          "XLE",
-          "XOP",
-          "USO"
-        ],
-        "sectors": [
-          "Oil and energy",
-          "Shipping"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "API estimate via OilPrice",
-            "value": "US crude +8.5M barrels; previous week +2.484M."
-          },
-          {
-            "label": "Next confirmation",
-            "value": "EIA weekly petroleum report December 30."
-          }
-        ],
-        "key_finding": "A large domestic inventory build may challenge energy equity momentum if confirmed; monitor imports, refinery utilization, product stocks and actual tanker flows.",
-        "sources": [
-          {
-            "title": "OilPrice API report",
-            "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html"
-          },
-          {
-            "title": "API bulletin methodology",
-            "url": "https://www.api.org/energy-insights/statistics/wsb"
-          },
-          {
-            "title": "Reuters oil update",
-            "url": "https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-1830-memory-pricing",
-        "observed_at": "2026-12-29T18:33:55-05:00",
-        "title": "Micron falls 4.5% as memory price outlook softens",
-        "summary": "Reuters reported Micron fell 4.5% at the close. TrendForce now forecasts first-quarter 2027 conventional DRAM contract prices up 3–8% sequentially and NAND down 3–8%, with enterprise SSD pricing flat. Separately, the Pentagon's procedural removal of CXMT from its military-company list does not eliminate other procurement restrictions. Micron's management still expects tight DRAM supply.",
-        "tickers": [
-          "MU",
-          "SKHY",
-          "SMH"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "Memory"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "December 29 close",
-            "value": "MU approximately -4.5%."
-          },
-          {
-            "label": "TrendForce Q1 2027 forecast",
-            "value": "Conventional DRAM +3–8%; NAND -3–8%; enterprise SSD flat."
-          },
-          {
-            "label": "Micron fiscal Q1",
-            "value": "Adjusted gross margin 87%, per Motley Fool analysis of results."
-          }
-        ],
-        "key_finding": "Distinguish conventional memory from HBM and enterprise SSDs. Monitor contract pricing, CXMT capacity, Micron's margins and customer volume commitments; forecasts are not realized prices.",
-        "sources": [
-          {
-            "title": "TrendForce December 29 forecast",
-            "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
-          },
-          {
-            "title": "Reuters closing report",
-            "url": "https://www.lse.co.uk/news/MU.US/us-stocks-equities-end-lower-as-ai-worries-rising-yields-stir-caution-9udqw02d1frqtuj.html"
-          },
-          {
-            "title": "WSJ CXMT delisting report",
-            "url": "https://www.wsj.com/tech/u-s-removes-cxmt-from-pentagons-list-of-chinese-military-companies-f14085bc"
-          },
-          {
-            "title": "Micron earnings call",
-            "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
-          },
-          {
-            "title": "Motley Fool fundamental analysis",
-            "url": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-microns-biggest-chinese-rival-off-its-military-list-heres-what-worries-me-more-about-micron-stock/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261229-1830-veraxa-resale",
-        "observed_at": "2026-12-29T18:33:55-05:00",
-        "title": "VERAXA resale registration adds context to debt repayment",
-        "summary": "VERAXA filed a preliminary prospectus December 29 covering potential resale of up to 15,827,560 ordinary shares by existing holders, including warrant and convertible loan shares. Dow Jones reported shares declined following the filing. The registration does not mean all shares have been issued or sold; it adds context to the earlier secured debt repayment.",
-        "tickers": [
-          "VRXA"
+          "AVXL"
         ],
         "sectors": [
           "Healthcare",
@@ -129,27 +31,35 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "SEC F-1",
-            "value": "15,827,560 potential resale shares."
+            "label": "Reported extended-hours snapshots",
+            "value": "Investing.com -5.64%; MarketBeat -7.46% at 5:50 PM ET; indicative, not synchronized."
           },
           {
-            "label": "Warrant component",
-            "value": "Up to 4,782,610 shares."
+            "label": "Fiscal 2026 financials",
+            "value": "Cash $108.6M; net loss $21.5M; no commercial revenue."
           },
           {
-            "label": "Convertible loan component",
-            "value": "4,219,950 shares issued or issuable."
+            "label": "Development status",
+            "value": "Rett Phase 3 and Fragile X Phase 2a startups paused."
           }
         ],
-        "key_finding": "Monitor registration effectiveness, actual sales and issuance, cash runway and clinical milestones; debt repayment does not remove financing or dilution risk.",
+        "key_finding": "Cash runway does not eliminate clinical or regulatory risk. Monitor FDA pediatric dosing alignment, trial restart, Alzheimer’s partnership funding and cash consumption.",
         "sources": [
           {
-            "title": "SEC preliminary F-1",
-            "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626013890/veraxabiotech_f1.htm"
+            "title": "Anavex fiscal 2026 results",
+            "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
           },
           {
-            "title": "Dow Jones healthcare roundup",
-            "url": "https://www.marketscreener.com/news/healthcare-stocks-edge-higher-healthcare-roundup-ce7959d8dd81fe22"
+            "title": "SEC annual report",
+            "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001575/e8143_10-k.htm"
+          },
+          {
+            "title": "Investing.com earnings call report",
+            "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-anavex-life-sciences-shares-fall-after-q4-2026-update-93CH-5054459"
+          },
+          {
+            "title": "MarketBeat extended-hours snapshot",
+            "url": "https://www.marketbeat.com/earnings/reports/2026-12-29-anavex-life-sciences-corp-stock/"
           }
         ],
         "status": "new",
