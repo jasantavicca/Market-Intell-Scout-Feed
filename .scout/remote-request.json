@@ -1,119 +1,113 @@
 {
-  "base": "eaf051dcf60b3b8df4c7f3719b89eb4a523aaef3",
+  "base": "6d598c47e74665f21a9906269a8324a9f880914a",
   "sweep": {
-    "slot": "2026-12-30T08:30:00-05:00",
+    "slot": "2026-12-30T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T08:30:02-05:00",
-    "completed_at": "2026-12-30T08:30:29-05:00",
+    "started_at": "2026-12-30T09:30:17-05:00",
+    "completed_at": "2026-12-30T09:31:07-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked SK hynix SEC 6-K, Reuters equipment acquisition and 6:25/6:45 ET premarket snapshots; new ASML order finding.",
-      "software_networking": "Checked Reuters, StockTitan and 7:57 ET premarket quotes; cybersecurity strength persists, already published at 07:30; optical networking also firmer.",
-      "power_grid": "Checked NRG SEC 8-K and exhibit, prior ERCOT project release and 7:57 ET indicative quote; signed PPA is a distinct catalyst.",
-      "healthcare": "Checked RTTNews morning biotech updates, Cogent FDA date and potential extension, OneMedNet December 29 announcement and December 30 follow-up; no new sufficiently distinct material catalyst.",
-      "international": "Checked Reuters/AP Asian markets, European trading and Korean chip weakness; SK hynix equipment deal is the material new cross-border catalyst.",
-      "oil_shipping": "Checked Reuters oil updates, UKMTO warning 280-26 search result, MARAD active advisories, EIA schedule; crude remains lower, no new verified physical-flow loss.",
-      "macro_markets": "Checked Reuters futures, delayed market quotes, Fed official calendar and BLS/NY Fed schedule; EIA 10:30 ET and Fed minutes 14:00 ET pending."
+      "semiconductors_ai": "Reviewed Reuters chip rebound, ASML order already covered, Oracle and Broadcom matching supplier credit disclosures and new lender reporting.",
+      "software_networking": "Reviewed StockTitan cybersecurity premarket and Reuters sector performance; existing cyber finding remains relevant; PANW analyst downgrade reported.",
+      "power_grid": "Reviewed NRG Texas hyperscaler agreement and premarket power names; NRG already published; no separate verified catalyst selected.",
+      "healthcare": "Checked FDA decision calendar, Cogent 8-K filed 8:30 ET, Reckitt litigation release and reporting.",
+      "international": "Reviewed Reuters global equities, STOXX 600 +0.4%, WSJ Asian close and yen; Reckitt settlement and BYD subsidy news.",
+      "oil_shipping": "Reviewed Reuters/WSJ Brent and WTI declines, Hormuz and Jazan reports, UKMTO 281-26 repost without verified incident details, MARAD advisory and EIA schedule lookup, API build and inventory expectations; no incremental verified physical flow loss.",
+      "macro_markets": "Reviewed AP and Reuters futures, Treasury 10-year 5.085% reported, Fed minutes 2 PM ET, thin year-end trading and rate expectations."
     },
     "items": [
       {
-        "id": "scout-20261230-0830-nrg-hyperscaler-ppa",
-        "observed_at": "2026-12-30T08:30:29-05:00",
-        "title": "NRG signs 15-year hyperscaler power agreement for Texas project",
-        "summary": "NRG disclosed a signed long-term power purchase agreement supporting about 1 GW of data-center demand and a planned 1.2 GW gas plant. The previously announced $3.2 billion project targets first operation in late 2029 and full capacity in early 2030; financial expectations are unchanged. Intraday Markets showed NRG up 2.69% at $110.50 in its 7:57 AM ET delayed premarket snapshot.",
+        "id": "scout-20261230-0930-oracle-broadcom-vendor-credit",
+        "observed_at": "2026-12-30T09:31:07-05:00",
+        "title": "Oracle-Broadcom $15.7B supplier financing link reported; filings match",
+        "summary": "The Information identified Broadcom as Oracle's reported lender for OpenAI custom inference chips. Separate filings disclose matching $15.7 billion secured facilities with draw availability through March 2029, but neither names the counterparty. Oracle reported no outstanding draws as of November 30. Broadcom was $403.40 (+1.36%) in a delayed 8:48 AM ET report.",
         "tickers": [
-          "NRG",
-          "GEV"
+          "AVGO",
+          "ORCL",
+          "NVDA"
         ],
         "sectors": [
-          "Power infrastructure",
-          "Utilities",
-          "AI infrastructure"
+          "AI infrastructure",
+          "Semiconductors",
+          "Credit"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Project",
-            "value": "1.2 GW generation; about 1 GW contracted load; 15-year earnings support."
-          },
-          {
-            "label": "Company projections",
-            "value": "$500M annual adjusted EBITDA and $375M annual free cash flow before growth investments at full operation; $3.2B investment."
+            "label": "Facility",
+            "value": "Up to $15.7B; Oracle disclosed 5.5% fixed rate, five-year tranche maturity."
           },
           {
             "label": "Premarket",
-            "value": "7:57 AM ET report: $110.50, +2.69%; delayed."
+            "value": "AVGO $403.40 (+1.36%) in delayed 8:48 AM ET report."
+          },
+          {
+            "label": "Evidence boundary",
+            "value": "Matching filings corroborate terms, not named counterparty or chip allocation. Reuters could not independently verify the report."
           }
         ],
-        "key_finding": "A signed contract reduces commercial uncertainty for a previously announced project; it is not immediate earnings or a raised forecast. Monitor permits, tax agreements, financing, equipment delivery and 2029–30 execution.",
+        "key_finding": "Vendor financing can support custom silicon adoption but transfers credit and utilization risk to suppliers. Monitor actual draws, equipment delivery, customer concentration and cash conversion; the commitment is not booked revenue.",
         "sources": [
           {
-            "title": "NRG SEC exhibit",
-            "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm"
+            "title": "Oracle 10-Q",
+            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
           },
           {
-            "title": "NRG 8-K mirror",
-            "url": "https://www.stocktitan.net/sec-filings/NRG/8-k-nrg-energy-inc-reports-material-event-f6f43eb5f247.html"
+            "title": "The Information original report",
+            "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
           },
           {
-            "title": "Delayed premarket quotes",
-            "url": "https://intradaymarkets.com/premarket"
+            "title": "Reuters report",
+            "url": "https://uk.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
           },
           {
-            "title": "NRG September ERCOT project context",
-            "url": "https://www.nrg.com/en/about/newsroom/2026/nrgs-12gw-texas-generation-project-advances-through-ercots-batch"
+            "title": "Trade Ideas snapshot",
+            "url": "https://www.trade-ideas.com/stock-info/AVGO/"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261230-0830-asml-sk-hynix-duv",
-        "observed_at": "2026-12-30T08:30:29-05:00",
-        "title": "SK hynix discloses estimated €6.53B ASML DUV equipment purchase",
-        "summary": "SK hynix's December 30 regulatory filing outlines a €6.53 billion estimated purchase of ASML deep-ultraviolet scanners and associated equipment, installation and modifications, with final delivery targeted by December 2028. Payments are expected as tools arrive. StockTitan reported ASML up 0.83% at 6:25 AM ET and SKHY up 1.13% at 6:45 AM ET, despite Korean memory-stock weakness earlier.",
+        "id": "scout-20261230-0930-cogent-fda-extension",
+        "observed_at": "2026-12-30T09:31:07-05:00",
+        "title": "Cogent FDA action date formally extended to March 30",
+        "summary": "Cogent's 8:30 AM ET filing states FDA extended bezuclastinib's nonadvanced systemic mastocytosis review by three months to establish a risk-management program. The company anticipated an extension December 7 after FDA identified potential severe liver injury concerns. StreetInsider's 8:32 AM report displayed $25.82 unchanged; a material regular-session reaction is not yet established.",
         "tickers": [
-          "ASML",
-          "SKHY",
-          "MU"
+          "COGT"
         ],
         "sectors": [
-          "Semiconductors",
-          "Memory",
-          "Semiconductor equipment"
+          "Healthcare",
+          "Biotechnology"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Estimated acquisition",
-            "value": "€6.53B; KRW 9.313T, or 5.3% of SK hynix's year-end 2025 total assets."
+            "label": "Revised target",
+            "value": "March 30, 2027 versus December 30, 2026."
           },
           {
-            "label": "Timeline",
-            "value": "Two years; final unit expected December 31, 2028; terms subject to change."
+            "label": "Risk",
+            "value": "REMS program required; liver safety and monitoring concerns."
           },
           {
-            "label": "Indicative premarket",
-            "value": "ASML +0.83% at 6:25 ET; SKHY +1.13% at 6:45 ET."
+            "label": "Indicative quote",
+            "value": "8:32 AM ET StreetInsider page $25.82 unchanged; quote timing not independently verified."
           }
         ],
-        "key_finding": "The equipment commitment supports multi-year memory manufacturing investment despite near-term pricing concerns. It is not all immediate ASML revenue or exclusively AI-memory capacity. Monitor delivery, order recognition, memory pricing and oversupply risk.",
+        "key_finding": "The anticipated delay is now formal, not a rejection or an approval. Monitor REMS agreement, regulatory decision, commercial readiness and cash runway.",
         "sources": [
           {
-            "title": "SK hynix SEC 6-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
+            "title": "Cogent 8-K filing mirror",
+            "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html"
           },
           {
-            "title": "Reuters equipment report",
-            "url": "https://www.marketscreener.com/news/south-korea-s-sk-hynix-to-buy-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8ff721"
+            "title": "Cogent December 7 update",
+            "url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-update-ongoing-review"
           },
           {
-            "title": "StockTitan premarket snapshots",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
-          },
-          {
-            "title": "Filing mirror",
-            "url": "https://www.stocktitan.net/sec-filings/SKHY/6-k-sk-hynix-inc-current-report-foreign-issuer-392ced4a15a5.html"
+            "title": "StreetInsider filing report",
+            "url": "https://www.streetinsider.com/Corporate%2BNews/FDA%2Bextends%2BCogent%2BBiosciences%2Bdrug%2Breview%2Bdeadline%2Bby%2Bthree%2Bmonths/27525390.html"
           }
         ],
         "status": "new",
