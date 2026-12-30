@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2026-12-29T19:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "b9a13b24fc4c4b009a1301e8f2e7d3c9",
+  "started_at": "2026-12-29T19:34:57-05:00",
+  "completed_at": "2026-12-29T19:35:28-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "02b899707f1ab04a66ed5ac5c46cdc18cc198f0b",
+  "feed_blob_sha": "a651f4b2e68e714390aa190ebe822a534c1d6517",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261229-1930-anavex-trial-pauses",
+      "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/",
+      "final_url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
