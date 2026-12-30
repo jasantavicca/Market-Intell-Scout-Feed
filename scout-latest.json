@@ -1,8 +1,105 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T08:30:29-05:00",
-  "as_of_et": "December 30, 2026 at 08:30 AM UTC-05:00",
+  "generated_at": "2026-12-30T09:31:07-05:00",
+  "as_of_et": "December 30, 2026 at 09:31 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261230-0930-oracle-broadcom-vendor-credit",
+      "observed_at": "2026-12-30T09:31:07-05:00",
+      "title": "Oracle-Broadcom $15.7B supplier financing link reported; filings match",
+      "summary": "The Information identified Broadcom as Oracle's reported lender for OpenAI custom inference chips. Separate filings disclose matching $15.7 billion secured facilities with draw availability through March 2029, but neither names the counterparty. Oracle reported no outstanding draws as of November 30. Broadcom was $403.40 (+1.36%) in a delayed 8:48 AM ET report.",
+      "tickers": [
+        "AVGO",
+        "ORCL",
+        "NVDA"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Semiconductors",
+        "Credit"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Facility",
+          "value": "Up to $15.7B; Oracle disclosed 5.5% fixed rate, five-year tranche maturity."
+        },
+        {
+          "label": "Premarket",
+          "value": "AVGO $403.40 (+1.36%) in delayed 8:48 AM ET report."
+        },
+        {
+          "label": "Evidence boundary",
+          "value": "Matching filings corroborate terms, not named counterparty or chip allocation. Reuters could not independently verify the report."
+        }
+      ],
+      "key_finding": "Vendor financing can support custom silicon adoption but transfers credit and utilization risk to suppliers. Monitor actual draws, equipment delivery, customer concentration and cash conversion; the commitment is not booked revenue.",
+      "sources": [
+        {
+          "title": "Oracle 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        },
+        {
+          "title": "The Information original report",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+        },
+        {
+          "title": "Reuters report",
+          "url": "https://uk.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
+        },
+        {
+          "title": "Trade Ideas snapshot",
+          "url": "https://www.trade-ideas.com/stock-info/AVGO/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261230-0930-cogent-fda-extension",
+      "observed_at": "2026-12-30T09:31:07-05:00",
+      "title": "Cogent FDA action date formally extended to March 30",
+      "summary": "Cogent's 8:30 AM ET filing states FDA extended bezuclastinib's nonadvanced systemic mastocytosis review by three months to establish a risk-management program. The company anticipated an extension December 7 after FDA identified potential severe liver injury concerns. StreetInsider's 8:32 AM report displayed $25.82 unchanged; a material regular-session reaction is not yet established.",
+      "tickers": [
+        "COGT"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Revised target",
+          "value": "March 30, 2027 versus December 30, 2026."
+        },
+        {
+          "label": "Risk",
+          "value": "REMS program required; liver safety and monitoring concerns."
+        },
+        {
+          "label": "Indicative quote",
+          "value": "8:32 AM ET StreetInsider page $25.82 unchanged; quote timing not independently verified."
+        }
+      ],
+      "key_finding": "The anticipated delay is now formal, not a rejection or an approval. Monitor REMS agreement, regulatory decision, commercial readiness and cash runway.",
+      "sources": [
+        {
+          "title": "Cogent 8-K filing mirror",
+          "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html"
+        },
+        {
+          "title": "Cogent December 7 update",
+          "url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-update-ongoing-review"
+        },
+        {
+          "title": "StreetInsider filing report",
+          "url": "https://www.streetinsider.com/Corporate%2BNews/FDA%2Bextends%2BCogent%2BBiosciences%2Bdrug%2Breview%2Bdeadline%2Bby%2Bthree%2Bmonths/27525390.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-0830-nrg-hyperscaler-ppa",
       "observed_at": "2026-12-30T08:30:29-05:00",
@@ -160,98 +257,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-0730-cybersecurity-follow-through",
-      "observed_at": "2026-12-30T07:35:04-05:00",
-      "title": "Cybersecurity extends relative strength into Wednesday premarket",
-      "summary": "Reuters reported CrowdStrike and Palo Alto Networks each up 3.7% and Fortinet up 3.8% in its 6:15 AM ET market report following Tuesday’s Gemini code-theft disclosure. Independent early quote reports show similar gains. CrowdStrike reported fiscal Q3 revenue of $1.58 billion, up 28%, and ARR of $6.26 billion, up 27%, in November; the sector’s rally does not establish incremental orders.",
-      "tickers": [
-        "CRWD",
-        "PANW",
-        "FTNT"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Premarket snapshots",
-          "value": "Reuters 6:15 AM ET: CRWD +3.7%, PANW +3.7%, FTNT +3.8%."
-        },
-        {
-          "label": "CrowdStrike fiscal Q3",
-          "value": "Revenue $1.58B (+28% YoY); ARR $6.26B (+27%); free cash flow $474M."
-        }
-      ],
-      "key_finding": "Broad premarket gains extend Tuesday's rotation. Watch regular-session volume, security spending and order conversion, valuation and CrowdStrike's proposed Zscaler acquisition risk.",
-      "sources": [
-        {
-          "title": "Reuters premarket report",
-          "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219"
-        },
-        {
-          "title": "Independent premarket snapshots",
-          "url": "https://stockinvest.us/digest/digest-us-premarket-2026-12-30"
-        },
-        {
-          "title": "CrowdStrike fiscal Q3 results",
-          "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261229-2030-hormuz-inbound-tanker",
-      "observed_at": "2026-12-29T20:30:21-05:00",
-      "title": "Fresh Hormuz tanker strike adds to maritime risk",
-      "summary": "UKMTO warning 279-26 reports another tanker struck during an inbound Strait of Hormuz transit on December 29. Crew are reported safe and no environmental impact has been reported. The incident adds to previously reported strikes, but no additional physical oil export loss has been verified. Earlier December 29 settlements were lower; the preliminary API inventory build is a separate bearish indicator.",
-      "tickers": [
-        "XLE",
-        "XOP",
-        "USO"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Maritime warning",
-          "value": "UKMTO 279-26; December 29; crew reported safe, no reported environmental impact."
-        },
-        {
-          "label": "Physical supply",
-          "value": "Additional export loss not verified; monitor actual flows and insurance."
-        },
-        {
-          "label": "Next data",
-          "value": "December 30 EIA weekly petroleum inventory report."
-        }
-      ],
-      "key_finding": "Rising maritime risk is a leading indicator, not evidence of actual additional supply loss. Monitor physical cargo flows, freight and insurance, and confirmed inventory changes.",
-      "sources": [
-        {
-          "title": "Gulf News report citing UKMTO",
-          "url": "https://gulfnews.com/amp/story/business%2Fenergy%2Fanother-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
-        },
-        {
-          "title": "Defcon Level report quoting UKMTO warning",
-          "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
-        },
-        {
-          "title": "Middle East Eye report citing UKMTO",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T08:30:29-05:00",
+  "last_checked_at": "2026-12-30T09:31:07-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "slot": "2026-12-30T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "d0d560793ba74f3fbffed59e3b3d1049",
+  "started_at": "2026-12-30T09:30:17-05:00",
+  "completed_at": "2026-12-30T09:31:07-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "6d598c47e74665f21a9906269a8324a9f880914a",
+  "feed_blob_sha": "f8d911e9d6f4ac2dfc47659caf3091d0011826e8",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261230-0930-oracle-broadcom-vendor-credit",
+      "url": "https://www.trade-ideas.com/stock-info/AVGO/",
+      "final_url": "https://www.trade-ideas.com/stock-info/AVGO/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261230-0930-cogent-fda-extension",
+      "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
