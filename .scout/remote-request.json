@@ -1,62 +1,110 @@
 {
-  "base": "9fc35ea6df0123e95a19b32ac873ad6f832bc7dd",
+  "base": "d69e463770f8c0db6d689b1cafcd1c3c61f78938",
   "sweep": {
-    "slot": "2026-12-30T13:30:00-05:00",
+    "slot": "2026-12-30T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T13:30:14-05:00",
-    "completed_at": "2026-12-30T13:30:49-05:00",
+    "started_at": "2026-12-30T14:31:52-05:00",
+    "completed_at": "2026-12-30T14:32:29-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters, MarketWatch and Yahoo chip reversal and export restriction coverage; reviewed IonQ inclusion and midday move.",
-      "software_networking": "Reviewed Reuters and AP cybersecurity strength relative to declining broad technology; no distinct new catalyst verified.",
-      "power_grid": "Reviewed NRG Texas hyperscaler agreement and midday utilities weakness; NRG agreement already reported.",
-      "healthcare": "Reviewed December 30 BioPharmSignal company catalyst list and Moderna litigation coverage; no incremental material result verified.",
-      "international": "Reviewed BNY Asian recap and MarketWatch Japan and Korea year-end closes; Japan +0.5%, Korea -1.2%.",
-      "oil_shipping": "Reviewed UKMTO-related Hormuz reporting, Reuters crude, WSJ physical-flow context and Baker Hughes holiday release; latest December 30 official rig count not retrievable; no incremental physical disruption verified.",
-      "macro_markets": "Reviewed noon TheStreet breadth, small-cap relative weakness, Reuters, AP and pending 2 PM Fed minutes."
+      "semiconductors_ai": "TheStreet noon SOX -1.1%, NVDA -2.2%; Fed minutes note AI investment demand and risk of repricing.",
+      "software_networking": "TheStreet noon OKTA +7.6%, CRWD +5.3%, PANW +4.7%; relative strength previously published.",
+      "power_grid": "TheStreet noon CEG -3.2%, VST -2.6%; Fed minutes distinguish permitted/under-construction projects from marginal projects.",
+      "healthcare": "Abbott gains on rival NEC settlement; primary Reckitt announcement checked.",
+      "international": "BNY and AP Asia close mixed; Reuters Europe +0.4% earlier; no new incremental ADR catalyst identified.",
+      "oil_shipping": "Checked UKMTO, MARAD/OFAC search, EIA build already reported, midday crude down 2.7%; no new verified physical supply loss or fresh XLE/XOP quotes; rig-count result not located, CFTC due 15:30.",
+      "macro_markets": "Official December FOMC minutes and independent coverage reviewed; further tightening likely, stocks down about 1% in post-release Barron's report."
     },
     "items": [
       {
-        "id": "scout-20261230-1330-ionq-index",
-        "observed_at": "2026-12-30T13:30:49-05:00",
-        "title": "IonQ extends index-inclusion rally against weak small-cap market",
-        "summary": "IonQ traded at $34.02, up 6.2%, at 12:02 PM ET according to Unusual Whales. S&P Dow Jones Indices confirmed on December 28 that IonQ will replace Equitable Holdings in the S&P MidCap 400 before the January 4 open. The gain follows Tuesday's rally despite broad market weakness.",
+        "id": "scout-20261230-1430-fed-minutes",
+        "observed_at": "2026-12-30T14:32:29-05:00",
+        "title": "Fed minutes signal further tightening; larger moves remain possible",
+        "summary": "Minutes released at 2 PM ET show almost all December meeting participants expected further rate increases under their baseline outlooks. Two participants saw merit in a 50-basis-point move in December, and two considered larger future increases possible if inflation progress disappoints. The policy rate remains 4.00–4.25%; this is not a new rate decision.",
         "tickers": [
-          "IONQ",
-          "MDY"
+          "SPY",
+          "QQQ",
+          "TLT"
         ],
         "sectors": [
-          "Quantum computing",
-          "Index flows"
+          "Monetary policy",
+          "Macro",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Midday quote",
-            "value": "$34.02 (+6.2%) at 12:02 PM ET; delayed report."
+            "label": "Policy range",
+            "value": "4.00–4.25%; unchanged by minutes release."
           },
           {
-            "label": "Index change",
-            "value": "Effective January 4, 2027, before open."
+            "label": "AI investment",
+            "value": "Officials noted data-center investment supports demand and can add price pressure; marginal projects face financing scrutiny."
           },
           {
-            "label": "Business context",
-            "value": "Unusual Whales reports Q3 revenue $173.8M, up 336% year over year; stock still down 24.2% year to date at midday."
+            "label": "Market reaction",
+            "value": "Barron's post-release report: Dow -0.9%, S&P 500 and Nasdaq about -1%; intraday, not closing figures."
           }
         ],
-        "key_finding": "Index-linked demand is a potential near-term flow catalyst, not evidence of improved unit economics. Monitor post-rebalance volume, organic revenue, losses, cash usage and valuation.",
+        "key_finding": "Persistent inflation and higher financing costs could pressure long-duration valuations and speculative infrastructure projects. Monitor January 26–27 meeting, incoming inflation and employment data, and Treasury yields; the minutes predate newer data.",
         "sources": [
           {
-            "title": "S&P corrected index announcement",
-            "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
+            "title": "Federal Reserve official minutes",
+            "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
           },
           {
-            "title": "Unusual Whales 12:03 PM report",
-            "url": "https://unusualwhales.com/news/ionq-stock-rises-sp-midcap-index-inclusion-2026-12-30"
+            "title": "Independent policy coverage",
+            "url": "https://www.securities.io/fed-minutes-show-more-hikes-likely-and-debate-over-larger-moves/"
           },
           {
-            "title": "StockTitan December 30 coverage",
-            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+            "title": "Barron's post-release market coverage",
+            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-123026/card/dow-falls-500-points-fed-minutes-didn-t-stop-the-bleeding--DdxAp3MrN4Kb6eZwGN2F"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261230-1430-abbott-nec",
+        "observed_at": "2026-12-30T14:32:29-05:00",
+        "title": "Abbott rises as Reckitt announces major infant-formula litigation settlement",
+        "summary": "Reckitt announced on December 30 that Mead Johnson will pay up to $425 million to resolve over 15,000 US NEC claims, including more than 80% of filed claims against the unit. Abbott rose 4.4% in a 10:14 AM ET report and was up 3.7% at noon. Abbott faces separate litigation; the agreement does not resolve its claims.",
+        "tickers": [
+          "ABT",
+          "RKT.L"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Consumer staples"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Settlement",
+            "value": "Up to $425M; subject to claimant participation."
+          },
+          {
+            "label": "Abbott move",
+            "value": "+3.7% at noon ET per TheStreet; earlier +4.4% report."
+          },
+          {
+            "label": "Reckitt capital allocation",
+            "value": "Suspending remaining share buyback."
+          }
+        ],
+        "key_finding": "The rival settlement may reduce perceived industry legal tail risk, but Abbott's own liabilities, litigation outcomes and operating performance remain separate. Monitor legal disclosures and January earnings.",
+        "sources": [
+          {
+            "title": "Reckitt announcement",
+            "url": "https://www.reckitt.com/news/reckitt-resolves-more-than-80-percent-of-filed-claims-against-mead-mohnson-in-us-nec-litigation/"
+          },
+          {
+            "title": "Independent Abbott report",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-abbott-laboratories-stock-rallying-today-93CH-5107522"
+          },
+          {
+            "title": "TheStreet noon market coverage",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-30"
           }
         ],
         "status": "new",
