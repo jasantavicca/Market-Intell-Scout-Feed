@@ -1,113 +1,104 @@
 {
-  "base": "6d598c47e74665f21a9906269a8324a9f880914a",
+  "base": "59771b0d75c5a4e2e4c0df536063927dec5fea41",
   "sweep": {
-    "slot": "2026-12-30T09:30:00-05:00",
+    "slot": "2026-12-30T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T09:30:17-05:00",
-    "completed_at": "2026-12-30T09:31:07-05:00",
+    "started_at": "2026-12-30T10:30:02-05:00",
+    "completed_at": "2026-12-30T10:30:35-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters chip rebound, ASML order already covered, Oracle and Broadcom matching supplier credit disclosures and new lender reporting.",
-      "software_networking": "Reviewed StockTitan cybersecurity premarket and Reuters sector performance; existing cyber finding remains relevant; PANW analyst downgrade reported.",
-      "power_grid": "Reviewed NRG Texas hyperscaler agreement and premarket power names; NRG already published; no separate verified catalyst selected.",
-      "healthcare": "Checked FDA decision calendar, Cogent 8-K filed 8:30 ET, Reckitt litigation release and reporting.",
-      "international": "Reviewed Reuters global equities, STOXX 600 +0.4%, WSJ Asian close and yen; Reckitt settlement and BYD subsidy news.",
-      "oil_shipping": "Reviewed Reuters/WSJ Brent and WTI declines, Hormuz and Jazan reports, UKMTO 281-26 repost without verified incident details, MARAD advisory and EIA schedule lookup, API build and inventory expectations; no incremental verified physical flow loss.",
-      "macro_markets": "Reviewed AP and Reuters futures, Treasury 10-year 5.085% reported, Fed minutes 2 PM ET, thin year-end trading and rate expectations."
+      "semiconductors_ai": "Reuters chip rebound; TSM ADR +1.12% at 9:35 ET, ASML/SK hynix and vendor financing already covered.",
+      "software_networking": "Yahoo opening report CRWD +4%, PANW over +3%, continuing earlier cyber rotation; no fresh catalyst.",
+      "power_grid": "Reviewed Dec 29 American Buildout and Dec 30 coverage of NextEra California demand forecast concerns; contrasted with NRG contract already covered.",
+      "healthcare": "Reviewed RTT biotech updates, Cogent delay already covered, Newron financing and OneMedNet contract acceptance dated Dec 29.",
+      "international": "Focus Taiwan Taiex +0.78% with thin turnover; TSM ADR rebound; European and Asian market reports reviewed.",
+      "oil_shipping": "DTN 8:55 ET Brent $87.27, WTI $77.04; API +8.5M preliminary. Checked EIA release page and calendar, new actual not retrievable at sweep completion. UKMTO 281-26 third-party vehicle-carrier incident report, not verified physical crude loss; reviewed Jazan and Hormuz updates.",
+      "macro_markets": "Chicago PMI 53.9 vs 57.4; Yahoo opening indexes and 10-year 5.08%, Fed minutes due 2 PM."
     },
     "items": [
       {
-        "id": "scout-20261230-0930-oracle-broadcom-vendor-credit",
-        "observed_at": "2026-12-30T09:31:07-05:00",
-        "title": "Oracle-Broadcom $15.7B supplier financing link reported; filings match",
-        "summary": "The Information identified Broadcom as Oracle's reported lender for OpenAI custom inference chips. Separate filings disclose matching $15.7 billion secured facilities with draw availability through March 2029, but neither names the counterparty. Oracle reported no outstanding draws as of November 30. Broadcom was $403.40 (+1.36%) in a delayed 8:48 AM ET report.",
+        "id": "scout-20261230-1030-chicago-pmi-slowdown",
+        "observed_at": "2026-12-30T10:30:35-05:00",
+        "title": "Chicago business activity slows sharply, production contracts",
+        "summary": "The December Chicago Business Barometer fell to 53.9 from November's 57.4, below surveyed expectations of approximately 56. The 9:45 AM ET release still indicates expansion, but production fell into contraction. New orders remained above neutral and the prices-paid measure eased 11 points. The 10-year Treasury yield was reported near 5.08% at the stock market open.",
         "tickers": [
-          "AVGO",
-          "ORCL",
-          "NVDA"
+          "XLI",
+          "SPY"
         ],
         "sectors": [
-          "AI infrastructure",
-          "Semiconductors",
-          "Credit"
+          "Industrials",
+          "Macro"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Facility",
-            "value": "Up to $15.7B; Oracle disclosed 5.5% fixed rate, five-year tranche maturity."
+            "label": "Headline",
+            "value": "53.9 vs 57.4 prior; above 50."
           },
           {
-            "label": "Premarket",
-            "value": "AVGO $403.40 (+1.36%) in delayed 8:48 AM ET report."
+            "label": "Production",
+            "value": "Down 13.1 points, back in contraction (RTTNews)."
           },
           {
-            "label": "Evidence boundary",
-            "value": "Matching filings corroborate terms, not named counterparty or chip allocation. Reuters could not independently verify the report."
+            "label": "Prices paid",
+            "value": "Down 11 points, lowest since March (WSJ)."
           }
         ],
-        "key_finding": "Vendor financing can support custom silicon adoption but transfers credit and utilization risk to suppliers. Monitor actual draws, equipment delivery, customer concentration and cash conversion; the commitment is not booked revenue.",
+        "key_finding": "Regional activity remains expansionary but production weakness is a caution for industrial demand. Lower price pressure may temper rate concerns; watch national ISM data, new orders and today's Fed minutes. A regional survey alone is not a national recession signal.",
         "sources": [
           {
-            "title": "Oracle 10-Q",
-            "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+            "title": "Wall Street Journal release coverage",
+            "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92"
           },
           {
-            "title": "The Information original report",
-            "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+            "title": "Investing.com 9:46 ET release",
+            "url": "https://www.investing.com/news/economic-indicators/chicago-pmi-falls-short-of-expectations-indicating-slower-growth-93CH-5107483"
           },
           {
-            "title": "Reuters report",
-            "url": "https://uk.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24"
+            "title": "RTTNews production detail",
+            "url": "https://www.rttnews.com/3726132/chicago-business-barometer-drops-much-more-than-expected-in-december.aspx"
           },
           {
-            "title": "Trade Ideas snapshot",
-            "url": "https://www.trade-ideas.com/stock-info/AVGO/"
+            "title": "Yahoo market opening report",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261230-0930-cogent-fda-extension",
-        "observed_at": "2026-12-30T09:31:07-05:00",
-        "title": "Cogent FDA action date formally extended to March 30",
-        "summary": "Cogent's 8:30 AM ET filing states FDA extended bezuclastinib's nonadvanced systemic mastocytosis review by three months to establish a risk-management program. The company anticipated an extension December 7 after FDA identified potential severe liver injury concerns. StreetInsider's 8:32 AM report displayed $25.82 unchanged; a material regular-session reaction is not yet established.",
+        "id": "scout-20261230-1030-california-grid-forecast",
+        "observed_at": "2026-12-30T10:30:35-05:00",
+        "title": "NextEra challenges lower California power demand forecast",
+        "summary": "December 29 American Buildout reporting, followed by December 30 coverage, describes NextEra subsidiaries' December 28 filing warning California's reduced demand assumptions could delay needed power and transmission projects. The revised 2032 maximum-demand estimate is reportedly 7.6% below the 2024 forecast, while data-center applications have grown. The forecast is not a final procurement decision.",
         "tickers": [
-          "COGT"
+          "NEE"
         ],
         "sectors": [
-          "Healthcare",
-          "Biotechnology"
+          "Utilities",
+          "Power infrastructure",
+          "AI infrastructure"
         ],
         "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Revised target",
-            "value": "March 30, 2027 versus December 30, 2026."
+            "label": "Forecast",
+            "value": "2032 maximum demand estimated 7.6% below 2024 forecast, per reporting."
           },
           {
-            "label": "Risk",
-            "value": "REMS program required; liver safety and monitoring concerns."
-          },
-          {
-            "label": "Indicative quote",
-            "value": "8:32 AM ET StreetInsider page $25.82 unchanged; quote timing not independently verified."
+            "label": "Next dates",
+            "value": "Final forecast January 8; vote January 20, 2027."
           }
         ],
-        "key_finding": "The anticipated delay is now formal, not a rejection or an approval. Monitor REMS agreement, regulatory decision, commercial readiness and cash runway.",
+        "key_finding": "Data-center inquiries are not firm load. Distinguish signed contracts from speculative requests when assessing grid capital spending; monitor final California forecasts, committed demand and procurement decisions. NextEra has a commercial interest in the forecast.",
         "sources": [
           {
-            "title": "Cogent 8-K filing mirror",
-            "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html"
+            "title": "American Buildout original reporting",
+            "url": "https://americanbuildout.com/with-data-center-growth-looming-nextera-warns-californias-lower-power-forecast-could-delay-needed-projects/"
           },
           {
-            "title": "Cogent December 7 update",
-            "url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-update-ongoing-review"
-          },
-          {
-            "title": "StreetInsider filing report",
-            "url": "https://www.streetinsider.com/Corporate%2BNews/FDA%2Bextends%2BCogent%2BBiosciences%2Bdrug%2Breview%2Bdeadline%2Bby%2Bthree%2Bmonths/27525390.html"
+            "title": "December 30 follow-up (same originating reporting)",
+            "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/nextera-energy-stock-flags-california-power-forecast-risk/70711665"
           }
         ],
         "status": "new",
