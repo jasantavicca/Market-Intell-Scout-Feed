@@ -1,73 +1,65 @@
 {
-  "base": "33e68abc8d732567b25331ac5a595b322e5dd234",
+  "base": "7a677047a1c69fe8bbe0f04db3a8fc087e3f5299",
   "sweep": {
-    "slot": "2026-12-30T17:30:00-05:00",
+    "slot": "2026-12-30T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T17:30:01-05:00",
-    "completed_at": "2026-12-30T17:30:13-05:00",
+    "started_at": "2026-12-30T18:30:04-05:00",
+    "completed_at": "2026-12-30T18:30:25-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP closing report: Nvidia down 2.5%; reviewed chip export restrictions and AI financing concerns; no incremental verified catalyst.",
-      "software_networking": "Reviewed closing cyber relative strength and AI security reports; no independent new event beyond earlier coverage.",
-      "power_grid": "Reviewed NRG Texas 1.2 GW project and 15-year PPA, already announced this morning; no new project milestone.",
-      "healthcare": "Moderna issuer quote shows +2.46% close; reviewed Abbott and earlier litigation reports; no new material catalyst.",
-      "international": "Reviewed BNY and AP Asia close: Nikkei +0.5%, Hang Seng +1%, Kospi -1.2%; European resilience already covered.",
-      "oil_shipping": "Reviewed Reuters settlements, UKMTO incident reporting, DTN inventory/refinery update and rig counts; no incremental verified physical supply loss; fresh freight, sanctions, pipeline and slower indicator updates not established.",
-      "macro_markets": "Reviewed AP and independent close data, Fed minutes coverage, Treasury yield and volatility reporting; retry prior skipped closing-market finding with alternate sources."
+      "semiconductors_ai": "Checked December 30 market close and chip equipment reporting, including SK Hynix ASML order and Nvidia weakness; no distinct new catalyst identified.",
+      "software_networking": "Rechecked cybersecurity relative strength, reported incidents and software/AI headlines; earlier catalysts remain in view.",
+      "power_grid": "Reviewed NRG 1.2 GW Texas generation announcement, project economics and financing risk; previously reported catalyst.",
+      "healthcare": "Reviewed Anavex December 29 release, SEC annual report, independent market reporting and December 30 intraday quotes; new clinical-risk finding.",
+      "international": "Reviewed BNY Asia market recap, Reuters and Korean final-session reports; Japan and Hong Kong higher, Korea lower; no additional material catalyst.",
+      "oil_shipping": "Rechecked UKMTO and MARAD alerts, December 29 tanker incident and December 30 vehicle carrier report, freight stress, EIA/API inventories, refinery and SPR figures, rig counts and slower IEA outlook; no new quantified physical crude loss, no fresh OFAC/CFTC change verified.",
+      "macro_markets": "Reviewed Reuters global close, AP US closing figures, Fed minutes coverage and Treasury yields; no distinct new catalyst beyond prior closing item."
     },
     "items": [
       {
-        "id": "scout-20261230-1730-market-close",
-        "observed_at": "2026-12-30T17:30:13-05:00",
-        "title": "Broad US market losses persist at the close; small caps lag",
-        "summary": "December 30 closing reports show the S&P 500 down 0.84% to 7,331.44, Dow down 0.98% to 49,962.51 and Nasdaq down 0.83% to 24,729.82. Russell 2000 fell 1.53% to 2,645.17. AP reports broad selling led by technology and Nvidia down about 2.5%; cybersecurity remained a relative exception. This rechecks the earlier withheld closing finding with alternative sources.",
+        "id": "scout-20261230-1830-anavex-trial-pauses",
+        "observed_at": "2026-12-30T18:30:25-05:00",
+        "title": "Anavex slides after pediatric dosing setback pauses two planned trials",
+        "summary": "Anavex disclosed December 29 that FDA feedback on its proposed pediatric dose prompted pauses in planned Rett syndrome and Fragile X studies. Shares were $0.5955, down 16.5%, at 3:21 PM ET December 30 per Yahoo Finance. The annual report discloses no commercial revenue, $108.6 million cash at September 30 and a $21.5 million fiscal 2026 net loss. A current closing quote was not verified.",
         "tickers": [
-          "SPY",
-          "QQQ",
-          "IWM",
-          "NVDA"
+          "AVXL"
         ],
         "sectors": [
-          "Macro",
-          "Market breadth",
-          "Semiconductors"
+          "Healthcare",
+          "Biotechnology"
         ],
-        "evidence_grade": "confirmed",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "S&P 500",
-            "value": "7,331.44 (-0.84%)"
+            "label": "Intraday quote",
+            "value": "$0.5955 (-16.50%) at 3:21 PM ET December 30; not a closing quote."
           },
           {
-            "label": "Dow",
-            "value": "49,962.51 (-0.98%)"
+            "label": "Fiscal 2026 cash and equivalents",
+            "value": "$108.6M at September 30; management projects runway through fiscal 2028."
           },
           {
-            "label": "Nasdaq",
-            "value": "24,729.82 (-0.83%)"
-          },
-          {
-            "label": "Russell 2000",
-            "value": "2,645.17 (-1.53%)"
+            "label": "Clinical catalyst",
+            "value": "Rett Phase 3 and Fragile X Phase 2a startup paused pending FDA dosing alignment."
           }
         ],
-        "key_finding": "Small-cap underperformance and broad losses reinforce risk-off conditions following the Fed minutes. Holiday liquidity limits inference; monitor breadth, yields, and the next regular session. Cybersecurity relative strength does not establish durable rotation.",
+        "key_finding": "The price dislocation reflects material development risk, not demonstrated undervaluation. Monitor FDA dosing alignment, revised trial schedules, cash consumption and Alzheimer’s partnering progress; further delays could undermine the thesis.",
         "sources": [
           {
-            "title": "Portfolio Terminal closing data",
-            "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026"
+            "title": "Anavex official December 29 release",
+            "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
           },
           {
-            "title": "AP closing index recap via KIRO",
-            "url": "https://www.kiro7.com/news/business/how-major-us-stock/O2VNLJHOVIZD7FGOTOTP44DBFU/"
+            "title": "SEC annual report",
+            "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001575/e8143_10-k.htm"
           },
           {
-            "title": "Associated Press closing index recap",
-            "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+            "title": "Benzinga independent coverage",
+            "url": "https://www.benzinga.com/markets/equities/26/12/64496592/anavex-life-sciences-avxl-stock-drops-over-17-overnight-whats-going-on"
           },
           {
-            "title": "Motley Fool closing report",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+            "title": "Yahoo Finance intraday quote",
+            "url": "https://uk.finance.yahoo.com/quote/AVXL/history/"
           }
         ],
         "status": "new",
