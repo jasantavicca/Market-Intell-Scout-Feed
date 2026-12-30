@@ -1,159 +1,73 @@
 {
-  "base": "14f0ad0fd347c9fb9de0bcae8355079108d1e72d",
+  "base": "33e68abc8d732567b25331ac5a595b322e5dd234",
   "sweep": {
-    "slot": "2026-12-30T16:30:00-05:00",
+    "slot": "2026-12-30T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T16:30:04-05:00",
-    "completed_at": "2026-12-30T16:30:32-05:00",
+    "started_at": "2026-12-30T17:30:01-05:00",
+    "completed_at": "2026-12-30T17:30:13-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed December 30 AP and sector coverage of chip weakness, upcoming export restrictions and NVDA channel-demand reports; no independently verified fresh company disclosure beyond earlier findings.",
-      "software_networking": "Checked Yahoo intraday cybersecurity leadership, AP market report, Snap 8-K, company and state AG announcements; settlement is new to feed.",
-      "power_grid": "Reviewed NRG 8-K, WSJ and Yahoo reporting on signed Texas hyperscaler PPA, already covered; no additional material independently verified project announcement.",
-      "healthcare": "Checked December 30 FDA catalyst calendar and biotech news; Cogent previously covered, no further verified new public issuer decision.",
-      "international": "Reviewed BNY StreetAccount Asia close and Reuters global markets post-Fed; European rotation already published.",
-      "oil_shipping": "Checked Reuters and WSJ oil settlement, EIA inventory context, UKMTO warning 281-26 and reporting, queried MARAD/OFAC/DOE without finding new material corroborated action; rig count already covered; no additional physical crude loss verified.",
-      "macro_markets": "Reviewed AP and WSJ closing reports, breadth, rates, Fed minutes reaction and December 31 claims catalyst; updated closing data."
+      "semiconductors_ai": "AP closing report: Nvidia down 2.5%; reviewed chip export restrictions and AI financing concerns; no incremental verified catalyst.",
+      "software_networking": "Reviewed closing cyber relative strength and AI security reports; no independent new event beyond earlier coverage.",
+      "power_grid": "Reviewed NRG Texas 1.2 GW project and 15-year PPA, already announced this morning; no new project milestone.",
+      "healthcare": "Moderna issuer quote shows +2.46% close; reviewed Abbott and earlier litigation reports; no new material catalyst.",
+      "international": "Reviewed BNY and AP Asia close: Nikkei +0.5%, Hang Seng +1%, Kospi -1.2%; European resilience already covered.",
+      "oil_shipping": "Reviewed Reuters settlements, UKMTO incident reporting, DTN inventory/refinery update and rig counts; no incremental verified physical supply loss; fresh freight, sanctions, pipeline and slower indicator updates not established.",
+      "macro_markets": "Reviewed AP and independent close data, Fed minutes coverage, Treasury yield and volatility reporting; retry prior skipped closing-market finding with alternate sources."
     },
     "items": [
       {
-        "id": "scout-20261230-1630-oil-settlement",
-        "observed_at": "2026-12-30T16:30:32-05:00",
-        "title": "Crude settles sharply lower despite maritime risks",
-        "summary": "Reuters and WSJ reported December 30 settlements of $76.36 for WTI (-3.26%) and $87.03 for Brent (-2.62%). EIA's 5 million barrel inventory build outweighed shipping concerns. UKMTO reported a vehicle carrier incident near Fujairah; additional physical crude supply loss remains unverified.",
-        "tickers": [
-          "USO",
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil",
-          "Energy"
-        ],
-        "evidence_grade": "confirmed",
-        "observations": [
-          {
-            "label": "WTI settlement",
-            "value": "$76.36, -3.26%"
-          },
-          {
-            "label": "Brent settlement",
-            "value": "$87.03, -2.62%"
-          },
-          {
-            "label": "Inventory",
-            "value": "428.3M barrels, +5M weekly"
-          }
-        ],
-        "key_finding": "Closing prices reinforce the supply and inventory pressure identified earlier. Watch actual export flows, tanker freight and insurance, and subsequent inventories; holiday liquidity can magnify moves.",
-        "sources": [
-          {
-            "title": "Reuters settlement report",
-            "url": "https://live.euronext.com/en/financial-news/oil-down-3-us-inventories-rise-prices-still-sharply-year"
-          },
-          {
-            "title": "WSJ independent settlement report",
-            "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e"
-          },
-          {
-            "title": "Reuters syndicated settlement report",
-            "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261230-1630-market-close",
-        "observed_at": "2026-12-30T16:30:32-05:00",
-        "title": "US stocks close lower for third straight session; broad weakness persists",
-        "summary": "The December 30 session ended with the S&P 500 down 0.84%, Nasdaq down 0.83%, and Dow down 0.98% according to WSJ. AP independently reported rounded declines and approximately 86% of S&P 500 stocks lower. Cybersecurity remained a relative bright spot as technology weakened.",
+        "id": "scout-20261230-1730-market-close",
+        "observed_at": "2026-12-30T17:30:13-05:00",
+        "title": "Broad US market losses persist at the close; small caps lag",
+        "summary": "December 30 closing reports show the S&P 500 down 0.84% to 7,331.44, Dow down 0.98% to 49,962.51 and Nasdaq down 0.83% to 24,729.82. Russell 2000 fell 1.53% to 2,645.17. AP reports broad selling led by technology and Nvidia down about 2.5%; cybersecurity remained a relative exception. This rechecks the earlier withheld closing finding with alternative sources.",
         "tickers": [
           "SPY",
           "QQQ",
-          "DIA"
+          "IWM",
+          "NVDA"
         ],
         "sectors": [
           "Macro",
-          "Market breadth"
+          "Market breadth",
+          "Semiconductors"
         ],
         "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "S&P 500 close",
-            "value": "7,331.44 (-0.84%) per WSJ"
+            "label": "S&P 500",
+            "value": "7,331.44 (-0.84%)"
           },
           {
-            "label": "Nasdaq close",
-            "value": "24,729.82 (-0.83%) per WSJ"
+            "label": "Dow",
+            "value": "49,962.51 (-0.98%)"
           },
           {
-            "label": "Dow close",
-            "value": "49,962.51 (-0.98%) per WSJ"
+            "label": "Nasdaq",
+            "value": "24,729.82 (-0.83%)"
           },
           {
-            "label": "Breadth",
-            "value": "About 86% of S&P 500 constituents lower per AP"
+            "label": "Russell 2000",
+            "value": "2,645.17 (-1.53%)"
           }
         ],
-        "key_finding": "Broad selling despite some easing in shorter Treasury yields suggests more than a single-name AI correction. Thin holiday trading limits inference; monitor December 31 jobless claims, January breadth and rate expectations.",
+        "key_finding": "Small-cap underperformance and broad losses reinforce risk-off conditions following the Fed minutes. Holiday liquidity limits inference; monitor breadth, yields, and the next regular session. Cybersecurity relative strength does not establish durable rotation.",
         "sources": [
           {
-            "title": "AP closing coverage",
-            "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad"
+            "title": "Portfolio Terminal closing data",
+            "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026"
           },
           {
-            "title": "WSJ closing report",
-            "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261230-1630-snap-settlement",
-        "observed_at": "2026-12-30T16:30:32-05:00",
-        "title": "Snap discloses $350M expected teen-safety settlement",
-        "summary": "Snap's December 30 8-K and state attorney general announcements confirm a settlement framework with up to $500 million in payments. Snap expects approximately $350 million for current participants over eight years and a Q4 legal charge excluded from adjusted EBITDA; November guidance remains unchanged. Shares were up 1.79% at 2:29 PM ET.",
-        "tickers": [
-          "SNAP"
-        ],
-        "sectors": [
-          "Software",
-          "Social media"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Expected payments",
-            "value": "Approximately $350M over eight years; up to $500M"
+            "title": "AP closing index recap via KIRO",
+            "url": "https://www.kiro7.com/news/business/how-major-us-stock/O2VNLJHOVIZD7FGOTOTP44DBFU/"
           },
           {
-            "label": "Intraday quote",
-            "value": "$5.68 (+1.79%) at 2:29 PM ET per Stock Analysis"
+            "title": "Associated Press closing index recap",
+            "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
           },
           {
-            "label": "Guidance",
-            "value": "Unchanged per company; court approval required"
-          }
-        ],
-        "key_finding": "The defined legal payment schedule reduces some uncertainty but new teen-use restrictions may affect engagement and advertising. Monitor court approvals, accrual, actual cash payments and revenue trends.",
-        "sources": [
-          {
-            "title": "SEC 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
-          },
-          {
-            "title": "Snap newsroom",
-            "url": "https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat?lang=en-US"
-          },
-          {
-            "title": "Connecticut attorney general",
-            "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-national-settlement-with-snapchat"
-          },
-          {
-            "title": "Stock Analysis intraday quote",
-            "url": "https://stockanalysis.com/stocks/snap/history/"
+            "title": "Motley Fool closing report",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
           }
         ],
         "status": "new",
