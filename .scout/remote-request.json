@@ -1,65 +1,107 @@
 {
-  "base": "02b899707f1ab04a66ed5ac5c46cdc18cc198f0b",
+  "base": "4b13ad6cdca616bb46614a0ec4f507fa1c9cd9e6",
   "sweep": {
-    "slot": "2026-12-29T19:30:00-05:00",
+    "slot": "2026-12-29T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-29T19:34:57-05:00",
-    "completed_at": "2026-12-29T19:35:28-05:00",
+    "started_at": "2026-12-29T20:30:03-05:00",
+    "completed_at": "2026-12-29T20:30:21-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters/AP closing tech weakness and 6:20 PM Motley Fool recap; Market Chameleon 6:35 PM NVDA/SNDK after-hours losses; memory pricing already covered.",
-      "software_networking": "IBD closing cybersecurity relative strength and after-hours Market Chameleon scan; no independently verified new software catalyst.",
-      "power_grid": "PJM December 29 planning review; regional capacity shortfall reporting and SEI after-hours decline without verified fresh catalyst.",
-      "healthcare": "Anavex after-close issuer release, SEC 10-K and call reporting; VERAXA F-1 revisited without new reachable alternative established; Moderna already covered.",
-      "international": "BNY StreetAccount December 29 Asia recap and WSJ closing rare-earth moves; no confirmed new export restrictions.",
-      "oil_shipping": "Reuters oil updates, DTN physical flow and freight commentary, UKMTO 278-26, API estimate and EIA pending confirmation; no additional verified supply loss or new sanctions/SPR action located.",
-      "macro_markets": "AP and RTT closing levels, WSJ Treasury auction and rates, Fed minutes pending December 30; no new material macro catalyst."
+      "semiconductors_ai": "Checked after-hours NVDA and INTC and closing semiconductor weakness; memory pricing already published at 18:30.",
+      "software_networking": "Checked closing Fortinet, Rubrik, cybersecurity ETFs and Arista; relative strength and Alphabet disclosure previously covered.",
+      "power_grid": "Checked December 29 PJM regional reports reiterating 16.3 GW shortfall and after-hours Solaris weakness; no new verified catalyst.",
+      "healthcare": "Checked Anavex, Beam, Immix and GRAIL after-hours movements; no material new corroborated catalyst beyond prior Anavex finding.",
+      "international": "Checked BNY Asian recap and Dow Jones: Nikkei +1.35%, Kospi +1.9%, Hang Seng +0.5%, India weaker; no distinct new catalyst.",
+      "oil_shipping": "Checked UKMTO and Gulf shipping updates, Brent/WTI reports, API inventory, upcoming EIA; new warning 279-26, no additional verified physical export loss.",
+      "macro_markets": "Checked AP/WSJ closing indexes and breadth, Treasury auction and yields, after-hours movers and upcoming Fed minutes; Compower filing identified."
     },
     "items": [
       {
-        "id": "scout-20261229-1930-anavex-trial-pauses",
-        "observed_at": "2026-12-29T19:35:28-05:00",
-        "title": "Anavex pauses two clinical trial startups pending FDA dosing alignment",
-        "summary": "Anavex's December 29 annual results disclosed paused Rett syndrome Phase 3 and Fragile X Phase 2a study startups pending FDA pediatric dosing alignment. Investing.com reported shares at $0.673 after hours, down 5.64% from its reported close; MarketBeat reported a larger decline at 5:50 PM ET. Management estimates $108.6 million cash can support planned operations through fiscal 2028.",
+        "id": "scout-20261229-2030-hormuz-inbound-tanker",
+        "observed_at": "2026-12-29T20:30:21-05:00",
+        "title": "Fresh Hormuz tanker strike adds to maritime risk",
+        "summary": "UKMTO warning 279-26 reports another tanker struck during an inbound Strait of Hormuz transit on December 29. Crew are reported safe and no environmental impact has been reported. The incident adds to previously reported strikes, but no additional physical oil export loss has been verified. Earlier December 29 settlements were lower; the preliminary API inventory build is a separate bearish indicator.",
         "tickers": [
-          "AVXL"
+          "XLE",
+          "XOP",
+          "USO"
         ],
         "sectors": [
-          "Healthcare",
-          "Biotechnology"
+          "Oil and energy",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Maritime warning",
+            "value": "UKMTO 279-26; December 29; crew reported safe, no reported environmental impact."
+          },
+          {
+            "label": "Physical supply",
+            "value": "Additional export loss not verified; monitor actual flows and insurance."
+          },
+          {
+            "label": "Next data",
+            "value": "December 30 EIA weekly petroleum inventory report."
+          }
+        ],
+        "key_finding": "Rising maritime risk is a leading indicator, not evidence of actual additional supply loss. Monitor physical cargo flows, freight and insurance, and confirmed inventory changes.",
+        "sources": [
+          {
+            "title": "Gulf News report citing UKMTO",
+            "url": "https://gulfnews.com/amp/story/business%2Fenergy%2Fanother-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+          },
+          {
+            "title": "Defcon Level report quoting UKMTO warning",
+            "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+          },
+          {
+            "title": "Middle East Eye report citing UKMTO",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261229-2030-compower-listing",
+        "observed_at": "2026-12-29T20:30:21-05:00",
+        "title": "Compower jumps after Nasdaq listing compliance restored",
+        "summary": "Compower (formerly Singularity Future Technology) filed an 8-K December 29 confirming that Nasdaq had closed its minimum bid-price delisting matter after restoring compliance December 28. After-hours snapshots ranged from +18.4% at 6:57 PM ET to +22.86% at 7:11 PM ET. The company previously executed a reverse split; continued listing does not establish operating strength.",
+        "tickers": [
+          "SGLY"
+        ],
+        "sectors": [
+          "Emerging companies"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Reported extended-hours snapshots",
-            "value": "Investing.com -5.64%; MarketBeat -7.46% at 5:50 PM ET; indicative, not synchronized."
+            "label": "Listing catalyst",
+            "value": "Nasdaq minimum-bid compliance restored; January 5 hearing canceled."
           },
           {
-            "label": "Fiscal 2026 financials",
-            "value": "Cash $108.6M; net loss $21.5M; no commercial revenue."
-          },
-          {
-            "label": "Development status",
-            "value": "Rett Phase 3 and Fragile X Phase 2a startups paused."
+            "label": "After-hours price snapshots",
+            "value": "MarketChameleon +18.4% at 6:57 PM ET; InsiderFinance +22.86% at 7:11 PM ET ($7.63). Indicative, not synchronized."
           }
         ],
-        "key_finding": "Cash runway does not eliminate clinical or regulatory risk. Monitor FDA pediatric dosing alignment, trial restart, Alzheimer’s partnership funding and cash consumption.",
+        "key_finding": "Listing relief can drive a speculative repricing in a small float. Monitor liquidity, audited financials, capital structure and operating cash flow; no fundamental recovery established.",
         "sources": [
           {
-            "title": "Anavex fiscal 2026 results",
-            "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
+            "title": "SEC December 29 Form 8-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/1422892/000121390026133577/ea0316903-8k_compower.htm"
           },
           {
-            "title": "SEC annual report",
-            "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001575/e8143_10-k.htm"
+            "title": "Stock Titan filing mirror",
+            "url": "https://www.stocktitan.net/sec-filings/SGLY/8-k-singularity-future-technology-ltd-reports-material-event-02f4b50b72a1.html"
           },
           {
-            "title": "Investing.com earnings call report",
-            "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-anavex-life-sciences-shares-fall-after-q4-2026-update-93CH-5054459"
+            "title": "MarketChameleon after-hours snapshot",
+            "url": "https://marketchameleon.com/Reports/AfterHoursTrading/"
           },
           {
-            "title": "MarketBeat extended-hours snapshot",
-            "url": "https://www.marketbeat.com/earnings/reports/2026-12-29-anavex-life-sciences-corp-stock/"
+            "title": "InsiderFinance after-hours snapshot",
+            "url": "https://www.insiderfinance.io/after-hours-movers"
           }
         ],
         "status": "new",
