@@ -1,8 +1,96 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T09:31:07-05:00",
-  "as_of_et": "December 30, 2026 at 09:31 AM UTC-05:00",
+  "generated_at": "2026-12-30T10:30:35-05:00",
+  "as_of_et": "December 30, 2026 at 10:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261230-1030-chicago-pmi-slowdown",
+      "observed_at": "2026-12-30T10:30:35-05:00",
+      "title": "Chicago business activity slows sharply, production contracts",
+      "summary": "The December Chicago Business Barometer fell to 53.9 from November's 57.4, below surveyed expectations of approximately 56. The 9:45 AM ET release still indicates expansion, but production fell into contraction. New orders remained above neutral and the prices-paid measure eased 11 points. The 10-year Treasury yield was reported near 5.08% at the stock market open.",
+      "tickers": [
+        "XLI",
+        "SPY"
+      ],
+      "sectors": [
+        "Industrials",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Headline",
+          "value": "53.9 vs 57.4 prior; above 50."
+        },
+        {
+          "label": "Production",
+          "value": "Down 13.1 points, back in contraction (RTTNews)."
+        },
+        {
+          "label": "Prices paid",
+          "value": "Down 11 points, lowest since March (WSJ)."
+        }
+      ],
+      "key_finding": "Regional activity remains expansionary but production weakness is a caution for industrial demand. Lower price pressure may temper rate concerns; watch national ISM data, new orders and today's Fed minutes. A regional survey alone is not a national recession signal.",
+      "sources": [
+        {
+          "title": "Wall Street Journal release coverage",
+          "url": "https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92"
+        },
+        {
+          "title": "Investing.com 9:46 ET release",
+          "url": "https://www.investing.com/news/economic-indicators/chicago-pmi-falls-short-of-expectations-indicating-slower-growth-93CH-5107483"
+        },
+        {
+          "title": "RTTNews production detail",
+          "url": "https://www.rttnews.com/3726132/chicago-business-barometer-drops-much-more-than-expected-in-december.aspx"
+        },
+        {
+          "title": "Yahoo market opening report",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261230-1030-california-grid-forecast",
+      "observed_at": "2026-12-30T10:30:35-05:00",
+      "title": "NextEra challenges lower California power demand forecast",
+      "summary": "December 29 American Buildout reporting, followed by December 30 coverage, describes NextEra subsidiaries' December 28 filing warning California's reduced demand assumptions could delay needed power and transmission projects. The revised 2032 maximum-demand estimate is reportedly 7.6% below the 2024 forecast, while data-center applications have grown. The forecast is not a final procurement decision.",
+      "tickers": [
+        "NEE"
+      ],
+      "sectors": [
+        "Utilities",
+        "Power infrastructure",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Forecast",
+          "value": "2032 maximum demand estimated 7.6% below 2024 forecast, per reporting."
+        },
+        {
+          "label": "Next dates",
+          "value": "Final forecast January 8; vote January 20, 2027."
+        }
+      ],
+      "key_finding": "Data-center inquiries are not firm load. Distinguish signed contracts from speculative requests when assessing grid capital spending; monitor final California forecasts, committed demand and procurement decisions. NextEra has a commercial interest in the forecast.",
+      "sources": [
+        {
+          "title": "American Buildout original reporting",
+          "url": "https://americanbuildout.com/with-data-center-growth-looming-nextera-warns-californias-lower-power-forecast-could-delay-needed-projects/"
+        },
+        {
+          "title": "December 30 follow-up (same originating reporting)",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/nextera-energy-stock-flags-california-power-forecast-risk/70711665"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-0930-oracle-broadcom-vendor-credit",
       "observed_at": "2026-12-30T09:31:07-05:00",
@@ -150,115 +238,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-0830-asml-sk-hynix-duv",
-      "observed_at": "2026-12-30T08:30:29-05:00",
-      "title": "SK hynix discloses estimated €6.53B ASML DUV equipment purchase",
-      "summary": "SK hynix's December 30 regulatory filing outlines a €6.53 billion estimated purchase of ASML deep-ultraviolet scanners and associated equipment, installation and modifications, with final delivery targeted by December 2028. Payments are expected as tools arrive. StockTitan reported ASML up 0.83% at 6:25 AM ET and SKHY up 1.13% at 6:45 AM ET, despite Korean memory-stock weakness earlier.",
-      "tickers": [
-        "ASML",
-        "SKHY",
-        "MU"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "Memory",
-        "Semiconductor equipment"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Estimated acquisition",
-          "value": "€6.53B; KRW 9.313T, or 5.3% of SK hynix's year-end 2025 total assets."
-        },
-        {
-          "label": "Timeline",
-          "value": "Two years; final unit expected December 31, 2028; terms subject to change."
-        },
-        {
-          "label": "Indicative premarket",
-          "value": "ASML +0.83% at 6:25 ET; SKHY +1.13% at 6:45 ET."
-        }
-      ],
-      "key_finding": "The equipment commitment supports multi-year memory manufacturing investment despite near-term pricing concerns. It is not all immediate ASML revenue or exclusively AI-memory capacity. Monitor delivery, order recognition, memory pricing and oversupply risk.",
-      "sources": [
-        {
-          "title": "SK hynix SEC 6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
-        },
-        {
-          "title": "Reuters equipment report",
-          "url": "https://www.marketscreener.com/news/south-korea-s-sk-hynix-to-buy-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8ff721"
-        },
-        {
-          "title": "StockTitan premarket snapshots",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
-        },
-        {
-          "title": "Filing mirror",
-          "url": "https://www.stocktitan.net/sec-filings/SKHY/6-k-sk-hynix-inc-current-report-foreign-issuer-392ced4a15a5.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261230-0730-red-sea-refinery-risk",
-      "observed_at": "2026-12-30T07:35:04-05:00",
-      "title": "Red Sea refinery tanker incident extends shipping risk as crude falls",
-      "summary": "UKMTO warning 280-26 reports a tanker incident at Saudi Arabia’s Jazan refinery; crew are reported safe and no environmental impact identified. Reuters reports the refinery has 400,000 barrels per day of processing capacity, but no incremental output loss is verified. Invezz reported Brent at $88.12 and WTI at $77.92 at 4:25 AM ET, down 1.40% and 1.28%, respectively, ahead of the EIA inventory report.",
-      "tickers": [
-        "XLE",
-        "XOP",
-        "USO"
-      ],
-      "sectors": [
-        "Oil and energy",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Maritime warning",
-          "value": "UKMTO 280-26, December 30; no verified incremental refinery output loss."
-        },
-        {
-          "label": "Crude snapshot",
-          "value": "4:25 AM ET: Brent $88.12 (-1.40%); WTI $77.92 (-1.28%)."
-        },
-        {
-          "label": "Next catalyst",
-          "value": "EIA weekly petroleum report, 10:30 AM ET."
-        }
-      ],
-      "key_finding": "Risk is extending beyond Hormuz, but inventory pressure and continuing physical flows may outweigh headlines. Monitor refinery operating status, actual exports, freight and official stock data.",
-      "sources": [
-        {
-          "title": "Reuters Jazan refinery report",
-          "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
-        },
-        {
-          "title": "Invezz crude market snapshot",
-          "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
-        },
-        {
-          "title": "EIA release schedule",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
-        },
-        {
-          "title": "Reuters refinery capacity context",
-          "url": "https://theedgemalaysia.com/node/831382"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T09:31:07-05:00",
+  "last_checked_at": "2026-12-30T10:30:35-05:00",
   "last_check_status": "new_findings"
 }

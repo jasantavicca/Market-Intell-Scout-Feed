@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "slot": "2026-12-30T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "af0fe7a1ec5444b6a2deb38895be289b",
+  "started_at": "2026-12-30T10:30:02-05:00",
+  "completed_at": "2026-12-30T10:30:35-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "59771b0d75c5a4e2e4c0df536063927dec5fea41",
+  "feed_blob_sha": "3e78c6804b64548413a266c4054135105ad22db2",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261230-1030-chicago-pmi-slowdown",
+      "url": "https://www.rttnews.com/3726132/chicago-business-barometer-drops-much-more-than-expected-in-december.aspx",
+      "final_url": "https://www.rttnews.com/3726132/chicago-business-barometer-drops-much-more-than-expected-in-december.aspx",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261230-1030-california-grid-forecast",
+      "url": "https://americanbuildout.com/with-data-center-growth-looming-nextera-warns-californias-lower-power-forecast-could-delay-needed-projects/",
+      "final_url": "https://americanbuildout.com/with-data-center-growth-looming-nextera-warns-californias-lower-power-forecast-could-delay-needed-projects/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
