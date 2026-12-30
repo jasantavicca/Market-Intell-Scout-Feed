@@ -1,114 +1,119 @@
 {
-  "base": "312b61ee988d592dbcd418fa277970056cb1684d",
+  "base": "eaf051dcf60b3b8df4c7f3719b89eb4a523aaef3",
   "sweep": {
-    "slot": "2026-12-30T07:30:00-05:00",
+    "slot": "2026-12-30T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T07:34:09-05:00",
-    "completed_at": "2026-12-30T07:35:04-05:00",
+    "started_at": "2026-12-30T08:30:02-05:00",
+    "completed_at": "2026-12-30T08:30:29-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Reuters/AP on China export restrictions and Seoul Economic Daily on Samsung and SK hynix premarket weakness; yesterday's memory pricing finding remains relevant.",
-      "software_networking": "Checked Reuters 6:15 AM premarket report and independent quote snapshots; cybersecurity strength broadens.",
-      "power_grid": "Checked December 30 PJM coverage of capacity shortfall and new generation; no distinct material catalyst beyond earlier auction finding.",
-      "healthcare": "Checked 6:30 AM biotech movers and FDA calendar including Cogent possible extension; no new verified catalyst for the movers.",
-      "international": "Checked AP and Reuters Asian markets, Korea chip weakness, China EV subsidies and India session reversal.",
-      "oil_shipping": "Checked Reuters Jazan tanker report, MARAD active advisories, API build, EIA release schedule, Brent/WTI and WSJ physical-flow/IEA outlook; no verified incremental refinery output loss.",
-      "macro_markets": "Checked Reuters premarket futures, Treasury yields, breadth and Fed minutes timing; year-end thin liquidity."
+      "semiconductors_ai": "Checked SK hynix SEC 6-K, Reuters equipment acquisition and 6:25/6:45 ET premarket snapshots; new ASML order finding.",
+      "software_networking": "Checked Reuters, StockTitan and 7:57 ET premarket quotes; cybersecurity strength persists, already published at 07:30; optical networking also firmer.",
+      "power_grid": "Checked NRG SEC 8-K and exhibit, prior ERCOT project release and 7:57 ET indicative quote; signed PPA is a distinct catalyst.",
+      "healthcare": "Checked RTTNews morning biotech updates, Cogent FDA date and potential extension, OneMedNet December 29 announcement and December 30 follow-up; no new sufficiently distinct material catalyst.",
+      "international": "Checked Reuters/AP Asian markets, European trading and Korean chip weakness; SK hynix equipment deal is the material new cross-border catalyst.",
+      "oil_shipping": "Checked Reuters oil updates, UKMTO warning 280-26 search result, MARAD active advisories, EIA schedule; crude remains lower, no new verified physical-flow loss.",
+      "macro_markets": "Checked Reuters futures, delayed market quotes, Fed official calendar and BLS/NY Fed schedule; EIA 10:30 ET and Fed minutes 14:00 ET pending."
     },
     "items": [
       {
-        "id": "scout-20261230-0730-red-sea-refinery-risk",
-        "observed_at": "2026-12-30T07:35:04-05:00",
-        "title": "Red Sea refinery tanker incident extends shipping risk as crude falls",
-        "summary": "UKMTO warning 280-26 reports a tanker incident at Saudi Arabia’s Jazan refinery; crew are reported safe and no environmental impact identified. Reuters reports the refinery has 400,000 barrels per day of processing capacity, but no incremental output loss is verified. Invezz reported Brent at $88.12 and WTI at $77.92 at 4:25 AM ET, down 1.40% and 1.28%, respectively, ahead of the EIA inventory report.",
+        "id": "scout-20261230-0830-nrg-hyperscaler-ppa",
+        "observed_at": "2026-12-30T08:30:29-05:00",
+        "title": "NRG signs 15-year hyperscaler power agreement for Texas project",
+        "summary": "NRG disclosed a signed long-term power purchase agreement supporting about 1 GW of data-center demand and a planned 1.2 GW gas plant. The previously announced $3.2 billion project targets first operation in late 2029 and full capacity in early 2030; financial expectations are unchanged. Intraday Markets showed NRG up 2.69% at $110.50 in its 7:57 AM ET delayed premarket snapshot.",
         "tickers": [
-          "XLE",
-          "XOP",
-          "USO"
+          "NRG",
+          "GEV"
         ],
         "sectors": [
-          "Oil and energy",
-          "Shipping"
+          "Power infrastructure",
+          "Utilities",
+          "AI infrastructure"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Maritime warning",
-            "value": "UKMTO 280-26, December 30; no verified incremental refinery output loss."
+            "label": "Project",
+            "value": "1.2 GW generation; about 1 GW contracted load; 15-year earnings support."
           },
           {
-            "label": "Crude snapshot",
-            "value": "4:25 AM ET: Brent $88.12 (-1.40%); WTI $77.92 (-1.28%)."
+            "label": "Company projections",
+            "value": "$500M annual adjusted EBITDA and $375M annual free cash flow before growth investments at full operation; $3.2B investment."
           },
           {
-            "label": "Next catalyst",
-            "value": "EIA weekly petroleum report, 10:30 AM ET."
+            "label": "Premarket",
+            "value": "7:57 AM ET report: $110.50, +2.69%; delayed."
           }
         ],
-        "key_finding": "Risk is extending beyond Hormuz, but inventory pressure and continuing physical flows may outweigh headlines. Monitor refinery operating status, actual exports, freight and official stock data.",
+        "key_finding": "A signed contract reduces commercial uncertainty for a previously announced project; it is not immediate earnings or a raised forecast. Monitor permits, tax agreements, financing, equipment delivery and 2029–30 execution.",
         "sources": [
           {
-            "title": "Reuters Jazan refinery report",
-            "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
+            "title": "NRG SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm"
           },
           {
-            "title": "Invezz crude market snapshot",
-            "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
+            "title": "NRG 8-K mirror",
+            "url": "https://www.stocktitan.net/sec-filings/NRG/8-k-nrg-energy-inc-reports-material-event-f6f43eb5f247.html"
           },
           {
-            "title": "EIA release schedule",
-            "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            "title": "Delayed premarket quotes",
+            "url": "https://intradaymarkets.com/premarket"
           },
           {
-            "title": "Reuters refinery capacity context",
-            "url": "https://theedgemalaysia.com/node/831382"
-          },
-          {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "NRG September ERCOT project context",
+            "url": "https://www.nrg.com/en/about/newsroom/2026/nrgs-12gw-texas-generation-project-advances-through-ercots-batch"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261230-0730-cybersecurity-follow-through",
-        "observed_at": "2026-12-30T07:35:04-05:00",
-        "title": "Cybersecurity extends relative strength into Wednesday premarket",
-        "summary": "Reuters reported CrowdStrike and Palo Alto Networks each up 3.7% and Fortinet up 3.8% in its 6:15 AM ET market report following Tuesday’s Gemini code-theft disclosure. Independent early quote reports show similar gains. CrowdStrike reported fiscal Q3 revenue of $1.58 billion, up 28%, and ARR of $6.26 billion, up 27%, in November; the sector’s rally does not establish incremental orders.",
+        "id": "scout-20261230-0830-asml-sk-hynix-duv",
+        "observed_at": "2026-12-30T08:30:29-05:00",
+        "title": "SK hynix discloses estimated €6.53B ASML DUV equipment purchase",
+        "summary": "SK hynix's December 30 regulatory filing outlines a €6.53 billion estimated purchase of ASML deep-ultraviolet scanners and associated equipment, installation and modifications, with final delivery targeted by December 2028. Payments are expected as tools arrive. StockTitan reported ASML up 0.83% at 6:25 AM ET and SKHY up 1.13% at 6:45 AM ET, despite Korean memory-stock weakness earlier.",
         "tickers": [
-          "CRWD",
-          "PANW",
-          "FTNT"
+          "ASML",
+          "SKHY",
+          "MU"
         ],
         "sectors": [
-          "Cybersecurity",
-          "Software"
+          "Semiconductors",
+          "Memory",
+          "Semiconductor equipment"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Premarket snapshots",
-            "value": "Reuters 6:15 AM ET: CRWD +3.7%, PANW +3.7%, FTNT +3.8%."
+            "label": "Estimated acquisition",
+            "value": "€6.53B; KRW 9.313T, or 5.3% of SK hynix's year-end 2025 total assets."
           },
           {
-            "label": "CrowdStrike fiscal Q3",
-            "value": "Revenue $1.58B (+28% YoY); ARR $6.26B (+27%); free cash flow $474M."
+            "label": "Timeline",
+            "value": "Two years; final unit expected December 31, 2028; terms subject to change."
+          },
+          {
+            "label": "Indicative premarket",
+            "value": "ASML +0.83% at 6:25 ET; SKHY +1.13% at 6:45 ET."
           }
         ],
-        "key_finding": "Broad premarket gains extend Tuesday's rotation. Watch regular-session volume, security spending and order conversion, valuation and CrowdStrike's proposed Zscaler acquisition risk.",
+        "key_finding": "The equipment commitment supports multi-year memory manufacturing investment despite near-term pricing concerns. It is not all immediate ASML revenue or exclusively AI-memory capacity. Monitor delivery, order recognition, memory pricing and oversupply risk.",
         "sources": [
           {
-            "title": "Reuters premarket report",
-            "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219"
+            "title": "SK hynix SEC 6-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
           },
           {
-            "title": "Independent premarket snapshots",
-            "url": "https://stockinvest.us/digest/digest-us-premarket-2026-12-30"
+            "title": "Reuters equipment report",
+            "url": "https://www.marketscreener.com/news/south-korea-s-sk-hynix-to-buy-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8ff721"
           },
           {
-            "title": "CrowdStrike fiscal Q3 results",
-            "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
+            "title": "StockTitan premarket snapshots",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+          },
+          {
+            "title": "Filing mirror",
+            "url": "https://www.stocktitan.net/sec-filings/SKHY/6-k-sk-hynix-inc-current-report-foreign-issuer-392ced4a15a5.html"
           }
         ],
         "status": "new",
