@@ -1,8 +1,54 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T12:30:21-05:00",
-  "as_of_et": "December 30, 2026 at 12:30 PM UTC-05:00",
+  "generated_at": "2026-12-30T13:30:49-05:00",
+  "as_of_et": "December 30, 2026 at 01:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261230-1330-ionq-index",
+      "observed_at": "2026-12-30T13:30:49-05:00",
+      "title": "IonQ extends index-inclusion rally against weak small-cap market",
+      "summary": "IonQ traded at $34.02, up 6.2%, at 12:02 PM ET according to Unusual Whales. S&P Dow Jones Indices confirmed on December 28 that IonQ will replace Equitable Holdings in the S&P MidCap 400 before the January 4 open. The gain follows Tuesday's rally despite broad market weakness.",
+      "tickers": [
+        "IONQ",
+        "MDY"
+      ],
+      "sectors": [
+        "Quantum computing",
+        "Index flows"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Midday quote",
+          "value": "$34.02 (+6.2%) at 12:02 PM ET; delayed report."
+        },
+        {
+          "label": "Index change",
+          "value": "Effective January 4, 2027, before open."
+        },
+        {
+          "label": "Business context",
+          "value": "Unusual Whales reports Q3 revenue $173.8M, up 336% year over year; stock still down 24.2% year to date at midday."
+        }
+      ],
+      "key_finding": "Index-linked demand is a potential near-term flow catalyst, not evidence of improved unit economics. Monitor post-rebalance volume, organic revenue, losses, cash usage and valuation.",
+      "sources": [
+        {
+          "title": "S&P corrected index announcement",
+          "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
+        },
+        {
+          "title": "Unusual Whales 12:03 PM report",
+          "url": "https://unusualwhales.com/news/ionq-stock-rises-sp-midcap-index-inclusion-2026-12-30"
+        },
+        {
+          "title": "StockTitan December 30 coverage",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-1230-seatrium-lng",
       "observed_at": "2026-12-30T12:30:21-05:00",
@@ -200,57 +246,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1130-onmd-data-acceptance",
-      "observed_at": "2026-12-30T11:33:44-05:00",
-      "title": "OneMedNet data delivery accepted; revenue recognition expected",
-      "summary": "OneMedNet announced December 29 that its customer accepted all delivered healthcare datasets under an AI training agreement worth over $11.5 million, with fourth-quarter revenue recognition expected. December 30 reporting highlighted the development. Webull showed a thin 6:26 AM ET premarket quote of $6.28, down 6.96% from the prior $6.75 close; current regular-session price was not verified.",
-      "tickers": [
-        "ONMD"
-      ],
-      "sectors": [
-        "Healthcare data",
-        "AI software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Contract",
-          "value": ">$11.5M; customer acceptance obtained; company expects Q4 recognition."
-        },
-        {
-          "label": "Historical scale",
-          "value": "Stock Analysis reports $2.30M trailing revenue and $10.39M trailing net loss."
-        },
-        {
-          "label": "Premarket",
-          "value": "6:26 AM ET $6.28 (-6.96%), very low volume per Webull."
-        }
-      ],
-      "key_finding": "The contract is large relative to historical sales, but recognition is not cash collection or recurring revenue. Monitor audited results, margin, receivables, repeat orders, customer concentration and financing needs; thin trading amplifies volatility.",
-      "sources": [
-        {
-          "title": "Company press release via Business Insider",
-          "url": "https://markets.businessinsider.com/news-release/2026/12/29/3428030/0/en/onemednet-receives-customer-acceptance-on-full-11-5-million-foundational-ai-model-data-delivery-demonstrating-ability-to-deliver-at-scale-1r729p"
-        },
-        {
-          "title": "RTTNews December 30 coverage",
-          "url": "https://www.nasdaq.com/articles/onemednet-onmd-secures-customer-acceptance-115-mln-plus-ai-data-deal"
-        },
-        {
-          "title": "Historical financial metrics",
-          "url": "https://stockanalysis.com/stocks/onmd/"
-        },
-        {
-          "title": "Webull premarket snapshot",
-          "url": "https://www.webull.com/quote/nasdaq-onmd"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T12:30:21-05:00",
+  "last_checked_at": "2026-12-30T13:30:49-05:00",
   "last_check_status": "new_findings"
 }
