@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "slot": "2026-12-30T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "6783488cc59446eb80c6eabdb2db7896",
+  "started_at": "2026-12-30T08:30:02-05:00",
+  "completed_at": "2026-12-30T08:30:29-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "eaf051dcf60b3b8df4c7f3719b89eb4a523aaef3",
+  "feed_blob_sha": "00171263b7ef54d03c2f1311691e307d84eb1e18",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261230-0830-nrg-hyperscaler-ppa",
+      "url": "https://www.stocktitan.net/sec-filings/NRG/8-k-nrg-energy-inc-reports-material-event-f6f43eb5f247.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/NRG/8-k-nrg-energy-inc-reports-material-event-f6f43eb5f247.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261230-0830-asml-sk-hynix-duv",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+      "final_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
