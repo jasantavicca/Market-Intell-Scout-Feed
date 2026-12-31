@@ -1,112 +1,146 @@
 {
-  "base": "7cae1fc444f08915116e418e5ba104bec10db3ed",
+  "base": "b1545f58465d2b200bbf0fa6625e583fa13668d7",
   "sweep": {
-    "slot": "2026-12-31T08:30:00-05:00",
+    "slot": "2026-12-31T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T08:30:04-05:00",
-    "completed_at": "2026-12-31T08:30:35-05:00",
+    "started_at": "2026-12-31T09:30:04-05:00",
+    "completed_at": "2026-12-31T09:30:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed WSJ premarket Micron weakness, MarketWatch drawdown, Nasdaq earnings-call coverage and January 1 export restrictions; selected Micron dislocation for research.",
-      "software_networking": "Reviewed Investing.com premarket and MarketWatch cybersecurity ETF strength, Dow Jones breach coverage and Palo Alto analyst downgrade; rotation continues, no new independently verified company event.",
-      "power_grid": "Reviewed SEC Xcel 8-K, Reuters Xcel/NRG power contracts and copper tariff price reaction; already published at 07:30.",
-      "healthcare": "Reviewed Cogent SEC filing and Dow Jones/Investing.com coverage, Henlius phase 1 dosing and year-end biotech calendar; confirmed new exact Cogent review date.",
-      "international": "Reviewed AP holiday Asian/European trading and yen, Reuters Indian rupee weakness and reported RBI liquidity swaps; no new separate material catalyst.",
-      "oil_shipping": "Reviewed AP/FT crude escalation coverage, JMIC landing page and December 31 Anadolu maritime report, EIA spot prices, Meridian December 30 tanker rates, IEA freight context, XLE premarket and Exxon/Chevron quotes. XOP quote stale; current official JMIC report, new MARAD/OFAC, SPR, pipeline/refinery, CFTC, rig, OPEC and new API/EIA inventory updates not independently retrieved this slot. No additional quantified export loss verified.",
-      "macro_markets": "Reviewed WSJ/AP/Yahoo futures, Treasury yield and dollar strength, FRED and consensus jobless claims calendar; actual claims print not yet independently retrieved; no new verified macro release."
+      "semiconductors_ai": "Reviewed Dec 31 premarket consolidated tape, Micron and Nvidia weakness and export controls; Micron already published at 08:30; no distinct new catalyst verified.",
+      "software_networking": "Reviewed Investing.com 07:30 report of PANW, CRWD, OKTA, NET and RBRK premarket gains following recent breaches; relative strength persists, no distinct new company event confirmed.",
+      "power_grid": "Reviewed Reuters Xcel/NRG agreements and new copper tariff price reaction; both previously reported; no new material power contract verified.",
+      "healthcare": "Reviewed S&P DJI Dec 30 primary announcement and Dec 31 Investing.com premarket CAI reaction; selected new index inclusion catalyst.",
+      "international": "Reviewed Reuters European and Asian year-end trading and dollar strength, BOJ daily FX index and WSJ yen intervention discussion; no confirmed new policy action.",
+      "oil_shipping": "Reviewed AP crude price confirmation, UKMTO JMIC Dec 27 update and Dec 30 verified Jizan tanker warning, Reuters Red Sea port risk, Bloomberg/Kpler/Vortexa transfer and export data, EIA/API inventory, SPR and refinery utilization via WSJ/Reuters/DTN, XLE premarket and IEA surplus coverage. Searches did not independently retrieve fresh MARAD, OFAC, DOE action, CFTC positioning, rig count, OPEC or XOP quote; no incremental quantified export loss verified. Selected newly retrieved physical-flow context.",
+      "macro_markets": "Reviewed DOL 08:30 release, AP and WSJ independent coverage, premarket futures and 10-year yield and volatility; selected claims release not available in prior sweep."
     },
     "items": [
       {
-        "id": "scout-20261231-0830-micron-drawdown",
-        "observed_at": "2026-12-31T08:30:35-05:00",
-        "title": "Micron drawdown highlights tension between AI memory demand and policy risk",
-        "summary": "MarketWatch reported Micron was about 42% below its June high; WSJ reported further premarket weakness December 31, putting it on course for a ninth consecutive losing session. Nasdaq's earnings-call coverage says over 80% of remaining fiscal 2027 volume is committed. New AI chip export restrictions are due January 1. A closing quote for today is not available.",
+        "id": "scout-20261231-0930-oil-flow-resilience",
+        "observed_at": "2026-12-31T09:30:27-05:00",
+        "title": "Oil supply routes adapt despite renewed shipping risk",
+        "summary": "Bloomberg reported December 30 that Kpler estimates Middle Eastern crude and fuel exports at 23.8 million barrels per day this month versus 22.9 million in January, while Vortexa estimates about 90% of prewar levels. UKMTO confirmed a tanker incident at a Saudi refinery December 30. Shipping remains hazardous; there is no verified new quantified export loss.",
         "tickers": [
-          "MU",
-          "SMH"
+          "USO",
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Semiconductors",
-          "AI infrastructure",
-          "Memory"
+          "Oil",
+          "Energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Drawdown",
-            "value": "Approximately 42% from June highs, MarketWatch December 31 report"
+            "label": "Regional exports",
+            "value": "23.8 million b/d in December vs 22.9 million in January, Kpler via Bloomberg; estimates"
           },
           {
-            "label": "Premarket direction",
-            "value": "Lower per WSJ December 31; exact quote not verified"
+            "label": "Alternative estimate",
+            "value": "About 90% of prewar levels, Vortexa via Bloomberg"
           },
           {
-            "label": "Committed volume",
-            "value": "Over 80% of remaining fiscal 2027 volume, per Nasdaq earnings-call coverage"
+            "label": "Maritime risk",
+            "value": "December 30 UKMTO warning 280-26; crew reported safe, no identified environmental impact"
           }
         ],
-        "key_finding": "Contracted demand provides a fundamental counterpoint to the selloff, not proof of undervaluation. Monitor export compliance, customer commitments, HBM pricing, capital spending and memory cyclicality; weaker AI investment or excess supply could impair earnings.",
+        "key_finding": "Physical-flow estimates qualify the morning price surge: rerouting and pipeline alternatives support supply despite higher insurance and operational risks. Watch revised export estimates, terminal throughput and freight; renewed disruption could invalidate resilience. No quantified additional loss established.",
         "sources": [
           {
-            "title": "MarketWatch Micron year-end drawdown",
-            "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3"
+            "title": "Bloomberg via Transport Topics",
+            "url": "https://www.ttnews.com/articles/gulf-oil-transfers-shifts"
           },
           {
-            "title": "Nasdaq earnings-call coverage",
-            "url": "https://www.nasdaq.com/articles/what-micron-technology-mu-said-its-q1-earnings-call"
+            "title": "UKMTO warning 280-26",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_280_26.pdf?rev=113a79557d40429bab2ea0499e90c432"
           },
           {
-            "title": "WSJ premarket stocks to watch",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/stocks-to-watch-freeport-mcmoran-strategy-exxonmobil-B56DDgDnw2EVZXahvmOx"
+            "title": "Reuters refinery incident",
+            "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261231-0730-oil-risk-reversal"
+      },
+      {
+        "id": "scout-20261231-0930-jobless-claims",
+        "observed_at": "2026-12-31T09:30:27-05:00",
+        "title": "US initial claims rise to 188,000 but remain low",
+        "summary": "The Labor Department's December 31 8:30 AM ET release reports initial claims of 188,000 for the week ended December 26, up 6,000 from revised 182,000. The four-week average increased to 186,250. WSJ reports expectations of 190,000; continuing claims were 1.637 million in the official release. Low layoffs do not establish strong hiring.",
+        "tickers": [],
+        "sectors": [
+          "Macro",
+          "Labor",
+          "Monetary policy"
+        ],
+        "evidence_grade": "confirmed",
+        "observations": [
+          {
+            "label": "Initial claims",
+            "value": "188,000 vs 182,000 revised prior; 190,000 WSJ consensus"
           },
           {
-            "title": "Yahoo Finance export legislation",
-            "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+            "label": "Four-week average",
+            "value": "186,250; up 1,750"
+          },
+          {
+            "label": "Continuing claims",
+            "value": "1,637,000 for week ended December 19; down 1,000"
+          }
+        ],
+        "key_finding": "The release is consistent with limited layoffs and offers little standalone evidence for near-term monetary easing. Holiday seasonal adjustment and weak hiring complicate interpretation. Monitor next claims release, payrolls, inflation and yields.",
+        "sources": [
+          {
+            "title": "US Department of Labor weekly release",
+            "url": "https://oui.doleta.gov/press/2026/123126.pdf"
+          },
+          {
+            "title": "Associated Press independent reporting",
+            "url": "https://apnews.com/article/c679c5d4a0e05f363c52f7557a4d3098"
+          },
+          {
+            "title": "WSJ claims and consensus",
+            "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-rose-last-week-cde7cd39"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261231-0830-cogent-fda-delay",
-        "observed_at": "2026-12-31T08:30:35-05:00",
-        "title": "Cogent confirms three-month FDA review extension",
-        "summary": "Cogent's December 30 8-K confirms FDA moved the bezuclastinib decision date from December 30, 2026 to March 30, 2027 to establish a risk evaluation and mitigation strategy. Dow Jones reported shares down 3.8% to $24.84 during yesterday's session. This is a regulatory delay, not a rejection or approval; the current premarket quote is unverified.",
+        "id": "scout-20261231-0930-caris-index-inclusion",
+        "observed_at": "2026-12-31T09:30:27-05:00",
+        "title": "Caris Life Sciences gains on SmallCap 600 inclusion",
+        "summary": "S&P Dow Jones Indices announced December 30 that Caris Life Sciences will replace NCR Atleos in the S&P SmallCap 600 before trading January 5, 2027. Investing.com reported CAI up 5.3% premarket December 31 at publication around 6:43 AM ET. The index change is a flow catalyst, not a new operating result.",
         "tickers": [
-          "COGT"
+          "CAI"
         ],
         "sectors": [
           "Healthcare",
-          "Biotechnology"
+          "Precision medicine",
+          "Small caps"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "New FDA target",
-            "value": "March 30, 2027; original December 30, 2026"
+            "label": "Premarket move",
+            "value": "+5.3%, Investing.com 6:43 AM ET report; not a closing quote"
           },
           {
-            "label": "December 30 intraday quote",
-            "value": "$24.84 (-3.8%), Dow Jones 1:15 PM ET report"
-          },
-          {
-            "label": "Reason",
-            "value": "Establish risk evaluation and mitigation strategy"
+            "label": "Index effective date",
+            "value": "January 5, 2027 before open"
           }
         ],
-        "key_finding": "The confirmed date shifts the regulatory catalyst and potential commercial timeline. Monitor the final risk-management requirements, safety restrictions, FDA decision and cash runway; approval is not assured.",
+        "key_finding": "Index tracking demand can cause temporary price dislocations; it does not establish a change in fundamental value. Monitor rebalancing volumes, subsequent price normalization, revenue and margins. The exact opening price was not verified.",
         "sources": [
           {
-            "title": "Cogent SEC 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+            "title": "S&P Dow Jones Indices announcement",
+            "url": "https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261230-1486188/1486188_kbr6andnatl6.pdf"
           },
           {
-            "title": "Dow Jones independent report",
-            "url": "https://ca.marketscreener.com/news/fda-extends-review-of-cogent-biosciences-cell-disorder-drug-application-ce7959d8d08df722"
-          },
-          {
-            "title": "Cogent 8-K reproduced by Stock Titan",
-            "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html"
+            "title": "Investing.com premarket reaction",
+            "url": "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652"
           }
         ],
         "status": "new",
