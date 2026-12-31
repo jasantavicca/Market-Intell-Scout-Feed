@@ -1,79 +1,82 @@
 {
-  "base": "bd97d734d69173572be0b41cee8be5ca24e63426",
+  "base": "2d38dbe73085d585369eb2a0dab767e36b16f7dc",
   "sweep": {
-    "slot": "2026-12-31T17:30:00-05:00",
+    "slot": "2026-12-31T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T17:32:10-05:00",
-    "completed_at": "2026-12-31T17:32:43-05:00",
+    "started_at": "2026-12-31T18:30:03-05:00",
+    "completed_at": "2026-12-31T18:30:22-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked NVDA closing report and MU closing history, ninth consecutive decline, chip export scrutiny.",
-      "software_networking": "Checked Reuters company response to Datadog partner incident, The Information original reporting and NSA encryption coverage.",
-      "power_grid": "Checked Xcel 4.4 GW agreement coverage and HVAC copper cost implications; no new material grid agreement verified.",
-      "healthcare": "Checked Cogent FDA review delay and Lucid Medicare rate coverage; no new material independent regulatory decision verified.",
-      "international": "Checked AP Asian and European holiday trading, Shanghai/Hang Seng gains, yen weakness; no new intervention verified.",
-      "oil_shipping": "Checked WTI/Brent settlement, MARAD active Hormuz and Red Sea advisories, UKMTO JMIC advisory listing, EIA gas storage and Baker Hughes December 30 rig count (614 unchanged). No additional quantified physical export loss verified; fresh freight, pipeline, SPR/OFAC, CFTC, IEA and OPEC updates not independently verified.",
-      "macro_markets": "Checked AP and MarketWatch equity closes, WSJ and TheStreet final Treasury yields and VIX; January 1 closure."
+      "semiconductors_ai": "Checked Nvidia close and chip export reports, Micron year-end analysis and December 17 management call transcript; updated contractual volume context.",
+      "software_networking": "Checked Datadog and year-end cybersecurity coverage, Proofpoint's December 28 Varonis closing disclosure; no fresh material incident independently established.",
+      "power_grid": "Checked Xcel 4.4 GW agreement coverage and Australian data-center grid control proposal reporting; no fresh approved project independently verified.",
+      "healthcare": "Checked SEC Cogent filing and FDA review-delay reporting; no new material FDA action verified.",
+      "international": "Checked Bank of China FX observation, Investing.com yen intervention watch and WSJ Asian market close; no new intervention verified.",
+      "oil_shipping": "Checked WTI/Brent settlements, XLE/XOP closes, active MARAD Hormuz/Red Sea advisories, UKMTO December 31 JMIC listing, EIA spot and outlook, Baker Hughes December 30 count; searched tanker/freight/refinery/pipeline/SPR/OFAC/CFTC/IEA/OPEC updates, no additional quantified physical export loss or fresh independent change established.",
+      "macro_markets": "Checked AP year-end equity close, TheStreet Treasury yields, VIX and dollar, holiday schedule; no new material macro release verified."
     },
     "items": [
       {
-        "id": "scout-20261231-1730-year-end-close",
-        "observed_at": "2026-12-31T17:32:43-05:00",
-        "title": "Equities close lower; Treasury yields finish near 5.2%",
-        "summary": "AP and MarketWatch report broad year-end equity losses. The S&P 500 fell 0.9% to 7,265.61 and ended 2026 up 6.1%; the Nasdaq fell 1.0% and the Dow 0.9%. WSJ and TheStreet report the 10-year Treasury yield ended near 5.2%. Holiday liquidity and rising oil prices complicate interpretation.",
+        "id": "scout-20261231-1830-oil-equity-divergence",
+        "observed_at": "2026-12-31T18:30:22-05:00",
+        "title": "Energy equities lag sharp crude rally at year-end close",
+        "summary": "WTI settled up 5.9% at $80.87 and Brent up 7.1% at $90.33. Closing data show XLE gained only 0.11% and XOP approximately 0.6–0.7%, despite broad equity weakness. The muted equity response suggests caution about the durability of the oil premium; it does not establish physical supply losses or future equity returns.",
         "tickers": [
-          "SPY",
-          "QQQ",
-          "IWM",
-          "TLT"
+          "USO",
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Macro",
-          "Equities",
-          "Rates"
+          "Oil",
+          "Energy",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "S&P 500",
-            "value": "7,265.61; -0.9% on day, +6.1% in 2026"
+            "label": "WTI settlement",
+            "value": "$80.87, +5.9%"
           },
           {
-            "label": "Nasdaq",
-            "value": "-1.0% on day"
+            "label": "XLE close",
+            "value": "$62.74, +0.11%"
           },
           {
-            "label": "10-year Treasury",
-            "value": "Approximately 5.2% at year-end"
+            "label": "XOP close",
+            "value": "Approximately +0.6–0.7%; provider closing quotes differ slightly"
           }
         ],
-        "key_finding": "The closing data confirm broad risk reduction but not a durable trend; monitor January 4 liquidity and subsequent inflation data.",
+        "key_finding": "Monitor transit, export flows, insurance costs and whether producer shares confirm crude strength when normal liquidity returns.",
         "sources": [
-          {
-            "title": "AP closing indexes",
-            "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273"
-          },
-          {
-            "title": "MarketWatch closing report",
-            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/dow-s-p-500-nasdaq-close-lower-but-finish-2026-with-gains-despite-turbulent-fourth-quarter-4NsL2Lj25xm1y9CMNdWQ"
-          },
           {
             "title": "TheStreet closing report",
             "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
           },
           {
-            "title": "WSJ Treasury report",
-            "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106"
+            "title": "WSJ oil settlement",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
+          },
+          {
+            "title": "Investing.com XLE closing history",
+            "url": "https://www.investing.com/etfs/spdr-energy-select-sector-fund-historical-data"
+          },
+          {
+            "title": "Stock Analysis XOP closing history",
+            "url": "https://stockanalysis.com/etf/xop/history/"
+          },
+          {
+            "title": "ChartExchange XOP closing history",
+            "url": "https://chartexchange.com/symbol/nyse-xop/historical"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20261231-1430-breadth-volatility"
+        "supersedes": "scout-20261231-1630-oil-settlement"
       },
       {
-        "id": "scout-20261231-1730-micron-ninth-loss",
-        "observed_at": "2026-12-31T17:32:43-05:00",
-        "title": "Micron completes ninth consecutive losing session",
-        "summary": "Stock Analysis and Investing.com report Micron closed at $680.03, down 2.61%. TheStreet reports its ninth consecutive decline, matching a streak last seen in November 2015. Memory pricing, competition and export uncertainty are risks despite strong AI demand; the decline alone does not establish undervaluation.",
+        "id": "scout-20261231-1830-micron-contract-coverage",
+        "observed_at": "2026-12-31T18:30:22-05:00",
+        "title": "Micron selloff contrasts with previously disclosed contracted volumes",
+        "summary": "December 31 MarketWatch analysis revisits Micron's December 17 earnings call, in which management said over 80% of remaining fiscal 2027 volume and nearly half of fiscal 2028 volume were contracted. Shares closed at $680.03, down 2.61% on the day. Contracted volume supports visibility but does not eliminate pricing, margin, counterparty or capacity risks.",
         "tickers": [
           "MU",
           "SMH"
@@ -85,76 +88,39 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Regular-session close",
-            "value": "$680.03, -2.61%, 4 PM ET"
+            "label": "Remaining fiscal 2027 volume",
+            "value": "Over 80% contracted, per December 17 management call"
           },
           {
-            "label": "Consecutive declines",
-            "value": "9 sessions"
+            "label": "Fiscal 2028 volume",
+            "value": "Approaching half contracted, per management"
+          },
+          {
+            "label": "December 31 close",
+            "value": "$680.03, -2.61%"
           }
         ],
-        "key_finding": "Monitor memory contract pricing, customer commitments, export restrictions and earnings revisions before attributing the selloff to fundamentals.",
+        "key_finding": "Assess contractual pricing, customer obligations, memory margins and future supply before inferring valuation from share-price weakness; the volume disclosure is not new guidance.",
         "sources": [
           {
-            "title": "Stock Analysis historical prices",
+            "title": "Micron December 17 earnings call",
+            "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+          },
+          {
+            "title": "Management call transcript",
+            "url": "https://stockanalysis.com/stocks/mu/transcripts/760934-q1-2027-post-call/"
+          },
+          {
+            "title": "MarketWatch December 31 analysis",
+            "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3"
+          },
+          {
+            "title": "Micron price history",
             "url": "https://stockanalysis.com/stocks/mu/history/"
-          },
-          {
-            "title": "Investing.com historical prices",
-            "url": "https://www.investing.com/equities/micron-tech-historical-data"
-          },
-          {
-            "title": "TheStreet closing report",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
           }
         ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261231-1730-datadog-partner-incident",
-        "observed_at": "2026-12-31T17:32:43-05:00",
-        "title": "Datadog says partner security incident remediated",
-        "summary": "The Information reported unauthorized access to partner data; Datadog told Reuters it remediated an incident arising from leaked employee credentials and said other customers and systems were unaffected. Shares fell more than 4% intraday according to Reuters; exact closing move is unverified. Scope and financial impact remain uncertain.",
-        "tickers": [
-          "DDOG"
-        ],
-        "sectors": [
-          "Software",
-          "Cybersecurity"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Intraday move",
-            "value": "More than -4% per Reuters afternoon report"
-          },
-          {
-            "label": "Company response",
-            "value": "Issue remediated; other customers unaffected per spokesperson"
-          }
-        ],
-        "key_finding": "Monitor further company disclosures, partner impact, remediation costs and customer retention; a wider breach is not established.",
-        "sources": [
-          {
-            "title": "Reuters company response via CNA",
-            "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171"
-          },
-          {
-            "title": "The Information original report",
-            "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
-          },
-          {
-            "title": "Reuters via MarketScreener",
-            "url": "https://www.marketscreener.com/news/datadog-says-partner-network-issue-resolved-after-leak-of-employee-s-credentials-ce7959d9da8ff025"
-          },
-          {
-            "title": "Reuters intraday report",
-            "url": "https://www.aol.com/articles/hackers-breached-datadog-system-accessed-175548000.html"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261231-1730-micron-ninth-loss"
       }
     ]
   }
