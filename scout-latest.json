@@ -1,8 +1,183 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T09:30:27-05:00",
-  "as_of_et": "December 31, 2026 at 09:30 AM UTC-05:00",
+  "generated_at": "2026-12-31T10:33:50-05:00",
+  "as_of_et": "December 31, 2026 at 10:33 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-1030-copper-equity-followthrough",
+      "observed_at": "2026-12-31T10:33:50-05:00",
+      "title": "Copper miners rally as tariff economics reach equity markets",
+      "summary": "Freeport-McMoRan was reported at $57.34, up 14.63% at 9:35 AM ET, after the refined copper tariff announcement. Reuters separately reported double-digit premarket gains for Freeport and Hudbay. The 15% duty starts January 1; the move reflects policy repricing rather than evidence of stronger industrial demand.",
+      "tickers": [
+        "FCX",
+        "HBM",
+        "SCCO",
+        "COPX",
+        "ETN"
+      ],
+      "sectors": [
+        "Copper",
+        "Power grid",
+        "Industrials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "FCX intraday",
+          "value": "$57.34, +14.63%, 9:35 AM ET per Morfit"
+        },
+        {
+          "label": "Tariff",
+          "value": "15% effective January 1, 2027; 30% in 2028"
+        }
+      ],
+      "key_finding": "Domestic copper producers may benefit from a sustained US price premium while downstream users face higher costs. Watch COMEX-LME spread, stockpiles, realized pricing and customer demand; the premium could fade.",
+      "sources": [
+        {
+          "title": "Morfit intraday report",
+          "url": "https://morfit.com/stocks/fcx/2026-12-31/"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
+        },
+        {
+          "title": "Independent Stock Analysis report",
+          "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261231-0730-refined-copper-tariff"
+    },
+    {
+      "id": "scout-20261231-1030-veea-ownership-shift",
+      "observed_at": "2026-12-31T10:33:50-05:00",
+      "title": "Veea longevity pivot brings major contingent ownership dilution",
+      "summary": "Veea announced December 30 that its NovaGen share exchange closed December 23. Former NovaGen holders receive an initial agreed 70% fully diluted as-converted interest, potentially increasing to 95% subject to a hospital acquisition milestone. StockJabber reported a 35.24% extended-hours rise; exact quote time was not verified. Financing and conversion approvals remain pending.",
+      "tickers": [
+        "VEEA"
+      ],
+      "sectors": [
+        "Healthcare",
+        "AI",
+        "Microcaps"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Initial agreed ownership",
+          "value": "70% fully diluted as converted"
+        },
+        {
+          "label": "Contingent ownership",
+          "value": "95% upon milestone"
+        },
+        {
+          "label": "Reported move",
+          "value": "+35.24% extended-hours; exact time unverified"
+        }
+      ],
+      "key_finding": "The transaction changes the business and ownership economics. The proposed legacy spin-off and contingent value rights are not guaranteed; monitor funding, approvals, actual clinic progress and dilution rather than treating price appreciation as evidence of value.",
+      "sources": [
+        {
+          "title": "Veea press release",
+          "url": "https://www.veea.com/news/press-releases/item/231784713643"
+        },
+        {
+          "title": "SEC exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134145/ea031662701ex99-1.htm"
+        },
+        {
+          "title": "Independent coverage",
+          "url": "https://www.marketscreener.com/news/veea-completes-novagen-longevity-deal-to-build-regenerative-medicine-platform-ce7959d9db8bf125"
+        },
+        {
+          "title": "Reported move",
+          "url": "https://www.stockjabber.com/news/all/today-15-dec-2026"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-1030-hormuz-risk-update",
+      "observed_at": "2026-12-31T10:33:50-05:00",
+      "title": "New maritime report signals persistent Hormuz shipping stress",
+      "summary": "Anadolu reported December 31 that the Joint Maritime Information Center assessed Hormuz shipping risk as critical, with at least 22 vessels attacked in December and more than 400 waiting at anchorages. MARAD's active advisories independently establish ongoing risk. The underlying new JMIC report was not independently retrieved; no additional quantified oil export loss is established.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Reported threat level",
+          "value": "Critical, per Anadolu citing JMIC"
+        },
+        {
+          "label": "Reported congestion",
+          "value": "Over 400 vessels waiting at anchorages"
+        },
+        {
+          "label": "Physical flow",
+          "value": "No incremental quantified export loss verified"
+        }
+      ],
+      "key_finding": "The maritime assessment is a leading risk indicator, not evidence of a corresponding volume loss. Monitor transit data, insurance and terminal throughput; alternative routes may offset disruptions.",
+      "sources": [
+        {
+          "title": "Anadolu report",
+          "url": "https://aa.com.tr/en/us-israel-iran-war/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-maritime-security-report-says/4176948"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261231-0730-oil-risk-reversal"
+    },
+    {
+      "id": "scout-20261231-1030-claims-recheck",
+      "observed_at": "2026-12-31T10:33:50-05:00",
+      "title": "Weekly initial claims rise to 188,000",
+      "summary": "The December 31 weekly release was reported by AP and RTTNews at 188,000 initial claims, up 6,000 from revised 182,000 and below the 190,000 consensus. AP reported the four-week average at 186,250. Low layoffs coexist with weak hiring; holiday adjustment can distort weekly readings.",
+      "tickers": [],
+      "sectors": [
+        "Macro",
+        "Labor",
+        "Monetary policy"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Initial claims",
+          "value": "188,000 vs 190,000 consensus"
+        },
+        {
+          "label": "Four-week average",
+          "value": "186,250"
+        }
+      ],
+      "key_finding": "Low layoffs offer little standalone evidence for imminent easing; monitor payrolls, inflation and yields.",
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/c679c5d4a0e05f363c52f7557a4d3098"
+        },
+        {
+          "title": "RTTNews",
+          "url": "https://www.rttnews.com/3726303/u-s-weekly-jobless-claims-rise-to-188000.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-0830-micron-drawdown",
       "observed_at": "2026-12-31T08:30:35-05:00",
@@ -53,202 +228,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261231-0830-cogent-fda-delay",
-      "observed_at": "2026-12-31T08:30:35-05:00",
-      "title": "Cogent confirms three-month FDA review extension",
-      "summary": "Cogent's December 30 8-K confirms FDA moved the bezuclastinib decision date from December 30, 2026 to March 30, 2027 to establish a risk evaluation and mitigation strategy. Dow Jones reported shares down 3.8% to $24.84 during yesterday's session. This is a regulatory delay, not a rejection or approval; the current premarket quote is unverified.",
-      "tickers": [
-        "COGT"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "New FDA target",
-          "value": "March 30, 2027; original December 30, 2026"
-        },
-        {
-          "label": "December 30 intraday quote",
-          "value": "$24.84 (-3.8%), Dow Jones 1:15 PM ET report"
-        },
-        {
-          "label": "Reason",
-          "value": "Establish risk evaluation and mitigation strategy"
-        }
-      ],
-      "key_finding": "The confirmed date shifts the regulatory catalyst and potential commercial timeline. Monitor the final risk-management requirements, safety restrictions, FDA decision and cash runway; approval is not assured.",
-      "sources": [
-        {
-          "title": "Cogent SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
-        },
-        {
-          "title": "Dow Jones independent report",
-          "url": "https://ca.marketscreener.com/news/fda-extends-review-of-cogent-biosciences-cell-disorder-drug-application-ce7959d8d08df722"
-        },
-        {
-          "title": "Cogent 8-K reproduced by Stock Titan",
-          "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-0730-oil-risk-reversal",
-      "observed_at": "2026-12-31T07:33:25-05:00",
-      "title": "Crude rebounds sharply on renewed Iran escalation risk",
-      "summary": "Reuters reported at 4:03 AM ET that Brent futures reached $88.80 (+5.3%) and WTI $80.59 (+5.5%) amid reports of possible renewed US strikes on Iran and Saudi security concerns. AP independently reported an earlier sharp oil rise. No final US decision or incremental quantified physical export loss was verified.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Energy",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Brent futures",
-          "value": "$88.80 (+5.3%), 4:03 AM ET per Reuters"
-        },
-        {
-          "label": "WTI futures",
-          "value": "$80.59 (+5.5%), same observation"
-        },
-        {
-          "label": "Physical supply",
-          "value": "No new quantified loss verified"
-        }
-      ],
-      "key_finding": "The reversal illustrates the geopolitical premium despite yesterday's inventory build. Thin holiday liquidity and differing futures contracts limit comparisons. Monitor actual export flows, official maritime notices, freight, insurance and energy equity confirmation.",
-      "sources": [
-        {
-          "title": "Reuters via London South East",
-          "url": "https://www.lse.co.uk/news/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes-xw348e6rpstvd89.html"
-        },
-        {
-          "title": "AP global markets",
-          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
-        },
-        {
-          "title": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-nearly-4-following-report-us-weighing-new-iran-strikes"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261230-1630-oil-settlement"
-    },
-    {
-      "id": "scout-20261231-0730-xcel-power-agreement",
-      "observed_at": "2026-12-31T07:33:25-05:00",
-      "title": "Xcel discloses $8B AI data-center power agreement",
-      "summary": "Xcel's December 30 8-K discloses a 20-year electric service agreement with an unnamed hyperscaler, supported by roughly 4.4 GW of new generation and $8 billion incremental capital investment. The customer is responsible for incremental service costs with credit protections. Regulatory filings are expected in 2027. Reuters independently reported the disclosure this morning.",
-      "tickers": [
-        "XEL",
-        "NRG"
-      ],
-      "sectors": [
-        "Utilities",
-        "AI infrastructure",
-        "Power grid"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Contract term",
-          "value": "20 years"
-        },
-        {
-          "label": "New generation",
-          "value": "4,400 MW: 3,000 owned, 1,400 contracted"
-        },
-        {
-          "label": "Incremental investment",
-          "value": "Approximately $8 billion"
-        },
-        {
-          "label": "Regulatory filings",
-          "value": "Expected 2027; approval pending"
-        }
-      ],
-      "key_finding": "Contracted load is a stronger demand signal than speculative requests. Financing, regulatory approval, execution and customer credit remain material; capex is not revenue or guaranteed earnings. Monitor approval filings and funding.",
-      "sources": [
-        {
-          "title": "Xcel 8-K reproduced by Stock Titan",
-          "url": "https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html"
-        },
-        {
-          "title": "Reuters independent reporting",
-          "url": "https://www.marketscreener.com/news/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion-ce7959d9db8af224"
-        },
-        {
-          "title": "8-K via StreetInsider",
-          "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2B8-K%2BXCEL%2BENERGY%2BINC%2BFor%3A%2BDec%2B30/27529063.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-0730-refined-copper-tariff",
-      "observed_at": "2026-12-31T07:33:25-05:00",
-      "title": "Refined copper tariffs add grid and AI infrastructure cost risk",
-      "summary": "A December 30 White House proclamation imposes a 15% duty on covered refined copper imports from January 1, 2027, rising to 30% in 2028. Reuters independently reported the policy. WSJ reported a roughly 10% jump in New York copper futures and about 2% in London; exact synchronized quote times were not verified.",
-      "tickers": [
-        "FCX",
-        "SCCO",
-        "COPX",
-        "ETN"
-      ],
-      "sectors": [
-        "Copper",
-        "Industrials",
-        "AI infrastructure",
-        "Power grid"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "2027 duty",
-          "value": "15%, January 1"
-        },
-        {
-          "label": "2028 duty",
-          "value": "30%, January 1"
-        },
-        {
-          "label": "Copper futures",
-          "value": "WSJ reported approximately +10% New York versus +2% London; not synchronized quotes"
-        }
-      ],
-      "key_finding": "Domestic refining economics may improve while downstream electrical equipment and construction face cost pressure. Exposure varies by sourcing, contracts and pass-through. Monitor COMEX-LME spread, inventory, exclusions and supplier guidance.",
-      "sources": [
-        {
-          "title": "White House proclamation",
-          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
-        },
-        {
-          "title": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-ce7959d9d981f522"
-        },
-        {
-          "title": "WSJ market report",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/surprise-u-s-tariffs-jolt-copper-prices-Io8NmPbKNq2Gsh2ueQF2"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T09:30:27-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-31T10:33:50-05:00",
+  "last_check_status": "new_findings"
 }

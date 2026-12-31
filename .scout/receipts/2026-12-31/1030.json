@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T10:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "84701cdb6f684f119b098424a8e6e4e7",
+  "started_at": "2026-12-31T10:33:06-05:00",
+  "completed_at": "2026-12-31T10:33:50-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "8304b1f4e090e73f817ae818a6e29129f1db275c",
+  "feed_blob_sha": "7957f449bded69f38534ba0ff109362745262128",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-1030-copper-equity-followthrough",
+      "url": "https://morfit.com/stocks/fcx/2026-12-31/",
+      "final_url": "https://morfit.com/stocks/fcx/2026-12-31/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1030-veea-ownership-shift",
+      "url": "https://www.veea.com/news/press-releases/item/231784713643",
+      "final_url": "https://www.veea.com/news/press-releases/item/231784713643",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1030-hormuz-risk-update",
+      "url": "https://aa.com.tr/en/us-israel-iran-war/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-maritime-security-report-says/4176948",
+      "final_url": "https://aa.com.tr/en/us-israel-iran-war/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-maritime-security-report-says/4176948",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1030-claims-recheck",
+      "url": "https://www.rttnews.com/3726303/u-s-weekly-jobless-claims-rise-to-188000.aspx",
+      "final_url": "https://www.rttnews.com/3726303/u-s-weekly-jobless-claims-rise-to-188000.aspx",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
