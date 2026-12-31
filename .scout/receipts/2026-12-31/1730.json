@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "343877e752a845d0b72a7d53e0e53423",
+  "started_at": "2026-12-31T17:32:10-05:00",
+  "completed_at": "2026-12-31T17:32:43-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "bd97d734d69173572be0b41cee8be5ca24e63426",
+  "feed_blob_sha": "929ce4ecd846142361125c2b5027d8187d2393b7",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-1730-year-end-close",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+      "final_url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-1730-micron-ninth-loss",
+      "url": "https://stockanalysis.com/stocks/mu/history/",
+      "final_url": "https://stockanalysis.com/stocks/mu/history/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1730-datadog-partner-incident",
+      "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171",
+      "final_url": "https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

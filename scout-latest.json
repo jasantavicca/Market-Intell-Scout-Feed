@@ -1,8 +1,148 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T16:30:17-05:00",
-  "as_of_et": "December 31, 2026 at 04:30 PM UTC-05:00",
+  "generated_at": "2026-12-31T17:32:43-05:00",
+  "as_of_et": "December 31, 2026 at 05:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-1730-year-end-close",
+      "observed_at": "2026-12-31T17:32:43-05:00",
+      "title": "Equities close lower; Treasury yields finish near 5.2%",
+      "summary": "AP and MarketWatch report broad year-end equity losses. The S&P 500 fell 0.9% to 7,265.61 and ended 2026 up 6.1%; the Nasdaq fell 1.0% and the Dow 0.9%. WSJ and TheStreet report the 10-year Treasury yield ended near 5.2%. Holiday liquidity and rising oil prices complicate interpretation.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro",
+        "Equities",
+        "Rates"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "S&P 500",
+          "value": "7,265.61; -0.9% on day, +6.1% in 2026"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "-1.0% on day"
+        },
+        {
+          "label": "10-year Treasury",
+          "value": "Approximately 5.2% at year-end"
+        }
+      ],
+      "key_finding": "The closing data confirm broad risk reduction but not a durable trend; monitor January 4 liquidity and subsequent inflation data.",
+      "sources": [
+        {
+          "title": "AP closing indexes",
+          "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273"
+        },
+        {
+          "title": "MarketWatch closing report",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/dow-s-p-500-nasdaq-close-lower-but-finish-2026-with-gains-despite-turbulent-fourth-quarter-4NsL2Lj25xm1y9CMNdWQ"
+        },
+        {
+          "title": "TheStreet closing report",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        },
+        {
+          "title": "WSJ Treasury report",
+          "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261231-1430-breadth-volatility"
+    },
+    {
+      "id": "scout-20261231-1730-micron-ninth-loss",
+      "observed_at": "2026-12-31T17:32:43-05:00",
+      "title": "Micron completes ninth consecutive losing session",
+      "summary": "Stock Analysis and Investing.com report Micron closed at $680.03, down 2.61%. TheStreet reports its ninth consecutive decline, matching a streak last seen in November 2015. Memory pricing, competition and export uncertainty are risks despite strong AI demand; the decline alone does not establish undervaluation.",
+      "tickers": [
+        "MU",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Regular-session close",
+          "value": "$680.03, -2.61%, 4 PM ET"
+        },
+        {
+          "label": "Consecutive declines",
+          "value": "9 sessions"
+        }
+      ],
+      "key_finding": "Monitor memory contract pricing, customer commitments, export restrictions and earnings revisions before attributing the selloff to fundamentals.",
+      "sources": [
+        {
+          "title": "Stock Analysis historical prices",
+          "url": "https://stockanalysis.com/stocks/mu/history/"
+        },
+        {
+          "title": "Investing.com historical prices",
+          "url": "https://www.investing.com/equities/micron-tech-historical-data"
+        },
+        {
+          "title": "TheStreet closing report",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-1730-datadog-partner-incident",
+      "observed_at": "2026-12-31T17:32:43-05:00",
+      "title": "Datadog says partner security incident remediated",
+      "summary": "The Information reported unauthorized access to partner data; Datadog told Reuters it remediated an incident arising from leaked employee credentials and said other customers and systems were unaffected. Shares fell more than 4% intraday according to Reuters; exact closing move is unverified. Scope and financial impact remain uncertain.",
+      "tickers": [
+        "DDOG"
+      ],
+      "sectors": [
+        "Software",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Intraday move",
+          "value": "More than -4% per Reuters afternoon report"
+        },
+        {
+          "label": "Company response",
+          "value": "Issue remediated; other customers unaffected per spokesperson"
+        }
+      ],
+      "key_finding": "Monitor further company disclosures, partner impact, remediation costs and customer retention; a wider breach is not established.",
+      "sources": [
+        {
+          "title": "Reuters company response via CNA",
+          "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171"
+        },
+        {
+          "title": "The Information original report",
+          "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
+        },
+        {
+          "title": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/datadog-says-partner-network-issue-resolved-after-leak-of-employee-s-credentials-ce7959d9da8ff025"
+        },
+        {
+          "title": "Reuters intraday report",
+          "url": "https://www.aol.com/articles/hackers-breached-datadog-system-accessed-175548000.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-1630-oil-settlement",
       "observed_at": "2026-12-31T16:30:17-05:00",
@@ -95,149 +235,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1430-breadth-volatility",
-      "observed_at": "2026-12-31T14:34:03-05:00",
-      "title": "Year-end selling spreads across all eleven sectors",
-      "summary": "TheStreet reported roughly 96% of S&P 500 members and all eleven sectors lower in early afternoon, with the VIX up 13.4% to 19.08. AP independently reported widespread losses and a 10-year Treasury yield around 5.21%. Thin holiday liquidity may amplify the move; closing figures are not yet verified.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro",
-        "Equities",
-        "Volatility"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "S&P 500",
-          "value": "-1.4% at 1:21 PM ET per TheStreet"
-        },
-        {
-          "label": "VIX",
-          "value": "19.08, +13.4%, 1:33 PM report"
-        },
-        {
-          "label": "10-year yield",
-          "value": "Approximately 5.21% per AP, intraday"
-        }
-      ],
-      "key_finding": "Broad participation signals risk reduction beyond AI; monitor the equity close and January 4 liquidity normalization.",
-      "sources": [
-        {
-          "title": "TheStreet afternoon report",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
-        },
-        {
-          "title": "Associated Press market report",
-          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
-        },
-        {
-          "title": "IBD market report",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-iran-attacks-bitcoin-oil-prices-yields/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1330-fed-hike-repricing",
-      "observed_at": "2026-12-31T13:30:32-05:00",
-      "title": "Rate markets shift toward more tightening in 2027",
-      "summary": "Barron's reports CME FedWatch probabilities shifting toward larger cumulative increases through November 2027. The probability of 75 basis points rose to 35.2% from 28.2%; 100 basis points rose to 16.2% from 8.3%. December Fed minutes show almost all participants expected further increases would likely be appropriate under their baseline outlooks.",
-      "tickers": [
-        "TLT",
-        "SPY",
-        "QQQ"
-      ],
-      "sectors": [
-        "Macro",
-        "Monetary policy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "75 bp cumulative hikes",
-          "value": "35.2% vs 28.2% prior day"
-        },
-        {
-          "label": "100 bp cumulative hikes",
-          "value": "16.2% vs 8.3% prior day"
-        },
-        {
-          "label": "January hike",
-          "value": "Approximately 87% per WSJ; exact observation minute unavailable"
-        }
-      ],
-      "key_finding": "Energy inflation and persistent price pressure are increasing the risk of tighter financial conditions. Futures-implied probabilities are not Fed commitments; monitor January labor and inflation data and the January 26–27 meeting.",
-      "sources": [
-        {
-          "title": "Barron's FedWatch report",
-          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-123126/card/renewed-iran-war-worries-raise-odds-of-more-rate-hikes-7BlLicd2ZWdVuJ7LVUWV"
-        },
-        {
-          "title": "Federal Reserve minutes",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-        },
-        {
-          "title": "Wall Street Journal",
-          "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1330-china-ev-support",
-      "observed_at": "2026-12-31T13:30:32-05:00",
-      "title": "China expands 2027 EV demand support",
-      "summary": "China's updated consumer subsidy program includes new electric vehicle purchases without a trade-in, at 6% of the price capped at 13,000 yuan. The first tranche of special treasury bond funding for equipment upgrades and consumer trade-ins totals 89 billion yuan, according to the official December 30 release. This is a policy announcement, not evidence of recovered sales.",
-      "tickers": [
-        "BYDDY",
-        "NIO",
-        "XPEV",
-        "LI"
-      ],
-      "sectors": [
-        "International",
-        "Automotive",
-        "EV"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "New EV purchase subsidy",
-          "value": "6%, capped at CNY13,000"
-        },
-        {
-          "label": "Initial funding",
-          "value": "CNY89 billion across equipment and consumer programs"
-        }
-      ],
-      "key_finding": "The targeted support may stabilize domestic EV demand and increase competitive pressure, but weak sales and margins remain risks. Monitor actual registrations, pricing and subsidy uptake.",
-      "sources": [
-        {
-          "title": "China State Council policy",
-          "url": "https://english.www.gov.cn/news/202612/30/content_WS6b346bacc6d00ca5f9a0f278.html"
-        },
-        {
-          "title": "China official funding release",
-          "url": "https://english.scio.gov.cn/pressroom/2026-12/30/content_118833553.html"
-        },
-        {
-          "title": "Yicai",
-          "url": "https://www.yicaiglobal.com/news/china-to-offer-nev-buyers-up-to-usd1940-without-trade-in-in-2027-end-fuel-car-subsidies"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T16:30:17-05:00",
+  "last_checked_at": "2026-12-31T17:32:43-05:00",
   "last_check_status": "new_findings"
 }
