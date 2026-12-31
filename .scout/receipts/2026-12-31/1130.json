@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "80c41041c70f404f915a5a8de675f424",
+  "started_at": "2026-12-31T11:30:06-05:00",
+  "completed_at": "2026-12-31T11:30:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "640429b7b81e65717dc942d7b756a9c55c343ae0",
+  "feed_blob_sha": "ce0b7b661dedf76784afedd89485032b2321db7a",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-1130-gas-storage-surplus",
+      "url": "https://ir.eia.gov/ngs/ngs.html",
+      "final_url": "https://ir.eia.gov/secure/ngs/ngs.html?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9pci5laWEuZ292L3NlY3VyZS9uZ3MvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTMzMTYwMH0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzMxMDAwfX19XX0&Signature=VfIg4yy4mgDKEmpEw37AzIy-fLjLNzwpLlWbCPuTYJY6avnpe~opm3W8hXvwxn9tm7rV~klWcdca5aQ3Hky6Mr6J9tYcPi89nyQ5pFezgL~ngfCPxmJcJEttgQqXEIm3mtOe87Uhr52TSnhYWJX0LfWPL9OsorJfI~IGMCIBueD8cR0o~y5xkJEehoEg9MpXCPNV59OA42I7EtEWiSyVP~y9LTsJDIWKSjW2s4ANNUcMOvbREe11FuGD~751RoEUvYWmxSKvzbwY29eYsMtPW7S~ppmmmp9Wn2lf95Ly7JqqNVGktIJ8aJDwTS0GmVERSKGBckzutCk4vtk1iSmD5w&Key-Pair-Id=K1JYM07V45AYGZ",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1130-connected-vehicle-law",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+      "final_url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1130-year-end-yields-breadth",
+      "url": "https://www.insiderfinance.io/stock-market-today",
+      "final_url": "https://www.insiderfinance.io/stock-market-today",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
