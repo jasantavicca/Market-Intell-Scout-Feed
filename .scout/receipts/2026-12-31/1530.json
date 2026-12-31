@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T15:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "fcb1a1d3709148d2b36874c8efa66da5",
+  "started_at": "2026-12-31T15:32:56-05:00",
+  "completed_at": "2026-12-31T15:33:34-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "db27612eb4f5eebd1f85b6f12af62996facd46c4",
+  "feed_blob_sha": "fa8ad374a9e36ce57dd16e313fd8d015de93f06a",
+  "feed_status": "no_new_findings",
+  "source_checks": [],
+  "source_skips": [
+    {
+      "item_id": "scout-20261231-1530-hormuz-primary-transit-update",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-1530-yen-dollar-year-end",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-1530-seres-strategic-review",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
