@@ -1,28 +1,28 @@
 {
-  "base": "7a677047a1c69fe8bbe0f04db3a8fc087e3f5299",
+  "base": "9d3f9cdc11dd9ce4516d89254d43b406e34a2674",
   "sweep": {
-    "slot": "2026-12-30T18:30:00-05:00",
+    "slot": "2026-12-30T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T18:30:04-05:00",
-    "completed_at": "2026-12-30T18:30:25-05:00",
+    "started_at": "2026-12-30T19:33:42-05:00",
+    "completed_at": "2026-12-30T19:34:17-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked December 30 market close and chip equipment reporting, including SK Hynix ASML order and Nvidia weakness; no distinct new catalyst identified.",
-      "software_networking": "Rechecked cybersecurity relative strength, reported incidents and software/AI headlines; earlier catalysts remain in view.",
-      "power_grid": "Reviewed NRG 1.2 GW Texas generation announcement, project economics and financing risk; previously reported catalyst.",
-      "healthcare": "Reviewed Anavex December 29 release, SEC annual report, independent market reporting and December 30 intraday quotes; new clinical-risk finding.",
-      "international": "Reviewed BNY Asia market recap, Reuters and Korean final-session reports; Japan and Hong Kong higher, Korea lower; no additional material catalyst.",
-      "oil_shipping": "Rechecked UKMTO and MARAD alerts, December 29 tanker incident and December 30 vehicle carrier report, freight stress, EIA/API inventories, refinery and SPR figures, rig counts and slower IEA outlook; no new quantified physical crude loss, no fresh OFAC/CFTC change verified.",
-      "macro_markets": "Reviewed Reuters global close, AP US closing figures, Fed minutes coverage and Treasury yields; no distinct new catalyst beyond prior closing item."
+      "semiconductors_ai": "Checked Nvidia closing weakness, ASML/SK Hynix equipment order and Google TPU competitive reporting; no distinct new development versus earlier coverage.",
+      "software_networking": "Reviewed closing cybersecurity relative strength, Palantir record intraday and close, and Anthropic access interruption reporting; no sufficiently distinct incremental catalyst.",
+      "power_grid": "Rechecked NRG official 1.2 GW Texas project announcement, 15-year agreement, capex and 2029–30 timeline; already covered.",
+      "healthcare": "Checked after-close biotechnology announcements; identified Seres strategic alternatives review, preliminary cash runway, and observed after-hours quote.",
+      "international": "Reviewed Reuters Asia market report and independent Japan/Korea year-end closing coverage, with mixed Asian performance; no distinct incremental catalyst.",
+      "oil_shipping": "Reviewed December 30 maritime war-risk reporting, UKMTO-derived Jizan/Fujairah warnings, IMO confirmed incident list, AIS-visible Hormuz counts (not total traffic), EIA inventory and closing oil recap. No new quantified export loss verified; no fresh reliable XLE/XOP, MARAD, OFAC, CFTC, rig or OPEC/IEA update retrieved in this pass.",
+      "macro_markets": "Reviewed AP and IBD closing reports, Fed minutes coverage, Treasury yield and December 31 claims calendar; closing losses and policy catalyst previously covered."
     },
     "items": [
       {
-        "id": "scout-20261230-1830-anavex-trial-pauses",
-        "observed_at": "2026-12-30T18:30:25-05:00",
-        "title": "Anavex slides after pediatric dosing setback pauses two planned trials",
-        "summary": "Anavex disclosed December 29 that FDA feedback on its proposed pediatric dose prompted pauses in planned Rett syndrome and Fragile X studies. Shares were $0.5955, down 16.5%, at 3:21 PM ET December 30 per Yahoo Finance. The annual report discloses no commercial revenue, $108.6 million cash at September 30 and a $21.5 million fiscal 2026 net loss. A current closing quote was not verified.",
+        "id": "scout-20261230-1930-seres-strategic-review",
+        "observed_at": "2026-12-30T19:34:17-05:00",
+        "title": "Seres explores strategic alternatives as cash runway narrows",
+        "summary": "Seres Therapeutics announced after the December 30 close that it retained MTS Health Partners to explore options including a sale, partnership, restructuring or winddown. Management estimates year-end cash of approximately $20 million and operating runway through Q1 2027, excluding new funding. Stock Analysis reported a $1.21 close (-15.38%) and $1.30 after hours (+7.44%) at 4:34 PM ET; the closing decline preceded the announcement.",
         "tickers": [
-          "AVXL"
+          "MCRB"
         ],
         "sectors": [
           "Healthcare",
@@ -31,35 +31,35 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Intraday quote",
-            "value": "$0.5955 (-16.50%) at 3:21 PM ET December 30; not a closing quote."
+            "label": "Regular-session close",
+            "value": "$1.21 (-15.38%), December 30; Stock Analysis and Investing.com"
           },
           {
-            "label": "Fiscal 2026 cash and equivalents",
-            "value": "$108.6M at September 30; management projects runway through fiscal 2028."
+            "label": "After-hours snapshot",
+            "value": "$1.30 (+7.44%) at 4:34 PM ET; not a current quote"
           },
           {
-            "label": "Clinical catalyst",
-            "value": "Rett Phase 3 and Fragile X Phase 2a startup paused pending FDA dosing alignment."
+            "label": "Cash/runway",
+            "value": "Approximately $20M unaudited year-end estimate; through Q1 2027 absent new funding"
           }
         ],
-        "key_finding": "The price dislocation reflects material development risk, not demonstrated undervaluation. Monitor FDA dosing alignment, revised trial schedules, cash consumption and Alzheimer’s partnering progress; further delays could undermine the thesis.",
+        "key_finding": "The strategic review creates an event-driven research catalyst, not demonstrated undervaluation. Phase 2-ready SER-155 requires funding; restructuring or dissolution may impair equity value. Monitor financing, transaction terms, liabilities and cash burn.",
         "sources": [
           {
-            "title": "Anavex official December 29 release",
-            "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
+            "title": "Seres official strategic review announcement",
+            "url": "https://ir.serestherapeutics.com/news-releases/news-release-details/seres-therapeutics-announces-exploration-strategic-alternatives"
           },
           {
-            "title": "SEC annual report",
-            "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001575/e8143_10-k.htm"
+            "title": "Stock Analysis closing and after-hours quote",
+            "url": "https://stockanalysis.com/stocks/mcrb/statistics/"
           },
           {
-            "title": "Benzinga independent coverage",
-            "url": "https://www.benzinga.com/markets/equities/26/12/64496592/anavex-life-sciences-avxl-stock-drops-over-17-overnight-whats-going-on"
+            "title": "Investing.com historical closing data",
+            "url": "https://ng.investing.com/equities/seres-therapeutics-inc-historical-data"
           },
           {
-            "title": "Yahoo Finance intraday quote",
-            "url": "https://uk.finance.yahoo.com/quote/AVXL/history/"
+            "title": "TokenPost independent report",
+            "url": "https://www.tokenpost.com/news/business/84361"
           }
         ],
         "status": "new",
