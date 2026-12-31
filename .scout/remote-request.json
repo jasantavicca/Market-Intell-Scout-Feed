@@ -1,20 +1,170 @@
 {
-  "base": "fab8c2d6abcd6a63f509a082cf302365bd13e88c",
+  "base": "0e7beb06cfcfb09145eb4965af89fc768cad77b5",
   "sweep": {
-    "slot": "2026-12-30T20:30:00-05:00",
+    "slot": "2026-12-31T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-30T20:31:50-05:00",
-    "completed_at": "2026-12-30T20:32:26-05:00",
+    "started_at": "2026-12-31T07:32:44-05:00",
+    "completed_at": "2026-12-31T07:33:25-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP closing technology selloff, Nvidia down about 2.5%, and chip export/competitive reporting; no distinct incremental catalyst.",
-      "software_networking": "Reviewed Reuters and MarketWatch cybersecurity strength and 2027 demand outlook, including CrowdStrike and Palo Alto; no material new event beyond earlier coverage.",
-      "power_grid": "Rechecked NRG Texas 1.2 GW project, 15-year PPA, $3.2B planned investment and 2030 full capacity; already covered.",
-      "healthcare": "Reviewed dated after-close biotech release list including Seres strategic review, Seer tender preliminary results and conference announcements; no additional qualifying development.",
-      "international": "Reviewed BNY Asian market recap, mixed regional results, dollar strength and JPX holiday notice; no distinct incremental catalyst.",
-      "oil_shipping": "Checked UKMTO-derived tanker incident reporting, EIA/API inventory build, SPR draw, refinery runs, alternative pipeline flows, Brent/WTI settlement, XLE/XOP intraday relative strength and Baker Hughes 614 rigs. No additional quantified physical supply loss verified; fresh MARAD, OFAC, tanker freight, CFTC and OPEC/IEA updates not retrieved.",
-      "macro_markets": "Reviewed AP close, WSJ Treasury closing yields and Fed outlook, VIX intraday and December 31 claims calendar; no distinct new event versus earlier policy and closing coverage."
+      "semiconductors_ai": "Reviewed WSJ premarket Micron weakness and prior session AI/semiconductor selloff; no separately verified fresh company catalyst.",
+      "software_networking": "Checked Dow Jones December 30 cyber incident coverage and MarketWatch December 31 premarket cybersecurity strength; earlier rotation thesis persists.",
+      "power_grid": "Reviewed Xcel 8-K disclosure and Reuters, White House copper proclamation and independent reporting; reviewed PJM duplicate-request reporting.",
+      "healthcare": "Checked RTTNews Enliven Phase 3 first-patient report, Cogent regulatory extension secondary report, upcoming biotech milestones and prior Seres item; no additional sufficiently verified material price dislocation.",
+      "international": "Reviewed official China December PMI and Reuters, AP holiday market recap, Reuters yuan and Investing.com yen; holiday closures and contraction remain relevant.",
+      "oil_shipping": "Reviewed Reuters 0903 GMT futures, AP independent market recap, WSJ escalation report, December 30 EIA/API stocks and refinery runs, Baker Hughes 614 rigs, JMIC-related shipping report and earlier UKMTO incident. XLE premarket secondary estimate not independently confirmed; fresh XOP, MARAD, OFAC, freight/insurance, CFTC, SPR and IEA/OPEC updates not independently retrieved. No new quantified physical crude export loss verified.",
+      "macro_markets": "Reviewed premarket futures, Fed tightening context, early Treasury yield reports, China PMI, copper duties, and 8:30 ET claims / 10:30 ET natural gas storage calendar; claims not yet released."
     },
-    "items": []
+    "items": [
+      {
+        "id": "scout-20261231-0730-oil-risk-reversal",
+        "observed_at": "2026-12-31T07:33:25-05:00",
+        "title": "Crude rebounds sharply on renewed Iran escalation risk",
+        "summary": "Reuters reported at 4:03 AM ET that Brent futures reached $88.80 (+5.3%) and WTI $80.59 (+5.5%) amid reports of possible renewed US strikes on Iran and Saudi security concerns. AP independently reported an earlier sharp oil rise. No final US decision or incremental quantified physical export loss was verified.",
+        "tickers": [
+          "USO",
+          "XLE",
+          "XOP"
+        ],
+        "sectors": [
+          "Oil",
+          "Energy",
+          "Shipping"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Brent futures",
+            "value": "$88.80 (+5.3%), 4:03 AM ET per Reuters"
+          },
+          {
+            "label": "WTI futures",
+            "value": "$80.59 (+5.5%), same observation"
+          },
+          {
+            "label": "Physical supply",
+            "value": "No new quantified loss verified"
+          }
+        ],
+        "key_finding": "The reversal illustrates the geopolitical premium despite yesterday's inventory build. Thin holiday liquidity and differing futures contracts limit comparisons. Monitor actual export flows, official maritime notices, freight, insurance and energy equity confirmation.",
+        "sources": [
+          {
+            "title": "Reuters via London South East",
+            "url": "https://www.lse.co.uk/news/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes-xw348e6rpstvd89.html"
+          },
+          {
+            "title": "AP global markets",
+            "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+          },
+          {
+            "title": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/oil-prices-nearly-4-following-report-us-weighing-new-iran-strikes"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261230-1630-oil-settlement"
+      },
+      {
+        "id": "scout-20261231-0730-xcel-power-agreement",
+        "observed_at": "2026-12-31T07:33:25-05:00",
+        "title": "Xcel discloses $8B AI data-center power agreement",
+        "summary": "Xcel's December 30 8-K discloses a 20-year electric service agreement with an unnamed hyperscaler, supported by roughly 4.4 GW of new generation and $8 billion incremental capital investment. The customer is responsible for incremental service costs with credit protections. Regulatory filings are expected in 2027. Reuters independently reported the disclosure this morning.",
+        "tickers": [
+          "XEL",
+          "NRG"
+        ],
+        "sectors": [
+          "Utilities",
+          "AI infrastructure",
+          "Power grid"
+        ],
+        "evidence_grade": "confirmed",
+        "observations": [
+          {
+            "label": "Contract term",
+            "value": "20 years"
+          },
+          {
+            "label": "New generation",
+            "value": "4,400 MW: 3,000 owned, 1,400 contracted"
+          },
+          {
+            "label": "Incremental investment",
+            "value": "Approximately $8 billion"
+          },
+          {
+            "label": "Regulatory filings",
+            "value": "Expected 2027; approval pending"
+          }
+        ],
+        "key_finding": "Contracted load is a stronger demand signal than speculative requests. Financing, regulatory approval, execution and customer credit remain material; capex is not revenue or guaranteed earnings. Monitor approval filings and funding.",
+        "sources": [
+          {
+            "title": "Xcel 8-K reproduced by Stock Titan",
+            "url": "https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html"
+          },
+          {
+            "title": "Reuters independent reporting",
+            "url": "https://www.marketscreener.com/news/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion-ce7959d9db8af224"
+          },
+          {
+            "title": "8-K via StreetInsider",
+            "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2B8-K%2BXCEL%2BENERGY%2BINC%2BFor%3A%2BDec%2B30/27529063.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261231-0730-refined-copper-tariff",
+        "observed_at": "2026-12-31T07:33:25-05:00",
+        "title": "Refined copper tariffs add grid and AI infrastructure cost risk",
+        "summary": "A December 30 White House proclamation imposes a 15% duty on covered refined copper imports from January 1, 2027, rising to 30% in 2028. Reuters independently reported the policy. WSJ reported a roughly 10% jump in New York copper futures and about 2% in London; exact synchronized quote times were not verified.",
+        "tickers": [
+          "FCX",
+          "SCCO",
+          "COPX",
+          "ETN"
+        ],
+        "sectors": [
+          "Copper",
+          "Industrials",
+          "AI infrastructure",
+          "Power grid"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "2027 duty",
+            "value": "15%, January 1"
+          },
+          {
+            "label": "2028 duty",
+            "value": "30%, January 1"
+          },
+          {
+            "label": "Copper futures",
+            "value": "WSJ reported approximately +10% New York versus +2% London; not synchronized quotes"
+          }
+        ],
+        "key_finding": "Domestic refining economics may improve while downstream electrical equipment and construction face cost pressure. Exposure varies by sourcing, contracts and pass-through. Monitor COMEX-LME spread, inventory, exclusions and supplier guidance.",
+        "sources": [
+          {
+            "title": "White House proclamation",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+          },
+          {
+            "title": "Reuters via MarketScreener",
+            "url": "https://www.marketscreener.com/news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-ce7959d9d981f522"
+          },
+          {
+            "title": "WSJ market report",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/surprise-u-s-tariffs-jolt-copper-prices-Io8NmPbKNq2Gsh2ueQF2"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      }
+    ]
   }
 }
