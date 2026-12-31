@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "48a677962b0642679d7be926cc732bf6",
+  "started_at": "2026-12-31T09:30:04-05:00",
+  "completed_at": "2026-12-31T09:30:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "b1545f58465d2b200bbf0fa6625e583fa13668d7",
+  "feed_blob_sha": "a605420c215dc95f957b40e90dd53dcfcde8fd33",
+  "feed_status": "no_new_findings",
+  "source_checks": [],
+  "source_skips": [
+    {
+      "item_id": "scout-20261231-0930-oil-flow-resilience",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-0930-jobless-claims",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-0930-caris-index-inclusion",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
