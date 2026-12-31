@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T16:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "39e7a9f02a374520b395fd5cc18e7e2a",
+  "started_at": "2026-12-31T16:30:00-05:00",
+  "completed_at": "2026-12-31T16:30:17-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "ff81089c0268e08f17a1273667732eb1c68df9dc",
+  "feed_blob_sha": "3ba93bd49a4ff953e02f1ad3ac5ea53f467927a3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-1630-oil-settlement",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "final_url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261231-1630-year-end-close",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-1630-encryption-migration",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    }
+  ]
+}

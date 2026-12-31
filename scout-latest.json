@@ -1,8 +1,52 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T15:33:34-05:00",
-  "as_of_et": "December 31, 2026 at 03:33 PM UTC-05:00",
+  "generated_at": "2026-12-31T16:30:17-05:00",
+  "as_of_et": "December 31, 2026 at 04:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-1630-oil-settlement",
+      "observed_at": "2026-12-31T16:30:17-05:00",
+      "title": "Oil ends year with sharp geopolitical rebound",
+      "summary": "WSJ reports WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7.1%). AP independently reported Brent near $90, and the Guardian linked the surge to renewed Iran escalation concerns. Differences in quote timing and contracts matter. No additional quantified physical export loss has been established.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "WTI settlement",
+          "value": "$80.87, +5.9% per WSJ"
+        },
+        {
+          "label": "Brent settlement",
+          "value": "$90.33, +7.1% per WSJ"
+        }
+      ],
+      "key_finding": "Monitor actual export flows, insurance, tanker transit and inventory data; a geopolitical premium can reverse if escalation does not materialize.",
+      "sources": [
+        {
+          "title": "WSJ settlement report",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+        },
+        {
+          "title": "Guardian oil report",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-1430-hvac-copper-pressure",
       "observed_at": "2026-12-31T14:34:03-05:00",
@@ -192,46 +236,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1330-michigan-b300-deployment",
-      "observed_at": "2026-12-31T13:30:32-05:00",
-      "title": "Hyperscale Data reports first B300 installation at Michigan campus",
-      "summary": "Hyperscale Data announced an existing neocloud customer completed its first NVIDIA B300 installation alongside existing H200 servers at its Michigan campus. The company says the customer is already paying. This is separate from the previously announced 20 MW agreement with another customer; no new contract value, installation size or independently verified stock movement was disclosed.",
-      "tickers": [
-        "GPUS",
-        "NVDA"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Data centers"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Deployment",
-          "value": "First B300 installation for existing customer"
-        },
-        {
-          "label": "Announcement",
-          "value": "December 31, 2026"
-        }
-      ],
-      "key_finding": "The reported installation is tangible deployment evidence rather than a new booking. Monitor actual utilization, recurring revenue, funding and dilution; company statements have not been independently verified.",
-      "sources": [
-        {
-          "title": "Company release",
-          "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-announces-existing-neocloud-customer-has-completed-first-installation-of-nvidia-b300-servers-at-michigan-data-center-302976784.html"
-        },
-        {
-          "title": "StreetInsider release",
-          "url": "https://new.streetinsider.com/PRNewswire/Hyperscale%2BData%27s%2BAlliance%2BCloud%2BServices%2BAnnounces%2BExisting%2BNeocloud%2BCustomer%2BHas%2BCompleted%2BFirst%2BInstallation%2Bof%2BNVIDIA%2BB300%2BServers%2Bat%2BMichigan%2BData%2BCenter/27529222.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T15:33:34-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-31T16:30:17-05:00",
+  "last_check_status": "new_findings"
 }
