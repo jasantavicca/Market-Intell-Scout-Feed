@@ -1,191 +1,155 @@
 {
-  "base": "8304b1f4e090e73f817ae818a6e29129f1db275c",
+  "base": "640429b7b81e65717dc942d7b756a9c55c343ae0",
   "sweep": {
-    "slot": "2026-12-31T10:30:00-05:00",
+    "slot": "2026-12-31T11:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T10:33:06-05:00",
-    "completed_at": "2026-12-31T10:33:50-05:00",
+    "started_at": "2026-12-31T11:30:06-05:00",
+    "completed_at": "2026-12-31T11:30:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked IBD opening coverage, Nvidia weakness and StockTitan premarket tape; Micron drawdown already published.",
-      "software_networking": "Checked Squawkflow 9:56 ET tape: DDOG +3.48%, CRWD +1.56%; MarketWatch cybersecurity demand review and WSJ analyst concerns; no distinct new primary catalyst.",
-      "power_grid": "Checked Reuters and Barron's Xcel/NRG coverage; previously published contracts. Selected tariff-driven copper equity follow-through.",
-      "healthcare": "Checked Veea company release and SEC exhibit, independent MarketScreener coverage and StockJabber premarket movement; selected ownership and financing risk. Caris rechecked.",
-      "international": "Checked Reuters Europe and AP Asia holiday session, China, dollar and yen; no new independently confirmed policy action.",
-      "oil_shipping": "Checked MARAD active advisories and alerts, Dec 27 JMIC and Dec 31 Anadolu report of new JMIC assessment, AP crude and IBD WTI, Gulf News tanker report, prior inventory context and WSJ gas futures. No fresh verified OFAC, SPR, API, CFTC, rig count, IEA/OPEC, freight, XOP or quantified new physical export loss retrieved; new maritime assessment selected. EIA supplement holiday notice differs from media storage calendar; actual release not verified.",
-      "macro_markets": "Checked MarketWatch opening tape, IBD yield and geopolitics, AP and RTT claims; reconsidered previously skipped claims using alternate source. Broad opening weakness, no new closing figures."
+      "semiconductors_ai": "Micron and broad AI weakness checked against morning update; no new fundamental catalyst verified.",
+      "software_networking": "MarketWatch cyber ETF premarket gain and Dec 30 Cisco/Rubrik/Okta moves reviewed; no new independent catalyst since prior coverage.",
+      "power_grid": "Xcel hyperscaler agreement and NRG reviewed; no new material update; natural gas storage and copper input exposure checked.",
+      "healthcare": "Biotech catalyst calendar and Allogene Nasdaq minimum bid notice reviewed; no newly verified clinical result warranting inclusion.",
+      "international": "Reuters European year-end and Asia/global FX reports reviewed; White House connected vehicle law and Reuters/AP cross-check.",
+      "oil_shipping": "Brent/WTI, energy relative strength, MARAD/UKMTO, insurance, OFAC, EIA/API inventories, rig count and EIA outlook reviewed; no new quantified flow loss or fresh verified tanker freight/IEA/OPEC/CFTC/SPR changes. EIA gas storage release checked.",
+      "macro_markets": "Intraday breadth, yields, VIX, dollar, Fed policy and claims checked; bond market early close at 2 PM."
     },
     "items": [
       {
-        "id": "scout-20261231-1030-copper-equity-followthrough",
-        "observed_at": "2026-12-31T10:33:50-05:00",
-        "title": "Copper miners rally as tariff economics reach equity markets",
-        "summary": "Freeport-McMoRan was reported at $57.34, up 14.63% at 9:35 AM ET, after the refined copper tariff announcement. Reuters separately reported double-digit premarket gains for Freeport and Hudbay. The 15% duty starts January 1; the move reflects policy repricing rather than evidence of stronger industrial demand.",
+        "id": "scout-20261231-1130-gas-storage-surplus",
+        "observed_at": "2026-12-31T11:30:27-05:00",
+        "title": "Natural gas storage surplus grows despite crude rally",
+        "summary": "EIA reported a 79 Bcf withdrawal for the week ending December 25, leaving 3,576 Bcf in storage. The draw was below the 90 Bcf analyst estimate reported by WSJ and the five-year average of 112 Bcf. WSJ reported gas futures down 2.6% at $2.677 after the release, distinct from crude's geopolitical rally.",
         "tickers": [
-          "FCX",
-          "HBM",
-          "SCCO",
-          "COPX",
-          "ETN"
+          "UNG",
+          "XOP"
         ],
         "sectors": [
-          "Copper",
-          "Power grid",
-          "Industrials"
+          "Natural gas",
+          "Energy"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "FCX intraday",
-            "value": "$57.34, +14.63%, 9:35 AM ET per Morfit"
+            "label": "EIA storage",
+            "value": "3,576 Bcf; withdrawal 79 Bcf"
           },
           {
-            "label": "Tariff",
-            "value": "15% effective January 1, 2027; 30% in 2028"
+            "label": "Surplus",
+            "value": "260 Bcf above five-year average"
+          },
+          {
+            "label": "Futures",
+            "value": "$2.677/MMBtu, -2.6% after release per WSJ; exact minute unavailable"
           }
         ],
-        "key_finding": "Domestic copper producers may benefit from a sustained US price premium while downstream users face higher costs. Watch COMEX-LME spread, stockpiles, realized pricing and customer demand; the premium could fade.",
+        "key_finding": "Mild weather and above-average stocks are a counterweight to oil-driven energy inflation. Monitor January temperature forecasts, LNG flows and subsequent draws; colder weather could reverse the pressure.",
         "sources": [
           {
-            "title": "Morfit intraday report",
-            "url": "https://morfit.com/stocks/fcx/2026-12-31/"
+            "title": "EIA weekly natural gas storage report",
+            "url": "https://ir.eia.gov/ngs/ngs.html"
           },
           {
-            "title": "Reuters",
-            "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
-          },
-          {
-            "title": "Independent Stock Analysis report",
-            "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261231-0730-refined-copper-tariff"
-      },
-      {
-        "id": "scout-20261231-1030-veea-ownership-shift",
-        "observed_at": "2026-12-31T10:33:50-05:00",
-        "title": "Veea longevity pivot brings major contingent ownership dilution",
-        "summary": "Veea announced December 30 that its NovaGen share exchange closed December 23. Former NovaGen holders receive an initial agreed 70% fully diluted as-converted interest, potentially increasing to 95% subject to a hospital acquisition milestone. StockJabber reported a 35.24% extended-hours rise; exact quote time was not verified. Financing and conversion approvals remain pending.",
-        "tickers": [
-          "VEEA"
-        ],
-        "sectors": [
-          "Healthcare",
-          "AI",
-          "Microcaps"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Initial agreed ownership",
-            "value": "70% fully diluted as converted"
-          },
-          {
-            "label": "Contingent ownership",
-            "value": "95% upon milestone"
-          },
-          {
-            "label": "Reported move",
-            "value": "+35.24% extended-hours; exact time unverified"
-          }
-        ],
-        "key_finding": "The transaction changes the business and ownership economics. The proposed legacy spin-off and contingent value rights are not guaranteed; monitor funding, approvals, actual clinic progress and dilution rather than treating price appreciation as evidence of value.",
-        "sources": [
-          {
-            "title": "Veea press release",
-            "url": "https://www.veea.com/news/press-releases/item/231784713643"
-          },
-          {
-            "title": "SEC exhibit",
-            "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134145/ea031662701ex99-1.htm"
-          },
-          {
-            "title": "Independent coverage",
-            "url": "https://www.marketscreener.com/news/veea-completes-novagen-longevity-deal-to-build-regenerative-medicine-platform-ce7959d9db8bf125"
-          },
-          {
-            "title": "Reported move",
-            "url": "https://www.stockjabber.com/news/all/today-15-dec-2026"
+            "title": "Wall Street Journal",
+            "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261231-1030-hormuz-risk-update",
-        "observed_at": "2026-12-31T10:33:50-05:00",
-        "title": "New maritime report signals persistent Hormuz shipping stress",
-        "summary": "Anadolu reported December 31 that the Joint Maritime Information Center assessed Hormuz shipping risk as critical, with at least 22 vessels attacked in December and more than 400 waiting at anchorages. MARAD's active advisories independently establish ongoing risk. The underlying new JMIC report was not independently retrieved; no additional quantified oil export loss is established.",
+        "id": "scout-20261231-1130-connected-vehicle-law",
+        "observed_at": "2026-12-31T11:30:27-05:00",
+        "title": "Connected vehicle security law extends US market restrictions",
+        "summary": "The White House confirmed H.R. 8730 was signed December 30. It restricts connected vehicles and related software and hardware controlled by or originating in specified adversarial countries. Reuters and AP report restrictions on Chinese cars through at least 2042. No incremental company earnings effect or attributable equity move is verified.",
         "tickers": [
-          "USO",
-          "XLE",
-          "XOP"
+          "F",
+          "GM",
+          "TSLA"
         ],
         "sectors": [
-          "Oil",
-          "Shipping"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Reported threat level",
-            "value": "Critical, per Anadolu citing JMIC"
-          },
-          {
-            "label": "Reported congestion",
-            "value": "Over 400 vessels waiting at anchorages"
-          },
-          {
-            "label": "Physical flow",
-            "value": "No incremental quantified export loss verified"
-          }
-        ],
-        "key_finding": "The maritime assessment is a leading risk indicator, not evidence of a corresponding volume loss. Monitor transit data, insurance and terminal throughput; alternative routes may offset disruptions.",
-        "sources": [
-          {
-            "title": "Anadolu report",
-            "url": "https://aa.com.tr/en/us-israel-iran-war/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-maritime-security-report-says/4176948"
-          },
-          {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261231-0730-oil-risk-reversal"
-      },
-      {
-        "id": "scout-20261231-1030-claims-recheck",
-        "observed_at": "2026-12-31T10:33:50-05:00",
-        "title": "Weekly initial claims rise to 188,000",
-        "summary": "The December 31 weekly release was reported by AP and RTTNews at 188,000 initial claims, up 6,000 from revised 182,000 and below the 190,000 consensus. AP reported the four-week average at 186,250. Low layoffs coexist with weak hiring; holiday adjustment can distort weekly readings.",
-        "tickers": [],
-        "sectors": [
-          "Macro",
-          "Labor",
-          "Monetary policy"
+          "Automotive",
+          "Semiconductors",
+          "International trade"
         ],
         "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "Initial claims",
-            "value": "188,000 vs 190,000 consensus"
+            "label": "Law",
+            "value": "Connected Vehicle Security Act of 2026, H.R. 8730"
           },
           {
-            "label": "Four-week average",
-            "value": "186,250"
+            "label": "Reported duration",
+            "value": "At least 15 years for covered Chinese cars"
+          },
+          {
+            "label": "Equity impact",
+            "value": "Not independently quantified"
           }
         ],
-        "key_finding": "Low layoffs offer little standalone evidence for imminent easing; monitor payrolls, inflation and yields.",
+        "key_finding": "The law reduces direct import competition but also raises sourcing and compliance questions for connected-vehicle hardware and software. Monitor Commerce implementation, supplier origin rules, retaliation and OEM pricing; existing restrictions limit the immediate incremental benefit.",
         "sources": [
           {
-            "title": "AP",
-            "url": "https://apnews.com/article/c679c5d4a0e05f363c52f7557a4d3098"
+            "title": "White House signing notice",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
           },
           {
-            "title": "RTTNews",
-            "url": "https://www.rttnews.com/3726303/u-s-weekly-jobless-claims-rise-to-188000.aspx"
+            "title": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445"
+          },
+          {
+            "title": "Associated Press",
+            "url": "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261231-1130-year-end-yields-breadth",
+        "observed_at": "2026-12-31T11:30:27-05:00",
+        "title": "Broad year-end selling coincides with rising Treasury yields",
+        "summary": "InsiderFinance reported 442 of 503 S&P 500 constituents declining at 10:18 AM ET, with the index down 0.53% and Russell 2000 down 0.82%. AP separately reported roughly 90% of constituents lower and the 10-year yield at 5.14%. TheStreet reported the yield was on track for its highest year-end close since 1999; closing levels remain unverified.",
+        "tickers": [
+          "SPY",
+          "IWM",
+          "QQQ",
+          "TLT"
+        ],
+        "sectors": [
+          "Macro",
+          "Monetary policy",
+          "Equities"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "S&P breadth",
+            "value": "442 of 503 lower, 10:18 AM ET"
+          },
+          {
+            "label": "Russell 2000",
+            "value": "-0.82%, 10:18 AM ET"
+          },
+          {
+            "label": "10-year yield",
+            "value": "5.14% per AP; intraday"
+          }
+        ],
+        "key_finding": "Higher financing and discount rates can weigh on small caps and long-duration growth stocks. Holiday-thin trading may exaggerate breadth; monitor the 2 PM bond close, January payrolls and inflation data.",
+        "sources": [
+          {
+            "title": "InsiderFinance intraday breadth",
+            "url": "https://www.insiderfinance.io/stock-market-today"
+          },
+          {
+            "title": "AP market report",
+            "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+          },
+          {
+            "title": "TheStreet Pro yield analysis",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
           }
         ],
         "status": "new",
