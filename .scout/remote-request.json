@@ -1,26 +1,122 @@
 {
-  "base": "b1545f58465d2b200bbf0fa6625e583fa13668d7",
+  "base": "8304b1f4e090e73f817ae818a6e29129f1db275c",
   "sweep": {
-    "slot": "2026-12-31T09:30:00-05:00",
+    "slot": "2026-12-31T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T09:30:04-05:00",
-    "completed_at": "2026-12-31T09:30:27-05:00",
+    "started_at": "2026-12-31T10:33:06-05:00",
+    "completed_at": "2026-12-31T10:33:50-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Dec 31 premarket consolidated tape, Micron and Nvidia weakness and export controls; Micron already published at 08:30; no distinct new catalyst verified.",
-      "software_networking": "Reviewed Investing.com 07:30 report of PANW, CRWD, OKTA, NET and RBRK premarket gains following recent breaches; relative strength persists, no distinct new company event confirmed.",
-      "power_grid": "Reviewed Reuters Xcel/NRG agreements and new copper tariff price reaction; both previously reported; no new material power contract verified.",
-      "healthcare": "Reviewed S&P DJI Dec 30 primary announcement and Dec 31 Investing.com premarket CAI reaction; selected new index inclusion catalyst.",
-      "international": "Reviewed Reuters European and Asian year-end trading and dollar strength, BOJ daily FX index and WSJ yen intervention discussion; no confirmed new policy action.",
-      "oil_shipping": "Reviewed AP crude price confirmation, UKMTO JMIC Dec 27 update and Dec 30 verified Jizan tanker warning, Reuters Red Sea port risk, Bloomberg/Kpler/Vortexa transfer and export data, EIA/API inventory, SPR and refinery utilization via WSJ/Reuters/DTN, XLE premarket and IEA surplus coverage. Searches did not independently retrieve fresh MARAD, OFAC, DOE action, CFTC positioning, rig count, OPEC or XOP quote; no incremental quantified export loss verified. Selected newly retrieved physical-flow context.",
-      "macro_markets": "Reviewed DOL 08:30 release, AP and WSJ independent coverage, premarket futures and 10-year yield and volatility; selected claims release not available in prior sweep."
+      "semiconductors_ai": "Checked IBD opening coverage, Nvidia weakness and StockTitan premarket tape; Micron drawdown already published.",
+      "software_networking": "Checked Squawkflow 9:56 ET tape: DDOG +3.48%, CRWD +1.56%; MarketWatch cybersecurity demand review and WSJ analyst concerns; no distinct new primary catalyst.",
+      "power_grid": "Checked Reuters and Barron's Xcel/NRG coverage; previously published contracts. Selected tariff-driven copper equity follow-through.",
+      "healthcare": "Checked Veea company release and SEC exhibit, independent MarketScreener coverage and StockJabber premarket movement; selected ownership and financing risk. Caris rechecked.",
+      "international": "Checked Reuters Europe and AP Asia holiday session, China, dollar and yen; no new independently confirmed policy action.",
+      "oil_shipping": "Checked MARAD active advisories and alerts, Dec 27 JMIC and Dec 31 Anadolu report of new JMIC assessment, AP crude and IBD WTI, Gulf News tanker report, prior inventory context and WSJ gas futures. No fresh verified OFAC, SPR, API, CFTC, rig count, IEA/OPEC, freight, XOP or quantified new physical export loss retrieved; new maritime assessment selected. EIA supplement holiday notice differs from media storage calendar; actual release not verified.",
+      "macro_markets": "Checked MarketWatch opening tape, IBD yield and geopolitics, AP and RTT claims; reconsidered previously skipped claims using alternate source. Broad opening weakness, no new closing figures."
     },
     "items": [
       {
-        "id": "scout-20261231-0930-oil-flow-resilience",
-        "observed_at": "2026-12-31T09:30:27-05:00",
-        "title": "Oil supply routes adapt despite renewed shipping risk",
-        "summary": "Bloomberg reported December 30 that Kpler estimates Middle Eastern crude and fuel exports at 23.8 million barrels per day this month versus 22.9 million in January, while Vortexa estimates about 90% of prewar levels. UKMTO confirmed a tanker incident at a Saudi refinery December 30. Shipping remains hazardous; there is no verified new quantified export loss.",
+        "id": "scout-20261231-1030-copper-equity-followthrough",
+        "observed_at": "2026-12-31T10:33:50-05:00",
+        "title": "Copper miners rally as tariff economics reach equity markets",
+        "summary": "Freeport-McMoRan was reported at $57.34, up 14.63% at 9:35 AM ET, after the refined copper tariff announcement. Reuters separately reported double-digit premarket gains for Freeport and Hudbay. The 15% duty starts January 1; the move reflects policy repricing rather than evidence of stronger industrial demand.",
+        "tickers": [
+          "FCX",
+          "HBM",
+          "SCCO",
+          "COPX",
+          "ETN"
+        ],
+        "sectors": [
+          "Copper",
+          "Power grid",
+          "Industrials"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "FCX intraday",
+            "value": "$57.34, +14.63%, 9:35 AM ET per Morfit"
+          },
+          {
+            "label": "Tariff",
+            "value": "15% effective January 1, 2027; 30% in 2028"
+          }
+        ],
+        "key_finding": "Domestic copper producers may benefit from a sustained US price premium while downstream users face higher costs. Watch COMEX-LME spread, stockpiles, realized pricing and customer demand; the premium could fade.",
+        "sources": [
+          {
+            "title": "Morfit intraday report",
+            "url": "https://morfit.com/stocks/fcx/2026-12-31/"
+          },
+          {
+            "title": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
+          },
+          {
+            "title": "Independent Stock Analysis report",
+            "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20261231-0730-refined-copper-tariff"
+      },
+      {
+        "id": "scout-20261231-1030-veea-ownership-shift",
+        "observed_at": "2026-12-31T10:33:50-05:00",
+        "title": "Veea longevity pivot brings major contingent ownership dilution",
+        "summary": "Veea announced December 30 that its NovaGen share exchange closed December 23. Former NovaGen holders receive an initial agreed 70% fully diluted as-converted interest, potentially increasing to 95% subject to a hospital acquisition milestone. StockJabber reported a 35.24% extended-hours rise; exact quote time was not verified. Financing and conversion approvals remain pending.",
+        "tickers": [
+          "VEEA"
+        ],
+        "sectors": [
+          "Healthcare",
+          "AI",
+          "Microcaps"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Initial agreed ownership",
+            "value": "70% fully diluted as converted"
+          },
+          {
+            "label": "Contingent ownership",
+            "value": "95% upon milestone"
+          },
+          {
+            "label": "Reported move",
+            "value": "+35.24% extended-hours; exact time unverified"
+          }
+        ],
+        "key_finding": "The transaction changes the business and ownership economics. The proposed legacy spin-off and contingent value rights are not guaranteed; monitor funding, approvals, actual clinic progress and dilution rather than treating price appreciation as evidence of value.",
+        "sources": [
+          {
+            "title": "Veea press release",
+            "url": "https://www.veea.com/news/press-releases/item/231784713643"
+          },
+          {
+            "title": "SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134145/ea031662701ex99-1.htm"
+          },
+          {
+            "title": "Independent coverage",
+            "url": "https://www.marketscreener.com/news/veea-completes-novagen-longevity-deal-to-build-regenerative-medicine-platform-ce7959d9db8bf125"
+          },
+          {
+            "title": "Reported move",
+            "url": "https://www.stockjabber.com/news/all/today-15-dec-2026"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261231-1030-hormuz-risk-update",
+        "observed_at": "2026-12-31T10:33:50-05:00",
+        "title": "New maritime report signals persistent Hormuz shipping stress",
+        "summary": "Anadolu reported December 31 that the Joint Maritime Information Center assessed Hormuz shipping risk as critical, with at least 22 vessels attacked in December and more than 400 waiting at anchorages. MARAD's active advisories independently establish ongoing risk. The underlying new JMIC report was not independently retrieved; no additional quantified oil export loss is established.",
         "tickers": [
           "USO",
           "XLE",
@@ -28,47 +124,42 @@
         ],
         "sectors": [
           "Oil",
-          "Energy",
           "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Regional exports",
-            "value": "23.8 million b/d in December vs 22.9 million in January, Kpler via Bloomberg; estimates"
+            "label": "Reported threat level",
+            "value": "Critical, per Anadolu citing JMIC"
           },
           {
-            "label": "Alternative estimate",
-            "value": "About 90% of prewar levels, Vortexa via Bloomberg"
+            "label": "Reported congestion",
+            "value": "Over 400 vessels waiting at anchorages"
           },
           {
-            "label": "Maritime risk",
-            "value": "December 30 UKMTO warning 280-26; crew reported safe, no identified environmental impact"
+            "label": "Physical flow",
+            "value": "No incremental quantified export loss verified"
           }
         ],
-        "key_finding": "Physical-flow estimates qualify the morning price surge: rerouting and pipeline alternatives support supply despite higher insurance and operational risks. Watch revised export estimates, terminal throughput and freight; renewed disruption could invalidate resilience. No quantified additional loss established.",
+        "key_finding": "The maritime assessment is a leading risk indicator, not evidence of a corresponding volume loss. Monitor transit data, insurance and terminal throughput; alternative routes may offset disruptions.",
         "sources": [
           {
-            "title": "Bloomberg via Transport Topics",
-            "url": "https://www.ttnews.com/articles/gulf-oil-transfers-shifts"
+            "title": "Anadolu report",
+            "url": "https://aa.com.tr/en/us-israel-iran-war/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-maritime-security-report-says/4176948"
           },
           {
-            "title": "UKMTO warning 280-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_280_26.pdf?rev=113a79557d40429bab2ea0499e90c432"
-          },
-          {
-            "title": "Reuters refinery incident",
-            "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086"
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           }
         ],
         "status": "updated",
         "supersedes": "scout-20261231-0730-oil-risk-reversal"
       },
       {
-        "id": "scout-20261231-0930-jobless-claims",
-        "observed_at": "2026-12-31T09:30:27-05:00",
-        "title": "US initial claims rise to 188,000 but remain low",
-        "summary": "The Labor Department's December 31 8:30 AM ET release reports initial claims of 188,000 for the week ended December 26, up 6,000 from revised 182,000. The four-week average increased to 186,250. WSJ reports expectations of 190,000; continuing claims were 1.637 million in the official release. Low layoffs do not establish strong hiring.",
+        "id": "scout-20261231-1030-claims-recheck",
+        "observed_at": "2026-12-31T10:33:50-05:00",
+        "title": "Weekly initial claims rise to 188,000",
+        "summary": "The December 31 weekly release was reported by AP and RTTNews at 188,000 initial claims, up 6,000 from revised 182,000 and below the 190,000 consensus. AP reported the four-week average at 186,250. Low layoffs coexist with weak hiring; holiday adjustment can distort weekly readings.",
         "tickers": [],
         "sectors": [
           "Macro",
@@ -79,68 +170,22 @@
         "observations": [
           {
             "label": "Initial claims",
-            "value": "188,000 vs 182,000 revised prior; 190,000 WSJ consensus"
+            "value": "188,000 vs 190,000 consensus"
           },
           {
             "label": "Four-week average",
-            "value": "186,250; up 1,750"
-          },
-          {
-            "label": "Continuing claims",
-            "value": "1,637,000 for week ended December 19; down 1,000"
+            "value": "186,250"
           }
         ],
-        "key_finding": "The release is consistent with limited layoffs and offers little standalone evidence for near-term monetary easing. Holiday seasonal adjustment and weak hiring complicate interpretation. Monitor next claims release, payrolls, inflation and yields.",
+        "key_finding": "Low layoffs offer little standalone evidence for imminent easing; monitor payrolls, inflation and yields.",
         "sources": [
           {
-            "title": "US Department of Labor weekly release",
-            "url": "https://oui.doleta.gov/press/2026/123126.pdf"
-          },
-          {
-            "title": "Associated Press independent reporting",
+            "title": "AP",
             "url": "https://apnews.com/article/c679c5d4a0e05f363c52f7557a4d3098"
           },
           {
-            "title": "WSJ claims and consensus",
-            "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-rose-last-week-cde7cd39"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261231-0930-caris-index-inclusion",
-        "observed_at": "2026-12-31T09:30:27-05:00",
-        "title": "Caris Life Sciences gains on SmallCap 600 inclusion",
-        "summary": "S&P Dow Jones Indices announced December 30 that Caris Life Sciences will replace NCR Atleos in the S&P SmallCap 600 before trading January 5, 2027. Investing.com reported CAI up 5.3% premarket December 31 at publication around 6:43 AM ET. The index change is a flow catalyst, not a new operating result.",
-        "tickers": [
-          "CAI"
-        ],
-        "sectors": [
-          "Healthcare",
-          "Precision medicine",
-          "Small caps"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Premarket move",
-            "value": "+5.3%, Investing.com 6:43 AM ET report; not a closing quote"
-          },
-          {
-            "label": "Index effective date",
-            "value": "January 5, 2027 before open"
-          }
-        ],
-        "key_finding": "Index tracking demand can cause temporary price dislocations; it does not establish a change in fundamental value. Monitor rebalancing volumes, subsequent price normalization, revenue and margins. The exact opening price was not verified.",
-        "sources": [
-          {
-            "title": "S&P Dow Jones Indices announcement",
-            "url": "https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261230-1486188/1486188_kbr6andnatl6.pdf"
-          },
-          {
-            "title": "Investing.com premarket reaction",
-            "url": "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652"
+            "title": "RTTNews",
+            "url": "https://www.rttnews.com/3726303/u-s-weekly-jobless-claims-rise-to-188000.aspx"
           }
         ],
         "status": "new",
