@@ -1,8 +1,57 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T18:30:25-05:00",
-  "as_of_et": "December 30, 2026 at 06:30 PM UTC-05:00",
+  "generated_at": "2026-12-30T19:34:17-05:00",
+  "as_of_et": "December 30, 2026 at 07:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261230-1930-seres-strategic-review",
+      "observed_at": "2026-12-30T19:34:17-05:00",
+      "title": "Seres explores strategic alternatives as cash runway narrows",
+      "summary": "Seres Therapeutics announced after the December 30 close that it retained MTS Health Partners to explore options including a sale, partnership, restructuring or winddown. Management estimates year-end cash of approximately $20 million and operating runway through Q1 2027, excluding new funding. Stock Analysis reported a $1.21 close (-15.38%) and $1.30 after hours (+7.44%) at 4:34 PM ET; the closing decline preceded the announcement.",
+      "tickers": [
+        "MCRB"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Regular-session close",
+          "value": "$1.21 (-15.38%), December 30; Stock Analysis and Investing.com"
+        },
+        {
+          "label": "After-hours snapshot",
+          "value": "$1.30 (+7.44%) at 4:34 PM ET; not a current quote"
+        },
+        {
+          "label": "Cash/runway",
+          "value": "Approximately $20M unaudited year-end estimate; through Q1 2027 absent new funding"
+        }
+      ],
+      "key_finding": "The strategic review creates an event-driven research catalyst, not demonstrated undervaluation. Phase 2-ready SER-155 requires funding; restructuring or dissolution may impair equity value. Monitor financing, transaction terms, liabilities and cash burn.",
+      "sources": [
+        {
+          "title": "Seres official strategic review announcement",
+          "url": "https://ir.serestherapeutics.com/news-releases/news-release-details/seres-therapeutics-announces-exploration-strategic-alternatives"
+        },
+        {
+          "title": "Stock Analysis closing and after-hours quote",
+          "url": "https://stockanalysis.com/stocks/mcrb/statistics/"
+        },
+        {
+          "title": "Investing.com historical closing data",
+          "url": "https://ng.investing.com/equities/seres-therapeutics-inc-historical-data"
+        },
+        {
+          "title": "TokenPost independent report",
+          "url": "https://www.tokenpost.com/news/business/84361"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-1830-anavex-trial-pauses",
       "observed_at": "2026-12-30T18:30:25-05:00",
@@ -204,51 +253,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1530-europe-rotation",
-      "observed_at": "2026-12-30T15:34:29-05:00",
-      "title": "European stocks extend winning streak as US technology weakens",
-      "summary": "Reuters reported the STOXX 600 closed at 663.04, up 0.2%, on December 30, extending its winning streak to nine sessions. The Irish Times also reported the ninth advance. Meanwhile Yahoo Finance reported the Nasdaq down 1.2% at 2:22 PM ET. The observations are not synchronized.",
-      "tickers": [
-        "VGK",
-        "FEZ",
-        "QQQ"
-      ],
-      "sectors": [
-        "International",
-        "Market rotation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "European close",
-          "value": "STOXX 600 663.04, +0.2% per Reuters."
-        },
-        {
-          "label": "US intraday",
-          "value": "Nasdaq -1.2% per Yahoo 2:22 PM ET update."
-        }
-      ],
-      "key_finding": "Relative resilience in Europe warrants research into sector mix, valuation and currency exposure. Holiday liquidity and nonsynchronous closes limit inference; monitor January breadth, earnings revisions and FX.",
-      "sources": [
-        {
-          "title": "Reuters European closing report",
-          "url": "https://www.marketscreener.com/news/european-shares-poised-for-strongest-monthly-gain-since-april-fed-minutes-in-focus-ce7959d8d08af62d"
-        },
-        {
-          "title": "Irish Times European markets",
-          "url": "https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/"
-        },
-        {
-          "title": "Yahoo Finance US market update",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T18:30:25-05:00",
+  "last_checked_at": "2026-12-30T19:34:17-05:00",
   "last_check_status": "new_findings"
 }
