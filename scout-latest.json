@@ -1,8 +1,104 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T07:33:25-05:00",
-  "as_of_et": "December 31, 2026 at 07:33 AM UTC-05:00",
+  "generated_at": "2026-12-31T08:30:35-05:00",
+  "as_of_et": "December 31, 2026 at 08:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-0830-micron-drawdown",
+      "observed_at": "2026-12-31T08:30:35-05:00",
+      "title": "Micron drawdown highlights tension between AI memory demand and policy risk",
+      "summary": "MarketWatch reported Micron was about 42% below its June high; WSJ reported further premarket weakness December 31, putting it on course for a ninth consecutive losing session. Nasdaq's earnings-call coverage says over 80% of remaining fiscal 2027 volume is committed. New AI chip export restrictions are due January 1. A closing quote for today is not available.",
+      "tickers": [
+        "MU",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI infrastructure",
+        "Memory"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Drawdown",
+          "value": "Approximately 42% from June highs, MarketWatch December 31 report"
+        },
+        {
+          "label": "Premarket direction",
+          "value": "Lower per WSJ December 31; exact quote not verified"
+        },
+        {
+          "label": "Committed volume",
+          "value": "Over 80% of remaining fiscal 2027 volume, per Nasdaq earnings-call coverage"
+        }
+      ],
+      "key_finding": "Contracted demand provides a fundamental counterpoint to the selloff, not proof of undervaluation. Monitor export compliance, customer commitments, HBM pricing, capital spending and memory cyclicality; weaker AI investment or excess supply could impair earnings.",
+      "sources": [
+        {
+          "title": "MarketWatch Micron year-end drawdown",
+          "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3"
+        },
+        {
+          "title": "Nasdaq earnings-call coverage",
+          "url": "https://www.nasdaq.com/articles/what-micron-technology-mu-said-its-q1-earnings-call"
+        },
+        {
+          "title": "WSJ premarket stocks to watch",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/stocks-to-watch-freeport-mcmoran-strategy-exxonmobil-B56DDgDnw2EVZXahvmOx"
+        },
+        {
+          "title": "Yahoo Finance export legislation",
+          "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-0830-cogent-fda-delay",
+      "observed_at": "2026-12-31T08:30:35-05:00",
+      "title": "Cogent confirms three-month FDA review extension",
+      "summary": "Cogent's December 30 8-K confirms FDA moved the bezuclastinib decision date from December 30, 2026 to March 30, 2027 to establish a risk evaluation and mitigation strategy. Dow Jones reported shares down 3.8% to $24.84 during yesterday's session. This is a regulatory delay, not a rejection or approval; the current premarket quote is unverified.",
+      "tickers": [
+        "COGT"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Biotechnology"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "New FDA target",
+          "value": "March 30, 2027; original December 30, 2026"
+        },
+        {
+          "label": "December 30 intraday quote",
+          "value": "$24.84 (-3.8%), Dow Jones 1:15 PM ET report"
+        },
+        {
+          "label": "Reason",
+          "value": "Establish risk evaluation and mitigation strategy"
+        }
+      ],
+      "key_finding": "The confirmed date shifts the regulatory catalyst and potential commercial timeline. Monitor the final risk-management requirements, safety restrictions, FDA decision and cash runway; approval is not assured.",
+      "sources": [
+        {
+          "title": "Cogent SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+        },
+        {
+          "title": "Dow Jones independent report",
+          "url": "https://ca.marketscreener.com/news/fda-extends-review-of-cogent-biosciences-cell-disorder-drug-application-ce7959d8d08df722"
+        },
+        {
+          "title": "Cogent 8-K reproduced by Stock Titan",
+          "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-0730-oil-risk-reversal",
       "observed_at": "2026-12-31T07:33:25-05:00",
@@ -151,106 +247,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1930-seres-strategic-review",
-      "observed_at": "2026-12-30T19:34:17-05:00",
-      "title": "Seres explores strategic alternatives as cash runway narrows",
-      "summary": "Seres Therapeutics announced after the December 30 close that it retained MTS Health Partners to explore options including a sale, partnership, restructuring or winddown. Management estimates year-end cash of approximately $20 million and operating runway through Q1 2027, excluding new funding. Stock Analysis reported a $1.21 close (-15.38%) and $1.30 after hours (+7.44%) at 4:34 PM ET; the closing decline preceded the announcement.",
-      "tickers": [
-        "MCRB"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regular-session close",
-          "value": "$1.21 (-15.38%), December 30; Stock Analysis and Investing.com"
-        },
-        {
-          "label": "After-hours snapshot",
-          "value": "$1.30 (+7.44%) at 4:34 PM ET; not a current quote"
-        },
-        {
-          "label": "Cash/runway",
-          "value": "Approximately $20M unaudited year-end estimate; through Q1 2027 absent new funding"
-        }
-      ],
-      "key_finding": "The strategic review creates an event-driven research catalyst, not demonstrated undervaluation. Phase 2-ready SER-155 requires funding; restructuring or dissolution may impair equity value. Monitor financing, transaction terms, liabilities and cash burn.",
-      "sources": [
-        {
-          "title": "Seres official strategic review announcement",
-          "url": "https://ir.serestherapeutics.com/news-releases/news-release-details/seres-therapeutics-announces-exploration-strategic-alternatives"
-        },
-        {
-          "title": "Stock Analysis closing and after-hours quote",
-          "url": "https://stockanalysis.com/stocks/mcrb/statistics/"
-        },
-        {
-          "title": "Investing.com historical closing data",
-          "url": "https://ng.investing.com/equities/seres-therapeutics-inc-historical-data"
-        },
-        {
-          "title": "TokenPost independent report",
-          "url": "https://www.tokenpost.com/news/business/84361"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1830-anavex-trial-pauses",
-      "observed_at": "2026-12-30T18:30:25-05:00",
-      "title": "Anavex slides after pediatric dosing setback pauses two planned trials",
-      "summary": "Anavex disclosed December 29 that FDA feedback on its proposed pediatric dose prompted pauses in planned Rett syndrome and Fragile X studies. Shares were $0.5955, down 16.5%, at 3:21 PM ET December 30 per Yahoo Finance. The annual report discloses no commercial revenue, $108.6 million cash at September 30 and a $21.5 million fiscal 2026 net loss. A current closing quote was not verified.",
-      "tickers": [
-        "AVXL"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Biotechnology"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday quote",
-          "value": "$0.5955 (-16.50%) at 3:21 PM ET December 30; not a closing quote."
-        },
-        {
-          "label": "Fiscal 2026 cash and equivalents",
-          "value": "$108.6M at September 30; management projects runway through fiscal 2028."
-        },
-        {
-          "label": "Clinical catalyst",
-          "value": "Rett Phase 3 and Fragile X Phase 2a startup paused pending FDA dosing alignment."
-        }
-      ],
-      "key_finding": "The price dislocation reflects material development risk, not demonstrated undervaluation. Monitor FDA dosing alignment, revised trial schedules, cash consumption and Alzheimer’s partnering progress; further delays could undermine the thesis.",
-      "sources": [
-        {
-          "title": "Anavex official December 29 release",
-          "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
-        },
-        {
-          "title": "SEC annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001575/e8143_10-k.htm"
-        },
-        {
-          "title": "Benzinga independent coverage",
-          "url": "https://www.benzinga.com/markets/equities/26/12/64496592/anavex-life-sciences-avxl-stock-drops-over-17-overnight-whats-going-on"
-        },
-        {
-          "title": "Yahoo Finance intraday quote",
-          "url": "https://uk.finance.yahoo.com/quote/AVXL/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T07:33:25-05:00",
+  "last_checked_at": "2026-12-31T08:30:35-05:00",
   "last_check_status": "new_findings"
 }

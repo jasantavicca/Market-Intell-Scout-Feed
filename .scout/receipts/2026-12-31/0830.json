@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "67eac08e2c3b4ab89c14d00a71ab7d1b",
+  "started_at": "2026-12-31T08:30:04-05:00",
+  "completed_at": "2026-12-31T08:30:35-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "7cae1fc444f08915116e418e5ba104bec10db3ed",
+  "feed_blob_sha": "3c4cd45de6c1d90559898a37dfa0578f87e4c6e1",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-0830-micron-drawdown",
+      "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+      "final_url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 401",
+        "OSError: HTTPS transport failed (curl exit 92)",
+        "OSError: Source HTTP 401"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-0830-cogent-fda-delay",
+      "url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/COGT/8-k-cogent-biosciences-inc-reports-material-event-65bdfcb3dfbe.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
