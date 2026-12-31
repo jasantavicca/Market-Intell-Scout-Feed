@@ -1,8 +1,196 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T11:30:27-05:00",
-  "as_of_et": "December 31, 2026 at 11:30 AM UTC-05:00",
+  "generated_at": "2026-12-31T12:30:23-05:00",
+  "as_of_et": "December 31, 2026 at 12:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-1230-korea-fx-reversal",
+      "observed_at": "2026-12-31T12:30:23-05:00",
+      "title": "South Korea reports record quarterly dollar purchases",
+      "summary": "The Bank of Korea disclosed net purchases of $17.999 billion in Q3 2026, reversing $9.612 billion of net sales in Q2. Yonhap reports the largest purchase since quarterly disclosure began in 2019. The figures describe historical intervention, not new December 31 transactions.",
+      "tickers": [
+        "EWY"
+      ],
+      "sectors": [
+        "International",
+        "Currency",
+        "Monetary policy"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Q3 net purchases",
+          "value": "$17.999 billion"
+        },
+        {
+          "label": "Q2 net sales",
+          "value": "$9.612 billion"
+        },
+        {
+          "label": "Release",
+          "value": "December 31, 2026"
+        }
+      ],
+      "key_finding": "The reversal illustrates how Asian monetary authorities can shift FX demand as currencies strengthen or weaken. Monitor the next quarterly disclosure and current won and yen movements; do not infer fresh intervention or a direct Treasury purchase from the historical data.",
+      "sources": [
+        {
+          "title": "Bank of Korea",
+          "url": "https://www.bok.or.kr/eng/bbs/B0000298/view.do?depth=400374&menuNo=400374&nttId=11068049&oldMenuNo=400007&programType=newsDataEng&relate=Y"
+        },
+        {
+          "title": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261231007900320"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-1230-oil-transport-divergence",
+      "observed_at": "2026-12-31T12:30:23-05:00",
+      "title": "Crude rally squeezes transport shares as energy gains fade",
+      "summary": "EnergyNow reported synchronized early futures of WTI $81.12 and March Brent $89.46, both up about 6%. A 12:19 PM Motley Fool report showed United and Delta down roughly 4–5%, while later morning XLE and XOP quotes showed modest or negative gains. No new physical oil export loss was verified.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP",
+        "UAL",
+        "DAL"
+      ],
+      "sectors": [
+        "Energy",
+        "Transportation"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "WTI Feb / Brent Mar",
+          "value": "$81.12 / $89.46 at 6:30 AM ET"
+        },
+        {
+          "label": "XLE",
+          "value": "-0.12% at 11:42 AM ET"
+        },
+        {
+          "label": "XOP",
+          "value": "+0.285% at 11:37 AM ET"
+        },
+        {
+          "label": "UAL / DAL",
+          "value": "Approximately -4.47% / -3.50% in 12:19 PM report"
+        }
+      ],
+      "key_finding": "The divergence suggests a stronger immediate fuel-cost headwind for transport than a uniform producer rally. Monitor actual export volumes, jet fuel spreads, airline hedges, and crude settlement; thin year-end liquidity can exaggerate moves.",
+      "sources": [
+        {
+          "title": "EnergyNow oil report",
+          "url": "https://energynow.ca/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+        },
+        {
+          "title": "Midday market report",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+        },
+        {
+          "title": "XLE quote",
+          "url": "https://finance.yahoo.com/quote/XLE/history/"
+        },
+        {
+          "title": "XOP quote",
+          "url": "https://chartexchange.com/symbol/nyse-xop/historical/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-1230-midday-yield-pressure",
+      "observed_at": "2026-12-31T12:30:23-05:00",
+      "title": "Midday equity losses deepen as Treasury yield approaches 5.2%",
+      "summary": "The Motley Fool reported at 11:31 AM ET that the S&P 500 was down 1.17%, Nasdaq down 1.41%, and Dow down 1.08%, with the 10-year yield at 5.19%. AP independently reported broad losses and a 5.18% yield. These are intraday observations, not closes.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro",
+        "Monetary policy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "S&P 500",
+          "value": "-1.17% at 11:31 AM ET"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "-1.41% at 11:31 AM ET"
+        },
+        {
+          "label": "10-year Treasury",
+          "value": "5.19% per midday report"
+        }
+      ],
+      "key_finding": "Losses have deepened since the 10:18 AM observation, consistent with financing and energy-inflation pressure. Watch the 2 PM bond close and January economic releases; holiday liquidity may amplify selling.",
+      "sources": [
+        {
+          "title": "Motley Fool midday report",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+        },
+        {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/u-s-stock-market-falls-sharply-midday-on-track-for-weekly-losses-lRol2RRUfCkO3anSZxLX"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261231-1130-year-end-yields-breadth"
+    },
+    {
+      "id": "scout-20261231-1230-lucid-medicare-rate",
+      "observed_at": "2026-12-31T12:30:23-05:00",
+      "title": "Lucid announces 8% Medicare reimbursement increase",
+      "summary": "Lucid Diagnostics announced that the Medicare rate for its EsoGuard esophageal DNA test will rise from $1,938.01 to $2,089.17 on January 1, 2027. The company expects the rate to remain through 2029. Independent retrieval of the underlying CMS schedule row and a current stock move were unsuccessful.",
+      "tickers": [
+        "LUCD",
+        "PAVM"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Diagnostics"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "New rate",
+          "value": "$2,089.17 per test"
+        },
+        {
+          "label": "Prior rate",
+          "value": "$1,938.01 per test"
+        },
+        {
+          "label": "Effective",
+          "value": "January 1, 2027"
+        }
+      ],
+      "key_finding": "The reported reimbursement improvement may support unit economics if testing volume and collections grow. Monitor actual CMS schedule confirmation, paid test volume, gross margins and cash burn; the rate alone does not ensure profitability.",
+      "sources": [
+        {
+          "title": "Company announcement",
+          "url": "https://www.prnewswire.com/news-releases/cms-increases-medicare-payment-rate-for-lucid-diagnostics-esoguard-to-2-089-per-test-302976690.html"
+        },
+        {
+          "title": "RTTNews",
+          "url": "https://www.rttnews.com/3726294/lucid-diagnostics-lucd-announces-8-increase-in-medicare-payment-rate-for-esoguard-test.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-1130-gas-storage-surplus",
       "observed_at": "2026-12-31T11:30:27-05:00",
@@ -44,201 +232,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1130-connected-vehicle-law",
-      "observed_at": "2026-12-31T11:30:27-05:00",
-      "title": "Connected vehicle security law extends US market restrictions",
-      "summary": "The White House confirmed H.R. 8730 was signed December 30. It restricts connected vehicles and related software and hardware controlled by or originating in specified adversarial countries. Reuters and AP report restrictions on Chinese cars through at least 2042. No incremental company earnings effect or attributable equity move is verified.",
-      "tickers": [
-        "F",
-        "GM",
-        "TSLA"
-      ],
-      "sectors": [
-        "Automotive",
-        "Semiconductors",
-        "International trade"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Law",
-          "value": "Connected Vehicle Security Act of 2026, H.R. 8730"
-        },
-        {
-          "label": "Reported duration",
-          "value": "At least 15 years for covered Chinese cars"
-        },
-        {
-          "label": "Equity impact",
-          "value": "Not independently quantified"
-        }
-      ],
-      "key_finding": "The law reduces direct import competition but also raises sourcing and compliance questions for connected-vehicle hardware and software. Monitor Commerce implementation, supplier origin rules, retaliation and OEM pricing; existing restrictions limit the immediate incremental benefit.",
-      "sources": [
-        {
-          "title": "White House signing notice",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445"
-        },
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1130-year-end-yields-breadth",
-      "observed_at": "2026-12-31T11:30:27-05:00",
-      "title": "Broad year-end selling coincides with rising Treasury yields",
-      "summary": "InsiderFinance reported 442 of 503 S&P 500 constituents declining at 10:18 AM ET, with the index down 0.53% and Russell 2000 down 0.82%. AP separately reported roughly 90% of constituents lower and the 10-year yield at 5.14%. TheStreet reported the yield was on track for its highest year-end close since 1999; closing levels remain unverified.",
-      "tickers": [
-        "SPY",
-        "IWM",
-        "QQQ",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro",
-        "Monetary policy",
-        "Equities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "S&P breadth",
-          "value": "442 of 503 lower, 10:18 AM ET"
-        },
-        {
-          "label": "Russell 2000",
-          "value": "-0.82%, 10:18 AM ET"
-        },
-        {
-          "label": "10-year yield",
-          "value": "5.14% per AP; intraday"
-        }
-      ],
-      "key_finding": "Higher financing and discount rates can weigh on small caps and long-duration growth stocks. Holiday-thin trading may exaggerate breadth; monitor the 2 PM bond close, January payrolls and inflation data.",
-      "sources": [
-        {
-          "title": "InsiderFinance intraday breadth",
-          "url": "https://www.insiderfinance.io/stock-market-today"
-        },
-        {
-          "title": "AP market report",
-          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
-        },
-        {
-          "title": "TheStreet Pro yield analysis",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1030-copper-equity-followthrough",
-      "observed_at": "2026-12-31T10:33:50-05:00",
-      "title": "Copper miners rally as tariff economics reach equity markets",
-      "summary": "Freeport-McMoRan was reported at $57.34, up 14.63% at 9:35 AM ET, after the refined copper tariff announcement. Reuters separately reported double-digit premarket gains for Freeport and Hudbay. The 15% duty starts January 1; the move reflects policy repricing rather than evidence of stronger industrial demand.",
-      "tickers": [
-        "FCX",
-        "HBM",
-        "SCCO",
-        "COPX",
-        "ETN"
-      ],
-      "sectors": [
-        "Copper",
-        "Power grid",
-        "Industrials"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "FCX intraday",
-          "value": "$57.34, +14.63%, 9:35 AM ET per Morfit"
-        },
-        {
-          "label": "Tariff",
-          "value": "15% effective January 1, 2027; 30% in 2028"
-        }
-      ],
-      "key_finding": "Domestic copper producers may benefit from a sustained US price premium while downstream users face higher costs. Watch COMEX-LME spread, stockpiles, realized pricing and customer demand; the premium could fade.",
-      "sources": [
-        {
-          "title": "Morfit intraday report",
-          "url": "https://morfit.com/stocks/fcx/2026-12-31/"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
-        },
-        {
-          "title": "Independent Stock Analysis report",
-          "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261231-0730-refined-copper-tariff"
-    },
-    {
-      "id": "scout-20261231-1030-veea-ownership-shift",
-      "observed_at": "2026-12-31T10:33:50-05:00",
-      "title": "Veea longevity pivot brings major contingent ownership dilution",
-      "summary": "Veea announced December 30 that its NovaGen share exchange closed December 23. Former NovaGen holders receive an initial agreed 70% fully diluted as-converted interest, potentially increasing to 95% subject to a hospital acquisition milestone. StockJabber reported a 35.24% extended-hours rise; exact quote time was not verified. Financing and conversion approvals remain pending.",
-      "tickers": [
-        "VEEA"
-      ],
-      "sectors": [
-        "Healthcare",
-        "AI",
-        "Microcaps"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Initial agreed ownership",
-          "value": "70% fully diluted as converted"
-        },
-        {
-          "label": "Contingent ownership",
-          "value": "95% upon milestone"
-        },
-        {
-          "label": "Reported move",
-          "value": "+35.24% extended-hours; exact time unverified"
-        }
-      ],
-      "key_finding": "The transaction changes the business and ownership economics. The proposed legacy spin-off and contingent value rights are not guaranteed; monitor funding, approvals, actual clinic progress and dilution rather than treating price appreciation as evidence of value.",
-      "sources": [
-        {
-          "title": "Veea press release",
-          "url": "https://www.veea.com/news/press-releases/item/231784713643"
-        },
-        {
-          "title": "SEC exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134145/ea031662701ex99-1.htm"
-        },
-        {
-          "title": "Independent coverage",
-          "url": "https://www.marketscreener.com/news/veea-completes-novagen-longevity-deal-to-build-regenerative-medicine-platform-ce7959d9db8bf125"
-        },
-        {
-          "title": "Reported move",
-          "url": "https://www.stockjabber.com/news/all/today-15-dec-2026"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T11:30:27-05:00",
+  "last_checked_at": "2026-12-31T12:30:23-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "9512c82963d648ea8ac62e8a5a8d3d85",
+  "started_at": "2026-12-31T12:30:03-05:00",
+  "completed_at": "2026-12-31T12:30:23-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "9f4d55479865f9f2121d1fbd4651b4b85a2b87c8",
+  "feed_blob_sha": "26e7e4ab4658fe191ffdfbc1eaa40123f8095bc0",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-1230-korea-fx-reversal",
+      "url": "https://www.bok.or.kr/eng/bbs/B0000298/view.do?depth=400374&menuNo=400374&nttId=11068049&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+      "final_url": "https://www.bok.or.kr/eng/bbs/B0000298/view.do?depth=400374&menuNo=400374&nttId=11068049&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1230-oil-transport-divergence",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+      "final_url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-1230-midday-yield-pressure",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+      "final_url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1230-lucid-medicare-rate",
+      "url": "https://www.prnewswire.com/news-releases/cms-increases-medicare-payment-rate-for-lucid-diagnostics-esoguard-to-2-089-per-test-302976690.html",
+      "final_url": "https://www.prnewswire.com/news-releases/cms-increases-medicare-payment-rate-for-lucid-diagnostics-esoguard-to-2-089-per-test-302976690.html",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
