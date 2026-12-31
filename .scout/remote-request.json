@@ -1,151 +1,152 @@
 {
-  "base": "db27612eb4f5eebd1f85b6f12af62996facd46c4",
+  "base": "ff81089c0268e08f17a1273667732eb1c68df9dc",
   "sweep": {
-    "slot": "2026-12-31T15:30:00-05:00",
+    "slot": "2026-12-31T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T15:32:56-05:00",
-    "completed_at": "2026-12-31T15:33:34-05:00",
+    "started_at": "2026-12-31T16:30:00-05:00",
+    "completed_at": "2026-12-31T16:30:17-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP chip restriction and IBD AI equity selloff and Anthropic security prioritization reporting; no new independently verified chip deployment.",
-      "software_networking": "Reviewed IBD cybersecurity relative resilience, Invezz Anthropic security priority and Barron's NSIT premarket move; NSIT catalyst/current price unverified.",
-      "power_grid": "Reviewed Reuters and Minneapolis Business Journal Xcel 20-year agreement; previously covered, no additional verified power contract.",
-      "healthcare": "Reviewed RTT biotech movers and catalyst tracker, Seres primary release and Fierce Biotech strategic review; new funding risk finding.",
-      "international": "Reviewed Reuters dollar and yen, WSJ intervention watch and Yonhap holiday closure report; no fresh Japanese intervention verified.",
-      "oil_shipping": "Reviewed JMIC primary December 31 advisory, MARAD active advisories and alerts, UKMTO/Reuters regional reporting, AP/IBD crude and sector performance, Reuters prior EIA inventory report. Searched freight, pipeline/refinery, SPR/OFAC, API/EIA, CFTC, rig count, IEA/OPEC; fresh secondary indicators and settlement unverified; no additional quantified export loss.",
-      "macro_markets": "Reviewed AP, MarketWatch, IBD breadth and yields, SIFMA early bond close and Reuters dollar; no new verified closing yields or equity close."
+      "semiconductors_ai": "AP closing report identifies technology and AI weakness and China chip restrictions; 24/7 Wall St reviewed Nvidia/Fed AI-spending risk; no fresh primary company disclosure verified.",
+      "software_networking": "Reviewed NSA December 30 joint encryption advisory, Cybersecurity Dive and Barron's cybersecurity stock reporting; new migration guidance.",
+      "power_grid": "Reviewed Reuters and DCD Xcel 4.4 GW deal and Barron's NRG coverage; no additional material power contract verified.",
+      "healthcare": "Reviewed Fierce Biotech and Nasdaq Seres strategic alternatives and Q1 runway; previously skipped finding remains under review.",
+      "international": "Reviewed BNY Asian recap and AP holiday markets; yen weakness persists, no fresh intervention confirmed.",
+      "oil_shipping": "Reviewed WSJ settlements, AP, Guardian, JMIC reporting and Steamship Mutual insurance advisory; no new quantified export loss, new SPR/OFAC action, freight quote or slower rig/CFTC/IEA/OPEC update verified.",
+      "macro_markets": "AP, Reuters and MarketWatch closing reports; final equities down but off afternoon lows, annual gains and rising yields."
     },
     "items": [
       {
-        "id": "scout-20261231-1530-hormuz-primary-transit-update",
-        "observed_at": "2026-12-31T15:33:34-05:00",
-        "title": "Primary maritime report shows continued constrained Hormuz transit",
-        "summary": "JMIC's December 31 update reports 22 vessels struck in the strait during December. US NCAGS data indicate around 39 facilitated daily transits December 27–30, versus 35 during December 24–26. This differs from AIS-visible cargo transit data and does not establish oil export volumes. MARAD's regional advisories remain active.",
+        "id": "scout-20261231-1630-oil-settlement",
+        "observed_at": "2026-12-31T16:30:17-05:00",
+        "title": "Oil ends year with sharp geopolitical rebound",
+        "summary": "WSJ reports WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7.1%). AP independently reported Brent near $90, and the Guardian linked the surge to renewed Iran escalation concerns. Differences in quote timing and contracts matter. No additional quantified physical export loss has been established.",
         "tickers": [
+          "USO",
           "XLE",
-          "XOP",
-          "USO"
+          "XOP"
         ],
         "sectors": [
           "Oil",
+          "Energy",
           "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "December vessels struck",
-            "value": "22, JMIC"
+            "label": "WTI settlement",
+            "value": "$80.87, +5.9% per WSJ"
           },
           {
-            "label": "Facilitated daily transits",
-            "value": "Approximately 39 vs 35, JMIC"
-          },
-          {
-            "label": "Red Sea daily transits",
-            "value": "Approximately 24, unchanged over compared periods"
+            "label": "Brent settlement",
+            "value": "$90.33, +7.1% per WSJ"
           }
         ],
-        "key_finding": "Primary report adds evidence of ongoing risk but some facilitated traffic resilience. Monitor actual export throughput and insurance costs; no additional quantified oil loss established.",
+        "key_finding": "Monitor actual export flows, insurance, tanker transit and inventory data; a geopolitical premium can reverse if escalation does not materialize.",
         "sources": [
           {
-            "title": "JMIC December 31 advisory update 127",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf"
+            "title": "WSJ settlement report",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
           },
           {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
+            "title": "Associated Press",
+            "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
           },
           {
-            "title": "Reuters regional shipping report",
-            "url": "https://au.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-4857331"
+            "title": "Guardian oil report",
+            "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261231-1530-yen-dollar-year-end",
-        "observed_at": "2026-12-31T15:33:34-05:00",
-        "title": "Dollar strength renews yen intervention watch",
-        "summary": "Reuters reported the dollar index at 107.10 and USD/JPY at 162.67 Thursday morning, with the dollar index on course for a roughly 9% annual gain. The Wall Street Journal separately reported renewed concern over Japanese currency intervention. Rate divergence and thin holiday liquidity remain important; no fresh intervention is verified.",
+        "id": "scout-20261231-1630-year-end-close",
+        "observed_at": "2026-12-31T16:30:17-05:00",
+        "title": "Equities trim afternoon losses but close 2026 lower on the day",
+        "summary": "AP and MarketWatch preliminary closing reports show the Dow and S&P 500 down 0.9% and Nasdaq Composite down 1.0%. Reuters reports a fourth straight declining session and four consecutive monthly declines for the S&P 500. AP puts the S&P annual gain at 6.1%.",
         "tickers": [
-          "UUP",
-          "FXY"
+          "SPY",
+          "QQQ",
+          "DIA",
+          "TLT"
         ],
         "sectors": [
-          "International",
-          "Monetary policy",
-          "Currencies"
+          "Macro",
+          "Equities"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "USD/JPY",
-            "value": "162.67, Reuters morning report"
+            "label": "S&P 500 close",
+            "value": "-0.9%; 2026 +6.1% per AP"
           },
           {
-            "label": "Dollar index",
-            "value": "107.10, Reuters morning report"
+            "label": "Dow close",
+            "value": "-0.9%"
           },
           {
-            "label": "Dollar annual gain",
-            "value": "Approximately 9%, provisional"
+            "label": "Nasdaq Composite close",
+            "value": "-1.0%"
           }
         ],
-        "key_finding": "Watch Japan's Ministry of Finance announcements and US-Japan rate differentials; yen weakness alone does not establish carry-trade liquidation.",
+        "key_finding": "A late recovery from afternoon lows did not erase the day's loss. Watch January 4 liquidity, rates and breadth for confirmation.",
         "sources": [
           {
-            "title": "Reuters dollar report",
-            "url": "https://www.investing.com/news/economy-news/dollar-heads-for-best-year-since-2015-5108817"
+            "title": "AP close",
+            "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
           },
           {
-            "title": "WSJ yen intervention watch",
-            "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78"
+            "title": "MarketWatch closing report",
+            "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/dow-s-p-500-nasdaq-close-lower-but-finish-2026-with-gains-despite-turbulent-fourth-quarter-4NsL2Lj25xm1y9CMNdWQ"
+          },
+          {
+            "title": "Reuters via MarketScreener",
+            "url": "https://uk.marketscreener.com/news/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day-ce7959d9da81fe25"
           }
         ],
-        "status": "new",
-        "supersedes": null
+        "status": "updated",
+        "supersedes": "scout-20261231-1430-breadth-volatility"
       },
       {
-        "id": "scout-20261231-1530-seres-strategic-review",
-        "observed_at": "2026-12-31T15:33:34-05:00",
-        "title": "Seres starts strategic review amid limited cash runway",
-        "summary": "Seres Therapeutics announced a strategic alternatives review December 30, including financing, licensing, sale or winddown. Management estimates approximately $20 million of year-end cash and funding through Q1 2027, excluding new capital. Its lead clinical program is Phase 2-ready but requires funding. Fierce Biotech independently reported the review December 31.",
+        "id": "scout-20261231-1630-encryption-migration",
+        "observed_at": "2026-12-31T16:30:17-05:00",
+        "title": "Federal encryption guidance sharpens cybersecurity demand signal",
+        "summary": "A December 30 joint federal statement identified legacy cryptographic algorithms requiring priority mitigation and urged accelerated post-quantum migration. Cybersecurity Dive independently reported the guidance; Barron's reported relative strength in selected security stocks today. No specific closing prices or incremental vendor revenue have been verified.",
         "tickers": [
-          "MCRB"
+          "PANW",
+          "OKTA",
+          "FTNT"
         ],
         "sectors": [
-          "Healthcare",
-          "Biotechnology"
+          "Cybersecurity",
+          "Software",
+          "Networking"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Estimated cash",
-            "value": "Approximately $20 million, unaudited"
+            "label": "Official advisory",
+            "value": "December 30, 2026"
           },
           {
-            "label": "Expected operating runway",
-            "value": "Through Q1 2027"
-          },
-          {
-            "label": "Review timetable",
-            "value": "Not specified"
+            "label": "Commercial impact",
+            "value": "Unquantified; migration urgency increased"
           }
         ],
-        "key_finding": "Clinical promise does not resolve near-term financing and winddown risk. Monitor capital or partnership announcements; current share-price movement unverified.",
+        "key_finding": "Monitor customer spending, migration adoption and vendor bookings; the guidance does not establish immediate revenue or universal exposure.",
         "sources": [
           {
-            "title": "Seres investor release",
-            "url": "https://ir.serestherapeutics.com/news-releases/news-release-details/seres-therapeutics-announces-exploration-strategic-alternatives"
+            "title": "NSA joint statement",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
           },
           {
-            "title": "Fierce Biotech reporting",
-            "url": "https://www.fiercebiotech.com/biotech/cash-strapped-seres-considers-restructuring-winding-down-among-available-options"
+            "title": "Cybersecurity Dive",
+            "url": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/"
           },
           {
-            "title": "GlobeNewswire release",
-            "url": "https://www.globenewswire.com/news-release/2026/12/30/3428646/0/en/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value.html"
+            "title": "Barron's",
+            "url": "https://www.barrons.com/articles/palo-alto-stock-cybersecurity-ai-hack-warning-nsa-233e6153"
           }
         ],
         "status": "new",
