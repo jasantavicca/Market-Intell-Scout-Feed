@@ -1,152 +1,156 @@
 {
-  "base": "ff81089c0268e08f17a1273667732eb1c68df9dc",
+  "base": "bd97d734d69173572be0b41cee8be5ca24e63426",
   "sweep": {
-    "slot": "2026-12-31T16:30:00-05:00",
+    "slot": "2026-12-31T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T16:30:00-05:00",
-    "completed_at": "2026-12-31T16:30:17-05:00",
+    "started_at": "2026-12-31T17:32:10-05:00",
+    "completed_at": "2026-12-31T17:32:43-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "AP closing report identifies technology and AI weakness and China chip restrictions; 24/7 Wall St reviewed Nvidia/Fed AI-spending risk; no fresh primary company disclosure verified.",
-      "software_networking": "Reviewed NSA December 30 joint encryption advisory, Cybersecurity Dive and Barron's cybersecurity stock reporting; new migration guidance.",
-      "power_grid": "Reviewed Reuters and DCD Xcel 4.4 GW deal and Barron's NRG coverage; no additional material power contract verified.",
-      "healthcare": "Reviewed Fierce Biotech and Nasdaq Seres strategic alternatives and Q1 runway; previously skipped finding remains under review.",
-      "international": "Reviewed BNY Asian recap and AP holiday markets; yen weakness persists, no fresh intervention confirmed.",
-      "oil_shipping": "Reviewed WSJ settlements, AP, Guardian, JMIC reporting and Steamship Mutual insurance advisory; no new quantified export loss, new SPR/OFAC action, freight quote or slower rig/CFTC/IEA/OPEC update verified.",
-      "macro_markets": "AP, Reuters and MarketWatch closing reports; final equities down but off afternoon lows, annual gains and rising yields."
+      "semiconductors_ai": "Checked NVDA closing report and MU closing history, ninth consecutive decline, chip export scrutiny.",
+      "software_networking": "Checked Reuters company response to Datadog partner incident, The Information original reporting and NSA encryption coverage.",
+      "power_grid": "Checked Xcel 4.4 GW agreement coverage and HVAC copper cost implications; no new material grid agreement verified.",
+      "healthcare": "Checked Cogent FDA review delay and Lucid Medicare rate coverage; no new material independent regulatory decision verified.",
+      "international": "Checked AP Asian and European holiday trading, Shanghai/Hang Seng gains, yen weakness; no new intervention verified.",
+      "oil_shipping": "Checked WTI/Brent settlement, MARAD active Hormuz and Red Sea advisories, UKMTO JMIC advisory listing, EIA gas storage and Baker Hughes December 30 rig count (614 unchanged). No additional quantified physical export loss verified; fresh freight, pipeline, SPR/OFAC, CFTC, IEA and OPEC updates not independently verified.",
+      "macro_markets": "Checked AP and MarketWatch equity closes, WSJ and TheStreet final Treasury yields and VIX; January 1 closure."
     },
     "items": [
       {
-        "id": "scout-20261231-1630-oil-settlement",
-        "observed_at": "2026-12-31T16:30:17-05:00",
-        "title": "Oil ends year with sharp geopolitical rebound",
-        "summary": "WSJ reports WTI settled at $80.87 (+5.9%) and Brent at $90.33 (+7.1%). AP independently reported Brent near $90, and the Guardian linked the surge to renewed Iran escalation concerns. Differences in quote timing and contracts matter. No additional quantified physical export loss has been established.",
-        "tickers": [
-          "USO",
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil",
-          "Energy",
-          "Shipping"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "WTI settlement",
-            "value": "$80.87, +5.9% per WSJ"
-          },
-          {
-            "label": "Brent settlement",
-            "value": "$90.33, +7.1% per WSJ"
-          }
-        ],
-        "key_finding": "Monitor actual export flows, insurance, tanker transit and inventory data; a geopolitical premium can reverse if escalation does not materialize.",
-        "sources": [
-          {
-            "title": "WSJ settlement report",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
-          },
-          {
-            "title": "Associated Press",
-            "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
-          },
-          {
-            "title": "Guardian oil report",
-            "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20261231-1630-year-end-close",
-        "observed_at": "2026-12-31T16:30:17-05:00",
-        "title": "Equities trim afternoon losses but close 2026 lower on the day",
-        "summary": "AP and MarketWatch preliminary closing reports show the Dow and S&P 500 down 0.9% and Nasdaq Composite down 1.0%. Reuters reports a fourth straight declining session and four consecutive monthly declines for the S&P 500. AP puts the S&P annual gain at 6.1%.",
+        "id": "scout-20261231-1730-year-end-close",
+        "observed_at": "2026-12-31T17:32:43-05:00",
+        "title": "Equities close lower; Treasury yields finish near 5.2%",
+        "summary": "AP and MarketWatch report broad year-end equity losses. The S&P 500 fell 0.9% to 7,265.61 and ended 2026 up 6.1%; the Nasdaq fell 1.0% and the Dow 0.9%. WSJ and TheStreet report the 10-year Treasury yield ended near 5.2%. Holiday liquidity and rising oil prices complicate interpretation.",
         "tickers": [
           "SPY",
           "QQQ",
-          "DIA",
+          "IWM",
           "TLT"
         ],
         "sectors": [
           "Macro",
-          "Equities"
+          "Equities",
+          "Rates"
         ],
-        "evidence_grade": "confirmed",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "S&P 500 close",
-            "value": "-0.9%; 2026 +6.1% per AP"
+            "label": "S&P 500",
+            "value": "7,265.61; -0.9% on day, +6.1% in 2026"
           },
           {
-            "label": "Dow close",
-            "value": "-0.9%"
+            "label": "Nasdaq",
+            "value": "-1.0% on day"
           },
           {
-            "label": "Nasdaq Composite close",
-            "value": "-1.0%"
+            "label": "10-year Treasury",
+            "value": "Approximately 5.2% at year-end"
           }
         ],
-        "key_finding": "A late recovery from afternoon lows did not erase the day's loss. Watch January 4 liquidity, rates and breadth for confirmation.",
+        "key_finding": "The closing data confirm broad risk reduction but not a durable trend; monitor January 4 liquidity and subsequent inflation data.",
         "sources": [
           {
-            "title": "AP close",
-            "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+            "title": "AP closing indexes",
+            "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273"
           },
           {
             "title": "MarketWatch closing report",
             "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/dow-s-p-500-nasdaq-close-lower-but-finish-2026-with-gains-despite-turbulent-fourth-quarter-4NsL2Lj25xm1y9CMNdWQ"
           },
           {
-            "title": "Reuters via MarketScreener",
-            "url": "https://uk.marketscreener.com/news/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day-ce7959d9da81fe25"
+            "title": "TheStreet closing report",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+          },
+          {
+            "title": "WSJ Treasury report",
+            "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106"
           }
         ],
         "status": "updated",
         "supersedes": "scout-20261231-1430-breadth-volatility"
       },
       {
-        "id": "scout-20261231-1630-encryption-migration",
-        "observed_at": "2026-12-31T16:30:17-05:00",
-        "title": "Federal encryption guidance sharpens cybersecurity demand signal",
-        "summary": "A December 30 joint federal statement identified legacy cryptographic algorithms requiring priority mitigation and urged accelerated post-quantum migration. Cybersecurity Dive independently reported the guidance; Barron's reported relative strength in selected security stocks today. No specific closing prices or incremental vendor revenue have been verified.",
+        "id": "scout-20261231-1730-micron-ninth-loss",
+        "observed_at": "2026-12-31T17:32:43-05:00",
+        "title": "Micron completes ninth consecutive losing session",
+        "summary": "Stock Analysis and Investing.com report Micron closed at $680.03, down 2.61%. TheStreet reports its ninth consecutive decline, matching a streak last seen in November 2015. Memory pricing, competition and export uncertainty are risks despite strong AI demand; the decline alone does not establish undervaluation.",
         "tickers": [
-          "PANW",
-          "OKTA",
-          "FTNT"
+          "MU",
+          "SMH"
         ],
         "sectors": [
-          "Cybersecurity",
-          "Software",
-          "Networking"
+          "Semiconductors",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Official advisory",
-            "value": "December 30, 2026"
+            "label": "Regular-session close",
+            "value": "$680.03, -2.61%, 4 PM ET"
           },
           {
-            "label": "Commercial impact",
-            "value": "Unquantified; migration urgency increased"
+            "label": "Consecutive declines",
+            "value": "9 sessions"
           }
         ],
-        "key_finding": "Monitor customer spending, migration adoption and vendor bookings; the guidance does not establish immediate revenue or universal exposure.",
+        "key_finding": "Monitor memory contract pricing, customer commitments, export restrictions and earnings revisions before attributing the selloff to fundamentals.",
         "sources": [
           {
-            "title": "NSA joint statement",
-            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+            "title": "Stock Analysis historical prices",
+            "url": "https://stockanalysis.com/stocks/mu/history/"
           },
           {
-            "title": "Cybersecurity Dive",
-            "url": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/"
+            "title": "Investing.com historical prices",
+            "url": "https://www.investing.com/equities/micron-tech-historical-data"
           },
           {
-            "title": "Barron's",
-            "url": "https://www.barrons.com/articles/palo-alto-stock-cybersecurity-ai-hack-warning-nsa-233e6153"
+            "title": "TheStreet closing report",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261231-1730-datadog-partner-incident",
+        "observed_at": "2026-12-31T17:32:43-05:00",
+        "title": "Datadog says partner security incident remediated",
+        "summary": "The Information reported unauthorized access to partner data; Datadog told Reuters it remediated an incident arising from leaked employee credentials and said other customers and systems were unaffected. Shares fell more than 4% intraday according to Reuters; exact closing move is unverified. Scope and financial impact remain uncertain.",
+        "tickers": [
+          "DDOG"
+        ],
+        "sectors": [
+          "Software",
+          "Cybersecurity"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Intraday move",
+            "value": "More than -4% per Reuters afternoon report"
+          },
+          {
+            "label": "Company response",
+            "value": "Issue remediated; other customers unaffected per spokesperson"
+          }
+        ],
+        "key_finding": "Monitor further company disclosures, partner impact, remediation costs and customer retention; a wider breach is not established.",
+        "sources": [
+          {
+            "title": "Reuters company response via CNA",
+            "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171"
+          },
+          {
+            "title": "The Information original report",
+            "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
+          },
+          {
+            "title": "Reuters via MarketScreener",
+            "url": "https://www.marketscreener.com/news/datadog-says-partner-network-issue-resolved-after-leak-of-employee-s-credentials-ce7959d9da8ff025"
+          },
+          {
+            "title": "Reuters intraday report",
+            "url": "https://www.aol.com/articles/hackers-breached-datadog-system-accessed-175548000.html"
           }
         ],
         "status": "new",
