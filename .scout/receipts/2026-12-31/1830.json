@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "c0cf12e723024350bd8849b8aca13711",
+  "started_at": "2026-12-31T18:30:03-05:00",
+  "completed_at": "2026-12-31T18:30:22-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "2d38dbe73085d585369eb2a0dab767e36b16f7dc",
+  "feed_blob_sha": "8fb387b25066bec4d28e942a5cbd6f733c6c6cf1",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-1830-oil-equity-divergence",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+      "final_url": "https://pro.thestreet.com/stock-market-today/2026-12-31",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-1830-micron-contract-coverage",
+      "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx",
+      "final_url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
