@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "d4fe0a30ae9146d0adcb08db17f867ac",
+  "started_at": "2026-12-31T07:32:44-05:00",
+  "completed_at": "2026-12-31T07:33:25-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "0e7beb06cfcfb09145eb4965af89fc768cad77b5",
+  "feed_blob_sha": "b6d00e7555df4f5623dfd870906b3ea883b18a44",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-0730-oil-risk-reversal",
+      "url": "https://live.euronext.com/en/financial-news/oil-prices-nearly-4-following-report-us-weighing-new-iran-strikes",
+      "final_url": "https://live.euronext.com/en/financial-news/oil-prices-over-4-after-report-us-weighing-new-iran-strikes",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20261231-0730-xcel-power-agreement",
+      "url": "https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html",
+      "final_url": "https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20261231-0730-refined-copper-tariff",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "final_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

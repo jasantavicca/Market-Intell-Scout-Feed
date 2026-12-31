@@ -1,8 +1,157 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-30T20:32:26-05:00",
-  "as_of_et": "December 30, 2026 at 08:32 PM UTC-05:00",
+  "generated_at": "2026-12-31T07:33:25-05:00",
+  "as_of_et": "December 31, 2026 at 07:33 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-0730-oil-risk-reversal",
+      "observed_at": "2026-12-31T07:33:25-05:00",
+      "title": "Crude rebounds sharply on renewed Iran escalation risk",
+      "summary": "Reuters reported at 4:03 AM ET that Brent futures reached $88.80 (+5.3%) and WTI $80.59 (+5.5%) amid reports of possible renewed US strikes on Iran and Saudi security concerns. AP independently reported an earlier sharp oil rise. No final US decision or incremental quantified physical export loss was verified.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Energy",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Brent futures",
+          "value": "$88.80 (+5.3%), 4:03 AM ET per Reuters"
+        },
+        {
+          "label": "WTI futures",
+          "value": "$80.59 (+5.5%), same observation"
+        },
+        {
+          "label": "Physical supply",
+          "value": "No new quantified loss verified"
+        }
+      ],
+      "key_finding": "The reversal illustrates the geopolitical premium despite yesterday's inventory build. Thin holiday liquidity and differing futures contracts limit comparisons. Monitor actual export flows, official maritime notices, freight, insurance and energy equity confirmation.",
+      "sources": [
+        {
+          "title": "Reuters via London South East",
+          "url": "https://www.lse.co.uk/news/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes-xw348e6rpstvd89.html"
+        },
+        {
+          "title": "AP global markets",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+        },
+        {
+          "title": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-nearly-4-following-report-us-weighing-new-iran-strikes"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20261230-1630-oil-settlement"
+    },
+    {
+      "id": "scout-20261231-0730-xcel-power-agreement",
+      "observed_at": "2026-12-31T07:33:25-05:00",
+      "title": "Xcel discloses $8B AI data-center power agreement",
+      "summary": "Xcel's December 30 8-K discloses a 20-year electric service agreement with an unnamed hyperscaler, supported by roughly 4.4 GW of new generation and $8 billion incremental capital investment. The customer is responsible for incremental service costs with credit protections. Regulatory filings are expected in 2027. Reuters independently reported the disclosure this morning.",
+      "tickers": [
+        "XEL",
+        "NRG"
+      ],
+      "sectors": [
+        "Utilities",
+        "AI infrastructure",
+        "Power grid"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Contract term",
+          "value": "20 years"
+        },
+        {
+          "label": "New generation",
+          "value": "4,400 MW: 3,000 owned, 1,400 contracted"
+        },
+        {
+          "label": "Incremental investment",
+          "value": "Approximately $8 billion"
+        },
+        {
+          "label": "Regulatory filings",
+          "value": "Expected 2027; approval pending"
+        }
+      ],
+      "key_finding": "Contracted load is a stronger demand signal than speculative requests. Financing, regulatory approval, execution and customer credit remain material; capex is not revenue or guaranteed earnings. Monitor approval filings and funding.",
+      "sources": [
+        {
+          "title": "Xcel 8-K reproduced by Stock Titan",
+          "url": "https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html"
+        },
+        {
+          "title": "Reuters independent reporting",
+          "url": "https://www.marketscreener.com/news/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion-ce7959d9db8af224"
+        },
+        {
+          "title": "8-K via StreetInsider",
+          "url": "https://www.streetinsider.com/SEC%2BFilings/Form%2B8-K%2BXCEL%2BENERGY%2BINC%2BFor%3A%2BDec%2B30/27529063.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-0730-refined-copper-tariff",
+      "observed_at": "2026-12-31T07:33:25-05:00",
+      "title": "Refined copper tariffs add grid and AI infrastructure cost risk",
+      "summary": "A December 30 White House proclamation imposes a 15% duty on covered refined copper imports from January 1, 2027, rising to 30% in 2028. Reuters independently reported the policy. WSJ reported a roughly 10% jump in New York copper futures and about 2% in London; exact synchronized quote times were not verified.",
+      "tickers": [
+        "FCX",
+        "SCCO",
+        "COPX",
+        "ETN"
+      ],
+      "sectors": [
+        "Copper",
+        "Industrials",
+        "AI infrastructure",
+        "Power grid"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "2027 duty",
+          "value": "15%, January 1"
+        },
+        {
+          "label": "2028 duty",
+          "value": "30%, January 1"
+        },
+        {
+          "label": "Copper futures",
+          "value": "WSJ reported approximately +10% New York versus +2% London; not synchronized quotes"
+        }
+      ],
+      "key_finding": "Domestic refining economics may improve while downstream electrical equipment and construction face cost pressure. Exposure varies by sourcing, contracts and pass-through. Monitor COMEX-LME spread, inventory, exclusions and supplier guidance.",
+      "sources": [
+        {
+          "title": "White House proclamation",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+        },
+        {
+          "title": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-ce7959d9d981f522"
+        },
+        {
+          "title": "WSJ market report",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/surprise-u-s-tariffs-jolt-copper-prices-Io8NmPbKNq2Gsh2ueQF2"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261230-1930-seres-strategic-review",
       "observed_at": "2026-12-30T19:34:17-05:00",
@@ -100,161 +249,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1730-market-close",
-      "observed_at": "2026-12-30T17:30:13-05:00",
-      "title": "Broad US market losses persist at the close; small caps lag",
-      "summary": "December 30 closing reports show the S&P 500 down 0.84% to 7,331.44, Dow down 0.98% to 49,962.51 and Nasdaq down 0.83% to 24,729.82. Russell 2000 fell 1.53% to 2,645.17. AP reports broad selling led by technology and Nvidia down about 2.5%; cybersecurity remained a relative exception. This rechecks the earlier withheld closing finding with alternative sources.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "NVDA"
-      ],
-      "sectors": [
-        "Macro",
-        "Market breadth",
-        "Semiconductors"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "S&P 500",
-          "value": "7,331.44 (-0.84%)"
-        },
-        {
-          "label": "Dow",
-          "value": "49,962.51 (-0.98%)"
-        },
-        {
-          "label": "Nasdaq",
-          "value": "24,729.82 (-0.83%)"
-        },
-        {
-          "label": "Russell 2000",
-          "value": "2,645.17 (-1.53%)"
-        }
-      ],
-      "key_finding": "Small-cap underperformance and broad losses reinforce risk-off conditions following the Fed minutes. Holiday liquidity limits inference; monitor breadth, yields, and the next regular session. Cybersecurity relative strength does not establish durable rotation.",
-      "sources": [
-        {
-          "title": "Portfolio Terminal closing data",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-30-2026"
-        },
-        {
-          "title": "AP closing index recap via KIRO",
-          "url": "https://www.kiro7.com/news/business/how-major-us-stock/O2VNLJHOVIZD7FGOTOTP44DBFU/"
-        },
-        {
-          "title": "Associated Press closing index recap",
-          "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
-        },
-        {
-          "title": "Motley Fool closing report",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1630-oil-settlement",
-      "observed_at": "2026-12-30T16:30:32-05:00",
-      "title": "Crude settles sharply lower despite maritime risks",
-      "summary": "Reuters and WSJ reported December 30 settlements of $76.36 for WTI (-3.26%) and $87.03 for Brent (-2.62%). EIA's 5 million barrel inventory build outweighed shipping concerns. UKMTO reported a vehicle carrier incident near Fujairah; additional physical crude supply loss remains unverified.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Energy"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "WTI settlement",
-          "value": "$76.36, -3.26%"
-        },
-        {
-          "label": "Brent settlement",
-          "value": "$87.03, -2.62%"
-        },
-        {
-          "label": "Inventory",
-          "value": "428.3M barrels, +5M weekly"
-        }
-      ],
-      "key_finding": "Closing prices reinforce the supply and inventory pressure identified earlier. Watch actual export flows, tanker freight and insurance, and subsequent inventories; holiday liquidity can magnify moves.",
-      "sources": [
-        {
-          "title": "Reuters settlement report",
-          "url": "https://live.euronext.com/en/financial-news/oil-down-3-us-inventories-rise-prices-still-sharply-year"
-        },
-        {
-          "title": "WSJ independent settlement report",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e"
-        },
-        {
-          "title": "Reuters syndicated settlement report",
-          "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261230-1630-snap-settlement",
-      "observed_at": "2026-12-30T16:30:32-05:00",
-      "title": "Snap discloses $350M expected teen-safety settlement",
-      "summary": "Snap's December 30 8-K and state attorney general announcements confirm a settlement framework with up to $500 million in payments. Snap expects approximately $350 million for current participants over eight years and a Q4 legal charge excluded from adjusted EBITDA; November guidance remains unchanged. Shares were up 1.79% at 2:29 PM ET.",
-      "tickers": [
-        "SNAP"
-      ],
-      "sectors": [
-        "Software",
-        "Social media"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Expected payments",
-          "value": "Approximately $350M over eight years; up to $500M"
-        },
-        {
-          "label": "Intraday quote",
-          "value": "$5.68 (+1.79%) at 2:29 PM ET per Stock Analysis"
-        },
-        {
-          "label": "Guidance",
-          "value": "Unchanged per company; court approval required"
-        }
-      ],
-      "key_finding": "The defined legal payment schedule reduces some uncertainty but new teen-use restrictions may affect engagement and advertising. Monitor court approvals, accrual, actual cash payments and revenue trends.",
-      "sources": [
-        {
-          "title": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
-        },
-        {
-          "title": "Snap newsroom",
-          "url": "https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat?lang=en-US"
-        },
-        {
-          "title": "Connecticut attorney general",
-          "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-national-settlement-with-snapchat"
-        },
-        {
-          "title": "Stock Analysis intraday quote",
-          "url": "https://stockanalysis.com/stocks/snap/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-30T20:32:26-05:00",
-  "last_check_status": "no_new_findings"
+  "last_checked_at": "2026-12-31T07:33:25-05:00",
+  "last_check_status": "new_findings"
 }
