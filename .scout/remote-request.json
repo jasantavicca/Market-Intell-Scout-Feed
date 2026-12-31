@@ -1,114 +1,151 @@
 {
-  "base": "d566bd9bd91fddf177a95acc3a62f40c50ec2e2b",
+  "base": "db27612eb4f5eebd1f85b6f12af62996facd46c4",
   "sweep": {
-    "slot": "2026-12-31T14:30:00-05:00",
+    "slot": "2026-12-31T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T14:33:38-05:00",
-    "completed_at": "2026-12-31T14:34:03-05:00",
+    "started_at": "2026-12-31T15:32:56-05:00",
+    "completed_at": "2026-12-31T15:33:34-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Bloomberg reporting on Nvidia and Micron weakness, AP reporting on chip restrictions and earlier B300 deployment; no additional independently verified deployment.",
-      "software_networking": "Reviewed IBD afternoon software/networking performance, Investing.com and IBTimes Rubrik/cyber recovery reports; relative resilience but current exact quote unverified.",
-      "power_grid": "Reviewed Reuters Xcel agreement and copper-sensitive HVAC stock pressure from TheStreet and AP; no additional utility contract verified.",
-      "healthcare": "Reviewed FDA decisions tracker and IBD afternoon biotech relative strength; no new verified regulatory decision in this check.",
-      "international": "Reviewed AP and Reuters regional markets and BNY ADR recap, China gains and holiday closures.",
-      "oil_shipping": "Reviewed AP and IBD oil prices, TheStreet fuel-sensitive equities and Anadolu/JMIC Hormuz reports; searched MARAD, UKMTO, freight, refinery, pipeline, SPR, OFAC, API/EIA, CFTC, rig counts, IEA/OPEC; no new independently quantified export loss; secondary indicators not freshly verified.",
-      "macro_markets": "Reviewed AP, TheStreet, Investing.com Treasury data and IBD early afternoon market breadth; exact final bond settlement not independently established."
+      "semiconductors_ai": "Reviewed AP chip restriction and IBD AI equity selloff and Anthropic security prioritization reporting; no new independently verified chip deployment.",
+      "software_networking": "Reviewed IBD cybersecurity relative resilience, Invezz Anthropic security priority and Barron's NSIT premarket move; NSIT catalyst/current price unverified.",
+      "power_grid": "Reviewed Reuters and Minneapolis Business Journal Xcel 20-year agreement; previously covered, no additional verified power contract.",
+      "healthcare": "Reviewed RTT biotech movers and catalyst tracker, Seres primary release and Fierce Biotech strategic review; new funding risk finding.",
+      "international": "Reviewed Reuters dollar and yen, WSJ intervention watch and Yonhap holiday closure report; no fresh Japanese intervention verified.",
+      "oil_shipping": "Reviewed JMIC primary December 31 advisory, MARAD active advisories and alerts, UKMTO/Reuters regional reporting, AP/IBD crude and sector performance, Reuters prior EIA inventory report. Searched freight, pipeline/refinery, SPR/OFAC, API/EIA, CFTC, rig count, IEA/OPEC; fresh secondary indicators and settlement unverified; no additional quantified export loss.",
+      "macro_markets": "Reviewed AP, MarketWatch, IBD breadth and yields, SIFMA early bond close and Reuters dollar; no new verified closing yields or equity close."
     },
     "items": [
       {
-        "id": "scout-20261231-1430-hvac-copper-pressure",
-        "observed_at": "2026-12-31T14:34:03-05:00",
-        "title": "Copper tariff pressure reaches HVAC manufacturers",
-        "summary": "TheStreet's 1:33 PM report showed Carrier and Lennox down about 4% amid the copper price shock. AP reports copper futures rose more than 10% following the new import duty. The equity moves are consistent with material-cost concerns; actual margin impacts depend on inventory, hedges, sourcing and price pass-through.",
+        "id": "scout-20261231-1530-hormuz-primary-transit-update",
+        "observed_at": "2026-12-31T15:33:34-05:00",
+        "title": "Primary maritime report shows continued constrained Hormuz transit",
+        "summary": "JMIC's December 31 update reports 22 vessels struck in the strait during December. US NCAGS data indicate around 39 facilitated daily transits December 27–30, versus 35 during December 24–26. This differs from AIS-visible cargo transit data and does not establish oil export volumes. MARAD's regional advisories remain active.",
         "tickers": [
-          "CARR",
-          "LII",
-          "TT",
-          "ETN"
+          "XLE",
+          "XOP",
+          "USO"
         ],
         "sectors": [
-          "Industrial equipment",
-          "Data-center cooling",
-          "Materials"
+          "Oil",
+          "Shipping"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Carrier",
-            "value": "-4.3%, reported 1:33 PM ET"
+            "label": "December vessels struck",
+            "value": "22, JMIC"
           },
           {
-            "label": "Lennox",
-            "value": "-4.2%, reported 1:33 PM ET"
+            "label": "Facilitated daily transits",
+            "value": "Approximately 39 vs 35, JMIC"
           },
           {
-            "label": "Refined copper tariff",
-            "value": "15% effective Jan 1, 2027"
+            "label": "Red Sea daily transits",
+            "value": "Approximately 24, unchanged over compared periods"
           }
         ],
-        "key_finding": "Watch supplier pricing, inventories and next earnings guidance; the tariff is not a quantified earnings loss.",
+        "key_finding": "Primary report adds evidence of ongoing risk but some facilitated traffic resilience. Monitor actual export throughput and insurance costs; no additional quantified oil loss established.",
         "sources": [
           {
-            "title": "TheStreet afternoon report",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+            "title": "JMIC December 31 advisory update 127",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf"
           },
           {
-            "title": "Associated Press copper tariff",
-            "url": "https://apnews.com/article/88066bd6a635b91e5f14e7f0351b4995"
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
           },
           {
-            "title": "MarketWatch copper impact",
-            "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1"
+            "title": "Reuters regional shipping report",
+            "url": "https://au.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-4857331"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261231-1430-breadth-volatility",
-        "observed_at": "2026-12-31T14:34:03-05:00",
-        "title": "Year-end selling spreads across all eleven sectors",
-        "summary": "TheStreet reported roughly 96% of S&P 500 members and all eleven sectors lower in early afternoon, with the VIX up 13.4% to 19.08. AP independently reported widespread losses and a 10-year Treasury yield around 5.21%. Thin holiday liquidity may amplify the move; closing figures are not yet verified.",
+        "id": "scout-20261231-1530-yen-dollar-year-end",
+        "observed_at": "2026-12-31T15:33:34-05:00",
+        "title": "Dollar strength renews yen intervention watch",
+        "summary": "Reuters reported the dollar index at 107.10 and USD/JPY at 162.67 Thursday morning, with the dollar index on course for a roughly 9% annual gain. The Wall Street Journal separately reported renewed concern over Japanese currency intervention. Rate divergence and thin holiday liquidity remain important; no fresh intervention is verified.",
         "tickers": [
-          "SPY",
-          "QQQ",
-          "IWM",
-          "TLT"
+          "UUP",
+          "FXY"
         ],
         "sectors": [
-          "Macro",
-          "Equities",
-          "Volatility"
+          "International",
+          "Monetary policy",
+          "Currencies"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "S&P 500",
-            "value": "-1.4% at 1:21 PM ET per TheStreet"
+            "label": "USD/JPY",
+            "value": "162.67, Reuters morning report"
           },
           {
-            "label": "VIX",
-            "value": "19.08, +13.4%, 1:33 PM report"
+            "label": "Dollar index",
+            "value": "107.10, Reuters morning report"
           },
           {
-            "label": "10-year yield",
-            "value": "Approximately 5.21% per AP, intraday"
+            "label": "Dollar annual gain",
+            "value": "Approximately 9%, provisional"
           }
         ],
-        "key_finding": "Broad participation signals risk reduction beyond AI; monitor the equity close and January 4 liquidity normalization.",
+        "key_finding": "Watch Japan's Ministry of Finance announcements and US-Japan rate differentials; yen weakness alone does not establish carry-trade liquidation.",
         "sources": [
           {
-            "title": "TheStreet afternoon report",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+            "title": "Reuters dollar report",
+            "url": "https://www.investing.com/news/economy-news/dollar-heads-for-best-year-since-2015-5108817"
           },
           {
-            "title": "Associated Press market report",
-            "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+            "title": "WSJ yen intervention watch",
+            "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261231-1530-seres-strategic-review",
+        "observed_at": "2026-12-31T15:33:34-05:00",
+        "title": "Seres starts strategic review amid limited cash runway",
+        "summary": "Seres Therapeutics announced a strategic alternatives review December 30, including financing, licensing, sale or winddown. Management estimates approximately $20 million of year-end cash and funding through Q1 2027, excluding new capital. Its lead clinical program is Phase 2-ready but requires funding. Fierce Biotech independently reported the review December 31.",
+        "tickers": [
+          "MCRB"
+        ],
+        "sectors": [
+          "Healthcare",
+          "Biotechnology"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Estimated cash",
+            "value": "Approximately $20 million, unaudited"
           },
           {
-            "title": "IBD market report",
-            "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-iran-attacks-bitcoin-oil-prices-yields/"
+            "label": "Expected operating runway",
+            "value": "Through Q1 2027"
+          },
+          {
+            "label": "Review timetable",
+            "value": "Not specified"
+          }
+        ],
+        "key_finding": "Clinical promise does not resolve near-term financing and winddown risk. Monitor capital or partnership announcements; current share-price movement unverified.",
+        "sources": [
+          {
+            "title": "Seres investor release",
+            "url": "https://ir.serestherapeutics.com/news-releases/news-release-details/seres-therapeutics-announces-exploration-strategic-alternatives"
+          },
+          {
+            "title": "Fierce Biotech reporting",
+            "url": "https://www.fiercebiotech.com/biotech/cash-strapped-seres-considers-restructuring-winding-down-among-available-options"
+          },
+          {
+            "title": "GlobeNewswire release",
+            "url": "https://www.globenewswire.com/news-release/2026/12/30/3428646/0/en/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value.html"
           }
         ],
         "status": "new",
