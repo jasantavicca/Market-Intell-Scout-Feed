@@ -1,8 +1,138 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T12:30:23-05:00",
-  "as_of_et": "December 31, 2026 at 12:30 PM UTC-05:00",
+  "generated_at": "2026-12-31T13:30:32-05:00",
+  "as_of_et": "December 31, 2026 at 01:30 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-1330-fed-hike-repricing",
+      "observed_at": "2026-12-31T13:30:32-05:00",
+      "title": "Rate markets shift toward more tightening in 2027",
+      "summary": "Barron's reports CME FedWatch probabilities shifting toward larger cumulative increases through November 2027. The probability of 75 basis points rose to 35.2% from 28.2%; 100 basis points rose to 16.2% from 8.3%. December Fed minutes show almost all participants expected further increases would likely be appropriate under their baseline outlooks.",
+      "tickers": [
+        "TLT",
+        "SPY",
+        "QQQ"
+      ],
+      "sectors": [
+        "Macro",
+        "Monetary policy"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "75 bp cumulative hikes",
+          "value": "35.2% vs 28.2% prior day"
+        },
+        {
+          "label": "100 bp cumulative hikes",
+          "value": "16.2% vs 8.3% prior day"
+        },
+        {
+          "label": "January hike",
+          "value": "Approximately 87% per WSJ; exact observation minute unavailable"
+        }
+      ],
+      "key_finding": "Energy inflation and persistent price pressure are increasing the risk of tighter financial conditions. Futures-implied probabilities are not Fed commitments; monitor January labor and inflation data and the January 26–27 meeting.",
+      "sources": [
+        {
+          "title": "Barron's FedWatch report",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-123126/card/renewed-iran-war-worries-raise-odds-of-more-rate-hikes-7BlLicd2ZWdVuJ7LVUWV"
+        },
+        {
+          "title": "Federal Reserve minutes",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "title": "Wall Street Journal",
+          "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-1330-china-ev-support",
+      "observed_at": "2026-12-31T13:30:32-05:00",
+      "title": "China expands 2027 EV demand support",
+      "summary": "China's updated consumer subsidy program includes new electric vehicle purchases without a trade-in, at 6% of the price capped at 13,000 yuan. The first tranche of special treasury bond funding for equipment upgrades and consumer trade-ins totals 89 billion yuan, according to the official December 30 release. This is a policy announcement, not evidence of recovered sales.",
+      "tickers": [
+        "BYDDY",
+        "NIO",
+        "XPEV",
+        "LI"
+      ],
+      "sectors": [
+        "International",
+        "Automotive",
+        "EV"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "New EV purchase subsidy",
+          "value": "6%, capped at CNY13,000"
+        },
+        {
+          "label": "Initial funding",
+          "value": "CNY89 billion across equipment and consumer programs"
+        }
+      ],
+      "key_finding": "The targeted support may stabilize domestic EV demand and increase competitive pressure, but weak sales and margins remain risks. Monitor actual registrations, pricing and subsidy uptake.",
+      "sources": [
+        {
+          "title": "China State Council policy",
+          "url": "https://english.www.gov.cn/news/202612/30/content_WS6b346bacc6d00ca5f9a0f278.html"
+        },
+        {
+          "title": "China official funding release",
+          "url": "https://english.scio.gov.cn/pressroom/2026-12/30/content_118833553.html"
+        },
+        {
+          "title": "Yicai",
+          "url": "https://www.yicaiglobal.com/news/china-to-offer-nev-buyers-up-to-usd1940-without-trade-in-in-2027-end-fuel-car-subsidies"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-1330-michigan-b300-deployment",
+      "observed_at": "2026-12-31T13:30:32-05:00",
+      "title": "Hyperscale Data reports first B300 installation at Michigan campus",
+      "summary": "Hyperscale Data announced an existing neocloud customer completed its first NVIDIA B300 installation alongside existing H200 servers at its Michigan campus. The company says the customer is already paying. This is separate from the previously announced 20 MW agreement with another customer; no new contract value, installation size or independently verified stock movement was disclosed.",
+      "tickers": [
+        "GPUS",
+        "NVDA"
+      ],
+      "sectors": [
+        "AI infrastructure",
+        "Data centers"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Deployment",
+          "value": "First B300 installation for existing customer"
+        },
+        {
+          "label": "Announcement",
+          "value": "December 31, 2026"
+        }
+      ],
+      "key_finding": "The reported installation is tangible deployment evidence rather than a new booking. Monitor actual utilization, recurring revenue, funding and dilution; company statements have not been independently verified.",
+      "sources": [
+        {
+          "title": "Company release",
+          "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-announces-existing-neocloud-customer-has-completed-first-installation-of-nvidia-b300-servers-at-michigan-data-center-302976784.html"
+        },
+        {
+          "title": "StreetInsider release",
+          "url": "https://new.streetinsider.com/PRNewswire/Hyperscale%2BData%27s%2BAlliance%2BCloud%2BServices%2BAnnounces%2BExisting%2BNeocloud%2BCustomer%2BHas%2BCompleted%2BFirst%2BInstallation%2Bof%2BNVIDIA%2BB300%2BServers%2Bat%2BMichigan%2BData%2BCenter/27529222.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-1230-korea-fx-reversal",
       "observed_at": "2026-12-31T12:30:23-05:00",
@@ -101,139 +231,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1230-midday-yield-pressure",
-      "observed_at": "2026-12-31T12:30:23-05:00",
-      "title": "Midday equity losses deepen as Treasury yield approaches 5.2%",
-      "summary": "The Motley Fool reported at 11:31 AM ET that the S&P 500 was down 1.17%, Nasdaq down 1.41%, and Dow down 1.08%, with the 10-year yield at 5.19%. AP independently reported broad losses and a 5.18% yield. These are intraday observations, not closes.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro",
-        "Monetary policy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "S&P 500",
-          "value": "-1.17% at 11:31 AM ET"
-        },
-        {
-          "label": "Nasdaq",
-          "value": "-1.41% at 11:31 AM ET"
-        },
-        {
-          "label": "10-year Treasury",
-          "value": "5.19% per midday report"
-        }
-      ],
-      "key_finding": "Losses have deepened since the 10:18 AM observation, consistent with financing and energy-inflation pressure. Watch the 2 PM bond close and January economic releases; holiday liquidity may amplify selling.",
-      "sources": [
-        {
-          "title": "Motley Fool midday report",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
-        },
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
-        },
-        {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/u-s-stock-market-falls-sharply-midday-on-track-for-weekly-losses-lRol2RRUfCkO3anSZxLX"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261231-1130-year-end-yields-breadth"
-    },
-    {
-      "id": "scout-20261231-1230-lucid-medicare-rate",
-      "observed_at": "2026-12-31T12:30:23-05:00",
-      "title": "Lucid announces 8% Medicare reimbursement increase",
-      "summary": "Lucid Diagnostics announced that the Medicare rate for its EsoGuard esophageal DNA test will rise from $1,938.01 to $2,089.17 on January 1, 2027. The company expects the rate to remain through 2029. Independent retrieval of the underlying CMS schedule row and a current stock move were unsuccessful.",
-      "tickers": [
-        "LUCD",
-        "PAVM"
-      ],
-      "sectors": [
-        "Healthcare",
-        "Diagnostics"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "New rate",
-          "value": "$2,089.17 per test"
-        },
-        {
-          "label": "Prior rate",
-          "value": "$1,938.01 per test"
-        },
-        {
-          "label": "Effective",
-          "value": "January 1, 2027"
-        }
-      ],
-      "key_finding": "The reported reimbursement improvement may support unit economics if testing volume and collections grow. Monitor actual CMS schedule confirmation, paid test volume, gross margins and cash burn; the rate alone does not ensure profitability.",
-      "sources": [
-        {
-          "title": "Company announcement",
-          "url": "https://www.prnewswire.com/news-releases/cms-increases-medicare-payment-rate-for-lucid-diagnostics-esoguard-to-2-089-per-test-302976690.html"
-        },
-        {
-          "title": "RTTNews",
-          "url": "https://www.rttnews.com/3726294/lucid-diagnostics-lucd-announces-8-increase-in-medicare-payment-rate-for-esoguard-test.aspx"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1130-gas-storage-surplus",
-      "observed_at": "2026-12-31T11:30:27-05:00",
-      "title": "Natural gas storage surplus grows despite crude rally",
-      "summary": "EIA reported a 79 Bcf withdrawal for the week ending December 25, leaving 3,576 Bcf in storage. The draw was below the 90 Bcf analyst estimate reported by WSJ and the five-year average of 112 Bcf. WSJ reported gas futures down 2.6% at $2.677 after the release, distinct from crude's geopolitical rally.",
-      "tickers": [
-        "UNG",
-        "XOP"
-      ],
-      "sectors": [
-        "Natural gas",
-        "Energy"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "EIA storage",
-          "value": "3,576 Bcf; withdrawal 79 Bcf"
-        },
-        {
-          "label": "Surplus",
-          "value": "260 Bcf above five-year average"
-        },
-        {
-          "label": "Futures",
-          "value": "$2.677/MMBtu, -2.6% after release per WSJ; exact minute unavailable"
-        }
-      ],
-      "key_finding": "Mild weather and above-average stocks are a counterweight to oil-driven energy inflation. Monitor January temperature forecasts, LNG flows and subsequent draws; colder weather could reverse the pressure.",
-      "sources": [
-        {
-          "title": "EIA weekly natural gas storage report",
-          "url": "https://ir.eia.gov/ngs/ngs.html"
-        },
-        {
-          "title": "Wall Street Journal",
-          "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T12:30:23-05:00",
+  "last_checked_at": "2026-12-31T13:30:32-05:00",
   "last_check_status": "new_findings"
 }
