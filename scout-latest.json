@@ -1,8 +1,106 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T13:30:32-05:00",
-  "as_of_et": "December 31, 2026 at 01:30 PM UTC-05:00",
+  "generated_at": "2026-12-31T14:34:03-05:00",
+  "as_of_et": "December 31, 2026 at 02:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-1430-hvac-copper-pressure",
+      "observed_at": "2026-12-31T14:34:03-05:00",
+      "title": "Copper tariff pressure reaches HVAC manufacturers",
+      "summary": "TheStreet's 1:33 PM report showed Carrier and Lennox down about 4% amid the copper price shock. AP reports copper futures rose more than 10% following the new import duty. The equity moves are consistent with material-cost concerns; actual margin impacts depend on inventory, hedges, sourcing and price pass-through.",
+      "tickers": [
+        "CARR",
+        "LII",
+        "TT",
+        "ETN"
+      ],
+      "sectors": [
+        "Industrial equipment",
+        "Data-center cooling",
+        "Materials"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Carrier",
+          "value": "-4.3%, reported 1:33 PM ET"
+        },
+        {
+          "label": "Lennox",
+          "value": "-4.2%, reported 1:33 PM ET"
+        },
+        {
+          "label": "Refined copper tariff",
+          "value": "15% effective Jan 1, 2027"
+        }
+      ],
+      "key_finding": "Watch supplier pricing, inventories and next earnings guidance; the tariff is not a quantified earnings loss.",
+      "sources": [
+        {
+          "title": "TheStreet afternoon report",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        },
+        {
+          "title": "Associated Press copper tariff",
+          "url": "https://apnews.com/article/88066bd6a635b91e5f14e7f0351b4995"
+        },
+        {
+          "title": "MarketWatch copper impact",
+          "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-1430-breadth-volatility",
+      "observed_at": "2026-12-31T14:34:03-05:00",
+      "title": "Year-end selling spreads across all eleven sectors",
+      "summary": "TheStreet reported roughly 96% of S&P 500 members and all eleven sectors lower in early afternoon, with the VIX up 13.4% to 19.08. AP independently reported widespread losses and a 10-year Treasury yield around 5.21%. Thin holiday liquidity may amplify the move; closing figures are not yet verified.",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT"
+      ],
+      "sectors": [
+        "Macro",
+        "Equities",
+        "Volatility"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "S&P 500",
+          "value": "-1.4% at 1:21 PM ET per TheStreet"
+        },
+        {
+          "label": "VIX",
+          "value": "19.08, +13.4%, 1:33 PM report"
+        },
+        {
+          "label": "10-year yield",
+          "value": "Approximately 5.21% per AP, intraday"
+        }
+      ],
+      "key_finding": "Broad participation signals risk reduction beyond AI; monitor the equity close and January 4 liquidity normalization.",
+      "sources": [
+        {
+          "title": "TheStreet afternoon report",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        },
+        {
+          "title": "Associated Press market report",
+          "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+        },
+        {
+          "title": "IBD market report",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-iran-attacks-bitcoin-oil-prices-yields/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-1330-fed-hike-repricing",
       "observed_at": "2026-12-31T13:30:32-05:00",
@@ -132,107 +230,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1230-korea-fx-reversal",
-      "observed_at": "2026-12-31T12:30:23-05:00",
-      "title": "South Korea reports record quarterly dollar purchases",
-      "summary": "The Bank of Korea disclosed net purchases of $17.999 billion in Q3 2026, reversing $9.612 billion of net sales in Q2. Yonhap reports the largest purchase since quarterly disclosure began in 2019. The figures describe historical intervention, not new December 31 transactions.",
-      "tickers": [
-        "EWY"
-      ],
-      "sectors": [
-        "International",
-        "Currency",
-        "Monetary policy"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Q3 net purchases",
-          "value": "$17.999 billion"
-        },
-        {
-          "label": "Q2 net sales",
-          "value": "$9.612 billion"
-        },
-        {
-          "label": "Release",
-          "value": "December 31, 2026"
-        }
-      ],
-      "key_finding": "The reversal illustrates how Asian monetary authorities can shift FX demand as currencies strengthen or weaken. Monitor the next quarterly disclosure and current won and yen movements; do not infer fresh intervention or a direct Treasury purchase from the historical data.",
-      "sources": [
-        {
-          "title": "Bank of Korea",
-          "url": "https://www.bok.or.kr/eng/bbs/B0000298/view.do?depth=400374&menuNo=400374&nttId=11068049&oldMenuNo=400007&programType=newsDataEng&relate=Y"
-        },
-        {
-          "title": "Yonhap",
-          "url": "https://en.yna.co.kr/view/AEN20261231007900320"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1230-oil-transport-divergence",
-      "observed_at": "2026-12-31T12:30:23-05:00",
-      "title": "Crude rally squeezes transport shares as energy gains fade",
-      "summary": "EnergyNow reported synchronized early futures of WTI $81.12 and March Brent $89.46, both up about 6%. A 12:19 PM Motley Fool report showed United and Delta down roughly 4–5%, while later morning XLE and XOP quotes showed modest or negative gains. No new physical oil export loss was verified.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP",
-        "UAL",
-        "DAL"
-      ],
-      "sectors": [
-        "Energy",
-        "Transportation"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "WTI Feb / Brent Mar",
-          "value": "$81.12 / $89.46 at 6:30 AM ET"
-        },
-        {
-          "label": "XLE",
-          "value": "-0.12% at 11:42 AM ET"
-        },
-        {
-          "label": "XOP",
-          "value": "+0.285% at 11:37 AM ET"
-        },
-        {
-          "label": "UAL / DAL",
-          "value": "Approximately -4.47% / -3.50% in 12:19 PM report"
-        }
-      ],
-      "key_finding": "The divergence suggests a stronger immediate fuel-cost headwind for transport than a uniform producer rally. Monitor actual export volumes, jet fuel spreads, airline hedges, and crude settlement; thin year-end liquidity can exaggerate moves.",
-      "sources": [
-        {
-          "title": "EnergyNow oil report",
-          "url": "https://energynow.ca/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
-        },
-        {
-          "title": "Midday market report",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
-        },
-        {
-          "title": "XLE quote",
-          "url": "https://finance.yahoo.com/quote/XLE/history/"
-        },
-        {
-          "title": "XOP quote",
-          "url": "https://chartexchange.com/symbol/nyse-xop/historical/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T13:30:32-05:00",
+  "last_checked_at": "2026-12-31T14:34:03-05:00",
   "last_check_status": "new_findings"
 }
