@@ -1,172 +1,26 @@
 {
-  "base": "4fbebb873bea5c78b248a302b07e2b727522b83b",
+  "base": "3aba708d2d394699051f54b9dce0098ac696f012",
   "sweep": {
-    "slot": "2027-01-01T11:30:00-05:00",
+    "slot": "2027-01-01T12:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T11:30:01-05:00",
-    "completed_at": "2027-01-01T11:30:24-05:00",
+    "started_at": "2027-01-01T12:34:19-05:00",
+    "completed_at": "2027-01-01T12:34:57-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked January 1 Korean semiconductor exports via Yonhap and Reuters; record shipments but not direct evidence of individual company margins.",
-      "software_networking": "Checked January 1 HaloPSA exploited vulnerability reporting and December 29 NHS warning; new CISA deadline. Foxit and Zapier previously covered.",
-      "power_grid": "Checked Xcel December 30 8-K and December 31 Reuters and DCD coverage, closing price from issuer and StockAnalysis. Regulatory approval pending.",
-      "healthcare": "Reviewed FDA novel approvals and Cogent company statement on separate nonadvanced systemic mastocytosis review; no further newly verified material approval.",
-      "international": "Checked South Korean export data, Chinese official December PMI and Reuters report; PMI remains below 50.",
-      "oil_shipping": "Checked MARAD 2026-011 and 013, AP crude settlements, EIA December 30 inventories, Baker Hughes December 30 rig count, and Tasnim January 1 report on regional meeting. No newly verified physical-flow loss; incremental UKMTO, freight, SPR, OFAC, refinery/pipeline, API, CFTC, IEA/OPEC and XLE/XOP readings not established.",
-      "macro_markets": "Checked AP holiday markets, SIFMA closure, Reuters year-end repo funding and WSJ Treasury yield. US regular trading resumes January 4."
+      "semiconductors_ai": "Reviewed Jan 1 Reuters chip export-control reporting and earlier Korean export finding; no independently verified new enactment detail beyond existing coverage.",
+      "software_networking": "Reviewed Jan 1 CBS cybersecurity threat reporting and current HaloPSA finding; no fresh issuer-specific financial impact established.",
+      "power_grid": "Reviewed Duke Energy utility combination effective Jan 1, projected customer savings and prior Xcel filing; Duke combination was previously announced.",
+      "healthcare": "Checked Cogent SEC filing confirming March 30 FDA target and prior December 7 risk-management disclosure; no new decision established.",
+      "international": "Reviewed RBI weekly reserves release and Reuters rupee close; distinct updated reserve figures added to earlier swap-facility finding.",
+      "oil_shipping": "Checked MARAD active advisories, UKMTO public alerts page, Treasury year-end OFAC review, Kpler/UNCTAD traffic reporting, Indian government statements on tanker incident and EIA inventories. Latest UKMTO dynamic incident details, freight, insurance, SPR, CFTC and rig changes not independently established in this pass.",
+      "macro_markets": "Reviewed AP holiday market recap, USD/JPY and previous crude settlements, Federal Reserve holiday schedule and Reuters rate/liquidity commentary; no regular US session today."
     },
     "items": [
       {
-        "id": "scout-20270101-1130-xcel-hyperscaler-power",
-        "observed_at": "2027-01-01T11:30:24-05:00",
-        "title": "Xcel discloses $8 billion, 4.4 GW hyperscaler power agreement",
-        "summary": "Xcel disclosed a 20-year service agreement supported by approximately 4.4 GW of new generation, including 3 GW company-owned and 1.4 GW from power purchase agreements. The customer is responsible for incremental service costs with credit protections. Regulatory filings are expected in 2027. XEL closed December 31 at $78.56, down about 0.36%; the market is closed today.",
-        "tickers": [
-          "XEL",
-          "PWR",
-          "ETN"
-        ],
-        "sectors": [
-          "Power infrastructure",
-          "AI infrastructure",
-          "Utilities"
-        ],
-        "evidence_grade": "confirmed",
-        "observations": [
-          {
-            "label": "Incremental capital investment",
-            "value": "Approximately $8 billion"
-          },
-          {
-            "label": "New generation resources",
-            "value": "4.4 GW"
-          },
-          {
-            "label": "Term",
-            "value": "20 years"
-          },
-          {
-            "label": "December 31 close",
-            "value": "$78.56, -0.36%"
-          }
-        ],
-        "key_finding": "Watch regulatory filings, generation procurement, financing and customer credit protections; contracted demand does not mean all capital is approved or earnings assured.",
-        "sources": [
-          {
-            "title": "SEC 8-K",
-            "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
-          },
-          {
-            "title": "Reuters",
-            "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html"
-          },
-          {
-            "title": "Data Center Dynamics",
-            "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
-          },
-          {
-            "title": "StockAnalysis closing data",
-            "url": "https://stockanalysis.com/stocks/xel/history/"
-          },
-          {
-            "title": "Xcel investor stock information",
-            "url": "https://investors.xcelenergy.com/stock-info/default.aspx"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-1130-korea-chip-exports",
-        "observed_at": "2027-01-01T11:30:24-05:00",
-        "title": "South Korea reports record December semiconductor exports",
-        "summary": "South Korea's December exports rose 103.3% year over year to $141.3 billion, according to trade ministry figures reported by Yonhap and Reuters. Chip exports rose about 258% to $74.45 billion; exports excluding chips rose 37%. The figures signal strong AI-related shipments, but export value also reflects prices and mix.",
-        "tickers": [
-          "EWY",
-          "SMH",
-          "MU"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "International markets"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "December chip exports",
-            "value": "$74.45 billion, +258% year over year"
-          },
-          {
-            "label": "Total exports",
-            "value": "$141.3 billion, +103.3%"
-          },
-          {
-            "label": "Non-chip exports",
-            "value": "+37% year over year"
-          }
-        ],
-        "key_finding": "Monitor memory contract pricing, shipment volumes and January orders; national export growth is not a forecast of individual issuer profitability.",
-        "sources": [
-          {
-            "title": "Yonhap",
-            "url": "https://en.yna.co.kr/view/AEN20270101001452320"
-          },
-          {
-            "title": "Reuters",
-            "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-1130-halopsa-patch-deadline",
-        "observed_at": "2027-01-01T11:30:24-05:00",
-        "title": "CISA sets January 3 deadline for actively exploited HaloPSA flaw",
-        "summary": "January 1 reporting says CISA added CVE-2026-160777 to its exploited-vulnerability catalog December 31, requiring federal agencies to remediate by January 3. NHS England independently warned December 29 of exploitation of unpatched self-hosted installations. The incident highlights service-management software risk; customer exposure and financial impact are not quantified.",
-        "tickers": [
-          "HACK",
-          "PANW",
-          "CRWD"
-        ],
-        "sectors": [
-          "Cybersecurity",
-          "Enterprise software"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Federal remediation deadline",
-            "value": "January 3, 2027"
-          },
-          {
-            "label": "Vulnerability",
-            "value": "CVE-2026-160777"
-          }
-        ],
-        "key_finding": "Monitor vendor remediation and incident disclosures; the short deadline is evidence of urgency, not incremental revenue for public cybersecurity vendors.",
-        "sources": [
-          {
-            "title": "NHS England Digital warning",
-            "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
-          },
-          {
-            "title": "The Hacker News",
-            "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html?hl=en&m=1"
-          },
-          {
-            "title": "RuntimeWire",
-            "url": "https://runtimewire.com/article/civilian-federal-agencies-have-until-jan-3-to-fix-exploited-halopsa-flaw"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-1130-iran-regional-talks",
-        "observed_at": "2027-01-01T11:30:24-05:00",
-        "title": "Iran regional meeting planned January 3; direct US negotiation initiative not expected in Iranian report",
-        "summary": "Iranian outlet Tasnim reports a six-country foreign ministers meeting is planned in Tehran January 3, and says no initiative on Iran-US negotiations will be presented. AP reports December 31 crude prices rose sharply amid renewed military concerns. The meeting is a potential regional diplomatic catalyst, not evidence of restored oil flows or a ceasefire.",
+        "id": "scout-20270101-1230-iran-crude-loadings",
+        "observed_at": "2027-01-01T12:34:57-05:00",
+        "title": "Treasury reports no Iranian crude loadings since August 25",
+        "summary": "The December 30 Treasury year-end review states Iran has not loaded crude onto vessels since August 25 and that OFAC sanctioned more than 319 targets, including 33 vessels. Separate shipping-data reporting describes sustained constraints on Iranian crude exports. This is an official claim supported directionally by tracking, not a newly measured global supply loss.",
         "tickers": [
           "USO",
           "XLE",
@@ -177,34 +31,128 @@
           "Shipping",
           "Geopolitics"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Reported meeting date",
-            "value": "January 3, 2027"
+            "label": "Treasury reported last loading",
+            "value": "August 25, 2026"
           },
           {
-            "label": "December 31 WTI settlement (AP)",
-            "value": "$80.87 per barrel"
-          },
-          {
-            "label": "December 31 Brent settlement (AP)",
-            "value": "$90.33 per barrel"
+            "label": "OFAC targets",
+            "value": "More than 319, including 33 vessels"
           }
         ],
-        "key_finding": "Monitor independent confirmation of attendance and outcomes, maritime advisories and measurable cargo volumes before January 4; the reported agenda is not independently confirmed.",
+        "key_finding": "Track independently measured cargo volumes and shipping restrictions; historical loading constraints do not establish incremental losses this week.",
         "sources": [
           {
-            "title": "Tasnim January 1 report",
-            "url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786464/no-initiative-on-iran-us-negotiations-to-be-mooted-at-tehran-meeting"
+            "title": "US Treasury year-end review",
+            "url": "https://www.treas.gov/news/press-releases/sb0723/"
           },
           {
-            "title": "Associated Press market report",
-            "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
+            "title": "Treasury release mirror",
+            "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/437ebc6"
+          },
+          {
+            "title": "Gulf News shipping analysis",
+            "url": "https://gulfnews.com/business/energy/53-iranian-oil-tankers-stranded-off-coast-as-us-blockade-squeezes-tehran-report-1.500798947"
           }
         ],
         "status": "new",
         "supersedes": null
+      },
+      {
+        "id": "scout-20270101-1230-hormuz-transit-baseline",
+        "observed_at": "2027-01-01T12:34:57-05:00",
+        "title": "Hormuz traffic averaged about 81% below pre-conflict baseline through December 27",
+        "summary": "Anadolu reported 7,331 commercial transits between March 1 and December 27, averaging 24.3 daily versus 129 in February, citing Kpler and UNCTAD data. MARAD advisories for Hormuz and the Red Sea remain active. Disabled tracking systems may undercount traffic; vessel counts are not oil cargo volumes.",
+        "tickers": [
+          "USO",
+          "XLE",
+          "XOP"
+        ],
+        "sectors": [
+          "Oil",
+          "Shipping"
+        ],
+        "evidence_grade": "single-source",
+        "observations": [
+          {
+            "label": "Reported daily average",
+            "value": "24.3 versus 129"
+          },
+          {
+            "label": "Measurement period",
+            "value": "March 1–December 27, 2026"
+          }
+        ],
+        "key_finding": "Monitor independent transit data, vessel cargo and insurance costs ahead of January 4 reopening; the 81% figure describes the reported period, not today's traffic.",
+        "sources": [
+          {
+            "title": "Anadolu report",
+            "url": "https://u.aa.com.tr/en/turkiye/strait-of-hormuz-traffic-remains-81-below-pre-war-levels-amid-war-blockades-in-2026/4176875"
+          },
+          {
+            "title": "World Ports republication",
+            "url": "https://www.worldports.org/ship-traffic-through-the-strait-of-hormuz-remains-81-below-pre-conflict-levels-in-iran/"
+          },
+          {
+            "title": "MARAD active advisories",
+            "url": "https://www.maritime.dot.gov/msci-advisories"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20270101-1230-india-reserves-update",
+        "observed_at": "2027-01-01T12:34:57-05:00",
+        "title": "India's reserves rise $1.56 billion; cumulative swap inflows remain distinct",
+        "summary": "RBI's January 1 release shows reserves of $702.429 billion on December 25, up $1.560 billion on the week, with foreign currency assets rising $3.621 billion and gold falling $2.026 billion. The separately reported $166.883 billion cumulative swap-scheme inflows through December 31 are not an equivalent increase in reserves. Reuters reported the rupee at 93.55 per dollar at Friday's close.",
+        "tickers": [
+          "FLIN",
+          "INDA"
+        ],
+        "sectors": [
+          "International markets",
+          "Monetary policy",
+          "Currency liquidity"
+        ],
+        "evidence_grade": "confirmed",
+        "observations": [
+          {
+            "label": "Reserves December 25",
+            "value": "$702.429 billion"
+          },
+          {
+            "label": "Weekly change",
+            "value": "+$1.560 billion"
+          },
+          {
+            "label": "Cumulative scheme inflows",
+            "value": "$166.883 billion"
+          }
+        ],
+        "key_finding": "Monitor reserve composition, oil import costs, swap maturities and final reconciliation after January 15; weekly valuation effects complicate interpretation.",
+        "sources": [
+          {
+            "title": "RBI weekly release",
+            "url": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771"
+          },
+          {
+            "title": "Reuters via Business Standard",
+            "url": "https://www.business-standard.com/finance/news/india-s-forex-reserves-rise-1-56-billion-to-702-43-billion-rbi-data-127010100753_1.html"
+          },
+          {
+            "title": "RBI swap release",
+            "url": "https://rbi.org.in/hi/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
+          },
+          {
+            "title": "Reuters rupee",
+            "url": "https://ca.marketscreener.com/news/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence-ce7959d9dd8ff42d"
+          }
+        ],
+        "status": "updated",
+        "supersedes": "scout-20270101-1030-india-fx-swap"
       }
     ]
   }
