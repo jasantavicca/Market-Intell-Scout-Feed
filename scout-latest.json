@@ -1,8 +1,110 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T19:31:27-05:00",
-  "as_of_et": "December 31, 2026 at 07:31 PM UTC-05:00",
+  "generated_at": "2026-12-31T20:32:52-05:00",
+  "as_of_et": "December 31, 2026 at 08:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-2030-virginia-cyber-emergency",
+      "observed_at": "2026-12-31T20:32:52-05:00",
+      "title": "Virginia becomes fifth state this month to declare cyber emergency",
+      "summary": "Virginia's December 31 executive order mobilizes emergency procurement, response funding and National Guard cyber support after attacks affecting state agencies. Reuters reports Virginia is the fifth state to declare such an emergency in December. This is evidence of public-sector response needs, not confirmed revenue for individual cybersecurity vendors.",
+      "tickers": [
+        "HACK",
+        "PANW",
+        "CRWD"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Software",
+        "Critical infrastructure"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "State emergency",
+          "value": "Executive Order 27, December 31"
+        },
+        {
+          "label": "States declaring emergency in December",
+          "value": "Five, according to Reuters"
+        },
+        {
+          "label": "Response",
+          "value": "Emergency procurement and National Guard cyber support authorized"
+        }
+      ],
+      "key_finding": "Monitor actual procurement awards, incident containment and recurring security budgets; emergency declarations alone do not establish vendor revenue.",
+      "sources": [
+        {
+          "title": "Virginia governor official release",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+        },
+        {
+          "title": "Reuters report",
+          "url": "https://www.investing.com/news/world-news/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks-5109051"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20261231-2030-gas-storage-production",
+      "observed_at": "2026-12-31T20:32:52-05:00",
+      "title": "US gas storage above historical range as production approaches record",
+      "summary": "EIA's December 31 release shows a 79 Bcf withdrawal to 3,576 Bcf, 260 Bcf above the five-year average. Reuters cites LSEG estimated December Lower 48 output at 115.92 Bcf/day, on track for a monthly record, despite strong LNG feedgas demand. WSJ reports February futures settled at $2.689, down 2.1%.",
+      "tickers": [
+        "UNG",
+        "XOP"
+      ],
+      "sectors": [
+        "Energy",
+        "Natural gas"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Storage surplus to five-year average",
+          "value": "260 Bcf; approximately 7.8%"
+        },
+        {
+          "label": "December estimated production",
+          "value": "115.92 Bcf/day, LSEG via Reuters; not final"
+        },
+        {
+          "label": "February settlement",
+          "value": "$2.689/MMBtu, -2.1% per WSJ"
+        }
+      ],
+      "key_finding": "Watch January 7 storage release and weather, production and LNG flows; domestic gas weakness contrasts with the crude geopolitical premium.",
+      "sources": [
+        {
+          "title": "AEGIS December 31 storage analysis",
+          "url": "https://aegis-hedging.com/insights/weekly-gas-statistics/2026-12-31"
+        },
+        {
+          "title": "Reuters via BOE Report",
+          "url": "https://boereport.com/2026/12/31/us-natural-gas-futures-set-to-end-2026-on-a-low-note-as-oversupply-weaker-demand-weigh/"
+        },
+        {
+          "title": "Energy Edge storage report",
+          "url": "https://energyedge.com/natural-gas-weekly-storage-report-12-31-2026/"
+        },
+        {
+          "title": "EIA storage series",
+          "url": "https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm"
+        },
+        {
+          "title": "WSJ settlement",
+          "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-1930-year-end-liquidity",
       "observed_at": "2026-12-31T19:31:27-05:00",
@@ -155,103 +257,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20261231-1730-micron-ninth-loss"
-    },
-    {
-      "id": "scout-20261231-1730-year-end-close",
-      "observed_at": "2026-12-31T17:32:43-05:00",
-      "title": "Equities close lower; Treasury yields finish near 5.2%",
-      "summary": "AP and MarketWatch report broad year-end equity losses. The S&P 500 fell 0.9% to 7,265.61 and ended 2026 up 6.1%; the Nasdaq fell 1.0% and the Dow 0.9%. WSJ and TheStreet report the 10-year Treasury yield ended near 5.2%. Holiday liquidity and rising oil prices complicate interpretation.",
-      "tickers": [
-        "SPY",
-        "QQQ",
-        "IWM",
-        "TLT"
-      ],
-      "sectors": [
-        "Macro",
-        "Equities",
-        "Rates"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "S&P 500",
-          "value": "7,265.61; -0.9% on day, +6.1% in 2026"
-        },
-        {
-          "label": "Nasdaq",
-          "value": "-1.0% on day"
-        },
-        {
-          "label": "10-year Treasury",
-          "value": "Approximately 5.2% at year-end"
-        }
-      ],
-      "key_finding": "The closing data confirm broad risk reduction but not a durable trend; monitor January 4 liquidity and subsequent inflation data.",
-      "sources": [
-        {
-          "title": "AP closing indexes",
-          "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273"
-        },
-        {
-          "title": "MarketWatch closing report",
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/dow-s-p-500-nasdaq-close-lower-but-finish-2026-with-gains-despite-turbulent-fourth-quarter-4NsL2Lj25xm1y9CMNdWQ"
-        },
-        {
-          "title": "TheStreet closing report",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
-        },
-        {
-          "title": "WSJ Treasury report",
-          "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20261231-1430-breadth-volatility"
-    },
-    {
-      "id": "scout-20261231-1730-micron-ninth-loss",
-      "observed_at": "2026-12-31T17:32:43-05:00",
-      "title": "Micron completes ninth consecutive losing session",
-      "summary": "Stock Analysis and Investing.com report Micron closed at $680.03, down 2.61%. TheStreet reports its ninth consecutive decline, matching a streak last seen in November 2015. Memory pricing, competition and export uncertainty are risks despite strong AI demand; the decline alone does not establish undervaluation.",
-      "tickers": [
-        "MU",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Regular-session close",
-          "value": "$680.03, -2.61%, 4 PM ET"
-        },
-        {
-          "label": "Consecutive declines",
-          "value": "9 sessions"
-        }
-      ],
-      "key_finding": "Monitor memory contract pricing, customer commitments, export restrictions and earnings revisions before attributing the selloff to fundamentals.",
-      "sources": [
-        {
-          "title": "Stock Analysis historical prices",
-          "url": "https://stockanalysis.com/stocks/mu/history/"
-        },
-        {
-          "title": "Investing.com historical prices",
-          "url": "https://www.investing.com/equities/micron-tech-historical-data"
-        },
-        {
-          "title": "TheStreet closing report",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T19:31:27-05:00",
+  "last_checked_at": "2026-12-31T20:32:52-05:00",
   "last_check_status": "new_findings"
 }
