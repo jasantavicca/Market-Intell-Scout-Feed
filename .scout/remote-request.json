@@ -1,118 +1,147 @@
 {
-  "base": "5656eae182b47766eb937d493cf47c9a6934ffa0",
+  "base": "8fae8abf7bcc6fd998facc8a6100f92b6b4804b7",
   "sweep": {
-    "slot": "2026-12-31T20:30:00-05:00",
+    "slot": "2027-01-01T07:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T20:32:27-05:00",
-    "completed_at": "2026-12-31T20:32:52-05:00",
+    "started_at": "2027-01-01T07:30:51-05:00",
+    "completed_at": "2027-01-01T07:31:50-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked AP and CBS on Jan 1 chip export law and Micron context; no fresh implementation decision verified.",
-      "software_networking": "Checked Virginia governor's Dec 31 release, Reuters, ZeroTier status and Datadog coverage; identified multi-state cyber emergency signal.",
-      "power_grid": "Checked DCD, Reuters and Bloomberg on previously published Xcel agreement and NRG project; no new regulatory approval verified.",
-      "healthcare": "Reviewed Cogent SEC filing and Dow Jones report on March 30 PDUFA extension; no fresh approval found.",
-      "international": "Reviewed yen/dollar reporting and China chip control coverage; no fresh intervention confirmed.",
-      "oil_shipping": "Checked MARAD Hormuz/Red Sea advisories, UKMTO advisory announcement, FT and Guardian escalation reporting, crude and equity closing context, EIA storage, Reuters gas production and Baker Hughes; searched freight, tanker, refinery, pipeline, OFAC, SPR, IEA, OPEC and CFTC updates; no additional quantified physical export loss verified; secondary indicators limited.",
-      "macro_markets": "Reviewed official Treasury curve, AP and Barron's close, Reuters standing repo reporting; no new material change from prior macro items."
+      "semiconductors_ai": "Reviewed Jan 1 reporting on AI chip export law taking effect and possible Chinese response; no new licensing implementation or company guidance verified.",
+      "software_networking": "Reviewed Foxit company notice and Huntress direct observations, plus reports of Zapier and government security incidents; Foxit credential exposure is a new signal.",
+      "power_grid": "Reviewed Ohio HB 176 signing, Ohio House provisions, PJM load review and DOE orders; identified new state data center cost allocation development.",
+      "healthcare": "Reviewed Jan 1 company release index and FDA decision calendar for Saol and Cogent; no new material regulatory decision verified.",
+      "international": "Reviewed China Commerce Ministry Jan 1 response, White House signing notice, Reuters and India market opening report; identified retaliation warning.",
+      "oil_shipping": "Reviewed MARAD Hormuz and Red Sea notices, UKMTO Dec 31 advisory announcement, Iranian tanker-fire claims and Times reporting, AP crude settlement, EIA inventory and outlook, Reuters refinery/export data, S&P freight and IEA analysis; searched OFAC, SPR, OPEC, CFTC, API and rig updates. No new independently quantified physical export loss; Iranian claims and some slower indicators unverified.",
+      "macro_markets": "Reviewed NYSE, SIFMA and Fed holiday calendars, AP year-end close and dollar/yen, prior repo findings; no fresh US cash-market prices on holiday."
     },
     "items": [
       {
-        "id": "scout-20261231-2030-virginia-cyber-emergency",
-        "observed_at": "2026-12-31T20:32:52-05:00",
-        "title": "Virginia becomes fifth state this month to declare cyber emergency",
-        "summary": "Virginia's December 31 executive order mobilizes emergency procurement, response funding and National Guard cyber support after attacks affecting state agencies. Reuters reports Virginia is the fifth state to declare such an emergency in December. This is evidence of public-sector response needs, not confirmed revenue for individual cybersecurity vendors.",
+        "id": "scout-20270101-0730-china-auto-retaliation",
+        "observed_at": "2027-01-01T07:31:50-05:00",
+        "title": "China vows retaliation after US connected vehicle law",
+        "summary": "China's Commerce Ministry said January 1 it would announce countermeasures in due course after the US signed the Connected Vehicle Security Act on December 30. Reuters reports the law could bar Chinese cars until at least 2042. The White House confirms restrictions extend to related hardware and software. No specific Chinese retaliation has yet been announced.",
         "tickers": [
-          "HACK",
-          "PANW",
-          "CRWD"
+          "GM",
+          "F",
+          "BYDDY"
         ],
         "sectors": [
-          "Cybersecurity",
-          "Software",
-          "Critical infrastructure"
+          "Automotive",
+          "International trade",
+          "Electronics"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "State emergency",
-            "value": "Executive Order 27, December 31"
+            "label": "US signing",
+            "value": "December 30, 2026"
           },
           {
-            "label": "States declaring emergency in December",
-            "value": "Five, according to Reuters"
-          },
-          {
-            "label": "Response",
-            "value": "Emergency procurement and National Guard cyber support authorized"
+            "label": "China response",
+            "value": "January 1, 2027; measures unspecified"
           }
         ],
-        "key_finding": "Monitor actual procurement awards, incident containment and recurring security budgets; emergency declarations alone do not establish vendor revenue.",
+        "key_finding": "Monitor the scope and timing of countermeasures and automotive component sourcing; effects on sales and margins are not yet quantified.",
         "sources": [
           {
-            "title": "Virginia governor official release",
-            "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+            "title": "China Commerce Ministry statement",
+            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html"
           },
           {
-            "title": "Reuters report",
-            "url": "https://www.investing.com/news/world-news/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks-5109051"
+            "title": "White House signing announcement",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
           },
           {
-            "title": "BleepingComputer",
-            "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+            "title": "Reuters via MarketScreener",
+            "url": "https://uk.marketscreener.com/news/china-vows-countermeasures-over-us-law-banning-chinese-cars-ce7959d9dd8ffe24"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261231-2030-gas-storage-production",
-        "observed_at": "2026-12-31T20:32:52-05:00",
-        "title": "US gas storage above historical range as production approaches record",
-        "summary": "EIA's December 31 release shows a 79 Bcf withdrawal to 3,576 Bcf, 260 Bcf above the five-year average. Reuters cites LSEG estimated December Lower 48 output at 115.92 Bcf/day, on track for a monthly record, despite strong LNG feedgas demand. WSJ reports February futures settled at $2.689, down 2.1%.",
+        "id": "scout-20270101-0730-ohio-data-center-costs",
+        "observed_at": "2027-01-01T07:31:50-05:00",
+        "title": "Ohio signs data center power-cost and tax restrictions",
+        "summary": "Ohio Governor Mike DeWine signed HB 176 on December 31. The measure reduces the maximum sales and use tax exemption for eligible future data centers from 100% to 50%, requires large projects to offset power costs and restricts nondisclosure agreements. Existing project agreements may be treated differently; the impact on future project economics depends on implementation.",
         "tickers": [
-          "UNG",
-          "XOP"
+          "AEP",
+          "AMZN",
+          "MSFT",
+          "GOOGL"
         ],
         "sectors": [
-          "Energy",
-          "Natural gas"
+          "Data centers",
+          "Utilities",
+          "AI infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Storage surplus to five-year average",
-            "value": "260 Bcf; approximately 7.8%"
+            "label": "Signing",
+            "value": "December 31, 2026"
           },
           {
-            "label": "December estimated production",
-            "value": "115.92 Bcf/day, LSEG via Reuters; not final"
-          },
-          {
-            "label": "February settlement",
-            "value": "$2.689/MMBtu, -2.1% per WSJ"
+            "label": "Eligible sales tax exemption",
+            "value": "50%, down from up to 100%"
           }
         ],
-        "key_finding": "Watch January 7 storage release and weather, production and LNG flows; domestic gas weakness contrasts with the crude geopolitical premium.",
+        "key_finding": "Watch project siting, dedicated generation contracts and implementation; higher developer cost responsibility could change capital allocation without eliminating demand.",
         "sources": [
           {
-            "title": "AEGIS December 31 storage analysis",
-            "url": "https://aegis-hedging.com/insights/weekly-gas-statistics/2026-12-31"
+            "title": "Ohio House legislation summary",
+            "url": "https://www.ohiohouse.gov/news/republican/house-republicans-pass-bill-to-regulate-data-centers-149922"
           },
           {
-            "title": "Reuters via BOE Report",
-            "url": "https://boereport.com/2026/12/31/us-natural-gas-futures-set-to-end-2026-on-a-low-note-as-oversupply-weaker-demand-weigh/"
+            "title": "Statehouse News Bureau signing report",
+            "url": "https://www.statenews.org/government-politics/2026-12-31/dewine-signs-huge-data-center-bill-but-calls-it-a-work-in-progress-issues-three-other-vetoes"
           },
           {
-            "title": "Energy Edge storage report",
-            "url": "https://energyedge.com/natural-gas-weekly-storage-report-12-31-2026/"
+            "title": "Cleveland.com signing report",
+            "url": "https://www.cleveland.com/open/2026/12/dewine-signs-imperfect-data-center-reform-bill-hours-before-general-assembly-ends.html"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20270101-0730-foxit-identity-credentials",
+        "observed_at": "2027-01-01T07:31:50-05:00",
+        "title": "Foxit confirms breach involving enterprise identity integration secrets",
+        "summary": "Foxit disclosed unauthorized access to customer integration settings and credentials, including some Microsoft Entra ID directory-sync secrets. Huntress reported an initial sweep of 100 tenants with 75 successful unauthorized sign-ins. Foxit released an emergency fix December 30, but previously exposed credentials require separate remediation. Broader customer and financial impacts remain unknown.",
+        "tickers": [
+          "MSFT",
+          "HACK"
+        ],
+        "sectors": [
+          "Cybersecurity",
+          "Enterprise software"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "Initial Huntress sweep",
+            "value": "100 tenants targeted; 75 successful sign-ins"
           },
           {
-            "title": "EIA storage series",
-            "url": "https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm"
+            "label": "Fix",
+            "value": "December 30; exposed credentials not automatically revoked"
+          }
+        ],
+        "key_finding": "Monitor incident scope and identity-security remediation; the incident does not establish Microsoft platform compromise or incremental vendor revenue.",
+        "sources": [
+          {
+            "title": "Foxit company notice via Business Wire",
+            "url": "https://via.tt.se/pressmeddelande/4705320/foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems?lang=en&publisherId=259167"
           },
           {
-            "title": "WSJ settlement",
-            "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8"
+            "title": "Huntress direct observations",
+            "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
+          },
+          {
+            "title": "The Hacker News",
+            "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
           }
         ],
         "status": "new",
