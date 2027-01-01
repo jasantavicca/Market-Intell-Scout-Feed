@@ -1,8 +1,55 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T09:32:28-05:00",
-  "as_of_et": "January 01, 2027 at 09:32 AM UTC-05:00",
+  "generated_at": "2027-01-01T10:34:55-05:00",
+  "as_of_et": "January 01, 2027 at 10:34 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1030-india-fx-swap",
+      "observed_at": "2027-01-01T10:34:55-05:00",
+      "title": "India reports $166.88 billion in provisional FX swap inflows",
+      "summary": "India's central bank reported cumulative foreign-currency inflows of $166.883 billion through its special swap facility as of December 31. Nonresident bank deposits accounted for $132.98 billion, with the balance from external and overseas borrowing. Reuters reported the rupee closed January 1 at 93.55 per dollar. These are cumulative scheme inflows, not a same-day reserve increase.",
+      "tickers": [
+        "FLIN",
+        "INDA"
+      ],
+      "sectors": [
+        "International markets",
+        "Monetary policy",
+        "Currency liquidity"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Cumulative provisional inflows",
+          "value": "$166.883 billion"
+        },
+        {
+          "label": "Nonresident bank deposits",
+          "value": "$132.98 billion"
+        },
+        {
+          "label": "Rupee close (Reuters)",
+          "value": "93.55 per USD"
+        }
+      ],
+      "key_finding": "Monitor final reconciliation after January 15, reserve changes, oil import costs, and swap maturities; the facility does not guarantee rupee stability.",
+      "sources": [
+        {
+          "title": "Reserve Bank of India release",
+          "url": "https://rbi.org.in/hi/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://uk.marketscreener.com/news/india-rbi-receives-166-88-billion-under-concessional-forex-swap-schemes-ce7959d9dc8afe27"
+        },
+        {
+          "title": "Reuters rupee closing report",
+          "url": "https://www.brecorder.com/news/amp/40456342"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-0930-refined-copper-duty",
       "observed_at": "2027-01-01T09:32:28-05:00",
@@ -179,50 +226,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-0830-starcloud-fcc",
-      "observed_at": "2027-01-01T08:30:31-05:00",
-      "title": "FCC grants conditional authorization for Starcloud orbital computing constellation",
-      "summary": "Independent December 31 and January 1 reporting describes FCC authorization for private startup Starcloud to deploy up to 88,000 orbital computing satellites. Initial authorized deployment is required by December 2033 and completion by December 2040. The authorization is a regulatory milestone, not evidence of installed computing capacity, commercial viability or near-term displacement of terrestrial data centers.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sectors": [
-        "AI infrastructure",
-        "Space technology",
-        "Power infrastructure"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Maximum authorized satellites",
-          "value": "88,000"
-        },
-        {
-          "label": "First deployment deadline",
-          "value": "December 30, 2033"
-        },
-        {
-          "label": "Full deployment deadline",
-          "value": "December 30, 2040"
-        }
-      ],
-      "key_finding": "Watch demonstration launches, thermal management, financing, launch costs and commercially contracted computing capacity.",
-      "sources": [
-        {
-          "title": "Via Satellite",
-          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
-        },
-        {
-          "title": "GeekWire",
-          "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T09:32:28-05:00",
+  "last_checked_at": "2027-01-01T10:34:55-05:00",
   "last_check_status": "new_findings"
 }
