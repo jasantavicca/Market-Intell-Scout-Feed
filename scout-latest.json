@@ -1,8 +1,51 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T12:34:57-05:00",
-  "as_of_et": "January 01, 2027 at 12:34 PM UTC-05:00",
+  "generated_at": "2027-01-01T13:34:19-05:00",
+  "as_of_et": "January 01, 2027 at 01:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1330-hormuz-weekly-transits",
+      "observed_at": "2027-01-01T13:34:19-05:00",
+      "title": "Hormuz seven-day vessel count remains about 75% below pre-conflict levels",
+      "summary": "Gulf News reported January 1 that UKMTO corroborated 217 vessel transits in seven days, including 125 outbound and 92 inbound; US NCAGS reported 262 facilitated transits, about 80% corroborated by tracking or reporting. These are different measures, not additive. The shorter observation window adds context to the previously reported March–December average; it does not establish oil cargo volumes or a sustained recovery.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Corroborated transits over seven days",
+          "value": "217 (125 outbound, 92 inbound)"
+        },
+        {
+          "label": "Reported decline versus pre-conflict",
+          "value": "Approximately 75%"
+        },
+        {
+          "label": "NCAGS facilitated transits",
+          "value": "262 (approximately 80% corroborated)"
+        }
+      ],
+      "key_finding": "Watch next weekly traffic counts, independently measured cargo volumes, freight and insurance costs. Different tracking methods and periods prevent a direct inference of restored crude exports.",
+      "sources": [
+        {
+          "title": "Gulf News January 1 report",
+          "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
+        },
+        {
+          "title": "MARAD active advisories (risk context)",
+          "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20270101-1230-hormuz-transit-baseline"
+    },
     {
       "id": "scout-20270101-1230-iran-crude-loadings",
       "observed_at": "2027-01-01T12:34:57-05:00",
@@ -200,51 +243,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1130-korea-chip-exports",
-      "observed_at": "2027-01-01T11:30:24-05:00",
-      "title": "South Korea reports record December semiconductor exports",
-      "summary": "South Korea's December exports rose 103.3% year over year to $141.3 billion, according to trade ministry figures reported by Yonhap and Reuters. Chip exports rose about 258% to $74.45 billion; exports excluding chips rose 37%. The figures signal strong AI-related shipments, but export value also reflects prices and mix.",
-      "tickers": [
-        "EWY",
-        "SMH",
-        "MU"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "International markets"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "December chip exports",
-          "value": "$74.45 billion, +258% year over year"
-        },
-        {
-          "label": "Total exports",
-          "value": "$141.3 billion, +103.3%"
-        },
-        {
-          "label": "Non-chip exports",
-          "value": "+37% year over year"
-        }
-      ],
-      "key_finding": "Monitor memory contract pricing, shipment volumes and January orders; national export growth is not a forecast of individual issuer profitability.",
-      "sources": [
-        {
-          "title": "Yonhap",
-          "url": "https://en.yna.co.kr/view/AEN20270101001452320"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T12:34:57-05:00",
+  "last_checked_at": "2027-01-01T13:34:19-05:00",
   "last_check_status": "new_findings"
 }
