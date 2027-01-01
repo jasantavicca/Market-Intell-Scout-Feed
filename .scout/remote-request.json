@@ -1,58 +1,64 @@
 {
-  "base": "c697b9de8eb48f7be2c495ac9d6372c78684ecf8",
+  "base": "2e178902a2d23a286f87395f11b64b0c1ed09323",
   "sweep": {
-    "slot": "2027-01-01T15:30:00-05:00",
+    "slot": "2027-01-01T16:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T15:32:39-05:00",
-    "completed_at": "2027-01-01T15:33:19-05:00",
+    "started_at": "2027-01-01T16:34:27-05:00",
+    "completed_at": "2027-01-01T16:35:03-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked ChosunBiz Jan 1 update and Edaily Dec 28 on Korean China fab equipment permits; no definitive renewal confirmed. Orbital compute approval already covered.",
-      "software_networking": "Reviewed Jan 1 Presidio/EverSec report (Dec 17 announcement), Securonix/OpenText Dec 7 release and existing cyber developments; no fresh material catalyst established.",
-      "power_grid": "Reviewed PUCO Dec 16 order effective Jan 1, WCPO corroboration, Duke Carolinas combination and PJM capacity shortfall reporting; separate Ohio tariff implementation selected.",
-      "healthcare": "Checked FDA 2026 novel drug approvals and notable approvals page, plus Jan 1 aggregator; no newly dated material FDA approval verified.",
-      "international": "Checked RBI Jan 1 reserves release, AP global market holiday and yen context, and Korean chip export permit developments; India reserves previously published.",
-      "oil_shipping": "Checked MARAD active Hormuz/Red Sea advisories, UKMTO-derived weekly transit report, Tankers International Jan 1 route indications, EIA inventories/refinery/export/SPR data, Reuters API context, Baker Hughes Dec 30 rig count, AP futures and prior XLE/XOP divergence; no new physical flow loss established. No independent current CFTC, pipeline, insurance, OPEC/IEA or additional UKMTO incident confirmation.",
-      "macro_markets": "Checked AP and WSJ holiday market reports, Treasury rate page and year-end yield coverage; US cash markets closed. No new session moves; differing yield observation times noted."
+      "semiconductors_ai": "Checked ChosunBiz and Yonhap December 31 reports on Korean memory fab equipment permit uncertainty; no renewal confirmed; orbital compute approval already reported.",
+      "software_networking": "Checked January 1 HaloPSA CISA coverage and prior Zapier exposure; no material new company catalyst confirmed.",
+      "power_grid": "Checked January 1 Fortune data center cost report, PJM capacity gap and Duke combination; no material incremental grid catalyst beyond prior coverage.",
+      "healthcare": "Checked January 1 IDEAYA employment inducement grants (95,600 options); routine employment disclosure, no new drug approval identified.",
+      "international": "Checked Reuters January 1 rupee close and China response to connected vehicle law; yen outlook remains analyst forecast.",
+      "oil_shipping": "Checked UKMTO January 1 weekly transit report and Gulf News, MARAD active advisories and alerts, marine war-risk briefing, AP crude closes, prior XLE/XOP divergence, Reuters EIA/API stocks and refinery runs, WSJ SPR and rig counts, December IEA report; no incremental quantified physical loss, freight/pipeline and current CFTC/OPEC details not independently verified.",
+      "macro_markets": "Checked AP and IBD December 31 closes and January 1 holiday, Treasury auction calendar reporting and China retaliation; no new US session."
     },
     "items": [
       {
-        "id": "scout-20270101-1530-ohio-firstenergy-tariff",
-        "observed_at": "2027-01-01T15:33:19-05:00",
-        "title": "Ohio FirstEnergy data-center tariff order takes effect January 1",
-        "summary": "Ohio's utility regulator ordered FirstEnergy Ohio to establish a separate data-center customer class and file updated tariffs effective January 1, with a separate supply-arrangement filing due within 60 days of the December 16 order. This is distinct from Ohio's broader data-center tax legislation. The order seeks to allocate grid upgrade costs to data centers rather than other customers; actual tariff filings and implementation remain to be checked.",
+        "id": "scout-20270101-1630-china-connected-vehicle-response",
+        "observed_at": "2027-01-01T16:35:03-05:00",
+        "title": "China vows countermeasures after US connected-vehicle law",
+        "summary": "Reuters reported January 1 that China's commerce ministry promised countermeasures following the December 30 signing of the Connected Vehicle Security Act. AP independently reported the law restricts covered vehicles and certain hardware and software linked to China and other designated countries for at least 15 years. Beijing has not yet specified its response; restrictions on US automakers or component supplies are possible risks, not confirmed measures.",
         "tickers": [
-          "FE"
+          "GM",
+          "F",
+          "STLA"
         ],
         "sectors": [
-          "Power grid",
-          "AI infrastructure",
-          "Utilities"
+          "Automotive",
+          "Connected vehicle technology",
+          "International trade"
         ],
-        "evidence_grade": "confirmed",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Ordered tariff effective date",
-            "value": "January 1, 2027"
+            "label": "US law signed",
+            "value": "December 30, 2026"
           },
           {
-            "label": "Supply-arrangement application",
-            "value": "Within 60 days of December 16 order"
+            "label": "Restriction duration",
+            "value": "At least 15 years"
           },
           {
-            "label": "Regulatory docket",
-            "value": "26-697-EL-ATA"
+            "label": "China response",
+            "value": "Countermeasures promised January 1; details pending"
           }
         ],
-        "key_finding": "Watch the filed tariff, supply arrangement proposal, project commitments and customer cost allocations; the order does not establish a utility earnings uplift or cancelled projects.",
+        "key_finding": "Monitor official Chinese measures, automotive hardware and software compliance guidance, and US automaker exposure to Chinese sales and component sourcing. No US market reaction is available on the holiday.",
         "sources": [
           {
-            "title": "PUCO December 16 order announcement",
-            "url": "https://puco.ohio.gov/news/firstenergy-data-center-tariffs"
+            "title": "Reuters January 1 report",
+            "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638"
           },
           {
-            "title": "WCPO reporting",
-            "url": "https://www.wcpo.com/news/local-news/ohio-orders-firstenergy-to-separate-data-center-costs-from-other-customers"
+            "title": "AP December 31 legislation report",
+            "url": "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
+          },
+          {
+            "title": "Xinhua January 1 report",
+            "url": "https://www.nampa.org/text/23102811"
           }
         ],
         "status": "new",
