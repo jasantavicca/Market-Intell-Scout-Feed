@@ -1,28 +1,72 @@
 {
-  "base": "66d471ade7cb01e4e0d9059bb47377cb9cd32681",
+  "base": "463c7db70816d4f5ede9ed4f20aef326d9113869",
   "sweep": {
-    "slot": "2027-01-01T17:30:00-05:00",
+    "slot": "2027-01-01T18:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T17:31:11-05:00",
-    "completed_at": "2027-01-01T17:31:55-05:00",
+    "started_at": "2027-01-01T18:32:23-05:00",
+    "completed_at": "2027-01-01T18:32:49-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Korean memory China equipment permit uncertainty and previously published semiconductor export and orbital AI news; no distinct new verified catalyst.",
-      "software_networking": "Reviewed current cybersecurity incident coverage, including Datadog partner disclosure and subsequent company response, and prior Zapier/HaloPSA reports.",
-      "power_grid": "Checked FirstEnergy order, Duke combination and PJM capacity shortage; no distinct fresh confirmed catalyst.",
-      "healthcare": "Checked FDA novel approval list and January regulatory calendar; no new material approval established.",
-      "international": "Checked India rupee close, dollar and yen and global holiday closures; no incremental finding beyond prior coverage.",
-      "oil_shipping": "Reviewed Hormuz and Red Sea reporting, tanker incident, crude settlements, SPR and commercial stock reports, energy equity divergence and Baker Hughes count; no incremental verified physical loss. Freight, pipeline/refinery, CFTC, IEA and OPEC changes not independently verified.",
-      "macro_markets": "Reviewed year-end Treasury yields, dollar and Fed policy coverage, holiday market closures; no new US trading session."
+      "semiconductors_ai": "Checked Korean memory China equipment permit uncertainty, orbital data centers and copper tariff coverage; no distinct verified new catalyst.",
+      "software_networking": "Reviewed Foxit primary advisory and independent Huntress/eSentire telemetry, and prior Datadog incident.",
+      "power_grid": "Reviewed Duke combination, Ohio tariff and Iowa MidAmerican December 9 proposal; no new approved tariff identified.",
+      "healthcare": "Checked FDA novel and notable approvals lists and January 1 company news; no new material approval identified.",
+      "international": "Checked India benchmarks, rupee and RBI swap disclosures, Japan and global holiday closure coverage.",
+      "oil_shipping": "Checked EIA December 30 bypass pipeline data, Gulf News January 1 report, MARAD active Hormuz/Red Sea advisories, prior crude settlements, SPR/commercial stocks, energy equity divergence and energy release calendar. No newly verified physical loss; current tanker freight, refinery, OFAC, API, rig-count, CFTC, IEA and OPEC changes not independently established in this sweep.",
+      "macro_markets": "Checked US holiday closure, December 31 yields and equity weakness, January 1 crypto coverage and upcoming calendar."
     },
     "items": [
       {
-        "id": "scout-20270101-1730-datadog-partner-incident",
-        "observed_at": "2027-01-01T17:31:55-05:00",
-        "title": "Datadog says limited partner-network security incident remediated",
-        "summary": "On December 31 Datadog told Reuters that leaked employee credentials affected some partner-network accounts and that the issue was remediated, with other systems and customers unaffected according to the company. The Information separately reported access to a partner's settings, contact information and API keys. DDOG closed at $200.73, down 0.84%, after a reported intraday decline exceeding 3%.",
+        "id": "scout-20270101-1830-oil-bypass-flows",
+        "observed_at": "2027-01-01T18:32:49-05:00",
+        "title": "Hormuz bypass shipments more than doubled, cushioning disruption",
+        "summary": "EIA reported December 30 that crude shipments from three alternative outlets averaged about 5.5 million barrels per day in March–November 2026 versus 2.4 million in 2025, including some domestic shipments. January 1 regional reporting also describes higher bypass flows, with a different measurement period and estimate. This is evidence of adaptation, not full restoration of regional exports or new production.",
         "tickers": [
-          "DDOG"
+          "USO",
+          "XLE",
+          "XOP"
+        ],
+        "sectors": [
+          "Oil",
+          "Shipping"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "EIA/Vortexa March–November 2026",
+            "value": "5.5 million barrels/day"
+          },
+          {
+            "label": "2025 baseline",
+            "value": "2.4 million barrels/day"
+          },
+          {
+            "label": "Regional report January 1",
+            "value": "About 5.1 million barrels/day in 2026; different measurement"
+          }
+        ],
+        "key_finding": "Monitor independently measured cargo volumes, actual utilization of bypass capacity and overall regional export balances; higher bypass traffic partially offsets Hormuz disruption but does not quantify remaining net losses.",
+        "sources": [
+          {
+            "title": "EIA December 30 analysis",
+            "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+          },
+          {
+            "title": "Gulf News January 1 regional analysis",
+            "url": "https://gulfnews.com/business/energy/resolve-readiness-resilience-how-gulf-oil-producers-are-reducing-reliance-on-hormuz-1.500801188"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20270101-1830-foxit-identity-exposure",
+        "observed_at": "2027-01-01T18:32:49-05:00",
+        "title": "Foxit confirms integration credential exposure; customer remediation required",
+        "summary": "Foxit disclosed December 31 that attackers accessed some customer integration settings and credentials through its Admin Console. Huntress independently reported attempts against 100 Microsoft Entra tenants and successful sign-ins in 75 during its initial investigation. Foxit issued a hotfix but says affected credentials require separate revocation. The overall scope and actual downstream data access remain under investigation.",
+        "tickers": [
+          "MSFT",
+          "HACK"
         ],
         "sectors": [
           "Software",
@@ -31,35 +75,31 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Company disclosure",
-            "value": "December 31, 2026; limited partner accounts, remediated per company"
+            "label": "Foxit disclosure",
+            "value": "December 31, 2026"
           },
           {
-            "label": "December 31 closing price",
-            "value": "$200.73 (-0.84%)"
+            "label": "Initial Huntress observations",
+            "value": "100 tenants attempted; 75 successful sign-ins"
           },
           {
-            "label": "Reported intraday decline",
-            "value": "More than 3% (Reuters)"
+            "label": "Remediation",
+            "value": "Hotfix issued; customer credential revocation still required"
           }
         ],
-        "key_finding": "Monitor partner notifications, any wider exposure, customer retention and subsequent disclosure; no quantified financial impact established and a rebound from intraday lows does not establish undervaluation.",
+        "key_finding": "Monitor affected customer notifications, confirmed downstream impact and identity-security responses; the incident illustrates third-party integration risk but does not establish a Microsoft platform breach or incremental security vendor revenue.",
         "sources": [
           {
-            "title": "Reuters company statement",
-            "url": "https://www.marketscreener.com/news/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-ce7959d9da8ff025"
+            "title": "Foxit security advisory",
+            "url": "https://www.foxit.com/support/security-advisories/"
           },
           {
-            "title": "The Information original partner notice reporting",
-            "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
+            "title": "Huntress independent telemetry",
+            "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
           },
           {
-            "title": "StockAnalysis December 31 price history",
-            "url": "https://stockanalysis.com/stocks/ddog/history/"
-          },
-          {
-            "title": "Yahoo Finance price history",
-            "url": "https://finance.yahoo.com/quote/DDOG/history/"
+            "title": "eSentire independent advisory",
+            "url": "https://www.esentire.com/security-advisories/foxit-application-secrets-used-to-access-microsoft-cloud-environments"
           }
         ],
         "status": "new",
