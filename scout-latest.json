@@ -1,8 +1,146 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T11:30:24-05:00",
-  "as_of_et": "January 01, 2027 at 11:30 AM UTC-05:00",
+  "generated_at": "2027-01-01T12:34:57-05:00",
+  "as_of_et": "January 01, 2027 at 12:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1230-iran-crude-loadings",
+      "observed_at": "2027-01-01T12:34:57-05:00",
+      "title": "Treasury reports no Iranian crude loadings since August 25",
+      "summary": "The December 30 Treasury year-end review states Iran has not loaded crude onto vessels since August 25 and that OFAC sanctioned more than 319 targets, including 33 vessels. Separate shipping-data reporting describes sustained constraints on Iranian crude exports. This is an official claim supported directionally by tracking, not a newly measured global supply loss.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping",
+        "Geopolitics"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Treasury reported last loading",
+          "value": "August 25, 2026"
+        },
+        {
+          "label": "OFAC targets",
+          "value": "More than 319, including 33 vessels"
+        }
+      ],
+      "key_finding": "Track independently measured cargo volumes and shipping restrictions; historical loading constraints do not establish incremental losses this week.",
+      "sources": [
+        {
+          "title": "US Treasury year-end review",
+          "url": "https://www.treas.gov/news/press-releases/sb0723/"
+        },
+        {
+          "title": "Treasury release mirror",
+          "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/437ebc6"
+        },
+        {
+          "title": "Gulf News shipping analysis",
+          "url": "https://gulfnews.com/business/energy/53-iranian-oil-tankers-stranded-off-coast-as-us-blockade-squeezes-tehran-report-1.500798947"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-1230-hormuz-transit-baseline",
+      "observed_at": "2027-01-01T12:34:57-05:00",
+      "title": "Hormuz traffic averaged about 81% below pre-conflict baseline through December 27",
+      "summary": "Anadolu reported 7,331 commercial transits between March 1 and December 27, averaging 24.3 daily versus 129 in February, citing Kpler and UNCTAD data. MARAD advisories for Hormuz and the Red Sea remain active. Disabled tracking systems may undercount traffic; vessel counts are not oil cargo volumes.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Reported daily average",
+          "value": "24.3 versus 129"
+        },
+        {
+          "label": "Measurement period",
+          "value": "March 1–December 27, 2026"
+        }
+      ],
+      "key_finding": "Monitor independent transit data, vessel cargo and insurance costs ahead of January 4 reopening; the 81% figure describes the reported period, not today's traffic.",
+      "sources": [
+        {
+          "title": "Anadolu report",
+          "url": "https://u.aa.com.tr/en/turkiye/strait-of-hormuz-traffic-remains-81-below-pre-war-levels-amid-war-blockades-in-2026/4176875"
+        },
+        {
+          "title": "World Ports republication",
+          "url": "https://www.worldports.org/ship-traffic-through-the-strait-of-hormuz-remains-81-below-pre-conflict-levels-in-iran/"
+        },
+        {
+          "title": "MARAD active advisories",
+          "url": "https://www.maritime.dot.gov/msci-advisories"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-1230-india-reserves-update",
+      "observed_at": "2027-01-01T12:34:57-05:00",
+      "title": "India's reserves rise $1.56 billion; cumulative swap inflows remain distinct",
+      "summary": "RBI's January 1 release shows reserves of $702.429 billion on December 25, up $1.560 billion on the week, with foreign currency assets rising $3.621 billion and gold falling $2.026 billion. The separately reported $166.883 billion cumulative swap-scheme inflows through December 31 are not an equivalent increase in reserves. Reuters reported the rupee at 93.55 per dollar at Friday's close.",
+      "tickers": [
+        "FLIN",
+        "INDA"
+      ],
+      "sectors": [
+        "International markets",
+        "Monetary policy",
+        "Currency liquidity"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Reserves December 25",
+          "value": "$702.429 billion"
+        },
+        {
+          "label": "Weekly change",
+          "value": "+$1.560 billion"
+        },
+        {
+          "label": "Cumulative scheme inflows",
+          "value": "$166.883 billion"
+        }
+      ],
+      "key_finding": "Monitor reserve composition, oil import costs, swap maturities and final reconciliation after January 15; weekly valuation effects complicate interpretation.",
+      "sources": [
+        {
+          "title": "RBI weekly release",
+          "url": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771"
+        },
+        {
+          "title": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/finance/news/india-s-forex-reserves-rise-1-56-billion-to-702-43-billion-rbi-data-127010100753_1.html"
+        },
+        {
+          "title": "RBI swap release",
+          "url": "https://rbi.org.in/hi/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
+        },
+        {
+          "title": "Reuters rupee",
+          "url": "https://ca.marketscreener.com/news/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence-ce7959d9dd8ff42d"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20270101-1030-india-fx-swap"
+    },
     {
       "id": "scout-20270101-1130-xcel-hyperscaler-power",
       "observed_at": "2027-01-01T11:30:24-05:00",
@@ -105,142 +243,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1130-halopsa-patch-deadline",
-      "observed_at": "2027-01-01T11:30:24-05:00",
-      "title": "CISA sets January 3 deadline for actively exploited HaloPSA flaw",
-      "summary": "January 1 reporting says CISA added CVE-2026-160777 to its exploited-vulnerability catalog December 31, requiring federal agencies to remediate by January 3. NHS England independently warned December 29 of exploitation of unpatched self-hosted installations. The incident highlights service-management software risk; customer exposure and financial impact are not quantified.",
-      "tickers": [
-        "HACK",
-        "PANW",
-        "CRWD"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Enterprise software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Federal remediation deadline",
-          "value": "January 3, 2027"
-        },
-        {
-          "label": "Vulnerability",
-          "value": "CVE-2026-160777"
-        }
-      ],
-      "key_finding": "Monitor vendor remediation and incident disclosures; the short deadline is evidence of urgency, not incremental revenue for public cybersecurity vendors.",
-      "sources": [
-        {
-          "title": "NHS England Digital warning",
-          "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
-        },
-        {
-          "title": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html?hl=en&m=1"
-        },
-        {
-          "title": "RuntimeWire",
-          "url": "https://runtimewire.com/article/civilian-federal-agencies-have-until-jan-3-to-fix-exploited-halopsa-flaw"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1130-iran-regional-talks",
-      "observed_at": "2027-01-01T11:30:24-05:00",
-      "title": "Iran regional meeting planned January 3; direct US negotiation initiative not expected in Iranian report",
-      "summary": "Iranian outlet Tasnim reports a six-country foreign ministers meeting is planned in Tehran January 3, and says no initiative on Iran-US negotiations will be presented. AP reports December 31 crude prices rose sharply amid renewed military concerns. The meeting is a potential regional diplomatic catalyst, not evidence of restored oil flows or a ceasefire.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping",
-        "Geopolitics"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Reported meeting date",
-          "value": "January 3, 2027"
-        },
-        {
-          "label": "December 31 WTI settlement (AP)",
-          "value": "$80.87 per barrel"
-        },
-        {
-          "label": "December 31 Brent settlement (AP)",
-          "value": "$90.33 per barrel"
-        }
-      ],
-      "key_finding": "Monitor independent confirmation of attendance and outcomes, maritime advisories and measurable cargo volumes before January 4; the reported agenda is not independently confirmed.",
-      "sources": [
-        {
-          "title": "Tasnim January 1 report",
-          "url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786464/no-initiative-on-iran-us-negotiations-to-be-mooted-at-tehran-meeting"
-        },
-        {
-          "title": "Associated Press market report",
-          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1030-india-fx-swap",
-      "observed_at": "2027-01-01T10:34:55-05:00",
-      "title": "India reports $166.88 billion in provisional FX swap inflows",
-      "summary": "India's central bank reported cumulative foreign-currency inflows of $166.883 billion through its special swap facility as of December 31. Nonresident bank deposits accounted for $132.98 billion, with the balance from external and overseas borrowing. Reuters reported the rupee closed January 1 at 93.55 per dollar. These are cumulative scheme inflows, not a same-day reserve increase.",
-      "tickers": [
-        "FLIN",
-        "INDA"
-      ],
-      "sectors": [
-        "International markets",
-        "Monetary policy",
-        "Currency liquidity"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Cumulative provisional inflows",
-          "value": "$166.883 billion"
-        },
-        {
-          "label": "Nonresident bank deposits",
-          "value": "$132.98 billion"
-        },
-        {
-          "label": "Rupee close (Reuters)",
-          "value": "93.55 per USD"
-        }
-      ],
-      "key_finding": "Monitor final reconciliation after January 15, reserve changes, oil import costs, and swap maturities; the facility does not guarantee rupee stability.",
-      "sources": [
-        {
-          "title": "Reserve Bank of India release",
-          "url": "https://rbi.org.in/hi/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://uk.marketscreener.com/news/india-rbi-receives-166-88-billion-under-concessional-forex-swap-schemes-ce7959d9dc8afe27"
-        },
-        {
-          "title": "Reuters rupee closing report",
-          "url": "https://www.brecorder.com/news/amp/40456342"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T11:30:24-05:00",
+  "last_checked_at": "2027-01-01T12:34:57-05:00",
   "last_check_status": "new_findings"
 }

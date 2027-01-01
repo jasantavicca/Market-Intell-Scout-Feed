@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T12:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "5d1672ac6c06465db2d1b8b258595f40",
+  "started_at": "2027-01-01T12:34:19-05:00",
+  "completed_at": "2027-01-01T12:34:57-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "3aba708d2d394699051f54b9dce0098ac696f012",
+  "feed_blob_sha": "b41e376175d4ee159aa1f7fc904657040d4a77a3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-1230-iran-crude-loadings",
+      "url": "https://www.treas.gov/news/press-releases/sb0723/",
+      "final_url": "https://www.treas.gov/news/press-releases/sb0723/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-1230-hormuz-transit-baseline",
+      "url": "https://u.aa.com.tr/en/turkiye/strait-of-hormuz-traffic-remains-81-below-pre-war-levels-amid-war-blockades-in-2026/4176875",
+      "final_url": "https://u.aa.com.tr/en/turkiye/strait-of-hormuz-traffic-remains-81-below-pre-war-levels-amid-war-blockades-in-2026/4176875",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-1230-india-reserves-update",
+      "url": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771",
+      "final_url": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
