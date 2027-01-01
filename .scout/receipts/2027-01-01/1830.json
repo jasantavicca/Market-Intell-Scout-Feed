@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T18:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "893ec42226c1466eac01bfd623ef58ad",
+  "started_at": "2027-01-01T18:32:23-05:00",
+  "completed_at": "2027-01-01T18:32:49-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "463c7db70816d4f5ede9ed4f20aef326d9113869",
+  "feed_blob_sha": "f92f904106605f0b8e4df921b251a202579f1f8e",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-1830-oil-bypass-flows",
+      "url": "https://gulfnews.com/business/energy/resolve-readiness-resilience-how-gulf-oil-producers-are-reducing-reliance-on-hormuz-1.500801188",
+      "final_url": "https://gulfnews.com/business/energy/resolve-readiness-resilience-how-gulf-oil-producers-are-reducing-reliance-on-hormuz-1.500801188",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20270101-1830-foxit-identity-exposure",
+      "url": "https://www.foxit.com/support/security-advisories/",
+      "final_url": "https://www.foxit.com/support/security-advisories/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

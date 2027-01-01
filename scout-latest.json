@@ -1,8 +1,97 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T17:31:55-05:00",
-  "as_of_et": "January 01, 2027 at 05:31 PM UTC-05:00",
+  "generated_at": "2027-01-01T18:32:49-05:00",
+  "as_of_et": "January 01, 2027 at 06:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1830-oil-bypass-flows",
+      "observed_at": "2027-01-01T18:32:49-05:00",
+      "title": "Hormuz bypass shipments more than doubled, cushioning disruption",
+      "summary": "EIA reported December 30 that crude shipments from three alternative outlets averaged about 5.5 million barrels per day in March–November 2026 versus 2.4 million in 2025, including some domestic shipments. January 1 regional reporting also describes higher bypass flows, with a different measurement period and estimate. This is evidence of adaptation, not full restoration of regional exports or new production.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "EIA/Vortexa March–November 2026",
+          "value": "5.5 million barrels/day"
+        },
+        {
+          "label": "2025 baseline",
+          "value": "2.4 million barrels/day"
+        },
+        {
+          "label": "Regional report January 1",
+          "value": "About 5.1 million barrels/day in 2026; different measurement"
+        }
+      ],
+      "key_finding": "Monitor independently measured cargo volumes, actual utilization of bypass capacity and overall regional export balances; higher bypass traffic partially offsets Hormuz disruption but does not quantify remaining net losses.",
+      "sources": [
+        {
+          "title": "EIA December 30 analysis",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+        },
+        {
+          "title": "Gulf News January 1 regional analysis",
+          "url": "https://gulfnews.com/business/energy/resolve-readiness-resilience-how-gulf-oil-producers-are-reducing-reliance-on-hormuz-1.500801188"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-1830-foxit-identity-exposure",
+      "observed_at": "2027-01-01T18:32:49-05:00",
+      "title": "Foxit confirms integration credential exposure; customer remediation required",
+      "summary": "Foxit disclosed December 31 that attackers accessed some customer integration settings and credentials through its Admin Console. Huntress independently reported attempts against 100 Microsoft Entra tenants and successful sign-ins in 75 during its initial investigation. Foxit issued a hotfix but says affected credentials require separate revocation. The overall scope and actual downstream data access remain under investigation.",
+      "tickers": [
+        "MSFT",
+        "HACK"
+      ],
+      "sectors": [
+        "Software",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Foxit disclosure",
+          "value": "December 31, 2026"
+        },
+        {
+          "label": "Initial Huntress observations",
+          "value": "100 tenants attempted; 75 successful sign-ins"
+        },
+        {
+          "label": "Remediation",
+          "value": "Hotfix issued; customer credential revocation still required"
+        }
+      ],
+      "key_finding": "Monitor affected customer notifications, confirmed downstream impact and identity-security responses; the incident illustrates third-party integration risk but does not establish a Microsoft platform breach or incremental security vendor revenue.",
+      "sources": [
+        {
+          "title": "Foxit security advisory",
+          "url": "https://www.foxit.com/support/security-advisories/"
+        },
+        {
+          "title": "Huntress independent telemetry",
+          "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
+        },
+        {
+          "title": "eSentire independent advisory",
+          "url": "https://www.esentire.com/security-advisories/foxit-application-secrets-used-to-access-microsoft-cloud-environments"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1730-datadog-partner-incident",
       "observed_at": "2027-01-01T17:31:55-05:00",
@@ -140,102 +229,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1430-oil-equity-divergence",
-      "observed_at": "2027-01-01T14:32:33-05:00",
-      "title": "Energy equities lag December 31 crude price surge",
-      "summary": "December 31 WTI and Brent rose 5.91% and 7.13%, respectively, while XOP closed at $165.96 (+0.67%) and XLE at $62.74 (+0.11%). The preceding EIA release showed a roughly five-million-barrel commercial crude stock build. The equity response was muted despite the geopolitical oil rally; holiday liquidity and differing trading hours limit interpretation.",
-      "tickers": [
-        "XOP",
-        "XLE",
-        "USO"
-      ],
-      "sectors": [
-        "Oil",
-        "Energy equities"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "WTI and Brent previous session",
-          "value": "+5.91% / +7.13%"
-        },
-        {
-          "label": "XOP December 31 close",
-          "value": "$165.96 (+0.67%)"
-        },
-        {
-          "label": "XLE December 31 close",
-          "value": "$62.74 (+0.11%)"
-        }
-      ],
-      "key_finding": "Monitor whether energy shares confirm crude strength when markets reopen January 4; a single session does not establish sustained rotation or incremental supply loss.",
-      "sources": [
-        {
-          "title": "StockAnalysis XOP history",
-          "url": "https://stockanalysis.com/etf/xop/history/"
-        },
-        {
-          "title": "StockAnalysis XLE history",
-          "url": "https://stockanalysis.com/etf/xle/history/"
-        },
-        {
-          "title": "AP market overview",
-          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
-        },
-        {
-          "title": "Reuters EIA inventory report",
-          "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/amp/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1330-hormuz-weekly-transits",
-      "observed_at": "2027-01-01T13:34:19-05:00",
-      "title": "Hormuz seven-day vessel count remains about 75% below pre-conflict levels",
-      "summary": "Gulf News reported January 1 that UKMTO corroborated 217 vessel transits in seven days, including 125 outbound and 92 inbound; US NCAGS reported 262 facilitated transits, about 80% corroborated by tracking or reporting. These are different measures, not additive. The shorter observation window adds context to the previously reported March–December average; it does not establish oil cargo volumes or a sustained recovery.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Corroborated transits over seven days",
-          "value": "217 (125 outbound, 92 inbound)"
-        },
-        {
-          "label": "Reported decline versus pre-conflict",
-          "value": "Approximately 75%"
-        },
-        {
-          "label": "NCAGS facilitated transits",
-          "value": "262 (approximately 80% corroborated)"
-        }
-      ],
-      "key_finding": "Watch next weekly traffic counts, independently measured cargo volumes, freight and insurance costs. Different tracking methods and periods prevent a direct inference of restored crude exports.",
-      "sources": [
-        {
-          "title": "Gulf News January 1 report",
-          "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
-        },
-        {
-          "title": "MARAD active advisories (risk context)",
-          "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20270101-1230-hormuz-transit-baseline"
     }
   ],
-  "last_checked_at": "2027-01-01T17:31:55-05:00",
+  "last_checked_at": "2027-01-01T18:32:49-05:00",
   "last_check_status": "new_findings"
 }
