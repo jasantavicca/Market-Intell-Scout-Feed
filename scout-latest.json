@@ -1,8 +1,55 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2026-12-31T18:30:22-05:00",
-  "as_of_et": "December 31, 2026 at 06:30 PM UTC-05:00",
+  "generated_at": "2026-12-31T19:31:27-05:00",
+  "as_of_et": "December 31, 2026 at 07:31 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20261231-1930-year-end-liquidity",
+      "observed_at": "2026-12-31T19:31:27-05:00",
+      "title": "Fed year-end repo usage modest relative to November; reserves dip on Wednesday",
+      "summary": "New York Fed data show $20.5 billion accepted in the December 31 morning repo operation and zero in the afternoon, maturing January 4. Reuters reported roughly $42 billion on November 30. The Fed's December 31 H.4.1 shows Wednesday reserve balances fell $51.8 billion from December 23 while the Treasury General Account rose $52.7 billion. These calendar-sensitive observations do not establish systemic funding stress.",
+      "tickers": [
+        "TLT",
+        "SPY"
+      ],
+      "sectors": [
+        "Macro",
+        "Monetary policy",
+        "Liquidity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December 31 repo",
+          "value": "$20.5B morning; $0 afternoon, 4.25%"
+        },
+        {
+          "label": "December 30 reserve balances",
+          "value": "$2.954T; down $51.8B week over week (Wednesday snapshots)"
+        },
+        {
+          "label": "Treasury General Account",
+          "value": "$925.2B; up $52.7B week over week"
+        }
+      ],
+      "key_finding": "Track January 4 repo maturities, funding rates and next H.4.1 release; temporary repo funding is not evidence of renewed quantitative easing.",
+      "sources": [
+        {
+          "title": "New York Fed repo operations",
+          "url": "https://www.newyorkfed.org/markets/desk-operations/repo"
+        },
+        {
+          "title": "Federal Reserve December 31 H.4.1",
+          "url": "https://www.federalreserve.gov/releases/h41/Current/"
+        },
+        {
+          "title": "Reuters year-end repo report",
+          "url": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20261231-1830-oil-equity-divergence",
       "observed_at": "2026-12-31T18:30:22-05:00",
@@ -203,53 +250,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20261231-1730-datadog-partner-incident",
-      "observed_at": "2026-12-31T17:32:43-05:00",
-      "title": "Datadog says partner security incident remediated",
-      "summary": "The Information reported unauthorized access to partner data; Datadog told Reuters it remediated an incident arising from leaked employee credentials and said other customers and systems were unaffected. Shares fell more than 4% intraday according to Reuters; exact closing move is unverified. Scope and financial impact remain uncertain.",
-      "tickers": [
-        "DDOG"
-      ],
-      "sectors": [
-        "Software",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Intraday move",
-          "value": "More than -4% per Reuters afternoon report"
-        },
-        {
-          "label": "Company response",
-          "value": "Issue remediated; other customers unaffected per spokesperson"
-        }
-      ],
-      "key_finding": "Monitor further company disclosures, partner impact, remediation costs and customer retention; a wider breach is not established.",
-      "sources": [
-        {
-          "title": "Reuters company response via CNA",
-          "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171"
-        },
-        {
-          "title": "The Information original report",
-          "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
-        },
-        {
-          "title": "Reuters via MarketScreener",
-          "url": "https://www.marketscreener.com/news/datadog-says-partner-network-issue-resolved-after-leak-of-employee-s-credentials-ce7959d9da8ff025"
-        },
-        {
-          "title": "Reuters intraday report",
-          "url": "https://www.aol.com/articles/hackers-breached-datadog-system-accessed-175548000.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2026-12-31T18:30:22-05:00",
+  "last_checked_at": "2026-12-31T19:31:27-05:00",
   "last_check_status": "new_findings"
 }

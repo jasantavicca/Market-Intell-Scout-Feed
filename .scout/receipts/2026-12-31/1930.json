@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "2026-12-31T19:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "591c6207a78d4841a9529a844b174b13",
+  "started_at": "2026-12-31T19:30:54-05:00",
+  "completed_at": "2026-12-31T19:31:27-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "7adae56f4ea2b7d7a678eeac5c54e418d8816ad3",
+  "feed_blob_sha": "0d39a48d114099170ae02cbb434f3aafb07e295c",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20261231-1930-year-end-liquidity",
+      "url": "https://www.newyorkfed.org/markets/desk-operations/repo",
+      "final_url": "https://www.newyorkfed.org/markets/desk-operations/repo",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ],
+  "source_skips": [
+    {
+      "item_id": "scout-20261231-1930-gas-storage-surplus",
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    }
+  ]
+}
