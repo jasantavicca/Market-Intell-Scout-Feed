@@ -1,144 +1,187 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T07:31:50-05:00",
-  "as_of_et": "January 01, 2027 at 07:31 AM UTC-05:00",
+  "generated_at": "2027-01-01T08:30:31-05:00",
+  "as_of_et": "January 01, 2027 at 08:30 AM UTC-05:00",
   "items": [
     {
-      "id": "scout-20270101-0730-china-auto-retaliation",
-      "observed_at": "2027-01-01T07:31:50-05:00",
-      "title": "China vows retaliation after US connected vehicle law",
-      "summary": "China's Commerce Ministry said January 1 it would announce countermeasures in due course after the US signed the Connected Vehicle Security Act on December 30. Reuters reports the law could bar Chinese cars until at least 2042. The White House confirms restrictions extend to related hardware and software. No specific Chinese retaliation has yet been announced.",
+      "id": "scout-20270101-0830-oman-tanker-warning",
+      "observed_at": "2027-01-01T08:30:31-05:00",
+      "title": "New UKMTO tanker explosion report off Oman",
+      "summary": "UKMTO warning 283-26, issued January 1, records a tanker master's report of an explosion involving an unidentified projectile off Oman on December 31. Damage and environmental impact remain unknown. This is a distinct official incident report, not confirmation of the separate Iranian claims about mine strikes or of lost crude exports.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Warning",
+          "value": "UKMTO 283-26"
+        },
+        {
+          "label": "Damage and physical-flow impact",
+          "value": "Unknown"
+        }
+      ],
+      "key_finding": "Monitor independent vessel identification, shipping volumes, insurance and any verified export interruption; US equity markets are closed today.",
+      "sources": [
+        {
+          "title": "UKMTO warning 283-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261231-ukmto_warning_283-26.pdf?rev=b6cc17d9e46d4355bf08e4604a464736"
+        },
+        {
+          "title": "Gulf News report citing UKMTO",
+          "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-0830-chip-export-law",
+      "observed_at": "2027-01-01T08:30:31-05:00",
+      "title": "US advanced chip export controls reported entering law",
+      "summary": "The enrolled Export Controls Modernization Act of 2026 requires individual licensing of covered and restricted chip transfers to countries of concern and congressional notification before certain approvals. AP reported December 27 that the president would allow it to become law January 1 without his signature; January 1 coverage reports enactment. Official enacted-law status was not independently retrieved.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "QCOM",
+        "SMH"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI",
+        "International trade"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Bill",
+          "value": "S.6088"
+        },
+        {
+          "label": "Reported enactment",
+          "value": "January 1, 2027"
+        },
+        {
+          "label": "General licenses for covered transfers",
+          "value": "Prohibited under enrolled text"
+        }
+      ],
+      "key_finding": "Watch BIS implementation, license decisions, company guidance and potential Chinese responses; incremental revenue effects remain uncertain.",
+      "sources": [
+        {
+          "title": "GPO enrolled bill",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
+        },
+        {
+          "title": "January 1 Outlook report",
+          "url": "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-0830-canadian-auto-tariffs",
+      "observed_at": "2027-01-01T08:30:31-05:00",
+      "title": "Canadian vehicle and core parts tariffs rise to 35% under new proclamation",
+      "summary": "A December 31 White House fact sheet confirms a proclamation raising the Canadian passenger vehicle tariff from 25% to 35% and imposing 35% on Canadian core parts. For USMCA-qualifying vehicles and parts, only non-US content is subject to the duty. Effective timing is within one week of a Commerce Federal Register notice, not necessarily January 1.",
       "tickers": [
         "GM",
         "F",
-        "BYDDY"
+        "STLA",
+        "MGA"
       ],
       "sectors": [
         "Automotive",
-        "International trade",
-        "Electronics"
+        "International trade"
       ],
-      "evidence_grade": "corroborated",
+      "evidence_grade": "confirmed",
       "observations": [
         {
-          "label": "US signing",
-          "value": "December 30, 2026"
+          "label": "Passenger vehicle tariff",
+          "value": "25% to 35%"
         },
         {
-          "label": "China response",
-          "value": "January 1, 2027; measures unspecified"
+          "label": "Qualifying USMCA imports",
+          "value": "Non-US content only"
+        },
+        {
+          "label": "Effective date",
+          "value": "Within one week of Commerce notice"
         }
       ],
-      "key_finding": "Monitor the scope and timing of countermeasures and automotive component sourcing; effects on sales and margins are not yet quantified.",
+      "key_finding": "Monitor effective notice, OEM sourcing and supplier cost-sharing; company-specific margin impacts are not quantified.",
       "sources": [
         {
-          "title": "China Commerce Ministry statement",
-          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html"
+          "title": "White House fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
         },
         {
-          "title": "White House signing announcement",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
-        },
-        {
-          "title": "Reuters via MarketScreener",
-          "url": "https://uk.marketscreener.com/news/china-vows-countermeasures-over-us-law-banning-chinese-cars-ce7959d9dd8ffe24"
+          "title": "ABC report",
+          "url": "https://abc7chicago.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20270101-0730-ohio-data-center-costs",
-      "observed_at": "2027-01-01T07:31:50-05:00",
-      "title": "Ohio signs data center power-cost and tax restrictions",
-      "summary": "Ohio Governor Mike DeWine signed HB 176 on December 31. The measure reduces the maximum sales and use tax exemption for eligible future data centers from 100% to 50%, requires large projects to offset power costs and restricts nondisclosure agreements. Existing project agreements may be treated differently; the impact on future project economics depends on implementation.",
+      "id": "scout-20270101-0830-starcloud-fcc",
+      "observed_at": "2027-01-01T08:30:31-05:00",
+      "title": "FCC grants conditional authorization for Starcloud orbital computing constellation",
+      "summary": "Independent December 31 and January 1 reporting describes FCC authorization for private startup Starcloud to deploy up to 88,000 orbital computing satellites. Initial authorized deployment is required by December 2033 and completion by December 2040. The authorization is a regulatory milestone, not evidence of installed computing capacity, commercial viability or near-term displacement of terrestrial data centers.",
       "tickers": [
-        "AEP",
-        "AMZN",
-        "MSFT",
-        "GOOGL"
+        "NVDA"
       ],
       "sectors": [
-        "Data centers",
-        "Utilities",
-        "AI infrastructure"
+        "AI infrastructure",
+        "Space technology",
+        "Power infrastructure"
       ],
       "evidence_grade": "corroborated",
       "observations": [
         {
-          "label": "Signing",
-          "value": "December 31, 2026"
+          "label": "Maximum authorized satellites",
+          "value": "88,000"
         },
         {
-          "label": "Eligible sales tax exemption",
-          "value": "50%, down from up to 100%"
+          "label": "First deployment deadline",
+          "value": "December 30, 2033"
+        },
+        {
+          "label": "Full deployment deadline",
+          "value": "December 30, 2040"
         }
       ],
-      "key_finding": "Watch project siting, dedicated generation contracts and implementation; higher developer cost responsibility could change capital allocation without eliminating demand.",
+      "key_finding": "Watch demonstration launches, thermal management, financing, launch costs and commercially contracted computing capacity.",
       "sources": [
         {
-          "title": "Ohio House legislation summary",
-          "url": "https://www.ohiohouse.gov/news/republican/house-republicans-pass-bill-to-regulate-data-centers-149922"
+          "title": "Via Satellite",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
         },
         {
-          "title": "Statehouse News Bureau signing report",
-          "url": "https://www.statenews.org/government-politics/2026-12-31/dewine-signs-huge-data-center-bill-but-calls-it-a-work-in-progress-issues-three-other-vetoes"
-        },
-        {
-          "title": "Cleveland.com signing report",
-          "url": "https://www.cleveland.com/open/2026/12/dewine-signs-imperfect-data-center-reform-bill-hours-before-general-assembly-ends.html"
+          "title": "GeekWire",
+          "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
         }
       ],
       "status": "new",
       "supersedes": null
     },
     {
-      "id": "scout-20270101-0730-foxit-identity-credentials",
-      "observed_at": "2027-01-01T07:31:50-05:00",
-      "title": "Foxit confirms breach involving enterprise identity integration secrets",
-      "summary": "Foxit disclosed unauthorized access to customer integration settings and credentials, including some Microsoft Entra ID directory-sync secrets. Huntress reported an initial sweep of 100 tenants with 75 successful unauthorized sign-ins. Foxit released an emergency fix December 30, but previously exposed credentials require separate remediation. Broader customer and financial impacts remain unknown.",
-      "tickers": [
-        "MSFT",
-        "HACK"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Enterprise software"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Initial Huntress sweep",
-          "value": "100 tenants targeted; 75 successful sign-ins"
-        },
-        {
-          "label": "Fix",
-          "value": "December 30; exposed credentials not automatically revoked"
-        }
-      ],
-      "key_finding": "Monitor incident scope and identity-security remediation; the incident does not establish Microsoft platform compromise or incremental vendor revenue.",
-      "sources": [
-        {
-          "title": "Foxit company notice via Business Wire",
-          "url": "https://via.tt.se/pressmeddelande/4705320/foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems?lang=en&publisherId=259167"
-        },
-        {
-          "title": "Huntress direct observations",
-          "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
-        },
-        {
-          "title": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-2030-virginia-cyber-emergency",
-      "observed_at": "2026-12-31T20:32:52-05:00",
-      "title": "Virginia becomes fifth state this month to declare cyber emergency",
-      "summary": "Virginia's December 31 executive order mobilizes emergency procurement, response funding and National Guard cyber support after attacks affecting state agencies. Reuters reports Virginia is the fifth state to declare such an emergency in December. This is evidence of public-sector response needs, not confirmed revenue for individual cybersecurity vendors.",
+      "id": "scout-20270101-0830-zapier-analytics-breach",
+      "observed_at": "2027-01-01T08:30:31-05:00",
+      "title": "Zapier discloses analytics breach and potential exposure of embedded credentials",
+      "summary": "Zapier's December 31 bulletin says an unauthorized actor queried customer records and automation configuration data between March 30 and July 27, 2026. Credentials entered directly into workflow steps should be treated as exposed; the company reports no evidence of compromise of standard App Connections or execution payloads. Investigation and customer remediation continue.",
       "tickers": [
         "HACK",
         "PANW",
@@ -146,97 +189,38 @@
       ],
       "sectors": [
         "Cybersecurity",
-        "Software",
-        "Critical infrastructure"
+        "Enterprise software"
       ],
-      "evidence_grade": "corroborated",
+      "evidence_grade": "single-source",
       "observations": [
         {
-          "label": "State emergency",
-          "value": "Executive Order 27, December 31"
+          "label": "Disclosure",
+          "value": "December 31, 2026"
         },
         {
-          "label": "States declaring emergency in December",
-          "value": "Five, according to Reuters"
+          "label": "Exposure period",
+          "value": "March 30 to July 27, 2026"
         },
         {
-          "label": "Response",
-          "value": "Emergency procurement and National Guard cyber support authorized"
+          "label": "Affected customer count",
+          "value": "Undisclosed"
         }
       ],
-      "key_finding": "Monitor actual procurement awards, incident containment and recurring security budgets; emergency declarations alone do not establish vendor revenue.",
+      "key_finding": "Monitor incident scope, customer remediation and third-party credential controls; no individual public vendor revenue impact established.",
       "sources": [
         {
-          "title": "Virginia governor official release",
-          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+          "title": "Zapier security bulletin",
+          "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
         },
         {
-          "title": "Reuters report",
-          "url": "https://www.investing.com/news/world-news/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks-5109051"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20261231-2030-gas-storage-production",
-      "observed_at": "2026-12-31T20:32:52-05:00",
-      "title": "US gas storage above historical range as production approaches record",
-      "summary": "EIA's December 31 release shows a 79 Bcf withdrawal to 3,576 Bcf, 260 Bcf above the five-year average. Reuters cites LSEG estimated December Lower 48 output at 115.92 Bcf/day, on track for a monthly record, despite strong LNG feedgas demand. WSJ reports February futures settled at $2.689, down 2.1%.",
-      "tickers": [
-        "UNG",
-        "XOP"
-      ],
-      "sectors": [
-        "Energy",
-        "Natural gas"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Storage surplus to five-year average",
-          "value": "260 Bcf; approximately 7.8%"
-        },
-        {
-          "label": "December estimated production",
-          "value": "115.92 Bcf/day, LSEG via Reuters; not final"
-        },
-        {
-          "label": "February settlement",
-          "value": "$2.689/MMBtu, -2.1% per WSJ"
-        }
-      ],
-      "key_finding": "Watch January 7 storage release and weather, production and LNG flows; domestic gas weakness contrasts with the crude geopolitical premium.",
-      "sources": [
-        {
-          "title": "AEGIS December 31 storage analysis",
-          "url": "https://aegis-hedging.com/insights/weekly-gas-statistics/2026-12-31"
-        },
-        {
-          "title": "Reuters via BOE Report",
-          "url": "https://boereport.com/2026/12/31/us-natural-gas-futures-set-to-end-2026-on-a-low-note-as-oversupply-weaker-demand-weigh/"
-        },
-        {
-          "title": "Energy Edge storage report",
-          "url": "https://energyedge.com/natural-gas-weekly-storage-report-12-31-2026/"
-        },
-        {
-          "title": "EIA storage series",
-          "url": "https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm"
-        },
-        {
-          "title": "WSJ settlement",
-          "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8"
+          "title": "The Hacker News report",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
         }
       ],
       "status": "new",
       "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T07:31:50-05:00",
+  "last_checked_at": "2027-01-01T08:30:31-05:00",
   "last_check_status": "new_findings"
 }

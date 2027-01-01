@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "b8308cda806f4a308a277c94b87d593d",
+  "started_at": "2027-01-01T08:30:04-05:00",
+  "completed_at": "2027-01-01T08:30:31-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "f25d2e5d3cfd22110ffed8749f5bd3ba7f0a532d",
+  "feed_blob_sha": "a50f364097b2a3a2217718cbee6cc4670dab014b",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-0830-oman-tanker-warning",
+      "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186",
+      "final_url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20270101-0830-chip-export-law",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "final_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-0830-canadian-auto-tariffs",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "final_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-0830-starcloud-fcc",
+      "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+      "final_url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-0830-zapier-analytics-breach",
+      "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+      "final_url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
