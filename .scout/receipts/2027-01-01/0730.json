@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "0732ebe477394e1aae831d4490e1862f",
+  "started_at": "2027-01-01T07:30:51-05:00",
+  "completed_at": "2027-01-01T07:31:50-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "8fae8abf7bcc6fd998facc8a6100f92b6b4804b7",
+  "feed_blob_sha": "979112df77dbafb3fcd2efb21d2b8fdb6f1b0cb6",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-0730-china-auto-retaliation",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html",
+      "final_url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-0730-ohio-data-center-costs",
+      "url": "https://www.ohiohouse.gov/news/republican/house-republicans-pass-bill-to-regulate-data-centers-149922",
+      "final_url": "https://www.ohiohouse.gov/news/republican/house-republicans-pass-bill-to-regulate-data-centers-149922",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-0730-foxit-identity-credentials",
+      "url": "https://via.tt.se/pressmeddelande/4705320/foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems?lang=en&publisherId=259167",
+      "final_url": "https://via.tt.se/pressmeddelande/4705320/foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems?lang=en&publisherId=259167",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
