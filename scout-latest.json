@@ -1,8 +1,198 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T10:34:55-05:00",
-  "as_of_et": "January 01, 2027 at 10:34 AM UTC-05:00",
+  "generated_at": "2027-01-01T11:30:24-05:00",
+  "as_of_et": "January 01, 2027 at 11:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1130-xcel-hyperscaler-power",
+      "observed_at": "2027-01-01T11:30:24-05:00",
+      "title": "Xcel discloses $8 billion, 4.4 GW hyperscaler power agreement",
+      "summary": "Xcel disclosed a 20-year service agreement supported by approximately 4.4 GW of new generation, including 3 GW company-owned and 1.4 GW from power purchase agreements. The customer is responsible for incremental service costs with credit protections. Regulatory filings are expected in 2027. XEL closed December 31 at $78.56, down about 0.36%; the market is closed today.",
+      "tickers": [
+        "XEL",
+        "PWR",
+        "ETN"
+      ],
+      "sectors": [
+        "Power infrastructure",
+        "AI infrastructure",
+        "Utilities"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Incremental capital investment",
+          "value": "Approximately $8 billion"
+        },
+        {
+          "label": "New generation resources",
+          "value": "4.4 GW"
+        },
+        {
+          "label": "Term",
+          "value": "20 years"
+        },
+        {
+          "label": "December 31 close",
+          "value": "$78.56, -0.36%"
+        }
+      ],
+      "key_finding": "Watch regulatory filings, generation procurement, financing and customer credit protections; contracted demand does not mean all capital is approved or earnings assured.",
+      "sources": [
+        {
+          "title": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html"
+        },
+        {
+          "title": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
+        },
+        {
+          "title": "StockAnalysis closing data",
+          "url": "https://stockanalysis.com/stocks/xel/history/"
+        },
+        {
+          "title": "Xcel investor stock information",
+          "url": "https://investors.xcelenergy.com/stock-info/default.aspx"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-1130-korea-chip-exports",
+      "observed_at": "2027-01-01T11:30:24-05:00",
+      "title": "South Korea reports record December semiconductor exports",
+      "summary": "South Korea's December exports rose 103.3% year over year to $141.3 billion, according to trade ministry figures reported by Yonhap and Reuters. Chip exports rose about 258% to $74.45 billion; exports excluding chips rose 37%. The figures signal strong AI-related shipments, but export value also reflects prices and mix.",
+      "tickers": [
+        "EWY",
+        "SMH",
+        "MU"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "International markets"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "December chip exports",
+          "value": "$74.45 billion, +258% year over year"
+        },
+        {
+          "label": "Total exports",
+          "value": "$141.3 billion, +103.3%"
+        },
+        {
+          "label": "Non-chip exports",
+          "value": "+37% year over year"
+        }
+      ],
+      "key_finding": "Monitor memory contract pricing, shipment volumes and January orders; national export growth is not a forecast of individual issuer profitability.",
+      "sources": [
+        {
+          "title": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20270101001452320"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-1130-halopsa-patch-deadline",
+      "observed_at": "2027-01-01T11:30:24-05:00",
+      "title": "CISA sets January 3 deadline for actively exploited HaloPSA flaw",
+      "summary": "January 1 reporting says CISA added CVE-2026-160777 to its exploited-vulnerability catalog December 31, requiring federal agencies to remediate by January 3. NHS England independently warned December 29 of exploitation of unpatched self-hosted installations. The incident highlights service-management software risk; customer exposure and financial impact are not quantified.",
+      "tickers": [
+        "HACK",
+        "PANW",
+        "CRWD"
+      ],
+      "sectors": [
+        "Cybersecurity",
+        "Enterprise software"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Federal remediation deadline",
+          "value": "January 3, 2027"
+        },
+        {
+          "label": "Vulnerability",
+          "value": "CVE-2026-160777"
+        }
+      ],
+      "key_finding": "Monitor vendor remediation and incident disclosures; the short deadline is evidence of urgency, not incremental revenue for public cybersecurity vendors.",
+      "sources": [
+        {
+          "title": "NHS England Digital warning",
+          "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
+        },
+        {
+          "title": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html?hl=en&m=1"
+        },
+        {
+          "title": "RuntimeWire",
+          "url": "https://runtimewire.com/article/civilian-federal-agencies-have-until-jan-3-to-fix-exploited-halopsa-flaw"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270101-1130-iran-regional-talks",
+      "observed_at": "2027-01-01T11:30:24-05:00",
+      "title": "Iran regional meeting planned January 3; direct US negotiation initiative not expected in Iranian report",
+      "summary": "Iranian outlet Tasnim reports a six-country foreign ministers meeting is planned in Tehran January 3, and says no initiative on Iran-US negotiations will be presented. AP reports December 31 crude prices rose sharply amid renewed military concerns. The meeting is a potential regional diplomatic catalyst, not evidence of restored oil flows or a ceasefire.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping",
+        "Geopolitics"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Reported meeting date",
+          "value": "January 3, 2027"
+        },
+        {
+          "label": "December 31 WTI settlement (AP)",
+          "value": "$80.87 per barrel"
+        },
+        {
+          "label": "December 31 Brent settlement (AP)",
+          "value": "$90.33 per barrel"
+        }
+      ],
+      "key_finding": "Monitor independent confirmation of attendance and outcomes, maritime advisories and measurable cargo volumes before January 4; the reported agenda is not independently confirmed.",
+      "sources": [
+        {
+          "title": "Tasnim January 1 report",
+          "url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786464/no-initiative-on-iran-us-negotiations-to-be-mooted-at-tehran-meeting"
+        },
+        {
+          "title": "Associated Press market report",
+          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1030-india-fx-swap",
       "observed_at": "2027-01-01T10:34:55-05:00",
@@ -49,185 +239,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-0930-refined-copper-duty",
-      "observed_at": "2027-01-01T09:32:28-05:00",
-      "title": "15% refined copper import duty takes effect; grid and AI infrastructure costs in focus",
-      "summary": "The December 30 proclamation imposes a 15% additional duty on covered refined copper imports from January 1, rising to 30% in 2028. CBP issued implementation guidance December 31. AP reports copper futures rose more than 10% after the announcement, but stockpiles may buffer near-term costs. The scope is covered imports, not an automatic 15% increase in all copper costs.",
-      "tickers": [
-        "FCX",
-        "SCCO",
-        "ETN",
-        "PWR"
-      ],
-      "sectors": [
-        "Copper",
-        "Power infrastructure",
-        "AI infrastructure"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Duty effective January 1, 2027",
-          "value": "15%"
-        },
-        {
-          "label": "Scheduled rate January 1, 2028",
-          "value": "30%"
-        }
-      ],
-      "key_finding": "Watch US versus global copper premiums, inventories, electrical equipment backlog and supplier pricing; margin impact depends on contracts and sourcing. No US regular-session prices today.",
-      "sources": [
-        {
-          "title": "White House proclamation",
-          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
-        },
-        {
-          "title": "CBP implementation guidance",
-          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43829e7"
-        },
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/88066bd6a635b91e5f14e7f0351b4995"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20270101-0830-oman-tanker-warning",
-      "observed_at": "2027-01-01T08:30:31-05:00",
-      "title": "New UKMTO tanker explosion report off Oman",
-      "summary": "UKMTO warning 283-26, issued January 1, records a tanker master's report of an explosion involving an unidentified projectile off Oman on December 31. Damage and environmental impact remain unknown. This is a distinct official incident report, not confirmation of the separate Iranian claims about mine strikes or of lost crude exports.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Warning",
-          "value": "UKMTO 283-26"
-        },
-        {
-          "label": "Damage and physical-flow impact",
-          "value": "Unknown"
-        }
-      ],
-      "key_finding": "Monitor independent vessel identification, shipping volumes, insurance and any verified export interruption; US equity markets are closed today.",
-      "sources": [
-        {
-          "title": "UKMTO warning 283-26",
-          "url": "https://www.ukmto.org/-/media/ukmto/products/20261231-ukmto_warning_283-26.pdf?rev=b6cc17d9e46d4355bf08e4604a464736"
-        },
-        {
-          "title": "Gulf News report citing UKMTO",
-          "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20270101-0830-chip-export-law",
-      "observed_at": "2027-01-01T08:30:31-05:00",
-      "title": "US advanced chip export controls reported entering law",
-      "summary": "The enrolled Export Controls Modernization Act of 2026 requires individual licensing of covered and restricted chip transfers to countries of concern and congressional notification before certain approvals. AP reported December 27 that the president would allow it to become law January 1 without his signature; January 1 coverage reports enactment. Official enacted-law status was not independently retrieved.",
-      "tickers": [
-        "NVDA",
-        "AMD",
-        "QCOM",
-        "SMH"
-      ],
-      "sectors": [
-        "Semiconductors",
-        "AI",
-        "International trade"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Bill",
-          "value": "S.6088"
-        },
-        {
-          "label": "Reported enactment",
-          "value": "January 1, 2027"
-        },
-        {
-          "label": "General licenses for covered transfers",
-          "value": "Prohibited under enrolled text"
-        }
-      ],
-      "key_finding": "Watch BIS implementation, license decisions, company guidance and potential Chinese responses; incremental revenue effects remain uncertain.",
-      "sources": [
-        {
-          "title": "GPO enrolled bill",
-          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
-        },
-        {
-          "title": "Associated Press",
-          "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
-        },
-        {
-          "title": "January 1 Outlook report",
-          "url": "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20270101-0830-canadian-auto-tariffs",
-      "observed_at": "2027-01-01T08:30:31-05:00",
-      "title": "Canadian vehicle and core parts tariffs rise to 35% under new proclamation",
-      "summary": "A December 31 White House fact sheet confirms a proclamation raising the Canadian passenger vehicle tariff from 25% to 35% and imposing 35% on Canadian core parts. For USMCA-qualifying vehicles and parts, only non-US content is subject to the duty. Effective timing is within one week of a Commerce Federal Register notice, not necessarily January 1.",
-      "tickers": [
-        "GM",
-        "F",
-        "STLA",
-        "MGA"
-      ],
-      "sectors": [
-        "Automotive",
-        "International trade"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Passenger vehicle tariff",
-          "value": "25% to 35%"
-        },
-        {
-          "label": "Qualifying USMCA imports",
-          "value": "Non-US content only"
-        },
-        {
-          "label": "Effective date",
-          "value": "Within one week of Commerce notice"
-        }
-      ],
-      "key_finding": "Monitor effective notice, OEM sourcing and supplier cost-sharing; company-specific margin impacts are not quantified.",
-      "sources": [
-        {
-          "title": "White House fact sheet",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
-        },
-        {
-          "title": "ABC report",
-          "url": "https://abc7chicago.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T10:34:55-05:00",
+  "last_checked_at": "2027-01-01T11:30:24-05:00",
   "last_check_status": "new_findings"
 }

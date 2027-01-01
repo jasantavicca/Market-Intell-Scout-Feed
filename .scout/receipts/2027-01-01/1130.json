@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T11:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "28c4d0ec24e742d3921a176fb4f4ac62",
+  "started_at": "2027-01-01T11:30:01-05:00",
+  "completed_at": "2027-01-01T11:30:24-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "4fbebb873bea5c78b248a302b07e2b727522b83b",
+  "feed_blob_sha": "341f8df620fa2bfe23c8f6b58121f7054b405039",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-1130-xcel-hyperscaler-power",
+      "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html",
+      "final_url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20270101-1130-korea-chip-exports",
+      "url": "https://en.yna.co.kr/view/AEN20270101001452320",
+      "final_url": "https://en.yna.co.kr/view/AEN20270101001452320",
+      "http_status": 200,
+      "prior_failures": []
+    },
+    {
+      "item_id": "scout-20270101-1130-halopsa-patch-deadline",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html?hl=en&m=1",
+      "final_url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html?hl=en&m=1",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20270101-1130-iran-regional-talks",
+      "url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786464/no-initiative-on-iran-us-negotiations-to-be-mooted-at-tehran-meeting",
+      "final_url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786464/no-initiative-on-iran-us-negotiations-to-be-mooted-at-tehran-meeting",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
