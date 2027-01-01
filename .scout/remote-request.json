@@ -1,63 +1,65 @@
 {
-  "base": "2e178902a2d23a286f87395f11b64b0c1ed09323",
+  "base": "66d471ade7cb01e4e0d9059bb47377cb9cd32681",
   "sweep": {
-    "slot": "2027-01-01T16:30:00-05:00",
+    "slot": "2027-01-01T17:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T16:34:27-05:00",
-    "completed_at": "2027-01-01T16:35:03-05:00",
+    "started_at": "2027-01-01T17:31:11-05:00",
+    "completed_at": "2027-01-01T17:31:55-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked ChosunBiz and Yonhap December 31 reports on Korean memory fab equipment permit uncertainty; no renewal confirmed; orbital compute approval already reported.",
-      "software_networking": "Checked January 1 HaloPSA CISA coverage and prior Zapier exposure; no material new company catalyst confirmed.",
-      "power_grid": "Checked January 1 Fortune data center cost report, PJM capacity gap and Duke combination; no material incremental grid catalyst beyond prior coverage.",
-      "healthcare": "Checked January 1 IDEAYA employment inducement grants (95,600 options); routine employment disclosure, no new drug approval identified.",
-      "international": "Checked Reuters January 1 rupee close and China response to connected vehicle law; yen outlook remains analyst forecast.",
-      "oil_shipping": "Checked UKMTO January 1 weekly transit report and Gulf News, MARAD active advisories and alerts, marine war-risk briefing, AP crude closes, prior XLE/XOP divergence, Reuters EIA/API stocks and refinery runs, WSJ SPR and rig counts, December IEA report; no incremental quantified physical loss, freight/pipeline and current CFTC/OPEC details not independently verified.",
-      "macro_markets": "Checked AP and IBD December 31 closes and January 1 holiday, Treasury auction calendar reporting and China retaliation; no new US session."
+      "semiconductors_ai": "Reviewed Korean memory China equipment permit uncertainty and previously published semiconductor export and orbital AI news; no distinct new verified catalyst.",
+      "software_networking": "Reviewed current cybersecurity incident coverage, including Datadog partner disclosure and subsequent company response, and prior Zapier/HaloPSA reports.",
+      "power_grid": "Checked FirstEnergy order, Duke combination and PJM capacity shortage; no distinct fresh confirmed catalyst.",
+      "healthcare": "Checked FDA novel approval list and January regulatory calendar; no new material approval established.",
+      "international": "Checked India rupee close, dollar and yen and global holiday closures; no incremental finding beyond prior coverage.",
+      "oil_shipping": "Reviewed Hormuz and Red Sea reporting, tanker incident, crude settlements, SPR and commercial stock reports, energy equity divergence and Baker Hughes count; no incremental verified physical loss. Freight, pipeline/refinery, CFTC, IEA and OPEC changes not independently verified.",
+      "macro_markets": "Reviewed year-end Treasury yields, dollar and Fed policy coverage, holiday market closures; no new US trading session."
     },
     "items": [
       {
-        "id": "scout-20270101-1630-spr-buffer",
-        "observed_at": "2027-01-01T16:35:03-05:00",
-        "title": "US emergency crude reserve falls while commercial stocks build",
-        "summary": "EIA's December 30 release shows the Strategic Petroleum Reserve fell 3.706 million barrels to 255.741 million in the week ended December 25, while commercial crude stocks rose about 5 million barrels. Reuters reported the reserve reached its lowest level in weekly records dating to 1982. The divergence matters for future emergency supply flexibility; it does not demonstrate a fresh disruption today.",
+        "id": "scout-20270101-1730-datadog-partner-incident",
+        "observed_at": "2027-01-01T17:31:55-05:00",
+        "title": "Datadog says limited partner-network security incident remediated",
+        "summary": "On December 31 Datadog told Reuters that leaked employee credentials affected some partner-network accounts and that the issue was remediated, with other systems and customers unaffected according to the company. The Information separately reported access to a partner's settings, contact information and API keys. DDOG closed at $200.73, down 0.84%, after a reported intraday decline exceeding 3%.",
         "tickers": [
-          "USO",
-          "XLE",
-          "XOP"
+          "DDOG"
         ],
         "sectors": [
-          "Oil",
-          "Energy security"
+          "Software",
+          "Cybersecurity"
         ],
-        "evidence_grade": "confirmed",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "SPR week ended December 25",
-            "value": "255.741 million barrels"
+            "label": "Company disclosure",
+            "value": "December 31, 2026; limited partner accounts, remediated per company"
           },
           {
-            "label": "Weekly SPR change",
-            "value": "−3.706 million barrels"
+            "label": "December 31 closing price",
+            "value": "$200.73 (-0.84%)"
           },
           {
-            "label": "Commercial crude stock change",
-            "value": "Approximately +5 million barrels"
+            "label": "Reported intraday decline",
+            "value": "More than 3% (Reuters)"
           }
         ],
-        "key_finding": "Track the January 6 EIA release, DOE release and replenishment terms, commercial inventories and actual delivered cargo volumes; emergency stocks are distinct from commercial inventories.",
+        "key_finding": "Monitor partner notifications, any wider exposure, customer retention and subsequent disclosure; no quantified financial impact established and a rebound from intraday lows does not establish undervaluation.",
         "sources": [
           {
-            "title": "EIA weekly SPR series, December 30 release",
-            "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCSSTUS1"
+            "title": "Reuters company statement",
+            "url": "https://www.marketscreener.com/news/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-ce7959d9da8ff025"
           },
           {
-            "title": "EIA weekly petroleum stocks",
-            "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+            "title": "The Information original partner notice reporting",
+            "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
           },
           {
-            "title": "Reuters December 28 DOE report",
-            "url": "https://boereport.com/2026/12/28/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-3/amp/"
+            "title": "StockAnalysis December 31 price history",
+            "url": "https://stockanalysis.com/stocks/ddog/history/"
+          },
+          {
+            "title": "Yahoo Finance price history",
+            "url": "https://finance.yahoo.com/quote/DDOG/history/"
           }
         ],
         "status": "new",
