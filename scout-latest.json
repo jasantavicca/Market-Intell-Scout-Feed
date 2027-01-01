@@ -1,8 +1,50 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T14:32:33-05:00",
-  "as_of_et": "January 01, 2027 at 02:32 PM UTC-05:00",
+  "generated_at": "2027-01-01T15:33:19-05:00",
+  "as_of_et": "January 01, 2027 at 03:33 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1530-ohio-firstenergy-tariff",
+      "observed_at": "2027-01-01T15:33:19-05:00",
+      "title": "Ohio FirstEnergy data-center tariff order takes effect January 1",
+      "summary": "Ohio's utility regulator ordered FirstEnergy Ohio to establish a separate data-center customer class and file updated tariffs effective January 1, with a separate supply-arrangement filing due within 60 days of the December 16 order. This is distinct from Ohio's broader data-center tax legislation. The order seeks to allocate grid upgrade costs to data centers rather than other customers; actual tariff filings and implementation remain to be checked.",
+      "tickers": [
+        "FE"
+      ],
+      "sectors": [
+        "Power grid",
+        "AI infrastructure",
+        "Utilities"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Ordered tariff effective date",
+          "value": "January 1, 2027"
+        },
+        {
+          "label": "Supply-arrangement application",
+          "value": "Within 60 days of December 16 order"
+        },
+        {
+          "label": "Regulatory docket",
+          "value": "26-697-EL-ATA"
+        }
+      ],
+      "key_finding": "Watch the filed tariff, supply arrangement proposal, project commitments and customer cost allocations; the order does not establish a utility earnings uplift or cancelled projects.",
+      "sources": [
+        {
+          "title": "PUCO December 16 order announcement",
+          "url": "https://puco.ohio.gov/news/firstenergy-data-center-tariffs"
+        },
+        {
+          "title": "WCPO reporting",
+          "url": "https://www.wcpo.com/news/local-news/ohio-orders-firstenergy-to-separate-data-center-costs-from-other-customers"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1430-oil-equity-divergence",
       "observed_at": "2027-01-01T14:32:33-05:00",
@@ -183,59 +225,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1230-india-reserves-update",
-      "observed_at": "2027-01-01T12:34:57-05:00",
-      "title": "India's reserves rise $1.56 billion; cumulative swap inflows remain distinct",
-      "summary": "RBI's January 1 release shows reserves of $702.429 billion on December 25, up $1.560 billion on the week, with foreign currency assets rising $3.621 billion and gold falling $2.026 billion. The separately reported $166.883 billion cumulative swap-scheme inflows through December 31 are not an equivalent increase in reserves. Reuters reported the rupee at 93.55 per dollar at Friday's close.",
-      "tickers": [
-        "FLIN",
-        "INDA"
-      ],
-      "sectors": [
-        "International markets",
-        "Monetary policy",
-        "Currency liquidity"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Reserves December 25",
-          "value": "$702.429 billion"
-        },
-        {
-          "label": "Weekly change",
-          "value": "+$1.560 billion"
-        },
-        {
-          "label": "Cumulative scheme inflows",
-          "value": "$166.883 billion"
-        }
-      ],
-      "key_finding": "Monitor reserve composition, oil import costs, swap maturities and final reconciliation after January 15; weekly valuation effects complicate interpretation.",
-      "sources": [
-        {
-          "title": "RBI weekly release",
-          "url": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771"
-        },
-        {
-          "title": "Reuters via Business Standard",
-          "url": "https://www.business-standard.com/finance/news/india-s-forex-reserves-rise-1-56-billion-to-702-43-billion-rbi-data-127010100753_1.html"
-        },
-        {
-          "title": "RBI swap release",
-          "url": "https://rbi.org.in/hi/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
-        },
-        {
-          "title": "Reuters rupee",
-          "url": "https://ca.marketscreener.com/news/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence-ce7959d9dd8ff42d"
-        }
-      ],
-      "status": "updated",
-      "supersedes": "scout-20270101-1030-india-fx-swap"
     }
   ],
-  "last_checked_at": "2027-01-01T14:32:33-05:00",
+  "last_checked_at": "2027-01-01T15:33:19-05:00",
   "last_check_status": "new_findings"
 }
