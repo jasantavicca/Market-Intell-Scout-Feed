@@ -1,8 +1,59 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T13:34:19-05:00",
-  "as_of_et": "January 01, 2027 at 01:34 PM UTC-05:00",
+  "generated_at": "2027-01-01T14:32:33-05:00",
+  "as_of_et": "January 01, 2027 at 02:32 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1430-oil-equity-divergence",
+      "observed_at": "2027-01-01T14:32:33-05:00",
+      "title": "Energy equities lag December 31 crude price surge",
+      "summary": "December 31 WTI and Brent rose 5.91% and 7.13%, respectively, while XOP closed at $165.96 (+0.67%) and XLE at $62.74 (+0.11%). The preceding EIA release showed a roughly five-million-barrel commercial crude stock build. The equity response was muted despite the geopolitical oil rally; holiday liquidity and differing trading hours limit interpretation.",
+      "tickers": [
+        "XOP",
+        "XLE",
+        "USO"
+      ],
+      "sectors": [
+        "Oil",
+        "Energy equities"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "WTI and Brent previous session",
+          "value": "+5.91% / +7.13%"
+        },
+        {
+          "label": "XOP December 31 close",
+          "value": "$165.96 (+0.67%)"
+        },
+        {
+          "label": "XLE December 31 close",
+          "value": "$62.74 (+0.11%)"
+        }
+      ],
+      "key_finding": "Monitor whether energy shares confirm crude strength when markets reopen January 4; a single session does not establish sustained rotation or incremental supply loss.",
+      "sources": [
+        {
+          "title": "StockAnalysis XOP history",
+          "url": "https://stockanalysis.com/etf/xop/history/"
+        },
+        {
+          "title": "StockAnalysis XLE history",
+          "url": "https://stockanalysis.com/etf/xle/history/"
+        },
+        {
+          "title": "AP market overview",
+          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
+        },
+        {
+          "title": "Reuters EIA inventory report",
+          "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/amp/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1330-hormuz-weekly-transits",
       "observed_at": "2027-01-01T13:34:19-05:00",
@@ -183,68 +234,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20270101-1030-india-fx-swap"
-    },
-    {
-      "id": "scout-20270101-1130-xcel-hyperscaler-power",
-      "observed_at": "2027-01-01T11:30:24-05:00",
-      "title": "Xcel discloses $8 billion, 4.4 GW hyperscaler power agreement",
-      "summary": "Xcel disclosed a 20-year service agreement supported by approximately 4.4 GW of new generation, including 3 GW company-owned and 1.4 GW from power purchase agreements. The customer is responsible for incremental service costs with credit protections. Regulatory filings are expected in 2027. XEL closed December 31 at $78.56, down about 0.36%; the market is closed today.",
-      "tickers": [
-        "XEL",
-        "PWR",
-        "ETN"
-      ],
-      "sectors": [
-        "Power infrastructure",
-        "AI infrastructure",
-        "Utilities"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Incremental capital investment",
-          "value": "Approximately $8 billion"
-        },
-        {
-          "label": "New generation resources",
-          "value": "4.4 GW"
-        },
-        {
-          "label": "Term",
-          "value": "20 years"
-        },
-        {
-          "label": "December 31 close",
-          "value": "$78.56, -0.36%"
-        }
-      ],
-      "key_finding": "Watch regulatory filings, generation procurement, financing and customer credit protections; contracted demand does not mean all capital is approved or earnings assured.",
-      "sources": [
-        {
-          "title": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
-        },
-        {
-          "title": "Reuters",
-          "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html"
-        },
-        {
-          "title": "Data Center Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
-        },
-        {
-          "title": "StockAnalysis closing data",
-          "url": "https://stockanalysis.com/stocks/xel/history/"
-        },
-        {
-          "title": "Xcel investor stock information",
-          "url": "https://investors.xcelenergy.com/stock-info/default.aspx"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T13:34:19-05:00",
+  "last_checked_at": "2027-01-01T14:32:33-05:00",
   "last_check_status": "new_findings"
 }

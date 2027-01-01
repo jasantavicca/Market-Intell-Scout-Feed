@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T14:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "a401ac58949c4a798c2c3cfebcc2e3b1",
+  "started_at": "2027-01-01T14:31:40-05:00",
+  "completed_at": "2027-01-01T14:32:33-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "2a508fb369fde7f091d0ba8221f13d13d5795544",
+  "feed_blob_sha": "3989d15659d7fa198a46075061e27b37b87023be",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-1430-oil-equity-divergence",
+      "url": "https://stockanalysis.com/etf/xop/history/",
+      "final_url": "https://stockanalysis.com/etf/xop/history/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
