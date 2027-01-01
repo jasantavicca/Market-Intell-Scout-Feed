@@ -1,126 +1,109 @@
 {
-  "base": "2d38dbe73085d585369eb2a0dab767e36b16f7dc",
+  "base": "7adae56f4ea2b7d7a678eeac5c54e418d8816ad3",
   "sweep": {
-    "slot": "2026-12-31T18:30:00-05:00",
+    "slot": "2026-12-31T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T18:30:03-05:00",
-    "completed_at": "2026-12-31T18:30:22-05:00",
+    "started_at": "2026-12-31T19:30:54-05:00",
+    "completed_at": "2026-12-31T19:31:27-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Nvidia close and chip export reports, Micron year-end analysis and December 17 management call transcript; updated contractual volume context.",
-      "software_networking": "Checked Datadog and year-end cybersecurity coverage, Proofpoint's December 28 Varonis closing disclosure; no fresh material incident independently established.",
-      "power_grid": "Checked Xcel 4.4 GW agreement coverage and Australian data-center grid control proposal reporting; no fresh approved project independently verified.",
-      "healthcare": "Checked SEC Cogent filing and FDA review-delay reporting; no new material FDA action verified.",
-      "international": "Checked Bank of China FX observation, Investing.com yen intervention watch and WSJ Asian market close; no new intervention verified.",
-      "oil_shipping": "Checked WTI/Brent settlements, XLE/XOP closes, active MARAD Hormuz/Red Sea advisories, UKMTO December 31 JMIC listing, EIA spot and outlook, Baker Hughes December 30 count; searched tanker/freight/refinery/pipeline/SPR/OFAC/CFTC/IEA/OPEC updates, no additional quantified physical export loss or fresh independent change established.",
-      "macro_markets": "Checked AP year-end equity close, TheStreet Treasury yields, VIX and dollar, holiday schedule; no new material macro release verified."
+      "semiconductors_ai": "Reviewed AP, Verge and MarketWatch chip-export-control coverage and prior Micron closing and contractual context; no new implementation decision verified.",
+      "software_networking": "Reviewed Reuters and The Information Datadog incident updates; no material change from prior published incident.",
+      "power_grid": "Reviewed Xcel 8-K and DCD/Reuters reporting on 4.4 GW agreement; no additional approved project verified.",
+      "healthcare": "Reviewed FDA decision tracker, Cogent SEC filing and FDA Webview report; no fresh action verified.",
+      "international": "Reviewed Reuters dollar and yen reporting, WSJ Asian market close and China chip-control response coverage; no new intervention confirmed.",
+      "oil_shipping": "Reviewed MARAD Hormuz and Red Sea advisories, UKMTO December 31 advisory listing, WSJ crude settlement, EIA gas storage and Baker Hughes rig count; searched tanker/freight/refinery/pipeline/OFAC/SPR/OPEC/IEA/CFTC developments; no additional quantified physical export loss or new independent secondary indicator verified.",
+      "macro_markets": "Reviewed December 31 Federal Reserve H.4.1, New York Fed standing repo operations and Reuters year-end funding reporting, and compared prior equity close."
     },
     "items": [
       {
-        "id": "scout-20261231-1830-oil-equity-divergence",
-        "observed_at": "2026-12-31T18:30:22-05:00",
-        "title": "Energy equities lag sharp crude rally at year-end close",
-        "summary": "WTI settled up 5.9% at $80.87 and Brent up 7.1% at $90.33. Closing data show XLE gained only 0.11% and XOP approximately 0.6–0.7%, despite broad equity weakness. The muted equity response suggests caution about the durability of the oil premium; it does not establish physical supply losses or future equity returns.",
+        "id": "scout-20261231-1930-year-end-liquidity",
+        "observed_at": "2026-12-31T19:31:27-05:00",
+        "title": "Fed year-end repo usage modest relative to November; reserves dip on Wednesday",
+        "summary": "New York Fed data show $20.5 billion accepted in the December 31 morning repo operation and zero in the afternoon, maturing January 4. Reuters reported roughly $42 billion on November 30. The Fed's December 31 H.4.1 shows Wednesday reserve balances fell $51.8 billion from December 23 while the Treasury General Account rose $52.7 billion. These calendar-sensitive observations do not establish systemic funding stress.",
         "tickers": [
-          "USO",
-          "XLE",
+          "TLT",
+          "SPY"
+        ],
+        "sectors": [
+          "Macro",
+          "Monetary policy",
+          "Liquidity"
+        ],
+        "evidence_grade": "corroborated",
+        "observations": [
+          {
+            "label": "December 31 repo",
+            "value": "$20.5B morning; $0 afternoon, 4.25%"
+          },
+          {
+            "label": "December 30 reserve balances",
+            "value": "$2.954T; down $51.8B week over week (Wednesday snapshots)"
+          },
+          {
+            "label": "Treasury General Account",
+            "value": "$925.2B; up $52.7B week over week"
+          }
+        ],
+        "key_finding": "Track January 4 repo maturities, funding rates and next H.4.1 release; temporary repo funding is not evidence of renewed quantitative easing.",
+        "sources": [
+          {
+            "title": "New York Fed repo operations",
+            "url": "https://www.newyorkfed.org/markets/desk-operations/repo"
+          },
+          {
+            "title": "Federal Reserve December 31 H.4.1",
+            "url": "https://www.federalreserve.gov/releases/h41/Current/"
+          },
+          {
+            "title": "Reuters year-end repo report",
+            "url": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20261231-1930-gas-storage-surplus",
+        "observed_at": "2026-12-31T19:31:27-05:00",
+        "title": "Natural gas storage surplus widens despite crude oil rally",
+        "summary": "EIA reports working gas fell 79 Bcf to 3,576 Bcf in the week ended December 25, leaving inventories 260 Bcf above the five-year average. WSJ reports the withdrawal was below the 90 Bcf survey estimate and February futures settled at $2.689, down 2.1% on December 31. Mild weather and ample stocks contrast with the geopolitical crude premium.",
+        "tickers": [
+          "UNG",
           "XOP"
         ],
         "sectors": [
-          "Oil",
           "Energy",
-          "Shipping"
+          "Natural gas"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "WTI settlement",
-            "value": "$80.87, +5.9%"
+            "label": "Weekly storage change",
+            "value": "-79 Bcf versus -90 Bcf WSJ survey"
           },
           {
-            "label": "XLE close",
-            "value": "$62.74, +0.11%"
+            "label": "Five-year average surplus",
+            "value": "260 Bcf (approximately 7.8%)"
           },
           {
-            "label": "XOP close",
-            "value": "Approximately +0.6–0.7%; provider closing quotes differ slightly"
+            "label": "February gas settlement",
+            "value": "$2.689/MMBtu, -2.1% per WSJ"
           }
         ],
-        "key_finding": "Monitor transit, export flows, insurance costs and whether producer shares confirm crude strength when normal liquidity returns.",
+        "key_finding": "Monitor January 7 storage release, weather revisions and LNG exports; crude supply risks need not imply similar domestic gas price dynamics.",
         "sources": [
           {
-            "title": "TheStreet closing report",
-            "url": "https://pro.thestreet.com/stock-market-today/2026-12-31"
+            "title": "EIA weekly working gas storage",
+            "url": "https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm"
           },
           {
-            "title": "WSJ oil settlement",
-            "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
-          },
-          {
-            "title": "Investing.com XLE closing history",
-            "url": "https://www.investing.com/etfs/spdr-energy-select-sector-fund-historical-data"
-          },
-          {
-            "title": "Stock Analysis XOP closing history",
-            "url": "https://stockanalysis.com/etf/xop/history/"
-          },
-          {
-            "title": "ChartExchange XOP closing history",
-            "url": "https://chartexchange.com/symbol/nyse-xop/historical"
+            "title": "WSJ natural gas year-end settlement",
+            "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20261231-1630-oil-settlement"
-      },
-      {
-        "id": "scout-20261231-1830-micron-contract-coverage",
-        "observed_at": "2026-12-31T18:30:22-05:00",
-        "title": "Micron selloff contrasts with previously disclosed contracted volumes",
-        "summary": "December 31 MarketWatch analysis revisits Micron's December 17 earnings call, in which management said over 80% of remaining fiscal 2027 volume and nearly half of fiscal 2028 volume were contracted. Shares closed at $680.03, down 2.61% on the day. Contracted volume supports visibility but does not eliminate pricing, margin, counterparty or capacity risks.",
-        "tickers": [
-          "MU",
-          "SMH"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "AI infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Remaining fiscal 2027 volume",
-            "value": "Over 80% contracted, per December 17 management call"
-          },
-          {
-            "label": "Fiscal 2028 volume",
-            "value": "Approaching half contracted, per management"
-          },
-          {
-            "label": "December 31 close",
-            "value": "$680.03, -2.61%"
-          }
-        ],
-        "key_finding": "Assess contractual pricing, customer obligations, memory margins and future supply before inferring valuation from share-price weakness; the volume disclosure is not new guidance.",
-        "sources": [
-          {
-            "title": "Micron December 17 earnings call",
-            "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
-          },
-          {
-            "title": "Management call transcript",
-            "url": "https://stockanalysis.com/stocks/mu/transcripts/760934-q1-2027-post-call/"
-          },
-          {
-            "title": "MarketWatch December 31 analysis",
-            "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3"
-          },
-          {
-            "title": "Micron price history",
-            "url": "https://stockanalysis.com/stocks/mu/history/"
-          }
-        ],
-        "status": "updated",
-        "supersedes": "scout-20261231-1730-micron-ninth-loss"
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
