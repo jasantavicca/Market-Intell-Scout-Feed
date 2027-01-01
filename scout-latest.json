@@ -1,8 +1,57 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T16:35:03-05:00",
-  "as_of_et": "January 01, 2027 at 04:35 PM UTC-05:00",
+  "generated_at": "2027-01-01T17:31:55-05:00",
+  "as_of_et": "January 01, 2027 at 05:31 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1730-datadog-partner-incident",
+      "observed_at": "2027-01-01T17:31:55-05:00",
+      "title": "Datadog says limited partner-network security incident remediated",
+      "summary": "On December 31 Datadog told Reuters that leaked employee credentials affected some partner-network accounts and that the issue was remediated, with other systems and customers unaffected according to the company. The Information separately reported access to a partner's settings, contact information and API keys. DDOG closed at $200.73, down 0.84%, after a reported intraday decline exceeding 3%.",
+      "tickers": [
+        "DDOG"
+      ],
+      "sectors": [
+        "Software",
+        "Cybersecurity"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Company disclosure",
+          "value": "December 31, 2026; limited partner accounts, remediated per company"
+        },
+        {
+          "label": "December 31 closing price",
+          "value": "$200.73 (-0.84%)"
+        },
+        {
+          "label": "Reported intraday decline",
+          "value": "More than 3% (Reuters)"
+        }
+      ],
+      "key_finding": "Monitor partner notifications, any wider exposure, customer retention and subsequent disclosure; no quantified financial impact established and a rebound from intraday lows does not establish undervaluation.",
+      "sources": [
+        {
+          "title": "Reuters company statement",
+          "url": "https://www.marketscreener.com/news/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-ce7959d9da8ff025"
+        },
+        {
+          "title": "The Information original partner notice reporting",
+          "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
+        },
+        {
+          "title": "StockAnalysis December 31 price history",
+          "url": "https://stockanalysis.com/stocks/ddog/history/"
+        },
+        {
+          "title": "Yahoo Finance price history",
+          "url": "https://finance.yahoo.com/quote/DDOG/history/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1630-spr-buffer",
       "observed_at": "2027-01-01T16:35:03-05:00",
@@ -185,52 +234,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20270101-1230-hormuz-transit-baseline"
-    },
-    {
-      "id": "scout-20270101-1230-iran-crude-loadings",
-      "observed_at": "2027-01-01T12:34:57-05:00",
-      "title": "Treasury reports no Iranian crude loadings since August 25",
-      "summary": "The December 30 Treasury year-end review states Iran has not loaded crude onto vessels since August 25 and that OFAC sanctioned more than 319 targets, including 33 vessels. Separate shipping-data reporting describes sustained constraints on Iranian crude exports. This is an official claim supported directionally by tracking, not a newly measured global supply loss.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping",
-        "Geopolitics"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Treasury reported last loading",
-          "value": "August 25, 2026"
-        },
-        {
-          "label": "OFAC targets",
-          "value": "More than 319, including 33 vessels"
-        }
-      ],
-      "key_finding": "Track independently measured cargo volumes and shipping restrictions; historical loading constraints do not establish incremental losses this week.",
-      "sources": [
-        {
-          "title": "US Treasury year-end review",
-          "url": "https://www.treas.gov/news/press-releases/sb0723/"
-        },
-        {
-          "title": "Treasury release mirror",
-          "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/437ebc6"
-        },
-        {
-          "title": "Gulf News shipping analysis",
-          "url": "https://gulfnews.com/business/energy/53-iranian-oil-tankers-stranded-off-coast-as-us-blockade-squeezes-tehran-report-1.500798947"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T16:35:03-05:00",
+  "last_checked_at": "2027-01-01T17:31:55-05:00",
   "last_check_status": "new_findings"
 }

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T17:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "35197d0ec0b2416bba4b7bb7cec4f754",
+  "started_at": "2027-01-01T17:31:11-05:00",
+  "completed_at": "2027-01-01T17:31:55-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "66d471ade7cb01e4e0d9059bb47377cb9cd32681",
+  "feed_blob_sha": "edb6aa911ea9c2bba787fc4e127590307c517af3",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-1730-datadog-partner-incident",
+      "url": "https://stockanalysis.com/stocks/ddog/history/",
+      "final_url": "https://stockanalysis.com/stocks/ddog/history/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}
