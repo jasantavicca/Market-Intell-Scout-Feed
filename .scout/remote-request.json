@@ -17,48 +17,47 @@
     },
     "items": [
       {
-        "id": "scout-20270101-1630-china-connected-vehicle-response",
+        "id": "scout-20270101-1630-spr-buffer",
         "observed_at": "2027-01-01T16:35:03-05:00",
-        "title": "China vows countermeasures after US connected-vehicle law",
-        "summary": "Reuters reported January 1 that China's commerce ministry promised countermeasures following the December 30 signing of the Connected Vehicle Security Act. AP independently reported the law restricts covered vehicles and certain hardware and software linked to China and other designated countries for at least 15 years. Beijing has not yet specified its response; restrictions on US automakers or component supplies are possible risks, not confirmed measures.",
+        "title": "US emergency crude reserve falls while commercial stocks build",
+        "summary": "EIA's December 30 release shows the Strategic Petroleum Reserve fell 3.706 million barrels to 255.741 million in the week ended December 25, while commercial crude stocks rose about 5 million barrels. Reuters reported the reserve reached its lowest level in weekly records dating to 1982. The divergence matters for future emergency supply flexibility; it does not demonstrate a fresh disruption today.",
         "tickers": [
-          "GM",
-          "F",
-          "STLA"
+          "USO",
+          "XLE",
+          "XOP"
         ],
         "sectors": [
-          "Automotive",
-          "Connected vehicle technology",
-          "International trade"
+          "Oil",
+          "Energy security"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "US law signed",
-            "value": "December 30, 2026"
+            "label": "SPR week ended December 25",
+            "value": "255.741 million barrels"
           },
           {
-            "label": "Restriction duration",
-            "value": "At least 15 years"
+            "label": "Weekly SPR change",
+            "value": "−3.706 million barrels"
           },
           {
-            "label": "China response",
-            "value": "Countermeasures promised January 1; details pending"
+            "label": "Commercial crude stock change",
+            "value": "Approximately +5 million barrels"
           }
         ],
-        "key_finding": "Monitor official Chinese measures, automotive hardware and software compliance guidance, and US automaker exposure to Chinese sales and component sourcing. No US market reaction is available on the holiday.",
+        "key_finding": "Track the January 6 EIA release, DOE release and replenishment terms, commercial inventories and actual delivered cargo volumes; emergency stocks are distinct from commercial inventories.",
         "sources": [
           {
-            "title": "Reuters January 1 report",
-            "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638"
+            "title": "EIA weekly SPR series, December 30 release",
+            "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCSSTUS1"
           },
           {
-            "title": "AP December 31 legislation report",
-            "url": "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
+            "title": "EIA weekly petroleum stocks",
+            "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
           },
           {
-            "title": "Xinhua January 1 report",
-            "url": "https://www.nampa.org/text/23102811"
+            "title": "Reuters December 28 DOE report",
+            "url": "https://boereport.com/2026/12/28/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-3/amp/"
           }
         ],
         "status": "new",
