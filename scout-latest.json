@@ -1,8 +1,53 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T08:30:31-05:00",
-  "as_of_et": "January 01, 2027 at 08:30 AM UTC-05:00",
+  "generated_at": "2027-01-01T09:32:28-05:00",
+  "as_of_et": "January 01, 2027 at 09:32 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-0930-refined-copper-duty",
+      "observed_at": "2027-01-01T09:32:28-05:00",
+      "title": "15% refined copper import duty takes effect; grid and AI infrastructure costs in focus",
+      "summary": "The December 30 proclamation imposes a 15% additional duty on covered refined copper imports from January 1, rising to 30% in 2028. CBP issued implementation guidance December 31. AP reports copper futures rose more than 10% after the announcement, but stockpiles may buffer near-term costs. The scope is covered imports, not an automatic 15% increase in all copper costs.",
+      "tickers": [
+        "FCX",
+        "SCCO",
+        "ETN",
+        "PWR"
+      ],
+      "sectors": [
+        "Copper",
+        "Power infrastructure",
+        "AI infrastructure"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "Duty effective January 1, 2027",
+          "value": "15%"
+        },
+        {
+          "label": "Scheduled rate January 1, 2028",
+          "value": "30%"
+        }
+      ],
+      "key_finding": "Watch US versus global copper premiums, inventories, electrical equipment backlog and supplier pricing; margin impact depends on contracts and sourcing. No US regular-session prices today.",
+      "sources": [
+        {
+          "title": "White House proclamation",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+        },
+        {
+          "title": "CBP implementation guidance",
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43829e7"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/88066bd6a635b91e5f14e7f0351b4995"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-0830-oman-tanker-warning",
       "observed_at": "2027-01-01T08:30:31-05:00",
@@ -176,51 +221,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-0830-zapier-analytics-breach",
-      "observed_at": "2027-01-01T08:30:31-05:00",
-      "title": "Zapier discloses analytics breach and potential exposure of embedded credentials",
-      "summary": "Zapier's December 31 bulletin says an unauthorized actor queried customer records and automation configuration data between March 30 and July 27, 2026. Credentials entered directly into workflow steps should be treated as exposed; the company reports no evidence of compromise of standard App Connections or execution payloads. Investigation and customer remediation continue.",
-      "tickers": [
-        "HACK",
-        "PANW",
-        "CRWD"
-      ],
-      "sectors": [
-        "Cybersecurity",
-        "Enterprise software"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Disclosure",
-          "value": "December 31, 2026"
-        },
-        {
-          "label": "Exposure period",
-          "value": "March 30 to July 27, 2026"
-        },
-        {
-          "label": "Affected customer count",
-          "value": "Undisclosed"
-        }
-      ],
-      "key_finding": "Monitor incident scope, customer remediation and third-party credential controls; no individual public vendor revenue impact established.",
-      "sources": [
-        {
-          "title": "Zapier security bulletin",
-          "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
-        },
-        {
-          "title": "The Hacker News report",
-          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T08:30:31-05:00",
+  "last_checked_at": "2027-01-01T09:32:28-05:00",
   "last_check_status": "new_findings"
 }
