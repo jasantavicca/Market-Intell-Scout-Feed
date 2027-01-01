@@ -1,73 +1,74 @@
 {
-  "base": "7adae56f4ea2b7d7a678eeac5c54e418d8816ad3",
+  "base": "5656eae182b47766eb937d493cf47c9a6934ffa0",
   "sweep": {
-    "slot": "2026-12-31T19:30:00-05:00",
+    "slot": "2026-12-31T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2026-12-31T19:30:54-05:00",
-    "completed_at": "2026-12-31T19:31:27-05:00",
+    "started_at": "2026-12-31T20:32:27-05:00",
+    "completed_at": "2026-12-31T20:32:52-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed AP, Verge and MarketWatch chip-export-control coverage and prior Micron closing and contractual context; no new implementation decision verified.",
-      "software_networking": "Reviewed Reuters and The Information Datadog incident updates; no material change from prior published incident.",
-      "power_grid": "Reviewed Xcel 8-K and DCD/Reuters reporting on 4.4 GW agreement; no additional approved project verified.",
-      "healthcare": "Reviewed FDA decision tracker, Cogent SEC filing and FDA Webview report; no fresh action verified.",
-      "international": "Reviewed Reuters dollar and yen reporting, WSJ Asian market close and China chip-control response coverage; no new intervention confirmed.",
-      "oil_shipping": "Reviewed MARAD Hormuz and Red Sea advisories, UKMTO December 31 advisory listing, WSJ crude settlement, EIA gas storage and Baker Hughes rig count; searched tanker/freight/refinery/pipeline/OFAC/SPR/OPEC/IEA/CFTC developments; no additional quantified physical export loss or new independent secondary indicator verified.",
-      "macro_markets": "Reviewed December 31 Federal Reserve H.4.1, New York Fed standing repo operations and Reuters year-end funding reporting, and compared prior equity close."
+      "semiconductors_ai": "Checked AP and CBS on Jan 1 chip export law and Micron context; no fresh implementation decision verified.",
+      "software_networking": "Checked Virginia governor's Dec 31 release, Reuters, ZeroTier status and Datadog coverage; identified multi-state cyber emergency signal.",
+      "power_grid": "Checked DCD, Reuters and Bloomberg on previously published Xcel agreement and NRG project; no new regulatory approval verified.",
+      "healthcare": "Reviewed Cogent SEC filing and Dow Jones report on March 30 PDUFA extension; no fresh approval found.",
+      "international": "Reviewed yen/dollar reporting and China chip control coverage; no fresh intervention confirmed.",
+      "oil_shipping": "Checked MARAD Hormuz/Red Sea advisories, UKMTO advisory announcement, FT and Guardian escalation reporting, crude and equity closing context, EIA storage, Reuters gas production and Baker Hughes; searched freight, tanker, refinery, pipeline, OFAC, SPR, IEA, OPEC and CFTC updates; no additional quantified physical export loss verified; secondary indicators limited.",
+      "macro_markets": "Reviewed official Treasury curve, AP and Barron's close, Reuters standing repo reporting; no new material change from prior macro items."
     },
     "items": [
       {
-        "id": "scout-20261231-1930-year-end-liquidity",
-        "observed_at": "2026-12-31T19:31:27-05:00",
-        "title": "Fed year-end repo usage modest relative to November; reserves dip on Wednesday",
-        "summary": "New York Fed data show $20.5 billion accepted in the December 31 morning repo operation and zero in the afternoon, maturing January 4. Reuters reported roughly $42 billion on November 30. The Fed's December 31 H.4.1 shows Wednesday reserve balances fell $51.8 billion from December 23 while the Treasury General Account rose $52.7 billion. These calendar-sensitive observations do not establish systemic funding stress.",
+        "id": "scout-20261231-2030-virginia-cyber-emergency",
+        "observed_at": "2026-12-31T20:32:52-05:00",
+        "title": "Virginia becomes fifth state this month to declare cyber emergency",
+        "summary": "Virginia's December 31 executive order mobilizes emergency procurement, response funding and National Guard cyber support after attacks affecting state agencies. Reuters reports Virginia is the fifth state to declare such an emergency in December. This is evidence of public-sector response needs, not confirmed revenue for individual cybersecurity vendors.",
         "tickers": [
-          "TLT",
-          "SPY"
+          "HACK",
+          "PANW",
+          "CRWD"
         ],
         "sectors": [
-          "Macro",
-          "Monetary policy",
-          "Liquidity"
+          "Cybersecurity",
+          "Software",
+          "Critical infrastructure"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "December 31 repo",
-            "value": "$20.5B morning; $0 afternoon, 4.25%"
+            "label": "State emergency",
+            "value": "Executive Order 27, December 31"
           },
           {
-            "label": "December 30 reserve balances",
-            "value": "$2.954T; down $51.8B week over week (Wednesday snapshots)"
+            "label": "States declaring emergency in December",
+            "value": "Five, according to Reuters"
           },
           {
-            "label": "Treasury General Account",
-            "value": "$925.2B; up $52.7B week over week"
+            "label": "Response",
+            "value": "Emergency procurement and National Guard cyber support authorized"
           }
         ],
-        "key_finding": "Track January 4 repo maturities, funding rates and next H.4.1 release; temporary repo funding is not evidence of renewed quantitative easing.",
+        "key_finding": "Monitor actual procurement awards, incident containment and recurring security budgets; emergency declarations alone do not establish vendor revenue.",
         "sources": [
           {
-            "title": "New York Fed repo operations",
-            "url": "https://www.newyorkfed.org/markets/desk-operations/repo"
+            "title": "Virginia governor official release",
+            "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
           },
           {
-            "title": "Federal Reserve December 31 H.4.1",
-            "url": "https://www.federalreserve.gov/releases/h41/Current/"
+            "title": "Reuters report",
+            "url": "https://www.investing.com/news/world-news/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks-5109051"
           },
           {
-            "title": "Reuters year-end repo report",
-            "url": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922"
+            "title": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
           }
         ],
         "status": "new",
         "supersedes": null
       },
       {
-        "id": "scout-20261231-1930-gas-storage-surplus",
-        "observed_at": "2026-12-31T19:31:27-05:00",
-        "title": "Natural gas storage surplus widens despite crude oil rally",
-        "summary": "EIA reports working gas fell 79 Bcf to 3,576 Bcf in the week ended December 25, leaving inventories 260 Bcf above the five-year average. WSJ reports the withdrawal was below the 90 Bcf survey estimate and February futures settled at $2.689, down 2.1% on December 31. Mild weather and ample stocks contrast with the geopolitical crude premium.",
+        "id": "scout-20261231-2030-gas-storage-production",
+        "observed_at": "2026-12-31T20:32:52-05:00",
+        "title": "US gas storage above historical range as production approaches record",
+        "summary": "EIA's December 31 release shows a 79 Bcf withdrawal to 3,576 Bcf, 260 Bcf above the five-year average. Reuters cites LSEG estimated December Lower 48 output at 115.92 Bcf/day, on track for a monthly record, despite strong LNG feedgas demand. WSJ reports February futures settled at $2.689, down 2.1%.",
         "tickers": [
           "UNG",
           "XOP"
@@ -79,26 +80,38 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Weekly storage change",
-            "value": "-79 Bcf versus -90 Bcf WSJ survey"
+            "label": "Storage surplus to five-year average",
+            "value": "260 Bcf; approximately 7.8%"
           },
           {
-            "label": "Five-year average surplus",
-            "value": "260 Bcf (approximately 7.8%)"
+            "label": "December estimated production",
+            "value": "115.92 Bcf/day, LSEG via Reuters; not final"
           },
           {
-            "label": "February gas settlement",
+            "label": "February settlement",
             "value": "$2.689/MMBtu, -2.1% per WSJ"
           }
         ],
-        "key_finding": "Monitor January 7 storage release, weather revisions and LNG exports; crude supply risks need not imply similar domestic gas price dynamics.",
+        "key_finding": "Watch January 7 storage release and weather, production and LNG flows; domestic gas weakness contrasts with the crude geopolitical premium.",
         "sources": [
           {
-            "title": "EIA weekly working gas storage",
+            "title": "AEGIS December 31 storage analysis",
+            "url": "https://aegis-hedging.com/insights/weekly-gas-statistics/2026-12-31"
+          },
+          {
+            "title": "Reuters via BOE Report",
+            "url": "https://boereport.com/2026/12/31/us-natural-gas-futures-set-to-end-2026-on-a-low-note-as-oversupply-weaker-demand-weigh/"
+          },
+          {
+            "title": "Energy Edge storage report",
+            "url": "https://energyedge.com/natural-gas-weekly-storage-report-12-31-2026/"
+          },
+          {
+            "title": "EIA storage series",
             "url": "https://www.eia.gov/dnav/ng/ng_stor_wkly_s1_w.htm"
           },
           {
-            "title": "WSJ natural gas year-end settlement",
+            "title": "WSJ settlement",
             "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8"
           }
         ],
