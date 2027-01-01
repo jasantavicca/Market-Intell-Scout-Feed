@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T16:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "ee28fd8d1d1744899c913e9bb2ef1de5",
+  "started_at": "2027-01-01T16:34:27-05:00",
+  "completed_at": "2027-01-01T16:35:03-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "2e178902a2d23a286f87395f11b64b0c1ed09323",
+  "feed_blob_sha": "216f8bd003dd899952ccfcc2d7d52a0f2d71c9ad",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-1630-spr-buffer",
+      "url": "https://boereport.com/2026/12/28/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-3/amp/",
+      "final_url": "https://boereport.com/2026/12/28/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-3/amp/",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

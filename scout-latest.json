@@ -1,8 +1,55 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T15:33:19-05:00",
-  "as_of_et": "January 01, 2027 at 03:33 PM UTC-05:00",
+  "generated_at": "2027-01-01T16:35:03-05:00",
+  "as_of_et": "January 01, 2027 at 04:35 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1630-spr-buffer",
+      "observed_at": "2027-01-01T16:35:03-05:00",
+      "title": "US emergency crude reserve falls while commercial stocks build",
+      "summary": "EIA's December 30 release shows the Strategic Petroleum Reserve fell 3.706 million barrels to 255.741 million in the week ended December 25, while commercial crude stocks rose about 5 million barrels. Reuters reported the reserve reached its lowest level in weekly records dating to 1982. The divergence matters for future emergency supply flexibility; it does not demonstrate a fresh disruption today.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Energy security"
+      ],
+      "evidence_grade": "confirmed",
+      "observations": [
+        {
+          "label": "SPR week ended December 25",
+          "value": "255.741 million barrels"
+        },
+        {
+          "label": "Weekly SPR change",
+          "value": "−3.706 million barrels"
+        },
+        {
+          "label": "Commercial crude stock change",
+          "value": "Approximately +5 million barrels"
+        }
+      ],
+      "key_finding": "Track the January 6 EIA release, DOE release and replenishment terms, commercial inventories and actual delivered cargo volumes; emergency stocks are distinct from commercial inventories.",
+      "sources": [
+        {
+          "title": "EIA weekly SPR series, December 30 release",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCSSTUS1"
+        },
+        {
+          "title": "EIA weekly petroleum stocks",
+          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
+        },
+        {
+          "title": "Reuters December 28 DOE report",
+          "url": "https://boereport.com/2026/12/28/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-3/amp/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1530-ohio-firstenergy-tariff",
       "observed_at": "2027-01-01T15:33:19-05:00",
@@ -182,51 +229,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1230-hormuz-transit-baseline",
-      "observed_at": "2027-01-01T12:34:57-05:00",
-      "title": "Hormuz traffic averaged about 81% below pre-conflict baseline through December 27",
-      "summary": "Anadolu reported 7,331 commercial transits between March 1 and December 27, averaging 24.3 daily versus 129 in February, citing Kpler and UNCTAD data. MARAD advisories for Hormuz and the Red Sea remain active. Disabled tracking systems may undercount traffic; vessel counts are not oil cargo volumes.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping"
-      ],
-      "evidence_grade": "single-source",
-      "observations": [
-        {
-          "label": "Reported daily average",
-          "value": "24.3 versus 129"
-        },
-        {
-          "label": "Measurement period",
-          "value": "March 1–December 27, 2026"
-        }
-      ],
-      "key_finding": "Monitor independent transit data, vessel cargo and insurance costs ahead of January 4 reopening; the 81% figure describes the reported period, not today's traffic.",
-      "sources": [
-        {
-          "title": "Anadolu report",
-          "url": "https://u.aa.com.tr/en/turkiye/strait-of-hormuz-traffic-remains-81-below-pre-war-levels-amid-war-blockades-in-2026/4176875"
-        },
-        {
-          "title": "World Ports republication",
-          "url": "https://www.worldports.org/ship-traffic-through-the-strait-of-hormuz-remains-81-below-pre-conflict-levels-in-iran/"
-        },
-        {
-          "title": "MARAD active advisories",
-          "url": "https://www.maritime.dot.gov/msci-advisories"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T15:33:19-05:00",
+  "last_checked_at": "2027-01-01T16:35:03-05:00",
   "last_check_status": "new_findings"
 }
