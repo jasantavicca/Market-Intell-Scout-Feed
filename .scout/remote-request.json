@@ -1,26 +1,71 @@
 {
-  "base": "f25d2e5d3cfd22110ffed8749f5bd3ba7f0a532d",
+  "base": "c9f925447166e4d9a00463629a7553be7ca5acee",
   "sweep": {
-    "slot": "2027-01-01T08:30:00-05:00",
+    "slot": "2027-01-01T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T08:30:04-05:00",
-    "completed_at": "2027-01-01T08:30:31-05:00",
+    "started_at": "2027-01-01T09:31:37-05:00",
+    "completed_at": "2027-01-01T09:32:28-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked GPO enrolled S.6088, AP and January 1 reporting; no US equity quotes today.",
-      "software_networking": "Checked Zapier bulletin and January 1 security coverage, existing Foxit disclosure and broader AI cyber risks.",
-      "power_grid": "Reviewed Starcloud regulatory reports, Iowa MidAmerican large-load proposal and Ohio prior finding; no new operating grid capacity verified.",
-      "healthcare": "Checked FDA catalyst reporting and Cogent SEC filing extending nonadvanced systemic mastocytosis review to March 30; no new January 1 approval verified; IDEAYA inducement grant not material.",
-      "international": "Checked India January 1 closes (Nifty 25,275.50, -0.14%; Sensex 82,154.55, -0.12%), oil marketers and rupee, China auto response and Canadian tariffs.",
-      "oil_shipping": "Checked UKMTO 283-26, MARAD active Hormuz and Red Sea advisories, Iranian mine claims, last WTI/Brent settlements and prior EIA gas/rig context. No independently quantified new export loss or verified new freight, pipeline/refinery, SPR, OFAC, CFTC, IEA or OPEC change identified.",
-      "macro_markets": "Checked US holiday closure, December 31 equity and rates context, Indian session, dollar/yen and rupee, and January 1 refined copper tariff implementation; no fresh US session moves."
+      "semiconductors_ai": "Reviewed January 1 chip export-law reporting and Broadcom TPU volume commentary; no additional verified material chip announcement beyond prior feed.",
+      "software_networking": "Checked January 1 Foxit and Zapier disclosures and security reporting; no distinct incremental catalyst identified.",
+      "power_grid": "Reviewed December 30 copper proclamation, December 31 CBP guidance and January 1 AP report; new effective-date cost signal for grid and data center supply chains.",
+      "healthcare": "Checked FDA 2026 novel approval and biosimilar lists and January 1 company news; IDEAYA routine inducement grant not elevated; no new material FDA approval identified.",
+      "international": "Reviewed Reuters India January 1 closing report and AP global holiday/JPY coverage; India close already reported in prior monitoring; no fresh yen intervention verified.",
+      "oil_shipping": "Reviewed JMIC December 31 Update 127, MARAD Hormuz and Red Sea advisories, AP December 31 crude settlements, EIA commercial inventory +4.96 million barrels and Baker Hughes 614 rigs; no new independent barrel-loss estimate; freight, API, CFTC, OFAC, pipeline/refinery and OPEC/IEA incremental readings not established.",
+      "macro_markets": "Reviewed holiday closure, December 31 index/yield reporting, copper duty and January 4 reopening; no January 1 US regular-session prices."
     },
     "items": [
       {
-        "id": "scout-20270101-0830-oman-tanker-warning",
-        "observed_at": "2027-01-01T08:30:31-05:00",
-        "title": "New UKMTO tanker explosion report off Oman",
-        "summary": "UKMTO warning 283-26, issued January 1, records a tanker master's report of an explosion involving an unidentified projectile off Oman on December 31. Damage and environmental impact remain unknown. This is a distinct official incident report, not confirmation of the separate Iranian claims about mine strikes or of lost crude exports.",
+        "id": "scout-20270101-0930-refined-copper-duty",
+        "observed_at": "2027-01-01T09:32:28-05:00",
+        "title": "15% refined copper import duty takes effect; grid and AI infrastructure costs in focus",
+        "summary": "The December 30 proclamation imposes a 15% additional duty on covered refined copper imports from January 1, rising to 30% in 2028. CBP issued implementation guidance December 31. AP reports copper futures rose more than 10% after the announcement, but stockpiles may buffer near-term costs. The scope is covered imports, not an automatic 15% increase in all copper costs.",
+        "tickers": [
+          "FCX",
+          "SCCO",
+          "ETN",
+          "PWR"
+        ],
+        "sectors": [
+          "Copper",
+          "Power infrastructure",
+          "AI infrastructure"
+        ],
+        "evidence_grade": "confirmed",
+        "observations": [
+          {
+            "label": "Duty effective January 1, 2027",
+            "value": "15%"
+          },
+          {
+            "label": "Scheduled rate January 1, 2028",
+            "value": "30%"
+          }
+        ],
+        "key_finding": "Watch US versus global copper premiums, inventories, electrical equipment backlog and supplier pricing; margin impact depends on contracts and sourcing. No US regular-session prices today.",
+        "sources": [
+          {
+            "title": "White House proclamation",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+          },
+          {
+            "title": "CBP implementation guidance",
+            "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43829e7"
+          },
+          {
+            "title": "Associated Press",
+            "url": "https://apnews.com/article/88066bd6a635b91e5f14e7f0351b4995"
+          }
+        ],
+        "status": "new",
+        "supersedes": null
+      },
+      {
+        "id": "scout-20270101-0930-hormuz-transit-metrics",
+        "observed_at": "2027-01-01T09:32:28-05:00",
+        "title": "JMIC data show persistent Hormuz congestion despite facilitated transits",
+        "summary": "The December 31 JMIC advisory reports about 406 stationary vessels across monitored anchorages and roughly 39 US-facilitated daily transits over December 27–30, compared with 35 on December 24–26. Commercial traffic remains below the 2025 baseline. The two measures are not equivalent to oil export volumes, and independently quantified lost barrels remain unavailable.",
         "tickers": [
           "USO",
           "XLE",
@@ -33,201 +78,27 @@
         "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Warning",
-            "value": "UKMTO 283-26"
+            "label": "Stationary vessels across monitored anchorages, Dec 31",
+            "value": "Approximately 406"
           },
           {
-            "label": "Damage and physical-flow impact",
-            "value": "Unknown"
+            "label": "US-facilitated daily transits, Dec 27–30",
+            "value": "Approximately 39"
+          },
+          {
+            "label": "Prior period, Dec 24–26",
+            "value": "Approximately 35"
           }
         ],
-        "key_finding": "Monitor independent vessel identification, shipping volumes, insurance and any verified export interruption; US equity markets are closed today.",
+        "key_finding": "Physical shipping constraints persist but transit counts do not establish crude export losses. Monitor independently measured cargo volumes and insurance premiums.",
         "sources": [
           {
-            "title": "UKMTO warning 283-26",
-            "url": "https://www.ukmto.org/-/media/ukmto/products/20261231-ukmto_warning_283-26.pdf?rev=b6cc17d9e46d4355bf08e4604a464736"
+            "title": "JMIC Update 127, December 31",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf"
           },
           {
-            "title": "Gulf News report citing UKMTO",
-            "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-0830-chip-export-law",
-        "observed_at": "2027-01-01T08:30:31-05:00",
-        "title": "US advanced chip export controls reported entering law",
-        "summary": "The enrolled Export Controls Modernization Act of 2026 requires individual licensing of covered and restricted chip transfers to countries of concern and congressional notification before certain approvals. AP reported December 27 that the president would allow it to become law January 1 without his signature; January 1 coverage reports enactment. Official enacted-law status was not independently retrieved.",
-        "tickers": [
-          "NVDA",
-          "AMD",
-          "QCOM",
-          "SMH"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "AI",
-          "International trade"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Bill",
-            "value": "S.6088"
-          },
-          {
-            "label": "Reported enactment",
-            "value": "January 1, 2027"
-          },
-          {
-            "label": "General licenses for covered transfers",
-            "value": "Prohibited under enrolled text"
-          }
-        ],
-        "key_finding": "Watch BIS implementation, license decisions, company guidance and potential Chinese responses; incremental revenue effects remain uncertain.",
-        "sources": [
-          {
-            "title": "GPO enrolled bill",
-            "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
-          },
-          {
-            "title": "Associated Press",
-            "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
-          },
-          {
-            "title": "January 1 Outlook report",
-            "url": "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-0830-canadian-auto-tariffs",
-        "observed_at": "2027-01-01T08:30:31-05:00",
-        "title": "Canadian vehicle and core parts tariffs rise to 35% under new proclamation",
-        "summary": "A December 31 White House fact sheet confirms a proclamation raising the Canadian passenger vehicle tariff from 25% to 35% and imposing 35% on Canadian core parts. For USMCA-qualifying vehicles and parts, only non-US content is subject to the duty. Effective timing is within one week of a Commerce Federal Register notice, not necessarily January 1.",
-        "tickers": [
-          "GM",
-          "F",
-          "STLA",
-          "MGA"
-        ],
-        "sectors": [
-          "Automotive",
-          "International trade"
-        ],
-        "evidence_grade": "confirmed",
-        "observations": [
-          {
-            "label": "Passenger vehicle tariff",
-            "value": "25% to 35%"
-          },
-          {
-            "label": "Qualifying USMCA imports",
-            "value": "Non-US content only"
-          },
-          {
-            "label": "Effective date",
-            "value": "Within one week of Commerce notice"
-          }
-        ],
-        "key_finding": "Monitor effective notice, OEM sourcing and supplier cost-sharing; company-specific margin impacts are not quantified.",
-        "sources": [
-          {
-            "title": "White House fact sheet",
-            "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
-          },
-          {
-            "title": "ABC report",
-            "url": "https://abc7chicago.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-0830-starcloud-fcc",
-        "observed_at": "2027-01-01T08:30:31-05:00",
-        "title": "FCC grants conditional authorization for Starcloud orbital computing constellation",
-        "summary": "Independent December 31 and January 1 reporting describes FCC authorization for private startup Starcloud to deploy up to 88,000 orbital computing satellites. Initial authorized deployment is required by December 2033 and completion by December 2040. The authorization is a regulatory milestone, not evidence of installed computing capacity, commercial viability or near-term displacement of terrestrial data centers.",
-        "tickers": [
-          "NVDA"
-        ],
-        "sectors": [
-          "AI infrastructure",
-          "Space technology",
-          "Power infrastructure"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Maximum authorized satellites",
-            "value": "88,000"
-          },
-          {
-            "label": "First deployment deadline",
-            "value": "December 30, 2033"
-          },
-          {
-            "label": "Full deployment deadline",
-            "value": "December 30, 2040"
-          }
-        ],
-        "key_finding": "Watch demonstration launches, thermal management, financing, launch costs and commercially contracted computing capacity.",
-        "sources": [
-          {
-            "title": "Via Satellite",
-            "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
-          },
-          {
-            "title": "GeekWire",
-            "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-0830-zapier-analytics-breach",
-        "observed_at": "2027-01-01T08:30:31-05:00",
-        "title": "Zapier discloses analytics breach and potential exposure of embedded credentials",
-        "summary": "Zapier's December 31 bulletin says an unauthorized actor queried customer records and automation configuration data between March 30 and July 27, 2026. Credentials entered directly into workflow steps should be treated as exposed; the company reports no evidence of compromise of standard App Connections or execution payloads. Investigation and customer remediation continue.",
-        "tickers": [
-          "HACK",
-          "PANW",
-          "CRWD"
-        ],
-        "sectors": [
-          "Cybersecurity",
-          "Enterprise software"
-        ],
-        "evidence_grade": "single-source",
-        "observations": [
-          {
-            "label": "Disclosure",
-            "value": "December 31, 2026"
-          },
-          {
-            "label": "Exposure period",
-            "value": "March 30 to July 27, 2026"
-          },
-          {
-            "label": "Affected customer count",
-            "value": "Undisclosed"
-          }
-        ],
-        "key_finding": "Monitor incident scope, customer remediation and third-party credential controls; no individual public vendor revenue impact established.",
-        "sources": [
-          {
-            "title": "Zapier security bulletin",
-            "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
-          },
-          {
-            "title": "The Hacker News report",
-            "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+            "title": "JMIC Update 127, alternate document URL",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf?rev=b0f6f546dbb547918393696e5a1ca8dc"
           }
         ],
         "status": "new",
