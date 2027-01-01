@@ -1,70 +1,26 @@
 {
-  "base": "3aba708d2d394699051f54b9dce0098ac696f012",
+  "base": "5f65109b07978d693faa850aca4f35e164c685e9",
   "sweep": {
-    "slot": "2027-01-01T12:30:00-05:00",
+    "slot": "2027-01-01T13:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T12:34:19-05:00",
-    "completed_at": "2027-01-01T12:34:57-05:00",
+    "started_at": "2027-01-01T13:33:29-05:00",
+    "completed_at": "2027-01-01T13:34:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Jan 1 Reuters chip export-control reporting and earlier Korean export finding; no independently verified new enactment detail beyond existing coverage.",
-      "software_networking": "Reviewed Jan 1 CBS cybersecurity threat reporting and current HaloPSA finding; no fresh issuer-specific financial impact established.",
-      "power_grid": "Reviewed Duke Energy utility combination effective Jan 1, projected customer savings and prior Xcel filing; Duke combination was previously announced.",
-      "healthcare": "Checked Cogent SEC filing confirming March 30 FDA target and prior December 7 risk-management disclosure; no new decision established.",
-      "international": "Reviewed RBI weekly reserves release and Reuters rupee close; distinct updated reserve figures added to earlier swap-facility finding.",
-      "oil_shipping": "Checked MARAD active advisories, UKMTO public alerts page, Treasury year-end OFAC review, Kpler/UNCTAD traffic reporting, Indian government statements on tanker incident and EIA inventories. Latest UKMTO dynamic incident details, freight, insurance, SPR, CFTC and rig changes not independently established in this pass.",
-      "macro_markets": "Reviewed AP holiday market recap, USD/JPY and previous crude settlements, Federal Reserve holiday schedule and Reuters rate/liquidity commentary; no regular US session today."
+      "semiconductors_ai": "Reviewed Reuters January 1 export control coverage and earlier Korea exports; legal status and retaliation remain watch points, no new verified chip catalyst.",
+      "software_networking": "Reviewed Jan 1 CBS, Cloud Security Alliance and Hacker News security coverage; Foxit and Zapier already reported; no newly established public issuer revenue impact.",
+      "power_grid": "Reviewed PJM Dec 22 auction shortfall, Ohio PUCO tariff effective Jan 1 and Duke utility combination; Xcel already covered. No new material capital award.",
+      "healthcare": "Reviewed Jan 1 FDA approval tracker and company release list; no new material approval verified; tracker lag noted.",
+      "international": "Reviewed Jan 1 Reuters rupee, AP yen and holiday markets, RBI reserves previously covered.",
+      "oil_shipping": "Reviewed Jan 1 Gulf News UKMTO seven-day transit count, MARAD advisories, marine risk briefing, FT diplomatic meeting, EIA inventory and STEO, Baker Hughes 614, IEA December, OPEC December secondary report and CFTC Dec 28 positioning release. No fresh confirmed cargo-volume loss, refinery/pipeline/SPR or insurance change verified; December 31 WTI/Brent and energy equities are previous close.",
+      "macro_markets": "Reviewed AP holiday closure and previous prices, Treasury auction schedule and December 31 yields, Monday reopening; no new US trading session."
     },
     "items": [
       {
-        "id": "scout-20270101-1230-iran-crude-loadings",
-        "observed_at": "2027-01-01T12:34:57-05:00",
-        "title": "Treasury reports no Iranian crude loadings since August 25",
-        "summary": "The December 30 Treasury year-end review states Iran has not loaded crude onto vessels since August 25 and that OFAC sanctioned more than 319 targets, including 33 vessels. Separate shipping-data reporting describes sustained constraints on Iranian crude exports. This is an official claim supported directionally by tracking, not a newly measured global supply loss.",
-        "tickers": [
-          "USO",
-          "XLE",
-          "XOP"
-        ],
-        "sectors": [
-          "Oil",
-          "Shipping",
-          "Geopolitics"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Treasury reported last loading",
-            "value": "August 25, 2026"
-          },
-          {
-            "label": "OFAC targets",
-            "value": "More than 319, including 33 vessels"
-          }
-        ],
-        "key_finding": "Track independently measured cargo volumes and shipping restrictions; historical loading constraints do not establish incremental losses this week.",
-        "sources": [
-          {
-            "title": "US Treasury year-end review",
-            "url": "https://www.treas.gov/news/press-releases/sb0723/"
-          },
-          {
-            "title": "Treasury release mirror",
-            "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/437ebc6"
-          },
-          {
-            "title": "Gulf News shipping analysis",
-            "url": "https://gulfnews.com/business/energy/53-iranian-oil-tankers-stranded-off-coast-as-us-blockade-squeezes-tehran-report-1.500798947"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-1230-hormuz-transit-baseline",
-        "observed_at": "2027-01-01T12:34:57-05:00",
-        "title": "Hormuz traffic averaged about 81% below pre-conflict baseline through December 27",
-        "summary": "Anadolu reported 7,331 commercial transits between March 1 and December 27, averaging 24.3 daily versus 129 in February, citing Kpler and UNCTAD data. MARAD advisories for Hormuz and the Red Sea remain active. Disabled tracking systems may undercount traffic; vessel counts are not oil cargo volumes.",
+        "id": "scout-20270101-1330-hormuz-weekly-transits",
+        "observed_at": "2027-01-01T13:34:19-05:00",
+        "title": "Hormuz seven-day vessel count remains about 75% below pre-conflict levels",
+        "summary": "Gulf News reported January 1 that UKMTO corroborated 217 vessel transits in seven days, including 125 outbound and 92 inbound; US NCAGS reported 262 facilitated transits, about 80% corroborated by tracking or reporting. These are different measures, not additive. The shorter observation window adds context to the previously reported March–December average; it does not establish oil cargo volumes or a sustained recovery.",
         "tickers": [
           "USO",
           "XLE",
@@ -77,82 +33,31 @@
         "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Reported daily average",
-            "value": "24.3 versus 129"
+            "label": "Corroborated transits over seven days",
+            "value": "217 (125 outbound, 92 inbound)"
           },
           {
-            "label": "Measurement period",
-            "value": "March 1–December 27, 2026"
+            "label": "Reported decline versus pre-conflict",
+            "value": "Approximately 75%"
+          },
+          {
+            "label": "NCAGS facilitated transits",
+            "value": "262 (approximately 80% corroborated)"
           }
         ],
-        "key_finding": "Monitor independent transit data, vessel cargo and insurance costs ahead of January 4 reopening; the 81% figure describes the reported period, not today's traffic.",
+        "key_finding": "Watch next weekly traffic counts, independently measured cargo volumes, freight and insurance costs. Different tracking methods and periods prevent a direct inference of restored crude exports.",
         "sources": [
           {
-            "title": "Anadolu report",
-            "url": "https://u.aa.com.tr/en/turkiye/strait-of-hormuz-traffic-remains-81-below-pre-war-levels-amid-war-blockades-in-2026/4176875"
+            "title": "Gulf News January 1 report",
+            "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
           },
           {
-            "title": "World Ports republication",
-            "url": "https://www.worldports.org/ship-traffic-through-the-strait-of-hormuz-remains-81-below-pre-conflict-levels-in-iran/"
-          },
-          {
-            "title": "MARAD active advisories",
-            "url": "https://www.maritime.dot.gov/msci-advisories"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-1230-india-reserves-update",
-        "observed_at": "2027-01-01T12:34:57-05:00",
-        "title": "India's reserves rise $1.56 billion; cumulative swap inflows remain distinct",
-        "summary": "RBI's January 1 release shows reserves of $702.429 billion on December 25, up $1.560 billion on the week, with foreign currency assets rising $3.621 billion and gold falling $2.026 billion. The separately reported $166.883 billion cumulative swap-scheme inflows through December 31 are not an equivalent increase in reserves. Reuters reported the rupee at 93.55 per dollar at Friday's close.",
-        "tickers": [
-          "FLIN",
-          "INDA"
-        ],
-        "sectors": [
-          "International markets",
-          "Monetary policy",
-          "Currency liquidity"
-        ],
-        "evidence_grade": "confirmed",
-        "observations": [
-          {
-            "label": "Reserves December 25",
-            "value": "$702.429 billion"
-          },
-          {
-            "label": "Weekly change",
-            "value": "+$1.560 billion"
-          },
-          {
-            "label": "Cumulative scheme inflows",
-            "value": "$166.883 billion"
-          }
-        ],
-        "key_finding": "Monitor reserve composition, oil import costs, swap maturities and final reconciliation after January 15; weekly valuation effects complicate interpretation.",
-        "sources": [
-          {
-            "title": "RBI weekly release",
-            "url": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771"
-          },
-          {
-            "title": "Reuters via Business Standard",
-            "url": "https://www.business-standard.com/finance/news/india-s-forex-reserves-rise-1-56-billion-to-702-43-billion-rbi-data-127010100753_1.html"
-          },
-          {
-            "title": "RBI swap release",
-            "url": "https://rbi.org.in/hi/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
-          },
-          {
-            "title": "Reuters rupee",
-            "url": "https://ca.marketscreener.com/news/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence-ce7959d9dd8ff42d"
+            "title": "MARAD active advisories (risk context)",
+            "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20270101-1030-india-fx-swap"
+        "supersedes": "scout-20270101-1230-hormuz-transit-baseline"
       }
     ]
   }
