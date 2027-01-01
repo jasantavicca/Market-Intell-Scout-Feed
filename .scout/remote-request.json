@@ -1,67 +1,58 @@
 {
-  "base": "2a508fb369fde7f091d0ba8221f13d13d5795544",
+  "base": "c697b9de8eb48f7be2c495ac9d6372c78684ecf8",
   "sweep": {
-    "slot": "2027-01-01T14:30:00-05:00",
+    "slot": "2027-01-01T15:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T14:31:40-05:00",
-    "completed_at": "2027-01-01T14:32:33-05:00",
+    "started_at": "2027-01-01T15:32:39-05:00",
+    "completed_at": "2027-01-01T15:33:19-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reuters/AP chip export restrictions already tracked; ETNews and ChosunBiz report uncertainty on Korean China fab permit renewals, no definitive renewal outcome verified.",
-      "software_networking": "Reviewed Proofpoint/Varonis acquisition release dated Dec 28 and recent cyber reports; no fresh material confirmation beyond earlier sweep.",
-      "power_grid": "Checked Xcel SEC disclosure, Reuters, PJM forecast coverage and NRG power project reporting; no new Xcel development.",
-      "healthcare": "Checked FDA novel approvals and Dec 30 clinical catalyst ledger; no newly verified material approval.",
-      "international": "Reuters India rupee close and AP global holiday overview checked; reserve and swap findings already covered.",
-      "oil_shipping": "Reviewed UKMTO-related Gulf News and IMO incident updates, marine war risk reporting, EIA Dec 30 inventories/refinery/export data, WSJ SPR/API/IEA context, OPEC quota coverage, prior rig count and ETF versus futures closes; no new verified physical-flow change; current CFTC, freight, pipeline and insurance series not independently verified.",
-      "macro_markets": "Reviewed WSJ year-end Treasury yields, Treasury rate pages, Reuters dollar/India report and AP holiday market overview; final reported yields elevated, US markets closed."
+      "semiconductors_ai": "Checked ChosunBiz Jan 1 update and Edaily Dec 28 on Korean China fab equipment permits; no definitive renewal confirmed. Orbital compute approval already covered.",
+      "software_networking": "Reviewed Jan 1 Presidio/EverSec report (Dec 17 announcement), Securonix/OpenText Dec 7 release and existing cyber developments; no fresh material catalyst established.",
+      "power_grid": "Reviewed PUCO Dec 16 order effective Jan 1, WCPO corroboration, Duke Carolinas combination and PJM capacity shortfall reporting; separate Ohio tariff implementation selected.",
+      "healthcare": "Checked FDA 2026 novel drug approvals and notable approvals page, plus Jan 1 aggregator; no newly dated material FDA approval verified.",
+      "international": "Checked RBI Jan 1 reserves release, AP global market holiday and yen context, and Korean chip export permit developments; India reserves previously published.",
+      "oil_shipping": "Checked MARAD active Hormuz/Red Sea advisories, UKMTO-derived weekly transit report, Tankers International Jan 1 route indications, EIA inventories/refinery/export/SPR data, Reuters API context, Baker Hughes Dec 30 rig count, AP futures and prior XLE/XOP divergence; no new physical flow loss established. No independent current CFTC, pipeline, insurance, OPEC/IEA or additional UKMTO incident confirmation.",
+      "macro_markets": "Checked AP and WSJ holiday market reports, Treasury rate page and year-end yield coverage; US cash markets closed. No new session moves; differing yield observation times noted."
     },
     "items": [
       {
-        "id": "scout-20270101-1430-oil-equity-divergence",
-        "observed_at": "2027-01-01T14:32:33-05:00",
-        "title": "Energy equities lag December 31 crude price surge",
-        "summary": "December 31 WTI and Brent rose 5.91% and 7.13%, respectively, while XOP closed at $165.96 (+0.67%) and XLE at $62.74 (+0.11%). The preceding EIA release showed a roughly five-million-barrel commercial crude stock build. The equity response was muted despite the geopolitical oil rally; holiday liquidity and differing trading hours limit interpretation.",
+        "id": "scout-20270101-1530-ohio-firstenergy-tariff",
+        "observed_at": "2027-01-01T15:33:19-05:00",
+        "title": "Ohio FirstEnergy data-center tariff order takes effect January 1",
+        "summary": "Ohio's utility regulator ordered FirstEnergy Ohio to establish a separate data-center customer class and file updated tariffs effective January 1, with a separate supply-arrangement filing due within 60 days of the December 16 order. This is distinct from Ohio's broader data-center tax legislation. The order seeks to allocate grid upgrade costs to data centers rather than other customers; actual tariff filings and implementation remain to be checked.",
         "tickers": [
-          "XOP",
-          "XLE",
-          "USO"
+          "FE"
         ],
         "sectors": [
-          "Oil",
-          "Energy equities"
+          "Power grid",
+          "AI infrastructure",
+          "Utilities"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "confirmed",
         "observations": [
           {
-            "label": "WTI and Brent previous session",
-            "value": "+5.91% / +7.13%"
+            "label": "Ordered tariff effective date",
+            "value": "January 1, 2027"
           },
           {
-            "label": "XOP December 31 close",
-            "value": "$165.96 (+0.67%)"
+            "label": "Supply-arrangement application",
+            "value": "Within 60 days of December 16 order"
           },
           {
-            "label": "XLE December 31 close",
-            "value": "$62.74 (+0.11%)"
+            "label": "Regulatory docket",
+            "value": "26-697-EL-ATA"
           }
         ],
-        "key_finding": "Monitor whether energy shares confirm crude strength when markets reopen January 4; a single session does not establish sustained rotation or incremental supply loss.",
+        "key_finding": "Watch the filed tariff, supply arrangement proposal, project commitments and customer cost allocations; the order does not establish a utility earnings uplift or cancelled projects.",
         "sources": [
           {
-            "title": "StockAnalysis XOP history",
-            "url": "https://stockanalysis.com/etf/xop/history/"
+            "title": "PUCO December 16 order announcement",
+            "url": "https://puco.ohio.gov/news/firstenergy-data-center-tariffs"
           },
           {
-            "title": "StockAnalysis XLE history",
-            "url": "https://stockanalysis.com/etf/xle/history/"
-          },
-          {
-            "title": "AP market overview",
-            "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
-          },
-          {
-            "title": "Reuters EIA inventory report",
-            "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/amp/"
+            "title": "WCPO reporting",
+            "url": "https://www.wcpo.com/news/local-news/ohio-orders-firstenergy-to-separate-data-center-costs-from-other-customers"
           }
         ],
         "status": "new",
