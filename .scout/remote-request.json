@@ -1,63 +1,71 @@
 {
-  "base": "5f65109b07978d693faa850aca4f35e164c685e9",
+  "base": "2a508fb369fde7f091d0ba8221f13d13d5795544",
   "sweep": {
-    "slot": "2027-01-01T13:30:00-05:00",
+    "slot": "2027-01-01T14:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T13:33:29-05:00",
-    "completed_at": "2027-01-01T13:34:19-05:00",
+    "started_at": "2027-01-01T14:31:40-05:00",
+    "completed_at": "2027-01-01T14:32:33-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters January 1 export control coverage and earlier Korea exports; legal status and retaliation remain watch points, no new verified chip catalyst.",
-      "software_networking": "Reviewed Jan 1 CBS, Cloud Security Alliance and Hacker News security coverage; Foxit and Zapier already reported; no newly established public issuer revenue impact.",
-      "power_grid": "Reviewed PJM Dec 22 auction shortfall, Ohio PUCO tariff effective Jan 1 and Duke utility combination; Xcel already covered. No new material capital award.",
-      "healthcare": "Reviewed Jan 1 FDA approval tracker and company release list; no new material approval verified; tracker lag noted.",
-      "international": "Reviewed Jan 1 Reuters rupee, AP yen and holiday markets, RBI reserves previously covered.",
-      "oil_shipping": "Reviewed Jan 1 Gulf News UKMTO seven-day transit count, MARAD advisories, marine risk briefing, FT diplomatic meeting, EIA inventory and STEO, Baker Hughes 614, IEA December, OPEC December secondary report and CFTC Dec 28 positioning release. No fresh confirmed cargo-volume loss, refinery/pipeline/SPR or insurance change verified; December 31 WTI/Brent and energy equities are previous close.",
-      "macro_markets": "Reviewed AP holiday closure and previous prices, Treasury auction schedule and December 31 yields, Monday reopening; no new US trading session."
+      "semiconductors_ai": "Reuters/AP chip export restrictions already tracked; ETNews and ChosunBiz report uncertainty on Korean China fab permit renewals, no definitive renewal outcome verified.",
+      "software_networking": "Reviewed Proofpoint/Varonis acquisition release dated Dec 28 and recent cyber reports; no fresh material confirmation beyond earlier sweep.",
+      "power_grid": "Checked Xcel SEC disclosure, Reuters, PJM forecast coverage and NRG power project reporting; no new Xcel development.",
+      "healthcare": "Checked FDA novel approvals and Dec 30 clinical catalyst ledger; no newly verified material approval.",
+      "international": "Reuters India rupee close and AP global holiday overview checked; reserve and swap findings already covered.",
+      "oil_shipping": "Reviewed UKMTO-related Gulf News and IMO incident updates, marine war risk reporting, EIA Dec 30 inventories/refinery/export data, WSJ SPR/API/IEA context, OPEC quota coverage, prior rig count and ETF versus futures closes; no new verified physical-flow change; current CFTC, freight, pipeline and insurance series not independently verified.",
+      "macro_markets": "Reviewed WSJ year-end Treasury yields, Treasury rate pages, Reuters dollar/India report and AP holiday market overview; final reported yields elevated, US markets closed."
     },
     "items": [
       {
-        "id": "scout-20270101-1330-hormuz-weekly-transits",
-        "observed_at": "2027-01-01T13:34:19-05:00",
-        "title": "Hormuz seven-day vessel count remains about 75% below pre-conflict levels",
-        "summary": "Gulf News reported January 1 that UKMTO corroborated 217 vessel transits in seven days, including 125 outbound and 92 inbound; US NCAGS reported 262 facilitated transits, about 80% corroborated by tracking or reporting. These are different measures, not additive. The shorter observation window adds context to the previously reported March–December average; it does not establish oil cargo volumes or a sustained recovery.",
+        "id": "scout-20270101-1430-oil-equity-divergence",
+        "observed_at": "2027-01-01T14:32:33-05:00",
+        "title": "Energy equities lag December 31 crude price surge",
+        "summary": "December 31 WTI and Brent rose 5.91% and 7.13%, respectively, while XOP closed at $165.96 (+0.67%) and XLE at $62.74 (+0.11%). The preceding EIA release showed a roughly five-million-barrel commercial crude stock build. The equity response was muted despite the geopolitical oil rally; holiday liquidity and differing trading hours limit interpretation.",
         "tickers": [
-          "USO",
+          "XOP",
           "XLE",
-          "XOP"
+          "USO"
         ],
         "sectors": [
           "Oil",
-          "Shipping"
+          "Energy equities"
         ],
-        "evidence_grade": "single-source",
+        "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Corroborated transits over seven days",
-            "value": "217 (125 outbound, 92 inbound)"
+            "label": "WTI and Brent previous session",
+            "value": "+5.91% / +7.13%"
           },
           {
-            "label": "Reported decline versus pre-conflict",
-            "value": "Approximately 75%"
+            "label": "XOP December 31 close",
+            "value": "$165.96 (+0.67%)"
           },
           {
-            "label": "NCAGS facilitated transits",
-            "value": "262 (approximately 80% corroborated)"
+            "label": "XLE December 31 close",
+            "value": "$62.74 (+0.11%)"
           }
         ],
-        "key_finding": "Watch next weekly traffic counts, independently measured cargo volumes, freight and insurance costs. Different tracking methods and periods prevent a direct inference of restored crude exports.",
+        "key_finding": "Monitor whether energy shares confirm crude strength when markets reopen January 4; a single session does not establish sustained rotation or incremental supply loss.",
         "sources": [
           {
-            "title": "Gulf News January 1 report",
-            "url": "https://gulfnews.com/world/mena/strait-of-hormuz-shipping-traffic-remains-75-below-pre-conflict-levels-1.500802656"
+            "title": "StockAnalysis XOP history",
+            "url": "https://stockanalysis.com/etf/xop/history/"
           },
           {
-            "title": "MARAD active advisories (risk context)",
-            "url": "https://www.maritime.dot.gov/msci-advisories?page=0"
+            "title": "StockAnalysis XLE history",
+            "url": "https://stockanalysis.com/etf/xle/history/"
+          },
+          {
+            "title": "AP market overview",
+            "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
+          },
+          {
+            "title": "Reuters EIA inventory report",
+            "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/amp/"
           }
         ],
-        "status": "updated",
-        "supersedes": "scout-20270101-1230-hormuz-transit-baseline"
+        "status": "new",
+        "supersedes": null
       }
     ]
   }
