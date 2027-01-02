@@ -1,8 +1,56 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-02T09:32:46-05:00",
-  "as_of_et": "January 02, 2027 at 09:32 AM UTC-05:00",
+  "generated_at": "2027-01-02T10:30:29-05:00",
+  "as_of_et": "January 02, 2027 at 10:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270102-1030-oman-tanker-warning",
+      "observed_at": "2027-01-02T10:30:29-05:00",
+      "title": "UKMTO reports tanker struck in Gulf of Oman",
+      "summary": "UK Maritime Trade Operations issued warning 004-27 on January 2 after a tanker master reported the vessel was struck in the Gulf of Oman. Crew were reported safe, but damage and environmental impact had not been assessed. This is a distinct reported vessel incident beyond earlier port restrictions. Secondary reporting cites the same warning; independent confirmation and incremental lost cargo volumes remain unavailable.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping",
+        "Macro"
+      ],
+      "evidence_grade": "single-source",
+      "observations": [
+        {
+          "label": "Maritime warning",
+          "value": "UKMTO 004-27; vessel master report; crew reported safe"
+        },
+        {
+          "label": "Physical impact",
+          "value": "Damage and environmental impact not assessed; net export loss unquantified"
+        },
+        {
+          "label": "Market baseline",
+          "value": "US cash markets closed; no new trading-session confirmation"
+        }
+      ],
+      "key_finding": "Reported direct vessel impact adds to operational shipping risk. Monitor official incident updates, actual departures, freight and insurance assessments, and Sunday futures reopening; safe passage and resumed cargo movements would weaken the signal.",
+      "sources": [
+        {
+          "title": "UKMTO warning 004-27",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_warning_004_27.pdf"
+        },
+        {
+          "title": "Dawn reporting the same UKMTO warning",
+          "url": "https://www.dawn.com/news/2055561"
+        },
+        {
+          "title": "Maritime Security Map citing UKMTO",
+          "url": "https://security.myseatime.app/incidents/b2d778c720/"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20270102-0930-iraq-export-halt"
+    },
     {
       "id": "scout-20270102-0930-iraq-export-halt",
       "observed_at": "2027-01-02T09:32:46-05:00",
@@ -196,58 +244,8 @@
       ],
       "status": "updated",
       "supersedes": "scout-20270101-1930-iran-renewed-hostilities"
-    },
-    {
-      "id": "scout-20270101-2030-india-fx-swap",
-      "observed_at": "2027-01-01T20:34:41-05:00",
-      "title": "India reports $166.9 billion of provisional foreign-exchange inflows under swap facility",
-      "summary": "The Reserve Bank of India reported January 1 that cumulative eligible foreign-exchange inflows under its special swap facility reached $166.883 billion through December 31, mostly nonresident deposits. Reuters reported the rupee nevertheless closed January 1 at 93.55 per dollar, down 0.1%, amid oil and dollar pressure. The inflows are provisional, not equivalent to an increase in usable reserves.",
-      "tickers": [
-        "FLIN",
-        "INDA"
-      ],
-      "sectors": [
-        "International",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Provisional cumulative eligible inflows",
-          "value": "$166.883 billion through December 31"
-        },
-        {
-          "label": "Nonresident deposits",
-          "value": "$132.980 billion"
-        },
-        {
-          "label": "January 1 rupee close",
-          "value": "93.55 per USD, down 0.1% (Reuters)"
-        }
-      ],
-      "key_finding": "Monitor final reporting after January 15, reserve levels, oil import costs and portfolio flows; the facility provides evidence of policy support but does not guarantee currency stability.",
-      "sources": [
-        {
-          "title": "RBI January 1 provisional release",
-          "url": "https://rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
-        },
-        {
-          "title": "Reuters swap facility reporting",
-          "url": "https://ca.marketscreener.com/news/india-rbi-receives-166-88-billion-under-concessional-forex-swap-schemes-ce7959d9dc8afe27"
-        },
-        {
-          "title": "Reuters rupee closing report",
-          "url": "https://www.brecorder.com/news/amp/40456342"
-        },
-        {
-          "title": "Akashvani report on RBI release",
-          "url": "https://newsonair.gov.in/rbi-reports-166-88-billion-forex-inflows-under-special-swap-facility/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-02T09:32:46-05:00",
+  "last_checked_at": "2027-01-02T10:30:29-05:00",
   "last_check_status": "new_findings"
 }
