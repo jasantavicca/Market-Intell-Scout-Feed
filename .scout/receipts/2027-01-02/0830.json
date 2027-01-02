@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2027-01-02T08:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "2047ddce0ea947b0870140abddd104d2",
+  "started_at": "2027-01-02T08:30:02-05:00",
+  "completed_at": "2027-01-02T08:30:24-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "231f5d76363195dc466cec526c44906b5b70f342",
+  "feed_blob_sha": "eb6dc5207d636196821d05e49f06b82aef7d5af1",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270102-0830-gulf-port-operations",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/",
+      "final_url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

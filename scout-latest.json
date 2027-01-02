@@ -1,8 +1,57 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-02T07:35:06-05:00",
-  "as_of_et": "January 02, 2027 at 07:35 AM UTC-05:00",
+  "generated_at": "2027-01-02T08:30:24-05:00",
+  "as_of_et": "January 02, 2027 at 08:30 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270102-0830-gulf-port-operations",
+      "observed_at": "2027-01-02T08:30:24-05:00",
+      "title": "QatarEnergy suspends port operations as Gulf energy export disruption widens",
+      "summary": "Reuters reported January 2 that major Gulf ports ordered vessels to leave. The National separately reported QatarEnergy's suspension of operations at its two ports until further notice, citing the company's statement. This is more concrete operational disruption than the previously reported suspension of US transit support. Actual incremental export losses and duration remain unquantified.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping",
+        "Natural gas",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Port operations",
+          "value": "QatarEnergy reports suspension until further notice on January 2"
+        },
+        {
+          "label": "Physical flows",
+          "value": "Port departures reported; incremental net export loss not quantified"
+        },
+        {
+          "label": "Market baseline",
+          "value": "US markets closed; no new session price confirmation"
+        }
+      ],
+      "key_finding": "Monitor confirmed cargo loading and departures, restoration of port services, independently measured export volumes and Sunday futures reopening; resumed operations would weaken the signal.",
+      "sources": [
+        {
+          "title": "The National reporting QatarEnergy statement",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/"
+        },
+        {
+          "title": "Reuters port operations reporting",
+          "url": "https://new.streetinsider.com/Reuters/Middle%2BEast%2Bports%2Border%2Bvessels%2Bto%2Bleave%2Bafter%2BIran%2Bthreats/27532085.html"
+        },
+        {
+          "title": "Iran International regional reporting",
+          "url": "https://www.iranintl.com/en/202701021584"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20270102-0730-hormuz-support-suspended"
+    },
     {
       "id": "scout-20270102-0730-chip-export-law",
       "observed_at": "2027-01-02T07:35:06-05:00",
@@ -196,51 +245,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1830-oil-bypass-flows",
-      "observed_at": "2027-01-01T18:32:49-05:00",
-      "title": "Hormuz bypass shipments more than doubled, cushioning disruption",
-      "summary": "EIA reported December 30 that crude shipments from three alternative outlets averaged about 5.5 million barrels per day in March–November 2026 versus 2.4 million in 2025, including some domestic shipments. January 1 regional reporting also describes higher bypass flows, with a different measurement period and estimate. This is evidence of adaptation, not full restoration of regional exports or new production.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "EIA/Vortexa March–November 2026",
-          "value": "5.5 million barrels/day"
-        },
-        {
-          "label": "2025 baseline",
-          "value": "2.4 million barrels/day"
-        },
-        {
-          "label": "Regional report January 1",
-          "value": "About 5.1 million barrels/day in 2026; different measurement"
-        }
-      ],
-      "key_finding": "Monitor independently measured cargo volumes, actual utilization of bypass capacity and overall regional export balances; higher bypass traffic partially offsets Hormuz disruption but does not quantify remaining net losses.",
-      "sources": [
-        {
-          "title": "EIA December 30 analysis",
-          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
-        },
-        {
-          "title": "Gulf News January 1 regional analysis",
-          "url": "https://gulfnews.com/business/energy/resolve-readiness-resilience-how-gulf-oil-producers-are-reducing-reliance-on-hormuz-1.500801188"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-02T07:35:06-05:00",
+  "last_checked_at": "2027-01-02T08:30:24-05:00",
   "last_check_status": "new_findings"
 }
