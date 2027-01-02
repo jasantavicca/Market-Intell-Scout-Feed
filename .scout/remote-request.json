@@ -1,70 +1,26 @@
 {
-  "base": "faedeeee37fdaa56ca5b4686a3f57fef24534b9f",
+  "base": "231f5d76363195dc466cec526c44906b5b70f342",
   "sweep": {
-    "slot": "2027-01-02T07:30:00-05:00",
+    "slot": "2027-01-02T08:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-02T07:34:30-05:00",
-    "completed_at": "2027-01-02T07:35:06-05:00",
+    "started_at": "2027-01-02T08:30:02-05:00",
+    "completed_at": "2027-01-02T08:30:24-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed January 2 Reuters enactment of chip export legislation and AP background, plus Korean China-fab permit uncertainty.",
-      "software_networking": "Reviewed January 1-2 iOS vulnerability reporting, CISA HaloPSA deadline reporting and CSA briefing; no fresh quantified listed-company impact established.",
-      "power_grid": "Reviewed January 1 data-center power briefing and PJM capacity shortfall coverage; no new material grid change verified.",
-      "healthcare": "Checked FDA 2026 novel approvals and January 2 life-sciences news; no fresh material approval or trial result corroborated.",
-      "international": "Reviewed AP holiday global markets and WSJ next-week Asian and European economic calendar; no new cash-session pricing.",
-      "oil_shipping": "Reviewed Bloomberg, WSJ and Lloyd's List on Hormuz transit support, port loading and shipping pauses; checked UKMTO advisory discovery, rig count, prior EIA stocks, SPR, bypass flows, crude and energy-equity baseline; searched MARAD/Red Sea, freight, refinery, OFAC, CFTC, OPEC and IEA indicators; no new quantified net supply loss or independently verified secondary indicator.",
-      "macro_markets": "Reviewed Reuters December 31 Treasury and dollar reporting, AP holiday market overview and next-week jobs calendar; no new US cash-session prices."
+      "semiconductors_ai": "Reviewed January 2 Reuters chip export law reporting; enactment already in current feed, no incremental licensing decision verified.",
+      "software_networking": "Checked January 1 CISA HaloPSA exploitation/patch deadline reporting; no new listed-company financial impact verified.",
+      "power_grid": "Reviewed January 1 PSE&G transmission agreement filing reporting, Ohio HB176, and existing PJM capacity shortfall; no independently corroborated new material change.",
+      "healthcare": "Checked January 1 FDA approvals index and January 2 life sciences reporting; no new material January 2 approval or trial result corroborated.",
+      "international": "Reviewed AP holiday global market overview, Thailand energy exposure reporting and January 4–8 economic calendar; no new cash-session prices.",
+      "oil_shipping": "Reviewed Reuters port departures, QatarEnergy statement as reported by The National, UKMTO advisories 002-27 and 003-27, active MARAD Gulf and Red Sea advisories, EIA December 30 stocks and SPR, prior API/refinery and rig data, prior crude settlement and energy-equity baseline. Searched freight, OFAC, CFTC, IEA and OPEC; no fresh verified net volume or secondary indicator.",
+      "macro_markets": "Reviewed AP December 31 baseline, January 2 market closure and next-week employment/ISM calendar; US cash and futures markets closed."
     },
     "items": [
       {
-        "id": "scout-20270102-0730-chip-export-law",
-        "observed_at": "2027-01-02T07:35:06-05:00",
-        "title": "US chip export-control bill becomes law, raising China sales uncertainty",
-        "summary": "Reuters reported January 2 that the Export Controls Modernization Act became law without presidential signature after the January 1 deadline. It strengthens chip tracking and restrictions on advanced chips and chipmaking equipment. AP previously documented the bill's safeguards and limits. Actual licensing decisions, implementation timing and incremental company revenue effects remain uncertain.",
-        "tickers": [
-          "NVDA",
-          "AMD",
-          "AVGO",
-          "ASML"
-        ],
-        "sectors": [
-          "Semiconductors",
-          "AI"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Legislative milestone",
-            "value": "Enactment reported January 2, 2027"
-          },
-          {
-            "label": "Market reaction",
-            "value": "US cash markets closed for weekend"
-          }
-        ],
-        "key_finding": "Watch implementing rules, license decisions, company disclosures and China's response; enactment is distinct from prior expectations, but no new revenue loss is quantified.",
-        "sources": [
-          {
-            "title": "Reuters January 2 enactment report",
-            "url": "https://www.marketscreener.com/news/us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal-ce7959d9df81f425"
-          },
-          {
-            "title": "AP legislative background",
-            "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
-          },
-          {
-            "title": "Trade law analysis",
-            "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270102-0730-hormuz-support-suspended",
-        "observed_at": "2027-01-02T07:35:06-05:00",
-        "title": "US transit support reportedly suspended as Hormuz shipping risk intensifies",
-        "summary": "Bloomberg and the Wall Street Journal independently reported January 2 that US military guidance or security support for Hormuz transits was suspended after renewed hostilities. Lloyd's List reported maritime consultants halted vessels under their care. Bloomberg also reported loading interruptions at some ports. The duration, breadth and incremental physical supply loss are not yet quantified.",
+        "id": "scout-20270102-0830-gulf-port-operations",
+        "observed_at": "2027-01-02T08:30:24-05:00",
+        "title": "QatarEnergy suspends port operations as Gulf energy export disruption widens",
+        "summary": "Reuters reported January 2 that major Gulf ports ordered vessels to leave. The National separately reported QatarEnergy's suspension of operations at its two ports until further notice, citing the company's statement. This is more concrete operational disruption than the previously reported suspension of US transit support. Actual incremental export losses and duration remain unquantified.",
         "tickers": [
           "USO",
           "XLE",
@@ -73,44 +29,41 @@
         "sectors": [
           "Oil",
           "Shipping",
+          "Natural gas",
           "Macro"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Transit support",
-            "value": "Reported suspended January 2; no resumption date"
+            "label": "Port operations",
+            "value": "QatarEnergy reports suspension until further notice on January 2"
           },
           {
             "label": "Physical flows",
-            "value": "Some shipping and loading interruptions reported; net volume unverified"
+            "value": "Port departures reported; incremental net export loss not quantified"
           },
           {
-            "label": "Prior settlement",
-            "value": "December 31 WTI $80.87; Brent $90.33; not live quotes"
+            "label": "Market baseline",
+            "value": "US markets closed; no new session price confirmation"
           }
         ],
-        "key_finding": "A more direct operational risk than yesterday's escalation alone; monitor verified tanker departures, terminal loading, insurance, alternative routes and Sunday futures reopening. Resumption of guidance and cargo movements would weaken the signal.",
+        "key_finding": "Monitor confirmed cargo loading and departures, restoration of port services, independently measured export volumes and Sunday futures reopening; resumed operations would weaken the signal.",
         "sources": [
           {
-            "title": "Lloyd's List maritime reporting",
-            "url": "https://www.lloydslist.com/LL1159726/US-suspends-Hormuz-transit-support-as-Iran-threatens-Gulf-oil-terminals"
+            "title": "The National reporting QatarEnergy statement",
+            "url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/"
           },
           {
-            "title": "Bloomberg via Business Standard",
-            "url": "https://www.business-standard.com/world-news/us-suspends-transit-support-for-strait-of-hormuz-as-iran-strikes-resume-127010200426_1.html"
+            "title": "Reuters port operations reporting",
+            "url": "https://new.streetinsider.com/Reuters/Middle%2BEast%2Bports%2Border%2Bvessels%2Bto%2Bleave%2Bafter%2BIran%2Bthreats/27532085.html"
           },
           {
-            "title": "Wall Street Journal independent reporting",
-            "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-navy-suspends-guidance-for-tankers-crossing-hormuz-XKtFk8H7x6XE9nAPQaqQ"
-          },
-          {
-            "title": "Reuters relaying Bloomberg",
-            "url": "https://www.investing.com/news/world-news/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports-5109738"
+            "title": "Iran International regional reporting",
+            "url": "https://www.iranintl.com/en/202701021584"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20270101-1930-iran-renewed-hostilities"
+        "supersedes": "scout-20270102-0730-hormuz-support-suspended"
       }
     ]
   }
