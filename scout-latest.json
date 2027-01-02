@@ -1,8 +1,57 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-02T08:30:24-05:00",
-  "as_of_et": "January 02, 2027 at 08:30 AM UTC-05:00",
+  "generated_at": "2027-01-02T09:32:46-05:00",
+  "as_of_et": "January 02, 2027 at 09:32 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270102-0930-iraq-export-halt",
+      "observed_at": "2027-01-02T09:32:46-05:00",
+      "title": "Reported southern Iraqi oil export halt widens Gulf disruption",
+      "summary": "Reuters reported January 2 that four sources said exports from all southern Iraqi terminals had stopped. The Wall Street Journal independently reported suspended oil transfers near Iraq's largest export hubs and vessel departure instructions in Oman and the UAE. These reports broaden the disruption beyond Qatar's port suspension; duration and incremental lost cargo volumes remain unverified.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping",
+        "Natural gas",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Iraqi exports",
+          "value": "All southern terminal exports reportedly halted; no ministry confirmation"
+        },
+        {
+          "label": "Alternative outlets",
+          "value": "Vessel departure orders reported in Oman and UAE; no quantified export loss"
+        },
+        {
+          "label": "Market baseline",
+          "value": "US markets closed; no new price confirmation"
+        }
+      ],
+      "key_finding": "Risk is spreading to additional export hubs, including routes that can bypass Hormuz. Monitor independently measured cargo flows, official operator confirmations and resumption of loading; restoration would weaken the signal.",
+      "sources": [
+        {
+          "title": "Reuters reporting on Iraqi exports",
+          "url": "https://www.streetinsider.com/Reuters/Middle%2BEast%2Bports%2Border%2Bvessels%2Bto%2Bleave%2Bafter%2BIran%2Bthreats/27532085.html"
+        },
+        {
+          "title": "Wall Street Journal independent reporting",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-bans-oil-transhipments-omani-and-emirati-ports-ask-tankers-to-leave-hormuz-area-c24fsjpJHNjvCT5u7zvi"
+        },
+        {
+          "title": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20270102-0830-gulf-port-operations"
+    },
     {
       "id": "scout-20270102-0830-gulf-port-operations",
       "observed_at": "2027-01-02T08:30:24-05:00",
@@ -197,56 +246,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1930-iran-renewed-hostilities",
-      "observed_at": "2027-01-01T19:34:08-05:00",
-      "title": "US and Israel renew strikes on Iran; oil supply risk rises before markets reopen",
-      "summary": "AP and Reuters report renewed US and Israeli strikes on Iran on January 1 US time, with Iran reporting retaliation. This is a material escalation beyond Thursday's reports of possible action. US markets are closed for New Year's Day, so no new cash-session price confirmation is available. Additional physical oil supply losses and the scope of the escalation remain unverified.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Shipping",
-        "Macro"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Development",
-          "value": "Renewed hostilities reported January 1 US time"
-        },
-        {
-          "label": "Market baseline",
-          "value": "December 31 WTI $80.87; Brent $90.33; not new quotes"
-        },
-        {
-          "label": "Physical oil flows",
-          "value": "Incremental losses not verified"
-        }
-      ],
-      "key_finding": "Monitor shipping advisories, actual cargo departures, export terminal operations, insurance and freight costs, and crude futures reopening; escalation is a leading risk signal rather than proof of additional supply loss.",
-      "sources": [
-        {
-          "title": "Associated Press reporting",
-          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
-        },
-        {
-          "title": "Reuters reporting",
-          "url": "https://www.streetinsider.com/Reuters/Blasts%2Bhit%2Bacross%2BIran%2Bin%2Bapparent%2Bresumption%2Bof%2BUS%2Bstrikes/27532022.html"
-        },
-        {
-          "title": "Yahoo Finance market disruption reporting",
-          "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-02T08:30:24-05:00",
+  "last_checked_at": "2027-01-02T09:32:46-05:00",
   "last_check_status": "new_findings"
 }

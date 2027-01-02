@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "slot": "2027-01-02T09:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "1c17582440f042b9813afa9d3c203eff",
+  "started_at": "2027-01-02T09:32:00-05:00",
+  "completed_at": "2027-01-02T09:32:46-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "703b4086c1abde31d656c6526cd8930bbea7eeeb",
+  "feed_blob_sha": "5a87de60315b129d7eaea110814b3067a58fa282",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270102-0930-iraq-export-halt",
+      "url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats",
+      "final_url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 401"
+      ]
+    }
+  ]
+}
