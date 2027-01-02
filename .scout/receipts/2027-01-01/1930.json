@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T19:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "be6ed54c6a154238874bd96d5f649902",
+  "started_at": "2027-01-01T19:33:42-05:00",
+  "completed_at": "2027-01-01T19:34:08-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "145d25c527c487d5dbbc2d88ecfecbb0ee3c7404",
+  "feed_blob_sha": "d8150db2fd9993e32dcd9be5b0798b53c3291ba7",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-1930-iran-renewed-hostilities",
+      "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+      "final_url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    }
+  ]
+}

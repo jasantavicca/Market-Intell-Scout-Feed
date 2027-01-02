@@ -1,8 +1,56 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T18:32:49-05:00",
-  "as_of_et": "January 01, 2027 at 06:32 PM UTC-05:00",
+  "generated_at": "2027-01-01T19:34:08-05:00",
+  "as_of_et": "January 01, 2027 at 07:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-1930-iran-renewed-hostilities",
+      "observed_at": "2027-01-01T19:34:08-05:00",
+      "title": "US and Israel renew strikes on Iran; oil supply risk rises before markets reopen",
+      "summary": "AP and Reuters report renewed US and Israeli strikes on Iran on January 1 US time, with Iran reporting retaliation. This is a material escalation beyond Thursday's reports of possible action. US markets are closed for New Year's Day, so no new cash-session price confirmation is available. Additional physical oil supply losses and the scope of the escalation remain unverified.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Development",
+          "value": "Renewed hostilities reported January 1 US time"
+        },
+        {
+          "label": "Market baseline",
+          "value": "December 31 WTI $80.87; Brent $90.33; not new quotes"
+        },
+        {
+          "label": "Physical oil flows",
+          "value": "Incremental losses not verified"
+        }
+      ],
+      "key_finding": "Monitor shipping advisories, actual cargo departures, export terminal operations, insurance and freight costs, and crude futures reopening; escalation is a leading risk signal rather than proof of additional supply loss.",
+      "sources": [
+        {
+          "title": "Associated Press reporting",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
+        },
+        {
+          "title": "Reuters reporting",
+          "url": "https://www.streetinsider.com/Reuters/Blasts%2Bhit%2Bacross%2BIran%2Bin%2Bapparent%2Bresumption%2Bof%2BUS%2Bstrikes/27532022.html"
+        },
+        {
+          "title": "Yahoo Finance market disruption reporting",
+          "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1830-oil-bypass-flows",
       "observed_at": "2027-01-01T18:32:49-05:00",
@@ -187,50 +235,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1530-ohio-firstenergy-tariff",
-      "observed_at": "2027-01-01T15:33:19-05:00",
-      "title": "Ohio FirstEnergy data-center tariff order takes effect January 1",
-      "summary": "Ohio's utility regulator ordered FirstEnergy Ohio to establish a separate data-center customer class and file updated tariffs effective January 1, with a separate supply-arrangement filing due within 60 days of the December 16 order. This is distinct from Ohio's broader data-center tax legislation. The order seeks to allocate grid upgrade costs to data centers rather than other customers; actual tariff filings and implementation remain to be checked.",
-      "tickers": [
-        "FE"
-      ],
-      "sectors": [
-        "Power grid",
-        "AI infrastructure",
-        "Utilities"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "Ordered tariff effective date",
-          "value": "January 1, 2027"
-        },
-        {
-          "label": "Supply-arrangement application",
-          "value": "Within 60 days of December 16 order"
-        },
-        {
-          "label": "Regulatory docket",
-          "value": "26-697-EL-ATA"
-        }
-      ],
-      "key_finding": "Watch the filed tariff, supply arrangement proposal, project commitments and customer cost allocations; the order does not establish a utility earnings uplift or cancelled projects.",
-      "sources": [
-        {
-          "title": "PUCO December 16 order announcement",
-          "url": "https://puco.ohio.gov/news/firstenergy-data-center-tariffs"
-        },
-        {
-          "title": "WCPO reporting",
-          "url": "https://www.wcpo.com/news/local-news/ohio-orders-firstenergy-to-separate-data-center-costs-from-other-customers"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T18:32:49-05:00",
+  "last_checked_at": "2027-01-01T19:34:08-05:00",
   "last_check_status": "new_findings"
 }
