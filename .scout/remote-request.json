@@ -1,64 +1,66 @@
 {
-  "base": "145d25c527c487d5dbbc2d88ecfecbb0ee3c7404",
+  "base": "b2320b7d090a6efc7b3f286f444c3b8f54c11a98",
   "sweep": {
-    "slot": "2027-01-01T19:30:00-05:00",
+    "slot": "2027-01-01T20:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T19:33:42-05:00",
-    "completed_at": "2027-01-01T19:34:08-05:00",
+    "started_at": "2027-01-01T20:34:16-05:00",
+    "completed_at": "2027-01-01T20:34:41-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed Reuters January 1 chip export legislation and Korea permit uncertainty; official implementation timing not established.",
-      "software_networking": "Reviewed January 1 security headlines and prior Datadog/Foxit findings; no additional material listed-company catalyst verified.",
-      "power_grid": "Reviewed PUCO FirstEnergy tariff and refined copper duty; previously covered.",
-      "healthcare": "Checked FDA novel and notable approval lists and January 1 issuer news; no new material approval verified.",
-      "international": "Reviewed AP market holiday and Reuters BYD December deliveries; markets reopen Monday; no new international market price confirmation.",
-      "oil_shipping": "Reviewed AP and Reuters renewed Iran hostilities, MARAD Hormuz and Red Sea active advisories, UKMTO tanker report, prior EIA bypass and SPR reports, prior crude and XLE/XOP settlements; searched freight, OFAC, refinery, pipeline, IEA/OPEC/CFTC and rig indicators, no new independently verified physical supply-loss estimate or fresh secondary figures.",
-      "macro_markets": "Reviewed AP holiday market report, prior December 31 yields and crude settlements, and January calendar; no fresh US cash-session prices."
+      "semiconductors_ai": "Reviewed Reuters January 1 chip export restrictions and legal analysis; no additional verified implementation update.",
+      "software_networking": "Reviewed Cloud Security Alliance January 1 briefing and ZeroTier advisory, including previously covered Foxit; no fresh material listed-company catalyst established.",
+      "power_grid": "Reviewed January 1 Duke Carolinas combination and AI utility demand reporting; prior Ohio tariff finding not repeated.",
+      "healthcare": "Reviewed FDA 2026 novel approval list and searched December 31–January 1 drug approval news; no fresh material approval verified.",
+      "international": "Reviewed RBI January 1 provisional foreign exchange swap data, Reuters rupee closing report and AP holiday market coverage.",
+      "oil_shipping": "Reviewed AP Iran escalation, UKMTO warning discovery, maritime trade and tanker reports, Iranian claims, prior EIA SPR and bypass flows, crude settlements; searched MARAD, Red Sea, freight, refinery, rig, IEA/OPEC/CFTC indicators; no quantified additional physical supply loss or new reliable secondary data established.",
+      "macro_markets": "Reviewed AP holiday market coverage and Reuters India FX report, previous oil settlements; no new US cash-session prices."
     },
     "items": [
       {
-        "id": "scout-20270101-1930-iran-renewed-hostilities",
-        "observed_at": "2027-01-01T19:34:08-05:00",
-        "title": "US and Israel renew strikes on Iran; oil supply risk rises before markets reopen",
-        "summary": "AP and Reuters report renewed US and Israeli strikes on Iran on January 1 US time, with Iran reporting retaliation. This is a material escalation beyond Thursday's reports of possible action. US markets are closed for New Year's Day, so no new cash-session price confirmation is available. Additional physical oil supply losses and the scope of the escalation remain unverified.",
+        "id": "scout-20270101-2030-india-fx-swap",
+        "observed_at": "2027-01-01T20:34:41-05:00",
+        "title": "India reports $166.9 billion of provisional foreign-exchange inflows under swap facility",
+        "summary": "The Reserve Bank of India reported January 1 that cumulative eligible foreign-exchange inflows under its special swap facility reached $166.883 billion through December 31, mostly nonresident deposits. Reuters reported the rupee nevertheless closed January 1 at 93.55 per dollar, down 0.1%, amid oil and dollar pressure. The inflows are provisional, not equivalent to an increase in usable reserves.",
         "tickers": [
-          "USO",
-          "XLE",
-          "XOP"
+          "FLIN",
+          "INDA"
         ],
         "sectors": [
-          "Oil",
-          "Shipping",
+          "International",
           "Macro"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Development",
-            "value": "Renewed hostilities reported January 1 US time"
+            "label": "Provisional cumulative eligible inflows",
+            "value": "$166.883 billion through December 31"
           },
           {
-            "label": "Market baseline",
-            "value": "December 31 WTI $80.87; Brent $90.33; not new quotes"
+            "label": "Nonresident deposits",
+            "value": "$132.980 billion"
           },
           {
-            "label": "Physical oil flows",
-            "value": "Incremental losses not verified"
+            "label": "January 1 rupee close",
+            "value": "93.55 per USD, down 0.1% (Reuters)"
           }
         ],
-        "key_finding": "Monitor shipping advisories, actual cargo departures, export terminal operations, insurance and freight costs, and crude futures reopening; escalation is a leading risk signal rather than proof of additional supply loss.",
+        "key_finding": "Monitor final reporting after January 15, reserve levels, oil import costs and portfolio flows; the facility provides evidence of policy support but does not guarantee currency stability.",
         "sources": [
           {
-            "title": "Associated Press reporting",
-            "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
+            "title": "RBI January 1 provisional release",
+            "url": "https://rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
           },
           {
-            "title": "Reuters reporting",
-            "url": "https://www.streetinsider.com/Reuters/Blasts%2Bhit%2Bacross%2BIran%2Bin%2Bapparent%2Bresumption%2Bof%2BUS%2Bstrikes/27532022.html"
+            "title": "Reuters swap facility reporting",
+            "url": "https://ca.marketscreener.com/news/india-rbi-receives-166-88-billion-under-concessional-forex-swap-schemes-ce7959d9dc8afe27"
           },
           {
-            "title": "Yahoo Finance market disruption reporting",
-            "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
+            "title": "Reuters rupee closing report",
+            "url": "https://www.brecorder.com/news/amp/40456342"
+          },
+          {
+            "title": "Akashvani report on RBI release",
+            "url": "https://newsonair.gov.in/rbi-reports-166-88-billion-forex-inflows-under-special-swap-facility/"
           }
         ],
         "status": "new",
