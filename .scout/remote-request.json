@@ -1,26 +1,26 @@
 {
-  "base": "231f5d76363195dc466cec526c44906b5b70f342",
+  "base": "703b4086c1abde31d656c6526cd8930bbea7eeeb",
   "sweep": {
-    "slot": "2027-01-02T08:30:00-05:00",
+    "slot": "2027-01-02T09:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-02T08:30:02-05:00",
-    "completed_at": "2027-01-02T08:30:24-05:00",
+    "started_at": "2027-01-02T09:32:00-05:00",
+    "completed_at": "2027-01-02T09:32:46-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed January 2 Reuters chip export law reporting; enactment already in current feed, no incremental licensing decision verified.",
-      "software_networking": "Checked January 1 CISA HaloPSA exploitation/patch deadline reporting; no new listed-company financial impact verified.",
-      "power_grid": "Reviewed January 1 PSE&G transmission agreement filing reporting, Ohio HB176, and existing PJM capacity shortfall; no independently corroborated new material change.",
-      "healthcare": "Checked January 1 FDA approvals index and January 2 life sciences reporting; no new material January 2 approval or trial result corroborated.",
-      "international": "Reviewed AP holiday global market overview, Thailand energy exposure reporting and January 4–8 economic calendar; no new cash-session prices.",
-      "oil_shipping": "Reviewed Reuters port departures, QatarEnergy statement as reported by The National, UKMTO advisories 002-27 and 003-27, active MARAD Gulf and Red Sea advisories, EIA December 30 stocks and SPR, prior API/refinery and rig data, prior crude settlement and energy-equity baseline. Searched freight, OFAC, CFTC, IEA and OPEC; no fresh verified net volume or secondary indicator.",
-      "macro_markets": "Reviewed AP December 31 baseline, January 2 market closure and next-week employment/ISM calendar; US cash and futures markets closed."
+      "semiconductors_ai": "Reviewed January 2 Reuters enactment coverage; already in feed; no incremental implementation decision verified.",
+      "software_networking": "Reviewed December 30 CISA KEV bulletin and January 2 remediation deadlines; no new listed-company financial impact verified.",
+      "power_grid": "Reviewed December 30 PJM load forecast review and Xcel 8-K, Ohio tariff developments; no new January 2 implementation verified.",
+      "healthcare": "Checked FDA novel approvals and January 2 tracked decision calendar; no new tracked approval verified.",
+      "international": "Reviewed Reuters China yuan year-end report and AP global holiday market overview; no new US or major Asian cash-session prices.",
+      "oil_shipping": "Reviewed Reuters southern Iraq export halt and Oman port instructions, WSJ independent reporting, UKMTO warning, active MARAD Gulf and Red Sea advisories, December 30 inventories and rig context, December 31 crude settlement. Searched tanker freight, insurance, OFAC, CFTC, IEA and OPEC; no fresh independently quantified net loss or secondary indicator verified.",
+      "macro_markets": "Reviewed January 2 Reuters jobs-week outlook and AP holiday close baseline; December jobs report due January 8; no live US cash-session confirmation."
     },
     "items": [
       {
-        "id": "scout-20270102-0830-gulf-port-operations",
-        "observed_at": "2027-01-02T08:30:24-05:00",
-        "title": "QatarEnergy suspends port operations as Gulf energy export disruption widens",
-        "summary": "Reuters reported January 2 that major Gulf ports ordered vessels to leave. The National separately reported QatarEnergy's suspension of operations at its two ports until further notice, citing the company's statement. This is more concrete operational disruption than the previously reported suspension of US transit support. Actual incremental export losses and duration remain unquantified.",
+        "id": "scout-20270102-0930-iraq-export-halt",
+        "observed_at": "2027-01-02T09:32:46-05:00",
+        "title": "Reported southern Iraqi oil export halt widens Gulf disruption",
+        "summary": "Reuters reported January 2 that four sources said exports from all southern Iraqi terminals had stopped. The Wall Street Journal independently reported suspended oil transfers near Iraq's largest export hubs and vessel departure instructions in Oman and the UAE. These reports broaden the disruption beyond Qatar's port suspension; duration and incremental lost cargo volumes remain unverified.",
         "tickers": [
           "USO",
           "XLE",
@@ -35,35 +35,35 @@
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "Port operations",
-            "value": "QatarEnergy reports suspension until further notice on January 2"
+            "label": "Iraqi exports",
+            "value": "All southern terminal exports reportedly halted; no ministry confirmation"
           },
           {
-            "label": "Physical flows",
-            "value": "Port departures reported; incremental net export loss not quantified"
+            "label": "Alternative outlets",
+            "value": "Vessel departure orders reported in Oman and UAE; no quantified export loss"
           },
           {
             "label": "Market baseline",
-            "value": "US markets closed; no new session price confirmation"
+            "value": "US markets closed; no new price confirmation"
           }
         ],
-        "key_finding": "Monitor confirmed cargo loading and departures, restoration of port services, independently measured export volumes and Sunday futures reopening; resumed operations would weaken the signal.",
+        "key_finding": "Risk is spreading to additional export hubs, including routes that can bypass Hormuz. Monitor independently measured cargo flows, official operator confirmations and resumption of loading; restoration would weaken the signal.",
         "sources": [
           {
-            "title": "The National reporting QatarEnergy statement",
-            "url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/"
+            "title": "Reuters reporting on Iraqi exports",
+            "url": "https://www.streetinsider.com/Reuters/Middle%2BEast%2Bports%2Border%2Bvessels%2Bto%2Bleave%2Bafter%2BIran%2Bthreats/27532085.html"
           },
           {
-            "title": "Reuters port operations reporting",
-            "url": "https://new.streetinsider.com/Reuters/Middle%2BEast%2Bports%2Border%2Bvessels%2Bto%2Bleave%2Bafter%2BIran%2Bthreats/27532085.html"
+            "title": "Wall Street Journal independent reporting",
+            "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-bans-oil-transhipments-omani-and-emirati-ports-ask-tankers-to-leave-hormuz-area-c24fsjpJHNjvCT5u7zvi"
           },
           {
-            "title": "Iran International regional reporting",
-            "url": "https://www.iranintl.com/en/202701021584"
+            "title": "Reuters via Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20270102-0730-hormuz-support-suspended"
+        "supersedes": "scout-20270102-0830-gulf-port-operations"
       }
     ]
   }
