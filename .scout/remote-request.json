@@ -1,26 +1,26 @@
 {
-  "base": "463c7db70816d4f5ede9ed4f20aef326d9113869",
+  "base": "145d25c527c487d5dbbc2d88ecfecbb0ee3c7404",
   "sweep": {
-    "slot": "2027-01-01T18:30:00-05:00",
+    "slot": "2027-01-01T19:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-01T18:32:23-05:00",
-    "completed_at": "2027-01-01T18:32:49-05:00",
+    "started_at": "2027-01-01T19:33:42-05:00",
+    "completed_at": "2027-01-01T19:34:08-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Checked Korean memory China equipment permit uncertainty, orbital data centers and copper tariff coverage; no distinct verified new catalyst.",
-      "software_networking": "Reviewed Foxit primary advisory and independent Huntress/eSentire telemetry, and prior Datadog incident.",
-      "power_grid": "Reviewed Duke combination, Ohio tariff and Iowa MidAmerican December 9 proposal; no new approved tariff identified.",
-      "healthcare": "Checked FDA novel and notable approvals lists and January 1 company news; no new material approval identified.",
-      "international": "Checked India benchmarks, rupee and RBI swap disclosures, Japan and global holiday closure coverage.",
-      "oil_shipping": "Checked EIA December 30 bypass pipeline data, Gulf News January 1 report, MARAD active Hormuz/Red Sea advisories, prior crude settlements, SPR/commercial stocks, energy equity divergence and energy release calendar. No newly verified physical loss; current tanker freight, refinery, OFAC, API, rig-count, CFTC, IEA and OPEC changes not independently established in this sweep.",
-      "macro_markets": "Checked US holiday closure, December 31 yields and equity weakness, January 1 crypto coverage and upcoming calendar."
+      "semiconductors_ai": "Reviewed Reuters January 1 chip export legislation and Korea permit uncertainty; official implementation timing not established.",
+      "software_networking": "Reviewed January 1 security headlines and prior Datadog/Foxit findings; no additional material listed-company catalyst verified.",
+      "power_grid": "Reviewed PUCO FirstEnergy tariff and refined copper duty; previously covered.",
+      "healthcare": "Checked FDA novel and notable approval lists and January 1 issuer news; no new material approval verified.",
+      "international": "Reviewed AP market holiday and Reuters BYD December deliveries; markets reopen Monday; no new international market price confirmation.",
+      "oil_shipping": "Reviewed AP and Reuters renewed Iran hostilities, MARAD Hormuz and Red Sea active advisories, UKMTO tanker report, prior EIA bypass and SPR reports, prior crude and XLE/XOP settlements; searched freight, OFAC, refinery, pipeline, IEA/OPEC/CFTC and rig indicators, no new independently verified physical supply-loss estimate or fresh secondary figures.",
+      "macro_markets": "Reviewed AP holiday market report, prior December 31 yields and crude settlements, and January calendar; no fresh US cash-session prices."
     },
     "items": [
       {
-        "id": "scout-20270101-1830-oil-bypass-flows",
-        "observed_at": "2027-01-01T18:32:49-05:00",
-        "title": "Hormuz bypass shipments more than doubled, cushioning disruption",
-        "summary": "EIA reported December 30 that crude shipments from three alternative outlets averaged about 5.5 million barrels per day in March–November 2026 versus 2.4 million in 2025, including some domestic shipments. January 1 regional reporting also describes higher bypass flows, with a different measurement period and estimate. This is evidence of adaptation, not full restoration of regional exports or new production.",
+        "id": "scout-20270101-1930-iran-renewed-hostilities",
+        "observed_at": "2027-01-01T19:34:08-05:00",
+        "title": "US and Israel renew strikes on Iran; oil supply risk rises before markets reopen",
+        "summary": "AP and Reuters report renewed US and Israeli strikes on Iran on January 1 US time, with Iran reporting retaliation. This is a material escalation beyond Thursday's reports of possible action. US markets are closed for New Year's Day, so no new cash-session price confirmation is available. Additional physical oil supply losses and the scope of the escalation remain unverified.",
         "tickers": [
           "USO",
           "XLE",
@@ -28,78 +28,37 @@
         ],
         "sectors": [
           "Oil",
-          "Shipping"
+          "Shipping",
+          "Macro"
         ],
         "evidence_grade": "corroborated",
         "observations": [
           {
-            "label": "EIA/Vortexa March–November 2026",
-            "value": "5.5 million barrels/day"
+            "label": "Development",
+            "value": "Renewed hostilities reported January 1 US time"
           },
           {
-            "label": "2025 baseline",
-            "value": "2.4 million barrels/day"
+            "label": "Market baseline",
+            "value": "December 31 WTI $80.87; Brent $90.33; not new quotes"
           },
           {
-            "label": "Regional report January 1",
-            "value": "About 5.1 million barrels/day in 2026; different measurement"
+            "label": "Physical oil flows",
+            "value": "Incremental losses not verified"
           }
         ],
-        "key_finding": "Monitor independently measured cargo volumes, actual utilization of bypass capacity and overall regional export balances; higher bypass traffic partially offsets Hormuz disruption but does not quantify remaining net losses.",
+        "key_finding": "Monitor shipping advisories, actual cargo departures, export terminal operations, insurance and freight costs, and crude futures reopening; escalation is a leading risk signal rather than proof of additional supply loss.",
         "sources": [
           {
-            "title": "EIA December 30 analysis",
-            "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+            "title": "Associated Press reporting",
+            "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
           },
           {
-            "title": "Gulf News January 1 regional analysis",
-            "url": "https://gulfnews.com/business/energy/resolve-readiness-resilience-how-gulf-oil-producers-are-reducing-reliance-on-hormuz-1.500801188"
-          }
-        ],
-        "status": "new",
-        "supersedes": null
-      },
-      {
-        "id": "scout-20270101-1830-foxit-identity-exposure",
-        "observed_at": "2027-01-01T18:32:49-05:00",
-        "title": "Foxit confirms integration credential exposure; customer remediation required",
-        "summary": "Foxit disclosed December 31 that attackers accessed some customer integration settings and credentials through its Admin Console. Huntress independently reported attempts against 100 Microsoft Entra tenants and successful sign-ins in 75 during its initial investigation. Foxit issued a hotfix but says affected credentials require separate revocation. The overall scope and actual downstream data access remain under investigation.",
-        "tickers": [
-          "MSFT",
-          "HACK"
-        ],
-        "sectors": [
-          "Software",
-          "Cybersecurity"
-        ],
-        "evidence_grade": "corroborated",
-        "observations": [
-          {
-            "label": "Foxit disclosure",
-            "value": "December 31, 2026"
+            "title": "Reuters reporting",
+            "url": "https://www.streetinsider.com/Reuters/Blasts%2Bhit%2Bacross%2BIran%2Bin%2Bapparent%2Bresumption%2Bof%2BUS%2Bstrikes/27532022.html"
           },
           {
-            "label": "Initial Huntress observations",
-            "value": "100 tenants attempted; 75 successful sign-ins"
-          },
-          {
-            "label": "Remediation",
-            "value": "Hotfix issued; customer credential revocation still required"
-          }
-        ],
-        "key_finding": "Monitor affected customer notifications, confirmed downstream impact and identity-security responses; the incident illustrates third-party integration risk but does not establish a Microsoft platform breach or incremental security vendor revenue.",
-        "sources": [
-          {
-            "title": "Foxit security advisory",
-            "url": "https://www.foxit.com/support/security-advisories/"
-          },
-          {
-            "title": "Huntress independent telemetry",
-            "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
-          },
-          {
-            "title": "eSentire independent advisory",
-            "url": "https://www.esentire.com/security-advisories/foxit-application-secrets-used-to-access-microsoft-cloud-environments"
+            "title": "Yahoo Finance market disruption reporting",
+            "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
           }
         ],
         "status": "new",
