@@ -1,8 +1,58 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T19:34:08-05:00",
-  "as_of_et": "January 01, 2027 at 07:34 PM UTC-05:00",
+  "generated_at": "2027-01-01T20:34:41-05:00",
+  "as_of_et": "January 01, 2027 at 08:34 PM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270101-2030-india-fx-swap",
+      "observed_at": "2027-01-01T20:34:41-05:00",
+      "title": "India reports $166.9 billion of provisional foreign-exchange inflows under swap facility",
+      "summary": "The Reserve Bank of India reported January 1 that cumulative eligible foreign-exchange inflows under its special swap facility reached $166.883 billion through December 31, mostly nonresident deposits. Reuters reported the rupee nevertheless closed January 1 at 93.55 per dollar, down 0.1%, amid oil and dollar pressure. The inflows are provisional, not equivalent to an increase in usable reserves.",
+      "tickers": [
+        "FLIN",
+        "INDA"
+      ],
+      "sectors": [
+        "International",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Provisional cumulative eligible inflows",
+          "value": "$166.883 billion through December 31"
+        },
+        {
+          "label": "Nonresident deposits",
+          "value": "$132.980 billion"
+        },
+        {
+          "label": "January 1 rupee close",
+          "value": "93.55 per USD, down 0.1% (Reuters)"
+        }
+      ],
+      "key_finding": "Monitor final reporting after January 15, reserve levels, oil import costs and portfolio flows; the facility provides evidence of policy support but does not guarantee currency stability.",
+      "sources": [
+        {
+          "title": "RBI January 1 provisional release",
+          "url": "https://rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770"
+        },
+        {
+          "title": "Reuters swap facility reporting",
+          "url": "https://ca.marketscreener.com/news/india-rbi-receives-166-88-billion-under-concessional-forex-swap-schemes-ce7959d9dc8afe27"
+        },
+        {
+          "title": "Reuters rupee closing report",
+          "url": "https://www.brecorder.com/news/amp/40456342"
+        },
+        {
+          "title": "Akashvani report on RBI release",
+          "url": "https://newsonair.gov.in/rbi-reports-166-88-billion-forex-inflows-under-special-swap-facility/"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
     {
       "id": "scout-20270101-1930-iran-renewed-hostilities",
       "observed_at": "2027-01-01T19:34:08-05:00",
@@ -188,55 +238,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1630-spr-buffer",
-      "observed_at": "2027-01-01T16:35:03-05:00",
-      "title": "US emergency crude reserve falls while commercial stocks build",
-      "summary": "EIA's December 30 release shows the Strategic Petroleum Reserve fell 3.706 million barrels to 255.741 million in the week ended December 25, while commercial crude stocks rose about 5 million barrels. Reuters reported the reserve reached its lowest level in weekly records dating to 1982. The divergence matters for future emergency supply flexibility; it does not demonstrate a fresh disruption today.",
-      "tickers": [
-        "USO",
-        "XLE",
-        "XOP"
-      ],
-      "sectors": [
-        "Oil",
-        "Energy security"
-      ],
-      "evidence_grade": "confirmed",
-      "observations": [
-        {
-          "label": "SPR week ended December 25",
-          "value": "255.741 million barrels"
-        },
-        {
-          "label": "Weekly SPR change",
-          "value": "−3.706 million barrels"
-        },
-        {
-          "label": "Commercial crude stock change",
-          "value": "Approximately +5 million barrels"
-        }
-      ],
-      "key_finding": "Track the January 6 EIA release, DOE release and replenishment terms, commercial inventories and actual delivered cargo volumes; emergency stocks are distinct from commercial inventories.",
-      "sources": [
-        {
-          "title": "EIA weekly SPR series, December 30 release",
-          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCSSTUS1"
-        },
-        {
-          "title": "EIA weekly petroleum stocks",
-          "url": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_NUS_W.htm"
-        },
-        {
-          "title": "Reuters December 28 DOE report",
-          "url": "https://boereport.com/2026/12/28/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record-3/amp/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T19:34:08-05:00",
+  "last_checked_at": "2027-01-01T20:34:41-05:00",
   "last_check_status": "new_findings"
 }

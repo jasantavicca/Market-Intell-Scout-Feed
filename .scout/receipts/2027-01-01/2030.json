@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "slot": "2027-01-01T20:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "4b23278a19a64e63919520915fbf4858",
+  "started_at": "2027-01-01T20:34:16-05:00",
+  "completed_at": "2027-01-01T20:34:41-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "b2320b7d090a6efc7b3f286f444c3b8f54c11a98",
+  "feed_blob_sha": "5e1fbfeea022e969f4661fe7a76ce48cfcbc2dae",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270101-2030-india-fx-swap",
+      "url": "https://rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770",
+      "final_url": "https://rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}
