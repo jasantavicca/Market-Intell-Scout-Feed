@@ -1,26 +1,26 @@
 {
-  "base": "703b4086c1abde31d656c6526cd8930bbea7eeeb",
+  "base": "271dafcbb33f528eb0c01b9bf81c29f292f4bb72",
   "sweep": {
-    "slot": "2027-01-02T09:30:00-05:00",
+    "slot": "2027-01-02T10:30:00-05:00",
     "operator": "chatgpt",
-    "started_at": "2027-01-02T09:32:00-05:00",
-    "completed_at": "2027-01-02T09:32:46-05:00",
+    "started_at": "2027-01-02T10:30:02-05:00",
+    "completed_at": "2027-01-02T10:30:29-05:00",
     "incident": null,
     "coverage": {
-      "semiconductors_ai": "Reviewed January 2 Reuters enactment coverage; already in feed; no incremental implementation decision verified.",
-      "software_networking": "Reviewed December 30 CISA KEV bulletin and January 2 remediation deadlines; no new listed-company financial impact verified.",
-      "power_grid": "Reviewed December 30 PJM load forecast review and Xcel 8-K, Ohio tariff developments; no new January 2 implementation verified.",
-      "healthcare": "Checked FDA novel approvals and January 2 tracked decision calendar; no new tracked approval verified.",
-      "international": "Reviewed Reuters China yuan year-end report and AP global holiday market overview; no new US or major Asian cash-session prices.",
-      "oil_shipping": "Reviewed Reuters southern Iraq export halt and Oman port instructions, WSJ independent reporting, UKMTO warning, active MARAD Gulf and Red Sea advisories, December 30 inventories and rig context, December 31 crude settlement. Searched tanker freight, insurance, OFAC, CFTC, IEA and OPEC; no fresh independently quantified net loss or secondary indicator verified.",
-      "macro_markets": "Reviewed January 2 Reuters jobs-week outlook and AP holiday close baseline; December jobs report due January 8; no live US cash-session confirmation."
+      "semiconductors_ai": "Checked January 2 Reuters and TaiwanPlus coverage of enacted chip controls; no incremental company-specific license decisions substantiated.",
+      "software_networking": "Reviewed ZeroTier vendor incident notice and latest CISA remediation reporting; no material incremental exposure confirmation.",
+      "power_grid": "Reviewed PJM large-load vetting and December 30 reporting; no new approved load forecast identified.",
+      "healthcare": "Checked FDA novel drug and notable approval lists and oncology notifications; no new material approval found in this sweep.",
+      "international": "Reviewed yen and dollar pressure, Asian market holiday and reopening coverage; no distinct policy change corroborated.",
+      "oil_shipping": "Checked UKMTO warning, updated Gulf port and tanker reporting, EIA stocks, S&P tanker freight and IEA context, prior settlements. New master-reported tanker strike; no quantified incremental cargo loss. Other slower and secondary indicators not independently refreshed.",
+      "macro_markets": "Reviewed AP year-end market baseline and BLS January calendar; cash markets closed, next employment release January 8."
     },
     "items": [
       {
-        "id": "scout-20270102-0930-iraq-export-halt",
-        "observed_at": "2027-01-02T09:32:46-05:00",
-        "title": "Reported southern Iraqi oil export halt widens Gulf disruption",
-        "summary": "Reuters reported January 2 that four sources said exports from all southern Iraqi terminals had stopped. The Wall Street Journal independently reported suspended oil transfers near Iraq's largest export hubs and vessel departure instructions in Oman and the UAE. These reports broaden the disruption beyond Qatar's port suspension; duration and incremental lost cargo volumes remain unverified.",
+        "id": "scout-20270102-1030-oman-tanker-warning",
+        "observed_at": "2027-01-02T10:30:29-05:00",
+        "title": "UKMTO reports tanker struck in Gulf of Oman",
+        "summary": "UK Maritime Trade Operations issued warning 004-27 on January 2 after a tanker master reported the vessel was struck in the Gulf of Oman. Crew were reported safe, but damage and environmental impact had not been assessed. This is a distinct reported vessel incident beyond earlier port restrictions. Secondary reporting cites the same warning; independent confirmation and incremental lost cargo volumes remain unavailable.",
         "tickers": [
           "USO",
           "XLE",
@@ -29,41 +29,40 @@
         "sectors": [
           "Oil",
           "Shipping",
-          "Natural gas",
           "Macro"
         ],
-        "evidence_grade": "corroborated",
+        "evidence_grade": "single-source",
         "observations": [
           {
-            "label": "Iraqi exports",
-            "value": "All southern terminal exports reportedly halted; no ministry confirmation"
+            "label": "Maritime warning",
+            "value": "UKMTO 004-27; vessel master report; crew reported safe"
           },
           {
-            "label": "Alternative outlets",
-            "value": "Vessel departure orders reported in Oman and UAE; no quantified export loss"
+            "label": "Physical impact",
+            "value": "Damage and environmental impact not assessed; net export loss unquantified"
           },
           {
             "label": "Market baseline",
-            "value": "US markets closed; no new price confirmation"
+            "value": "US cash markets closed; no new trading-session confirmation"
           }
         ],
-        "key_finding": "Risk is spreading to additional export hubs, including routes that can bypass Hormuz. Monitor independently measured cargo flows, official operator confirmations and resumption of loading; restoration would weaken the signal.",
+        "key_finding": "Reported direct vessel impact adds to operational shipping risk. Monitor official incident updates, actual departures, freight and insurance assessments, and Sunday futures reopening; safe passage and resumed cargo movements would weaken the signal.",
         "sources": [
           {
-            "title": "Reuters reporting on Iraqi exports",
-            "url": "https://www.streetinsider.com/Reuters/Middle%2BEast%2Bports%2Border%2Bvessels%2Bto%2Bleave%2Bafter%2BIran%2Bthreats/27532085.html"
+            "title": "UKMTO warning 004-27",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_warning_004_27.pdf"
           },
           {
-            "title": "Wall Street Journal independent reporting",
-            "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-bans-oil-transhipments-omani-and-emirati-ports-ask-tankers-to-leave-hormuz-area-c24fsjpJHNjvCT5u7zvi"
+            "title": "Dawn reporting the same UKMTO warning",
+            "url": "https://www.dawn.com/news/2055561"
           },
           {
-            "title": "Reuters via Al-Monitor",
-            "url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats"
+            "title": "Maritime Security Map citing UKMTO",
+            "url": "https://security.myseatime.app/incidents/b2d778c720/"
           }
         ],
         "status": "updated",
-        "supersedes": "scout-20270102-0830-gulf-port-operations"
+        "supersedes": "scout-20270102-0930-iraq-export-halt"
       }
     ]
   }
