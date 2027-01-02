@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "slot": "2027-01-02T07:30:00-05:00",
+  "operator": "chatgpt",
+  "attempt_id": "c6c2a8025d26450e8ff16e6265bd5918",
+  "started_at": "2027-01-02T07:34:30-05:00",
+  "completed_at": "2027-01-02T07:35:06-05:00",
+  "coverage": [
+    "healthcare",
+    "international",
+    "macro_markets",
+    "oil_shipping",
+    "power_grid",
+    "semiconductors_ai",
+    "software_networking"
+  ],
+  "outcome": "on-time",
+  "incident": null,
+  "validation_revision": "db411bd1146443190bbc22f22a2cdebbd21e79cc",
+  "base_commit_sha": "faedeeee37fdaa56ca5b4686a3f57fef24534b9f",
+  "feed_blob_sha": "49412fb139b1532ae640e8226d0469c461d5ce86",
+  "feed_status": "new_findings",
+  "source_checks": [
+    {
+      "item_id": "scout-20270102-0730-chip-export-law",
+      "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature",
+      "final_url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature",
+      "http_status": 200,
+      "prior_failures": [
+        "OSError: Source HTTP 403",
+        "OSError: Source HTTP 403"
+      ]
+    },
+    {
+      "item_id": "scout-20270102-0730-hormuz-support-suspended",
+      "url": "https://www.lloydslist.com/LL1159726/US-suspends-Hormuz-transit-support-as-Iran-threatens-Gulf-oil-terminals",
+      "final_url": "https://www.lloydslist.com/LL1159726/US-suspends-Hormuz-transit-support-as-Iran-threatens-Gulf-oil-terminals",
+      "http_status": 200,
+      "prior_failures": []
+    }
+  ]
+}

@@ -1,8 +1,104 @@
 {
   "feed_version": "scout-feed-v1",
-  "generated_at": "2027-01-01T20:34:41-05:00",
-  "as_of_et": "January 01, 2027 at 08:34 PM UTC-05:00",
+  "generated_at": "2027-01-02T07:35:06-05:00",
+  "as_of_et": "January 02, 2027 at 07:35 AM UTC-05:00",
   "items": [
+    {
+      "id": "scout-20270102-0730-chip-export-law",
+      "observed_at": "2027-01-02T07:35:06-05:00",
+      "title": "US chip export-control bill becomes law, raising China sales uncertainty",
+      "summary": "Reuters reported January 2 that the Export Controls Modernization Act became law without presidential signature after the January 1 deadline. It strengthens chip tracking and restrictions on advanced chips and chipmaking equipment. AP previously documented the bill's safeguards and limits. Actual licensing decisions, implementation timing and incremental company revenue effects remain uncertain.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ASML"
+      ],
+      "sectors": [
+        "Semiconductors",
+        "AI"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Legislative milestone",
+          "value": "Enactment reported January 2, 2027"
+        },
+        {
+          "label": "Market reaction",
+          "value": "US cash markets closed for weekend"
+        }
+      ],
+      "key_finding": "Watch implementing rules, license decisions, company disclosures and China's response; enactment is distinct from prior expectations, but no new revenue loss is quantified.",
+      "sources": [
+        {
+          "title": "Reuters January 2 enactment report",
+          "url": "https://www.marketscreener.com/news/us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal-ce7959d9df81f425"
+        },
+        {
+          "title": "AP legislative background",
+          "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+        },
+        {
+          "title": "Trade law analysis",
+          "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature"
+        }
+      ],
+      "status": "new",
+      "supersedes": null
+    },
+    {
+      "id": "scout-20270102-0730-hormuz-support-suspended",
+      "observed_at": "2027-01-02T07:35:06-05:00",
+      "title": "US transit support reportedly suspended as Hormuz shipping risk intensifies",
+      "summary": "Bloomberg and the Wall Street Journal independently reported January 2 that US military guidance or security support for Hormuz transits was suspended after renewed hostilities. Lloyd's List reported maritime consultants halted vessels under their care. Bloomberg also reported loading interruptions at some ports. The duration, breadth and incremental physical supply loss are not yet quantified.",
+      "tickers": [
+        "USO",
+        "XLE",
+        "XOP"
+      ],
+      "sectors": [
+        "Oil",
+        "Shipping",
+        "Macro"
+      ],
+      "evidence_grade": "corroborated",
+      "observations": [
+        {
+          "label": "Transit support",
+          "value": "Reported suspended January 2; no resumption date"
+        },
+        {
+          "label": "Physical flows",
+          "value": "Some shipping and loading interruptions reported; net volume unverified"
+        },
+        {
+          "label": "Prior settlement",
+          "value": "December 31 WTI $80.87; Brent $90.33; not live quotes"
+        }
+      ],
+      "key_finding": "A more direct operational risk than yesterday's escalation alone; monitor verified tanker departures, terminal loading, insurance, alternative routes and Sunday futures reopening. Resumption of guidance and cargo movements would weaken the signal.",
+      "sources": [
+        {
+          "title": "Lloyd's List maritime reporting",
+          "url": "https://www.lloydslist.com/LL1159726/US-suspends-Hormuz-transit-support-as-Iran-threatens-Gulf-oil-terminals"
+        },
+        {
+          "title": "Bloomberg via Business Standard",
+          "url": "https://www.business-standard.com/world-news/us-suspends-transit-support-for-strait-of-hormuz-as-iran-strikes-resume-127010200426_1.html"
+        },
+        {
+          "title": "Wall Street Journal independent reporting",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-navy-suspends-guidance-for-tankers-crossing-hormuz-XKtFk8H7x6XE9nAPQaqQ"
+        },
+        {
+          "title": "Reuters relaying Bloomberg",
+          "url": "https://www.investing.com/news/world-news/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports-5109738"
+        }
+      ],
+      "status": "updated",
+      "supersedes": "scout-20270101-1930-iran-renewed-hostilities"
+    },
     {
       "id": "scout-20270101-2030-india-fx-swap",
       "observed_at": "2027-01-01T20:34:41-05:00",
@@ -143,103 +239,8 @@
       ],
       "status": "new",
       "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1830-foxit-identity-exposure",
-      "observed_at": "2027-01-01T18:32:49-05:00",
-      "title": "Foxit confirms integration credential exposure; customer remediation required",
-      "summary": "Foxit disclosed December 31 that attackers accessed some customer integration settings and credentials through its Admin Console. Huntress independently reported attempts against 100 Microsoft Entra tenants and successful sign-ins in 75 during its initial investigation. Foxit issued a hotfix but says affected credentials require separate revocation. The overall scope and actual downstream data access remain under investigation.",
-      "tickers": [
-        "MSFT",
-        "HACK"
-      ],
-      "sectors": [
-        "Software",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Foxit disclosure",
-          "value": "December 31, 2026"
-        },
-        {
-          "label": "Initial Huntress observations",
-          "value": "100 tenants attempted; 75 successful sign-ins"
-        },
-        {
-          "label": "Remediation",
-          "value": "Hotfix issued; customer credential revocation still required"
-        }
-      ],
-      "key_finding": "Monitor affected customer notifications, confirmed downstream impact and identity-security responses; the incident illustrates third-party integration risk but does not establish a Microsoft platform breach or incremental security vendor revenue.",
-      "sources": [
-        {
-          "title": "Foxit security advisory",
-          "url": "https://www.foxit.com/support/security-advisories/"
-        },
-        {
-          "title": "Huntress independent telemetry",
-          "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
-        },
-        {
-          "title": "eSentire independent advisory",
-          "url": "https://www.esentire.com/security-advisories/foxit-application-secrets-used-to-access-microsoft-cloud-environments"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
-    },
-    {
-      "id": "scout-20270101-1730-datadog-partner-incident",
-      "observed_at": "2027-01-01T17:31:55-05:00",
-      "title": "Datadog says limited partner-network security incident remediated",
-      "summary": "On December 31 Datadog told Reuters that leaked employee credentials affected some partner-network accounts and that the issue was remediated, with other systems and customers unaffected according to the company. The Information separately reported access to a partner's settings, contact information and API keys. DDOG closed at $200.73, down 0.84%, after a reported intraday decline exceeding 3%.",
-      "tickers": [
-        "DDOG"
-      ],
-      "sectors": [
-        "Software",
-        "Cybersecurity"
-      ],
-      "evidence_grade": "corroborated",
-      "observations": [
-        {
-          "label": "Company disclosure",
-          "value": "December 31, 2026; limited partner accounts, remediated per company"
-        },
-        {
-          "label": "December 31 closing price",
-          "value": "$200.73 (-0.84%)"
-        },
-        {
-          "label": "Reported intraday decline",
-          "value": "More than 3% (Reuters)"
-        }
-      ],
-      "key_finding": "Monitor partner notifications, any wider exposure, customer retention and subsequent disclosure; no quantified financial impact established and a rebound from intraday lows does not establish undervaluation.",
-      "sources": [
-        {
-          "title": "Reuters company statement",
-          "url": "https://www.marketscreener.com/news/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-ce7959d9da8ff025"
-        },
-        {
-          "title": "The Information original partner notice reporting",
-          "url": "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data"
-        },
-        {
-          "title": "StockAnalysis December 31 price history",
-          "url": "https://stockanalysis.com/stocks/ddog/history/"
-        },
-        {
-          "title": "Yahoo Finance price history",
-          "url": "https://finance.yahoo.com/quote/DDOG/history/"
-        }
-      ],
-      "status": "new",
-      "supersedes": null
     }
   ],
-  "last_checked_at": "2027-01-01T20:34:41-05:00",
+  "last_checked_at": "2027-01-02T07:35:06-05:00",
   "last_check_status": "new_findings"
 }
